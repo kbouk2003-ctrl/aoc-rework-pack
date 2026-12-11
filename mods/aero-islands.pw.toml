@@ -1,0 +1,13 @@
+name = "Aero Islands (for Create Aeronautics)"
+filename = "aeroscapes-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "12a02399d457e87dab829bce6d4ff32cd73d173c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8607775
+project-id = 1561022

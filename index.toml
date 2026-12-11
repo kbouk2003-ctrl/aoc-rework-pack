@@ -3989,6 +3989,11 @@ file = "defaultconfigs/biolith/general.json"
 hash = "7f1e58be2cf7db18181869804bb09823ee93a4ea863d560036e8a05954bcf806"
 
 [[files]]
+file = "mods/aero-islands.pw.toml"
+hash = "f1212968a22c4c74da1fbea32eff486c8cd6adce0b921136627ded990c934dc2"
+metafile = true
+
+[[files]]
 file = "mods/aero_cam_sync.pw.toml"
 hash = "d7282de7bcc9e010dd13a6b57764f9a57d5ca0de737863a55d24a25a904e9f8d"
 metafile = true
@@ -5028,8 +5033,13 @@ hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
 metafile = true
 
 [[files]]
-file = "mods/lithostitched-1-8-1-neoforge-21-1.pw.toml"
-hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
+file = "mods/lithosphere.pw.toml"
+hash = "3c1c320f3f64f85c3c7f9575bbbed68d2b5a74ba84437597ebc738da973687e3"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "93f98a3019a5ce1bda97af2c3e937aaa2adbe4e4dce46e74b130d32cbfdc80a2"
 metafile = true
 
 [[files]]
@@ -5505,6 +5515,11 @@ metafile = true
 [[files]]
 file = "mods/storagedelight-26-09-17-1-21-neoforge.pw.toml"
 hash = "4b559c14c6ce28a32c383587b5f8c0e30f3ffc1ed0015e880eac8e561237588f"
+metafile = true
+
+[[files]]
+file = "mods/streams-reflowing.pw.toml"
+hash = "2d411b12c4877129c1b17963fb7b106c0311d87719b4dff8e5639e947f0454f5"
 metafile = true
 
 [[files]]
