@@ -1,0 +1,13 @@
+name = "AOC Rework (test)"
+author = "xTheAncientOne"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "fe7dcfad1a78fd194c7f4df2218ae4bc7d3d0f290b0c9b0c496e2119337fd369"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
