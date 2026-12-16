@@ -22,7 +22,6 @@ astoutline-3.6.0+mc1.21.1.jar
 boatiview-neoforge-0.0.6-1.21.1.jar
 borderless-neoforge-1.21.1-1.7.5_1-all.jar
 chat_heads-0.15.7-neoforge-1.21.jar
-cirrus-neoforge-1.21.1-1.4.3.jar
 clientcrafting-1.21-2.1.jar
 colorwheel-neoforge-1.3.2+mc1.21.1.jar
 colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar

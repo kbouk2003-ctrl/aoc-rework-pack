@@ -6862,11 +6862,6 @@ hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
 metafile = true
 
 [[files]]
-file = "mods/cirrus.pw.toml"
-hash = "832ae71a5875a04b060507c412fe31c7ad3af7d3d3ee1ec8f204d300fc7a4b71"
-metafile = true
-
-[[files]]
 file = "mods/clientcrafting-1-21-2-1.pw.toml"
 hash = "c4222841169214cd4db3ee2347e3d41a0eb9451e6b09f80d0e2739f25b5ddd44"
 metafile = true
