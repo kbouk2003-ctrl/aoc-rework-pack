@@ -1,0 +1,77 @@
+{
+ "item": "kaleidoscope_bloodwine:blood_grape_wine",
+ "effects": [
+  [
+   {
+    "effect": "minecraft:nausea",
+    "duration": 30,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 50,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 35,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:regeneration",
+    "duration": 60,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 35,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:regeneration",
+    "duration": 60,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 25,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:regeneration",
+    "duration": 60,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 15,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:regeneration",
+    "duration": 60,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ]
+ ]
+}

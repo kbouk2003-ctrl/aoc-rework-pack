@@ -7,127 +7,322 @@
 		id: "offroad:tire"
 	}
 	id: "010F3251541FC7DC"
-	images: [ ]
-	order_index: 2
+	images: [
+		{
+			height: 2.92d
+			id: "6BC4804599A7A321"
+			image: "kubejs:textures/quest/offroad_end.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.97d
+			x: 0.50d
+			y: 4.95d
+		}
+	]
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["6BC0D978E293515F"]
+			dependencies: [
+				"6BC0D978E293515F"
+			]
 			id: "163D0CE9361628FA"
-			tasks: [{
-				id: "160BDEB4D20F782C"
-				item: { components: { "ftbfiltersystem:filter": "or(item(simulated:light_gray_portable_engine)item(simulated:cyan_portable_engine)item(simulated:purple_portable_engine)item(simulated:blue_portable_engine)item(simulated:brown_portable_engine)item(simulated:green_portable_engine)item(simulated:red_portable_engine)item(simulated:black_portable_engine)item(simulated:white_portable_engine)item(simulated:orange_portable_engine)item(simulated:magenta_portable_engine)item(simulated:light_blue_portable_engine)item(simulated:yellow_portable_engine)item(simulated:lime_portable_engine)item(simulated:pink_portable_engine)item(simulated:gray_portable_engine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "160BDEB4D20F782C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(simulated:light_gray_portable_engine)item(simulated:cyan_portable_engine)item(simulated:purple_portable_engine)item(simulated:blue_portable_engine)item(simulated:brown_portable_engine)item(simulated:green_portable_engine)item(simulated:red_portable_engine)item(simulated:black_portable_engine)item(simulated:white_portable_engine)item(simulated:orange_portable_engine)item(simulated:magenta_portable_engine)item(simulated:light_blue_portable_engine)item(simulated:yellow_portable_engine)item(simulated:lime_portable_engine)item(simulated:pink_portable_engine)item(simulated:gray_portable_engine))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
 			x: 0.5d
 			y: 0.5d
+			rewards: [
+				{
+					id: "6B758E9C36EAAF0F"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
-			dependencies: ["163D0CE9361628FA"]
+			dependencies: [
+				"163D0CE9361628FA"
+			]
 			id: "1498C78F14A0F91B"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "70D737241E05B7F4"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
+			rewards: [
+				{
+					id: "70D737241E05B7F4"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+				{
+					id: "6B8904A69F1C31AD"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
 			shape: "gear"
-			tasks: [{
-				id: "2FA01A5EC9321B9C"
-				item: { count: 1, id: "offroad:wheel_mount" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2FA01A5EC9321B9C"
+					item: {
+						count: 1
+						id: "offroad:wheel_mount"
+					}
+					type: "item"
+				}
+			]
 			x: 0.5d
 			y: 2.0d
 		}
 		{
-			dependencies: ["223A1E5B6E119BF3"]
+			dependencies: [
+				"223A1E5B6E119BF3"
+			]
 			id: "1B67448AD335E5E4"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "3885C44FEDD5C701"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "181E9F4521805628"
-				item: { count: 1, id: "offroad:borehead_bearing" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "3885C44FEDD5C701"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "181E9F4521805628"
+					item: {
+						count: 1
+						id: "offroad:borehead_bearing"
+					}
+					type: "item"
+				}
+			]
 			x: 2.0d
 			y: -1.0d
 		}
 		{
-			dependencies: ["223A1E5B6E119BF3"]
+			dependencies: [
+				"223A1E5B6E119BF3"
+			]
 			id: "163364A51A8AC02E"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "198BE4EE9B04FCDD"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "7EBA5850E229C5D5"
-				item: { count: 1, id: "offroad:rockcutting_wheel" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "198BE4EE9B04FCDD"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7EBA5850E229C5D5"
+					item: {
+						count: 1
+						id: "offroad:rockcutting_wheel"
+					}
+					type: "item"
+				}
+			]
 			x: -1.0d
 			y: -1.0d
 		}
 		{
-			dependencies: ["163D0CE9361628FA"]
+			dependencies: [
+				"163D0CE9361628FA"
+			]
 			id: "223A1E5B6E119BF3"
-			tasks: [{
-				id: "111E8C10C94ABA45"
-				item: { count: 1, id: "create:industrial_iron_block" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "111E8C10C94ABA45"
+					item: {
+						count: 1
+						id: "create:industrial_iron_block"
+					}
+					type: "item"
+				}
+			]
 			x: 0.5d
 			y: -1.0d
+			rewards: [
+				{
+					id: "6BBEFA4C764F408D"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
-			dependencies: ["1498C78F14A0F91B"]
+			dependencies: [
+				"1498C78F14A0F91B"
+			]
 			id: "1FD5D2A8CEB4D418"
-			tasks: [{
-				id: "1149671096347781"
-				item: { count: 1, id: "offroad:small_tire" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1149671096347781"
+					item: {
+						count: 1
+						id: "offroad:small_tire"
+					}
+					type: "item"
+				}
+			]
 			x: 1.5d
 			y: 2.0d
+			rewards: [
+				{
+					id: "6BD648D94BDDCBDC"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
-			dependencies: ["1498C78F14A0F91B"]
+			dependencies: [
+				"1498C78F14A0F91B"
+			]
 			id: "63ABA4CA92CAA675"
-			tasks: [{
-				id: "0A3E6E53180DD7F3"
-				item: { count: 1, id: "offroad:tire" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0A3E6E53180DD7F3"
+					item: {
+						count: 1
+						id: "offroad:tire"
+					}
+					type: "item"
+				}
+			]
 			x: 1.0d
 			y: 3.0d
+			rewards: [
+				{
+					id: "6B8AE836278CF44E"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
-			dependencies: ["1498C78F14A0F91B"]
+			dependencies: [
+				"1498C78F14A0F91B"
+			]
 			id: "45E7B061B7E02E68"
-			tasks: [{
-				id: "058E362BA3A92DB6"
-				item: { count: 1, id: "offroad:large_tire" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "058E362BA3A92DB6"
+					item: {
+						count: 1
+						id: "offroad:large_tire"
+					}
+					type: "item"
+				}
+			]
 			x: 0.0d
 			y: 3.0d
+			rewards: [
+				{
+					id: "6B2D6CBAAD4EFA60"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
-			dependencies: ["1498C78F14A0F91B"]
+			dependencies: [
+				"1498C78F14A0F91B"
+			]
 			id: "0A4F6414C91AF6CD"
-			tasks: [{
-				id: "0991A5C508159825"
-				item: { count: 1, id: "offroad:monstrous_tire" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0991A5C508159825"
+					item: {
+						count: 1
+						id: "offroad:monstrous_tire"
+					}
+					type: "item"
+				}
+			]
 			x: -0.5d
 			y: 2.0d
+			rewards: [
+				{
+					id: "6B844C0E6C29EE38"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+		}
+		{
+			dependencies: [
+				"163D0CE9361628FA"
+				"1498C78F14A0F91B"
+				"1B67448AD335E5E4"
+				"163364A51A8AC02E"
+				"223A1E5B6E119BF3"
+				"1FD5D2A8CEB4D418"
+				"63ABA4CA92CAA675"
+				"45E7B061B7E02E68"
+				"0A4F6414C91AF6CD"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "6C1A8A548EB1C66D"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C9FEA8DCBAD7774"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "6C7994F61F0F0D31"
+					item: {
+						count: 4
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C243BF24D2828D0"
+					item: {
+						count: 16
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6C11103BF15F0770"
+					item: {
+						count: 8
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+				{
+					id: "6CB591075A186071"
+					table_id: 7816786267535501456L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [
+				{
+					id: "6C760B4E70D9E39F"
+					type: "checkmark"
+				}
+			]
+			x: 0.50d
+			y: 5.10d
 		}
 	]
 }

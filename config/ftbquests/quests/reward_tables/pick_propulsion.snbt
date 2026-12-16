@@ -1,0 +1,28 @@
+{
+	id: "6C51B2BFEE4145E2"
+	loot_size: 1
+	order_index: 43
+	rewards: [
+		{
+			id: "6CC597D0B8D04537"
+			item: {
+				count: 1
+				id: "artifacts:flame_pendant"
+			}
+		}
+		{
+			id: "6CEF66D0115E8FCA"
+			item: {
+				count: 1
+				id: "artifacts:cloud_in_a_bottle"
+			}
+		}
+		{
+			id: "6CF2475E9C2CD366"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+			}
+		}
+	]
+}

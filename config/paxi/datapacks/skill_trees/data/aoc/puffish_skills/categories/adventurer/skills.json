@@ -1,0 +1,93 @@
+{
+ "wanderer": {
+  "x": -76,
+  "y": 20,
+  "definition": "wanderer",
+  "root": true
+ },
+ "light_feet": {
+  "x": -120,
+  "y": 20,
+  "definition": "light_feet"
+ },
+ "good_boots": {
+  "x": -160,
+  "y": 20,
+  "definition": "good_boots"
+ },
+ "climber": {
+  "x": -200,
+  "y": 20,
+  "definition": "climber"
+ },
+ "world_walker": {
+  "x": -246,
+  "y": 20,
+  "definition": "world_walker"
+ },
+ "thick_skin": {
+  "x": -76,
+  "y": -21,
+  "definition": "thick_skin"
+ },
+ "firm_stance": {
+  "x": -70,
+  "y": -60,
+  "definition": "firm_stance"
+ },
+ "last_stand": {
+  "x": -54,
+  "y": -101,
+  "definition": "last_stand"
+ },
+ "steady_draw": {
+  "x": -76,
+  "y": 61,
+  "definition": "steady_draw"
+ },
+ "sharp_arrows": {
+  "x": -70,
+  "y": 100,
+  "definition": "sharp_arrows"
+ },
+ "eagle_eye": {
+  "x": -54,
+  "y": 141,
+  "definition": "eagle_eye"
+ },
+ "heavy_hand": {
+  "x": -28,
+  "y": -4,
+  "definition": "heavy_hand"
+ },
+ "weak_spot": {
+  "x": 50,
+  "y": -4,
+  "definition": "weak_spot"
+ },
+ "wide_swing": {
+  "x": 128,
+  "y": -4,
+  "definition": "wide_swing"
+ },
+ "quick_hand": {
+  "x": -28,
+  "y": 44,
+  "definition": "quick_hand"
+ },
+ "keen_edge": {
+  "x": 50,
+  "y": 44,
+  "definition": "keen_edge"
+ },
+ "sidestep": {
+  "x": 128,
+  "y": 44,
+  "definition": "sidestep"
+ },
+ "giant_slayer": {
+  "x": 226,
+  "y": 20,
+  "definition": "giant_slayer"
+ }
+}

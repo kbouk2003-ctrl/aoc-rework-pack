@@ -1,0 +1,13 @@
+{
+ "item": "kaleidoscope_tavern:godfather",
+ "effects": [
+  [
+   {
+    "effect": "minecraft:strength",
+    "duration": 180,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ]
+ ]
+}

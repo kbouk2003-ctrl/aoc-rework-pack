@@ -1,0 +1,28 @@
+{
+	id: "6CCEA3D265BAC618"
+	loot_size: 1
+	order_index: 62
+	rewards: [
+		{
+			id: "6CAC790825E0F3A3"
+			item: {
+				count: 1
+				id: "artifacts:onion_ring"
+			}
+		}
+		{
+			id: "6C35733D0E6D9318"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:feeding_upgrade"
+			}
+		}
+		{
+			id: "6C90C8F60216C64E"
+			item: {
+				count: 1
+				id: "artifacts:antidote_vessel"
+			}
+		}
+	]
+}

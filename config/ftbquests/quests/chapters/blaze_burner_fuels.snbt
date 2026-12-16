@@ -7,60 +7,118 @@
 		id: "create_blaze_burner_fuels:blaze_core"
 	}
 	id: "575734E000B89C62"
-	images: [ ]
-	order_index: 1
+	images: [
+		{
+			height: 2.92d
+			id: "6B27745E28AA7AF1"
+			image: "kubejs:textures/quest/blaze_burner_fuels_end.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.97d
+			x: -0.50d
+			y: 6.45d
+		}
+	]
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
 			id: "04CEE0CA932DF671"
 			size: 1.5d
-			tasks: [{
-				id: "2302D9494ED14FD2"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "2302D9494ED14FD2"
+					type: "checkmark"
+				}
+			]
 			x: 0.0d
 			y: 0.0d
+			rewards: [
+				{
+					id: "6B81601BA0A7074F"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			progression_mode: "linear"
 		}
 		{
-			dependencies: ["04CEE0CA932DF671"]
+			dependencies: [
+				"04CEE0CA932DF671"
+			]
 			id: "3C2D6F3F116122BC"
-			tasks: [{
-				id: "7332FC8CC9183620"
-				item: { count: 1, id: "create_blaze_burner_fuels:kindling_sticks" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "7332FC8CC9183620"
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:kindling_sticks"
+					}
+					type: "item"
+				}
+			]
 			x: 2.0d
 			y: 0.0d
+			rewards: [
+				{
+					id: "6B0138FE9C8BA594"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
-			dependencies: ["3C2D6F3F116122BC"]
+			dependencies: [
+				"3C2D6F3F116122BC"
+			]
 			id: "5DC6203AE9661C6A"
-			tasks: [{
-				id: "69B396F5E06F1B8B"
-				item: { count: 1, id: "create_blaze_burner_fuels:stick_bundle" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "69B396F5E06F1B8B"
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:stick_bundle"
+					}
+					type: "item"
+				}
+			]
 			x: 3.5d
 			y: 0.0d
+			rewards: [
+				{
+					id: "6BF205F4A2D6D95F"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
-			dependencies: ["04CEE0CA932DF671"]
+			dependencies: [
+				"04CEE0CA932DF671"
+			]
 			id: "334E09BB534F212D"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "120BA06FF1437033"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "120BA06FF1437033"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "68178381E5D1C8D1"
-					item: { count: 1, id: "create_blaze_burner_fuels:fiery_coal" }
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:fiery_coal"
+					}
 					type: "item"
 				}
 				{
 					id: "6AB75DC722BD3E71"
-					item: { count: 1, id: "create_blaze_burner_fuels:fiery_charcoal" }
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:fiery_charcoal"
+					}
 					type: "item"
 				}
 			]
@@ -68,40 +126,55 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["04CEE0CA932DF671"]
+			dependencies: [
+				"04CEE0CA932DF671"
+			]
 			icon: {
 				id: "minecraft:charcoal"
 			}
 			id: "0512ADDB7E6659CA"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2F8E661C370E679E"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "2F8E661C370E679E"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					count: 3L
 					id: "591B8411F0E3AB82"
-					item: { count: 1, id: "minecraft:coal" }
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "5DC26169E0E99B81"
-					item: { count: 1, id: "minecraft:wheat" }
+					item: {
+						count: 1
+						id: "minecraft:wheat"
+					}
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "57094E580E16A369"
-					item: { count: 1, id: "minecraft:clay_ball" }
+					item: {
+						count: 1
+						id: "minecraft:clay_ball"
+					}
 					type: "item"
 				}
 				{
 					count: 3L
 					id: "6506DD1F1A8F79A1"
-					item: { count: 1, id: "minecraft:charcoal" }
+					item: {
+						count: 1
+						id: "minecraft:charcoal"
+					}
 					type: "item"
 				}
 			]
@@ -109,23 +182,32 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["0512ADDB7E6659CA"]
+			dependencies: [
+				"0512ADDB7E6659CA"
+			]
 			id: "5F6C37E2546789BB"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "046D7522F07FC50B"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
+			rewards: [
+				{
+					id: "046D7522F07FC50B"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "072CC6A8477865C4"
-					item: { count: 1, id: "create_blaze_burner_fuels:coal_briquettes" }
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:coal_briquettes"
+					}
 					type: "item"
 				}
 				{
 					id: "52D07CA500F6F6DE"
-					item: { count: 1, id: "create_blaze_burner_fuels:charcoal_briquettes" }
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:charcoal_briquettes"
+					}
 					type: "item"
 				}
 			]
@@ -133,83 +215,119 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["04CEE0CA932DF671"]
+			dependencies: [
+				"04CEE0CA932DF671"
+			]
 			id: "0C15B829B4F22CF0"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "5271EDA5DF713E8A"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "0A21F3A273F4A83F"
-				item: { count: 1, id: "create_blaze_burner_fuels:blazing_rocks" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "5271EDA5DF713E8A"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "0A21F3A273F4A83F"
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:blazing_rocks"
+					}
+					type: "item"
+				}
+			]
 			x: -4.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["04CEE0CA932DF671"]
+			dependencies: [
+				"04CEE0CA932DF671"
+			]
 			id: "4BCFB8B54450D011"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "402AADE721782A93"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				count: 4L
-				id: "55DC72F5765E2654"
-				item: { count: 1, id: "create_blaze_burner_fuels:coal_coke" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "402AADE721782A93"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "55DC72F5765E2654"
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:coal_coke"
+					}
+					type: "item"
+				}
+			]
 			x: 1.5d
 			y: -1.5d
 		}
 		{
-			dependencies: ["4BCFB8B54450D011"]
+			dependencies: [
+				"4BCFB8B54450D011"
+			]
 			id: "02D5439ACE50EC34"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "0F9814693E5E6C42"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				count: 4L
-				id: "12EB062CCD506CFC"
-				item: { count: 1, id: "create_blaze_burner_fuels:refined_coal_coke" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "0F9814693E5E6C42"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "12EB062CCD506CFC"
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:refined_coal_coke"
+					}
+					type: "item"
+				}
+			]
 			x: 1.5d
 			y: -3.5d
 		}
 		{
-			dependencies: ["04CEE0CA932DF671"]
+			dependencies: [
+				"04CEE0CA932DF671"
+			]
 			id: "41374A60BC001BEE"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "004C5DDD27F19E24"
-				table_id: 5001068052608706388L
-				type: "all_table"
-			}]
+			rewards: [
+				{
+					id: "004C5DDD27F19E24"
+					table_id: 5001068052608706388L
+					type: "all_table"
+				}
+			]
 			tasks: [
 				{
 					id: "2FF6A502AF807AB7"
-					item: { count: 1, id: "minecraft:water_bucket" }
+					item: {
+						count: 1
+						id: "minecraft:water_bucket"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "67E8B2C19C2D6A4A"
-					item: { count: 1, id: "minecraft:moss_block" }
+					item: {
+						count: 1
+						id: "minecraft:moss_block"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "6F6DB13403C7784F"
-					item: { count: 1, id: "minecraft:mud" }
+					item: {
+						count: 1
+						id: "minecraft:mud"
+					}
 					type: "item"
 				}
 			]
@@ -217,67 +335,104 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["41374A60BC001BEE"]
+			dependencies: [
+				"41374A60BC001BEE"
+			]
 			id: "5071FAFF85324148"
-			tasks: [{
-				id: "19D25931B33245AE"
-				item: { count: 1, id: "create_blaze_burner_fuels:peat" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "19D25931B33245AE"
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:peat"
+					}
+					type: "item"
+				}
+			]
 			x: -3.0d
 			y: 2.5d
+			rewards: [
+				{
+					id: "6B72F3B42203CE14"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
-			dependencies: ["5071FAFF85324148"]
+			dependencies: [
+				"5071FAFF85324148"
+			]
 			id: "1A9BDF6B88E5A7A9"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "448616C34619AF13"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "60CCBC9FC55922E8"
-				item: { count: 1, id: "create_blaze_burner_fuels:peat_briquettes" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "448616C34619AF13"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "60CCBC9FC55922E8"
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:peat_briquettes"
+					}
+					type: "item"
+				}
+			]
 			x: -4.5d
 			y: 3.5d
 		}
 		{
-			dependencies: ["04CEE0CA932DF671"]
+			dependencies: [
+				"04CEE0CA932DF671"
+			]
 			icon: {
 				id: "create:sturdy_sheet"
 			}
 			id: "76B9A5C1355E0C38"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "0DA1BE0075BF8AB1"
-				table_id: 5001068052608706388L
-				type: "all_table"
-			}]
+			rewards: [
+				{
+					id: "0DA1BE0075BF8AB1"
+					table_id: 5001068052608706388L
+					type: "all_table"
+				}
+			]
 			tasks: [
 				{
 					count: 6L
 					id: "67FA9A409B869C8E"
-					item: { count: 1, id: "create:sturdy_sheet" }
+					item: {
+						count: 1
+						id: "create:sturdy_sheet"
+					}
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "645097EB3E8D3B9F"
-					item: { count: 1, id: "minecraft:blaze_rod" }
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
 					type: "item"
 				}
 				{
 					id: "33F05543B8E5A13D"
-					item: { count: 1, id: "create:cinder_flour" }
+					item: {
+						count: 1
+						id: "create:cinder_flour"
+					}
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "595FA76F01A1B75E"
-					item: { count: 1, id: "minecraft:tinted_glass" }
+					item: {
+						count: 1
+						id: "minecraft:tinted_glass"
+					}
 					type: "item"
 				}
 			]
@@ -285,72 +440,178 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["76B9A5C1355E0C38"]
+			dependencies: [
+				"76B9A5C1355E0C38"
+			]
 			id: "50AC5D9635367390"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "675BFDD5DD40A6CF"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "519671792EC139DA"
-				item: { count: 1, id: "create_blaze_burner_fuels:inactive_blaze_core" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "675BFDD5DD40A6CF"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "519671792EC139DA"
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:inactive_blaze_core"
+					}
+					type: "item"
+				}
+			]
 			x: 3.5d
 			y: 1.5d
 		}
 		{
-			dependencies: ["50AC5D9635367390"]
+			dependencies: [
+				"50AC5D9635367390"
+			]
 			id: "1B7DD4402C5CD447"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2B1FE3143706C093"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "039DD696FC256C5D"
-				item: { count: 1, id: "create_blaze_burner_fuels:blaze_core" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "2B1FE3143706C093"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "039DD696FC256C5D"
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:blaze_core"
+					}
+					type: "item"
+				}
+			]
 			x: 3.5d
 			y: 3.0d
 		}
 		{
-			dependencies: ["1B7DD4402C5CD447"]
+			dependencies: [
+				"1B7DD4402C5CD447"
+			]
 			id: "0D49595D9B86A794"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "091480B84289C2CB"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "0B6FC6AC6C6074EE"
-				item: { count: 1, id: "minecraft:lava_bucket" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "091480B84289C2CB"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "0B6FC6AC6C6074EE"
+					item: {
+						count: 1
+						id: "minecraft:lava_bucket"
+					}
+					type: "item"
+				}
+			]
 			x: 2.0d
 			y: 3.0d
 		}
 		{
-			dependencies: ["0D49595D9B86A794"]
+			dependencies: [
+				"0D49595D9B86A794"
+			]
 			id: "5B1153E41E67209F"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "44CD937389E4ECF9"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "53BAAA09A2786654"
-				item: { count: 1, id: "create_blaze_burner_fuels:superheated_blaze_core" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "44CD937389E4ECF9"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "53BAAA09A2786654"
+					item: {
+						count: 1
+						id: "create_blaze_burner_fuels:superheated_blaze_core"
+					}
+					type: "item"
+				}
+			]
 			x: 3.5d
 			y: 4.5d
+		}
+		{
+			dependencies: [
+				"04CEE0CA932DF671"
+				"3C2D6F3F116122BC"
+				"5DC6203AE9661C6A"
+				"334E09BB534F212D"
+				"0512ADDB7E6659CA"
+				"5F6C37E2546789BB"
+				"0C15B829B4F22CF0"
+				"4BCFB8B54450D011"
+				"02D5439ACE50EC34"
+				"41374A60BC001BEE"
+				"5071FAFF85324148"
+				"1A9BDF6B88E5A7A9"
+				"76B9A5C1355E0C38"
+				"50AC5D9635367390"
+				"1B7DD4402C5CD447"
+				"0D49595D9B86A794"
+				"5B1153E41E67209F"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "6CFD0CC6B57BAD59"
+			min_required_dependencies: 16
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C18ED1A680DFB1D"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "6C7B1A062B1C5CC7"
+					item: {
+						count: 6
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6CC452F61BEFE0BA"
+					item: {
+						count: 12
+						id: "petrochem:steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6C41E06D377E43F0"
+					item: {
+						count: 2
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+				{
+					id: "6C96F5C72ABA12B3"
+					table_id: 7839703415093066587L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [
+				{
+					id: "6CB9B3E50597BFBA"
+					type: "checkmark"
+				}
+			]
+			x: -0.50d
+			y: 6.60d
 		}
 	]
 }

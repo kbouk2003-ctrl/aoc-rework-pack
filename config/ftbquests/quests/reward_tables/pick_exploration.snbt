@@ -1,0 +1,28 @@
+{
+	id: "6CFAD07309B01605"
+	loot_size: 1
+	order_index: 67
+	rewards: [
+		{
+			id: "6C5D92B22133C928"
+			item: {
+				count: 1
+				id: "artifacts:running_shoes"
+			}
+		}
+		{
+			id: "6C53158250672E8B"
+			item: {
+				count: 1
+				id: "artifacts:bunny_hoppers"
+			}
+		}
+		{
+			id: "6C989EEA1C2DE811"
+			item: {
+				count: 1
+				id: "artifacts:night_vision_goggles"
+			}
+		}
+	]
+}

@@ -1,0 +1,845 @@
+{
+ "apprentice": {
+  "title": "Apprentice",
+  "description": "Get 4% more max mana",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:copper_spell_book"
+   }
+  },
+  "frame": "goal",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_apprentice"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"apprentice\"}"
+    }
+   }
+  ]
+ },
+ "deep_well": {
+  "title": "Deep Well",
+  "description": "Get 10% more max mana",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:mana_upgrade_orb"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_deep_well"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"deep_well\"}"
+    }
+   }
+  ]
+ },
+ "quick_tongue": {
+  "title": "Quick Tongue",
+  "description": "Cast spells 8% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:cast_time_ring"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_quick_tongue"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cast_time_reduction",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"quick_tongue\"}"
+    }
+   }
+  ]
+ },
+ "flowing_mana": {
+  "title": "Flowing Mana",
+  "description": "Mana comes back 15% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:mana_ring"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_flowing_mana"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:mana_regen",
+     "value": 0.15,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"flowing_mana\"}"
+    }
+   }
+  ]
+ },
+ "warded": {
+  "title": "Warded",
+  "description": "Get 10% spell resistance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:protection_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_warded"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_resist",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"warded\"}"
+    }
+   }
+  ]
+ },
+ "quick_mind": {
+  "title": "Quick Mind",
+  "description": "Spell cooldowns are 8% shorter",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:cooldown_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_quick_mind"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cooldown_reduction",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"quick_mind\"}"
+    }
+   }
+  ]
+ },
+ "frost": {
+  "title": "Frost",
+  "description": {
+   "text": "Ice spells are 10% stronger",
+   "extra": [
+    {
+     "text": "\nYou cannot also take Ember.",
+     "color": "red"
+    }
+   ]
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:ice_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_frost"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ice_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"frost\"}"
+    }
+   }
+  ]
+ },
+ "ember": {
+  "title": "Ember",
+  "description": {
+   "text": "Fire spells are 10% stronger",
+   "extra": [
+    {
+     "text": "\nYou cannot also take Frost.",
+     "color": "red"
+    }
+   ]
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:fire_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_ember"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:fire_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"ember\"}"
+    }
+   }
+  ]
+ },
+ "storm": {
+  "title": "Storm",
+  "description": "Lightning spells are 10% stronger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:lightning_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_storm"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:lightning_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"storm\"}"
+    }
+   }
+  ]
+ },
+ "void": {
+  "title": "Void",
+  "description": "Ender spells are 10% stronger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:ender_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_void"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ender_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"void\"}"
+    }
+   }
+  ]
+ },
+ "wild": {
+  "title": "Wild",
+  "description": "Nature spells are 10% stronger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:nature_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_wild"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:nature_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"wild\"}"
+    }
+   }
+  ]
+ },
+ "old_arts": {
+  "title": "Old Arts",
+  "description": "Evocation spells are 10% stronger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:evocation_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_old_arts"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:evocation_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"old_arts\"}"
+    }
+   }
+  ]
+ },
+ "blood": {
+  "title": "Blood",
+  "description": {
+   "text": "Blood spells are 10% stronger",
+   "extra": [
+    {
+     "text": "\nYou cannot also take Light.",
+     "color": "red"
+    }
+   ]
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:blood_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_blood"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:blood_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"blood\"}"
+    }
+   }
+  ]
+ },
+ "light": {
+  "title": "Light",
+  "description": {
+   "text": "Holy spells are 10% stronger",
+   "extra": [
+    {
+     "text": "\nYou cannot also take Blood.",
+     "color": "red"
+    }
+   ]
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:holy_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_light"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:holy_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"light\"}"
+    }
+   }
+  ]
+ },
+ "whispers": {
+  "title": "Whispers",
+  "description": "Eldritch spells are 10% stronger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "discerning_the_eldritch:eldritch_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_whispers"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:eldritch_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"whispers\"}"
+    }
+   }
+  ]
+ },
+ "circuits": {
+  "title": "Circuits",
+  "description": "Technomancy spells are 10% stronger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "cataclysm_spellbooks:arcane_cog"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_circuits"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "aces_spell_utils:technomancy_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"circuits\"}"
+    }
+   }
+  ]
+ },
+ "glass_mage": {
+  "title": {
+   "text": "Glass Mage",
+   "color": "#b77cff"
+  },
+  "description": {
+   "text": "All spells are 12% stronger, but you have 2 hearts less",
+   "extra": [
+    {
+     "text": "\nYou cannot also take Arcane Ward.",
+     "color": "red"
+    }
+   ]
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:graybeard_staff"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 3,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_glass_mage"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_power",
+     "value": 0.12,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": -4,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"glass_mage\"}"
+    }
+   }
+  ]
+ },
+ "battlemage": {
+  "title": {
+   "text": "Battlemage",
+   "color": "#b77cff"
+  },
+  "description": "Walk while you cast, and melee hits give you mana",
+  "extra_description": "You move at 70% speed while casting instead of 20%. A melee hit gives mana equal to its damage.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:netherite_spell_book"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 3,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_battlemage"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:casting_movespeed",
+     "value": 0.5,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "aces_spell_utils:mana_steal",
+     "value": 1,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"battlemage\"}"
+    }
+   }
+  ]
+ },
+ "summoner": {
+  "title": {
+   "text": "Summoner",
+   "color": "#b77cff"
+  },
+  "description": "Everything you summon hits 25% harder",
+  "extra_description": "Works for all summon spells, whatever their school.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:vex_armor_trim_smithing_template"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 3,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_summoner"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:summon_damage",
+     "value": 0.25,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"summoner\"}"
+    }
+   }
+  ]
+ },
+ "arcane_ward": {
+  "title": {
+   "text": "Arcane Ward",
+   "color": "#b77cff"
+  },
+  "description": {
+   "text": "A shield catches you when your health gets low",
+   "extra": [
+    {
+     "text": "\nYou cannot also take Glass Mage.",
+     "color": "red"
+    }
+   ]
+  },
+  "extra_description": "A hit that leaves you at 5 hearts or less gives 4 extra hearts for 10 seconds. Again after 3 minutes. It does not stop a hit that kills.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:concentration_amulet"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 3,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_arcane_ward"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"arcane_ward\"}"
+    }
+   }
+  ]
+ },
+ "soul_siphon": {
+  "title": {
+   "text": "Soul Siphon",
+   "color": "#b77cff"
+  },
+  "description": "Killing a mob with a spell gives back mana",
+  "extra_description": "40 mana for each kill, never more than your maximum.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:arcane_ingot"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 3,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_arcane_soul_siphon"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"soul_siphon\"}"
+    }
+   }
+  ]
+ }
+}

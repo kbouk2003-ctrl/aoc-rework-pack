@@ -1,0 +1,28 @@
+{
+	id: "6CE2B4497295E7F8"
+	loot_size: 1
+	order_index: 50
+	rewards: [
+		{
+			id: "6C45F725414EFA8D"
+			item: {
+				count: 1
+				id: "irons_spellbooks:mana_ring"
+			}
+		}
+		{
+			id: "6C1F8BB28CC788BF"
+			item: {
+				count: 1
+				id: "irons_spellbooks:cooldown_ring"
+			}
+		}
+		{
+			id: "6C24FCD602D8BD04"
+			item: {
+				count: 1
+				id: "create:wand_of_symmetry"
+			}
+		}
+	]
+}

@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "irons_spellbooks"
+  }
+ ],
+ "structures": [
+  {
+   "structure": "irons_spellbooks:ancient_battleground",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "salt": 1111569999,
+  "spacing": 35,
+  "separation": 12,
+  "type": "minecraft:random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:nether_complexes",
+   "chunk_count": 7
+  }
+ }
+}

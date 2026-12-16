@@ -1,0 +1,772 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "travel"
+	group: "0ED9F00893D42C69"
+	icon: {
+		id: "minecraft:compass"
+	}
+	id: "5A1D86D389D363AE"
+	images: [
+		{
+			height: 5.44d
+			id: "3C7FF91225C64062"
+			image: "kubejs:textures/quest/travel_0.png"
+			order: -1
+			rotation: 0.0d
+			width: 9.61d
+			x: 0.00d
+			y: -2.16d
+		}
+		{
+			height: 3.80d
+			id: "59DB38E25469F00F"
+			image: "kubejs:textures/quest/travel_1.png"
+			order: -1
+			rotation: 0.0d
+			width: 9.61d
+			x: 0.00d
+			y: 2.44d
+		}
+		{
+			height: 2.92d
+			id: "6B377A11ACDD993E"
+			image: "kubejs:textures/quest/travel_end.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.97d
+			x: 0.00d
+			y: 5.42d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "1CC8D18836A97ED4"
+			rewards: [
+				{
+					id: "784C0816845F5110"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7DDB16FA58BB4DA9"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "7F5A34DD66045F34"
+					type: "checkmark"
+				}
+			]
+			x: -3.40d
+			y: -1.95d
+			progression_mode: "linear"
+		}
+		{
+			dependencies: [
+				"1CC8D18836A97ED4"
+			]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "72757EA0B073A7B7"
+			rewards: [
+				{
+					id: "402B39E75F458394"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3AC3D0509D08E22C"
+					type: "checkmark"
+				}
+			]
+			x: -3.40d
+			y: -0.55d
+			progression_mode: "linear"
+		}
+		{
+			dependencies: [
+				"1CC8D18836A97ED4"
+			]
+			id: "2E583023B1C7B1E5"
+			rewards: [
+				{
+					id: "6B14903FF2B0AB71"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1E34C1606180774C"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+			]
+			x: -1.70d
+			y: -1.95d
+		}
+		{
+			dependencies: [
+				"2E583023B1C7B1E5"
+			]
+			icon: {
+				id: "minecraft:oak_boat"
+			}
+			id: "4E59B62C313609E3"
+			rewards: [
+				{
+					id: "6CF86846FA8F0055"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2256E796FF409DE4"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(minecraft:oak_boat)item(minecraft:spruce_boat)item(minecraft:birch_boat)item(minecraft:jungle_boat)item(minecraft:acacia_boat)item(minecraft:dark_oak_boat)item(minecraft:mangrove_boat)item(minecraft:cherry_boat)item(minecraft:bamboo_raft))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -1.70d
+			y: -3.35d
+		}
+		{
+			dependencies: [
+				"2E583023B1C7B1E5"
+			]
+			id: "2102D231721B5404"
+			rewards: [
+				{
+					id: "6A66B4E15CADDDA0"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "51DE8FACAE4DB565"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+				{
+					id: "6B3CEC02EDCD7D37"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					count: 32L
+					id: "7EE92E9C5ECE2267"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: -1.95d
+		}
+		{
+			dependencies: [
+				"2E583023B1C7B1E5"
+			]
+			id: "7A3B2C273DC7021B"
+			rewards: [
+				{
+					id: "5D5C2D4F791D6527"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "62B29BD1062CEBC1"
+					item: {
+						count: 1
+						id: "winteroverhaul:skates"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: -3.35d
+		}
+		{
+			dependencies: [
+				"2102D231721B5404"
+			]
+			icon: {
+				id: "create:propeller"
+			}
+			id: "2C16948E158AC282"
+			rewards: [
+				{
+					id: "28B69C018BE910D5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "50DAB1F84BD0893D"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "329BCC047565F6FE"
+					type: "checkmark"
+				}
+			]
+			x: 1.70d
+			y: -1.95d
+			progression_mode: "linear"
+		}
+		{
+			dependencies: [
+				"2C16948E158AC282"
+			]
+			id: "20896A553551F9F1"
+			rewards: [
+				{
+					id: "1E47592582CB5490"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6F84A5BAD9CD0E1F"
+					item: {
+						count: 1
+						id: "livingwind:wind_compass"
+					}
+					type: "item"
+				}
+				{
+					id: "587CC3756918DFBB"
+					item: {
+						count: 1
+						id: "livingwind:anemometer"
+					}
+					type: "item"
+				}
+			]
+			x: 1.70d
+			y: -0.55d
+		}
+		{
+			dependencies: [
+				"20896A553551F9F1"
+			]
+			id: "60793D46D90A977C"
+			rewards: [
+				{
+					id: "1519B4D5654C23F9"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "31D10C26BFA43583"
+					item: {
+						count: 1
+						id: "livingwind:kite"
+					}
+					type: "item"
+				}
+			]
+			x: 3.40d
+			y: -0.55d
+		}
+		{
+			dependencies: [
+				"2C16948E158AC282"
+			]
+			icon: {
+				id: "immersive_aircraft:biplane"
+			}
+			id: "2CF8363CCB077299"
+			rewards: [
+				{
+					id: "104BC2884FC77314"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "212F5AE7BC8E693D"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(immersive_aircraft:gyrodyne)item(immersive_aircraft:biplane)item(immersive_aircraft:airship))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.70d
+			y: -3.35d
+		}
+		{
+			dependencies: [
+				"2C16948E158AC282"
+			]
+			id: "537AF975AA107175"
+			rewards: [
+				{
+					id: "79B8E633D78292EC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3939EB9DEC97ED45"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+				{
+					id: "6BDD43364E9F8E34"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					count: 2L
+					id: "5B068273B92BA7A8"
+					item: {
+						count: 1
+						id: "aeronautics:propeller_bearing"
+					}
+					type: "item"
+				}
+			]
+			x: 3.40d
+			y: -1.95d
+		}
+		{
+			dependencies: [
+				"72757EA0B073A7B7"
+			]
+			icon: {
+				id: "immersive_gateways:gateway"
+			}
+			id: "5D9CD4A0BBF5F9DD"
+			rewards: [
+				{
+					id: "6F9564D9A23A37FA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "423E23E51CF91319"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "23DB12E4064BF7C8"
+					type: "checkmark"
+				}
+			]
+			x: -3.40d
+			y: 1.95d
+			progression_mode: "linear"
+		}
+		{
+			dependencies: [
+				"5D9CD4A0BBF5F9DD"
+			]
+			icon: {
+				id: "irons_spellbooks:portal_frame"
+			}
+			id: "377F1C8EBD480AFE"
+			rewards: [
+				{
+					id: "6F076F1DCF2DB0FA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "359E18579AE459EF"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+				{
+					id: "6B63DDB42980A03D"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "118291622255780E"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(irons_spellbooks:portal_frame)item(tempad:timedoor_projector)item(justdirethings:portalgun))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -1.70d
+			y: 1.95d
+		}
+		{
+			dependencies: [
+				"5D9CD4A0BBF5F9DD"
+			]
+			id: "2B947864AD4AE1FE"
+			rewards: [
+				{
+					id: "53FA6C81DAADF147"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "77CFA433DEF0809D"
+					item: {
+						count: 1
+						id: "tempad:time_steel"
+					}
+					type: "item"
+				}
+			]
+			x: -1.70d
+			y: 3.35d
+		}
+		{
+			dependencies: [
+				"2B947864AD4AE1FE"
+			]
+			id: "7E69F7D79A6FCD38"
+			rewards: [
+				{
+					id: "259CD6AF88B53C4E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "72808D00D4139110"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+				{
+					id: "3BD096E6CE62CCB7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "7FAE480FA33EA906"
+					item: {
+						count: 1
+						id: "tempad:tempad"
+					}
+					type: "item"
+				}
+			]
+			x: 1.70d
+			y: 1.95d
+		}
+		{
+			dependencies: [
+				"7E69F7D79A6FCD38"
+			]
+			id: "7B4D9E8A11BC242C"
+			rewards: [
+				{
+					id: "2B36208EEF1E93E8"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "5B3F39C61A8A0AA9"
+					item: {
+						count: 1
+						id: "tempad:location_card"
+					}
+					type: "item"
+				}
+			]
+			x: 1.70d
+			y: 3.35d
+		}
+		{
+			dependencies: [
+				"7E69F7D79A6FCD38"
+			]
+			icon: {
+				id: "tempad:tempad"
+			}
+			id: "7588EB544EF0536F"
+			rewards: [
+				{
+					id: "4FEC67183D783011"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4FCBDB7DA660861E"
+					type: "checkmark"
+				}
+			]
+			x: 3.40d
+			y: 1.95d
+			progression_mode: "linear"
+		}
+		{
+			dependencies: [
+				"1CC8D18836A97ED4"
+				"72757EA0B073A7B7"
+				"2E583023B1C7B1E5"
+				"4E59B62C313609E3"
+				"2102D231721B5404"
+				"7A3B2C273DC7021B"
+				"2C16948E158AC282"
+				"20896A553551F9F1"
+				"60793D46D90A977C"
+				"2CF8363CCB077299"
+				"537AF975AA107175"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6CF619D1C9913B8A"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C0353EC948D3FD1"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "6C92A58B21CF8B55"
+					item: {
+						count: 2
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6CCE805CB1A7234E"
+					item: {
+						count: 4
+						id: "apotheosis:timeworn_fabric"
+					}
+					type: "item"
+				}
+				{
+					id: "6C1ABC222D5880F4"
+					item: {
+						count: 3
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6CAEE79F2F84321F"
+					type: "checkmark"
+				}
+			]
+			x: 3.32d
+			y: -3.23d
+		}
+		{
+			dependencies: [
+				"5D9CD4A0BBF5F9DD"
+				"377F1C8EBD480AFE"
+				"2B947864AD4AE1FE"
+				"7E69F7D79A6FCD38"
+				"7B4D9E8A11BC242C"
+				"7588EB544EF0536F"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6CA4E91465378A54"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C076C15FA3A9959"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "6C4D86AD83F2CFD1"
+					item: {
+						count: 4
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C1A50E28BDCC8C1"
+					item: {
+						count: 3
+						id: "apotheosis:arcane_sands"
+					}
+					type: "item"
+				}
+				{
+					id: "6C0F4A1D89BE0AAA"
+					item: {
+						count: 2
+						id: "minecraft:echo_shard"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6C1B04D3FA207D89"
+					type: "checkmark"
+				}
+			]
+			x: 3.32d
+			y: 3.27d
+		}
+		{
+			dependencies: [
+				"1CC8D18836A97ED4"
+				"72757EA0B073A7B7"
+				"2E583023B1C7B1E5"
+				"4E59B62C313609E3"
+				"2102D231721B5404"
+				"7A3B2C273DC7021B"
+				"2C16948E158AC282"
+				"20896A553551F9F1"
+				"60793D46D90A977C"
+				"2CF8363CCB077299"
+				"537AF975AA107175"
+				"5D9CD4A0BBF5F9DD"
+				"377F1C8EBD480AFE"
+				"2B947864AD4AE1FE"
+				"7E69F7D79A6FCD38"
+				"7B4D9E8A11BC242C"
+				"7588EB544EF0536F"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "6C8ACF2C4A1EF412"
+			min_required_dependencies: 16
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6CE7CA2E0751AA9D"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "6C46D6CAB1E8FCD7"
+					item: {
+						count: 10
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C4836E5544FFE25"
+					item: {
+						count: 2
+						id: "apotheosis:godforged_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "6C234D65C25CC399"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+				{
+					id: "6C856DEB381D28D3"
+					table_id: 7853515741160649394L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [
+				{
+					id: "6C5228668D63E41E"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 5.57d
+		}
+	]
+}

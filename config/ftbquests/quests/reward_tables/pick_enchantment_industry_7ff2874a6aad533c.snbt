@@ -1,0 +1,28 @@
+{
+	id: "6C9AA1866DCD8E2A"
+	loot_size: 1
+	order_index: 54
+	rewards: [
+		{
+			id: "6C7C821FDDC28641"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:experience_cake"
+			}
+		}
+		{
+			id: "6C45F73055CE11EB"
+			item: {
+				count: 1
+				id: "artifacts:lucky_scarf"
+			}
+		}
+		{
+			id: "6CD410D3C34314F1"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+			}
+		}
+	]
+}

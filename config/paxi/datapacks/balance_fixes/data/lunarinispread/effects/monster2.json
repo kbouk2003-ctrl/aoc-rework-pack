@@ -1,0 +1,20 @@
+{
+ "name": "Monster2",
+ "color": 16760576,
+ "modifiers": [
+  {
+   "attribute": "minecraft:generic.attack_damage",
+   "id": "lunarinispread:monster2.attack_damage",
+   "operation": "multiply_total",
+   "amount": 0.15000000000000002,
+   "duration": 100
+  },
+  {
+   "attribute": "minecraft:generic.armor",
+   "id": "lunarinispread:monster2.armor",
+   "operation": "multiply_total",
+   "amount": -0.05,
+   "duration": 100
+  }
+ ]
+}

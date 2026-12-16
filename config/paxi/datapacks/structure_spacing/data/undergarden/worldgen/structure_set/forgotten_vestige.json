@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "undergarden"
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "frequency": 0.85,
+  "salt": 276320046,
+  "separation": 3,
+  "spacing": 8
+ },
+ "structures": [
+  {
+   "structure": "undergarden:forgotten_vestige",
+   "weight": 1
+  }
+ ]
+}

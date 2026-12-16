@@ -1,0 +1,1834 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "arcane_machines"
+	group: "3007F5F02BA780CD"
+	icon: {
+		id: "runicforge:forge_core"
+	}
+	id: "4290E6CDBECA259C"
+	images: [
+		{
+			height: 3.80d
+			id: "12238ADDF3BB40D0"
+			image: "kubejs:textures/quest/arcane_machines_0.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.28d
+			x: -4.80d
+			y: -5.06d
+		}
+		{
+			height: 3.80d
+			id: "7BC374E5C179AED3"
+			image: "kubejs:textures/quest/arcane_machines_1.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.28d
+			x: 3.20d
+			y: -5.06d
+		}
+		{
+			height: 2.17d
+			id: "5F08CDD46CDC3533"
+			image: "kubejs:textures/quest/arcane_machines_2.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.28d
+			x: -4.80d
+			y: -1.61d
+		}
+		{
+			height: 3.80d
+			id: "59AE55C2692D570C"
+			image: "kubejs:textures/quest/arcane_machines_3.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.28d
+			x: 3.20d
+			y: -0.91d
+		}
+		{
+			height: 3.80d
+			id: "4A6B5D83C08FB28F"
+			image: "kubejs:textures/quest/arcane_machines_4.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.28d
+			x: -4.80d
+			y: 3.24d
+		}
+		{
+			height: 5.44d
+			id: "7DFBED2C08DE56CC"
+			image: "kubejs:textures/quest/arcane_machines_5.png"
+			order: -1
+			rotation: 0.0d
+			width: 9.15d
+			x: 4.00d
+			y: 3.94d
+		}
+		{
+			height: 2.17d
+			id: "4DC54E8BB0E66179"
+			image: "kubejs:textures/quest/arcane_machines_6.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.28d
+			x: -4.80d
+			y: 8.09d
+		}
+		{
+			height: 2.92d
+			id: "6B21A1720957C252"
+			image: "kubejs:textures/quest/arcane_machines_end.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.97d
+			x: 0.00d
+			y: 10.37d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "runicforge:forge_core"
+			}
+			id: "7DC1277C297B0706"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "56B1D93605E70249"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3FCE456137E8C834"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6470D0AABF1DCA48"
+					type: "checkmark"
+				}
+			]
+			x: -7.20d
+			y: -8.30d
+		}
+		{
+			dependencies: [
+				"7DC1277C297B0706"
+			]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "517BD46A7AF5F34B"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "6B330732DE4647FB"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3EC0DD5826E0C7A0"
+					type: "checkmark"
+				}
+			]
+			x: -5.60d
+			y: -8.30d
+		}
+		{
+			dependencies: [
+				"7DC1277C297B0706"
+			]
+			hide_dependency_lines: true
+			id: "29D743FE8EE6FBA4"
+			rewards: [
+				{
+					id: "3E6BEED4C377060F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6B3B652B2CF862C4"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "6BEF3A93135C7D76"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1736190C0AF27E5A"
+					item: {
+						count: 1
+						id: "runicforge:crucible_core"
+					}
+					type: "item"
+				}
+			]
+			x: -7.20d
+			y: -5.55d
+		}
+		{
+			dependencies: [
+				"29D743FE8EE6FBA4"
+			]
+			icon: {
+				id: "runicforge:crucible_core"
+			}
+			id: "1A7A2C1AE7276701"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "39EA928FC8FD9F7F"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "32CDDCE7B673101F"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "719B805760B2F158"
+					type: "checkmark"
+				}
+			]
+			x: -5.60d
+			y: -5.55d
+		}
+		{
+			dependencies: [
+				"1A7A2C1AE7276701"
+			]
+			id: "7462E6642A7DF526"
+			rewards: [
+				{
+					id: "382C1210CF730ABD"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5AE77B347CA30FA2"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7B50F59737654AFF"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+			]
+			x: -4.00d
+			y: -5.55d
+		}
+		{
+			dependencies: [
+				"7462E6642A7DF526"
+			]
+			id: "67F4E35866108D30"
+			rewards: [
+				{
+					id: "5FEF900FAFBEEFE9"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "10E7B5CDCF5AF20E"
+					item: {
+						count: 1
+						id: "petrochem:steel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -2.40d
+			y: -5.55d
+		}
+		{
+			dependencies: [
+				"1A7A2C1AE7276701"
+			]
+			id: "2A5D578D35B39145"
+			rewards: [
+				{
+					id: "72EFDA65E909C358"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "5D03C7A9A712A11D"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			x: -4.00d
+			y: -4.15d
+		}
+		{
+			dependencies: [
+				"7DC1277C297B0706"
+			]
+			hide_dependency_lines: true
+			id: "2E5CDD213998963D"
+			rewards: [
+				{
+					id: "3CC484E0C6D75F56"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5D75A3AD4D9B3D11"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "6B28A5DE61F224CA"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "2319BB5C780E0BB4"
+					item: {
+						count: 1
+						id: "runicforge:spire_core"
+					}
+					type: "item"
+				}
+			]
+			x: 0.80d
+			y: -5.55d
+		}
+		{
+			dependencies: [
+				"2E5CDD213998963D"
+			]
+			icon: {
+				id: "runicforge:spire_core"
+			}
+			id: "26FB7DF0F23FC8E7"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "6BC08D0D5A7C4209"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "4E429E475E830754"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "58B8E3FDD47117D6"
+					type: "checkmark"
+				}
+			]
+			x: 2.40d
+			y: -5.55d
+		}
+		{
+			dependencies: [
+				"26FB7DF0F23FC8E7"
+			]
+			id: "5C15D465430402BE"
+			rewards: [
+				{
+					id: "643B2650E31C862E"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "2B563AD82A47001C"
+					item: {
+						count: 1
+						id: "irons_spellbooks:lightning_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 4.00d
+			y: -5.55d
+		}
+		{
+			dependencies: [
+				"5C15D465430402BE"
+			]
+			id: "23F16B20F1AAD449"
+			rewards: [
+				{
+					id: "3783A65B9691F946"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "223B4098EC1B4088"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "6BE0DA645A50462E"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "5526A2AF335F5DC6"
+					item: {
+						count: 1
+						id: "irons_spellbooks:lightning_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 5.60d
+			y: -5.55d
+		}
+		{
+			dependencies: [
+				"5C15D465430402BE"
+			]
+			icon: {
+				id: "irons_spellbooks:energized_core"
+			}
+			id: "2C889C2E171A6533"
+			rewards: [
+				{
+					id: "6FF1DFA10491891A"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "49BA1C2B932708B2"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(irons_spellbooks:energized_core)item(ae2:charged_certus_quartz_crystal)item(reliquary:eye_of_the_storm))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 5.60d
+			y: -4.15d
+		}
+		{
+			dependencies: [
+				"7DC1277C297B0706"
+			]
+			hide_dependency_lines: true
+			id: "666E3A68EF646158"
+			rewards: [
+				{
+					id: "5EAD442A8299819E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6A608B6F1A27E79F"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "6B73694137AAAB47"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3E433C24B0563698"
+					item: {
+						count: 1
+						id: "runicforge:observatory_core"
+					}
+					type: "item"
+				}
+			]
+			x: -7.20d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"666E3A68EF646158"
+			]
+			icon: {
+				id: "runicforge:observatory_core"
+			}
+			id: "24AEDD41E5226F79"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "6B25FBEAB911F5CE"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "4F4B063B969E2EDD"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "2871C89600E16D80"
+					type: "checkmark"
+				}
+			]
+			x: -5.60d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"24AEDD41E5226F79"
+			]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "1920C4A3F72BF714"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "7081488261B85F18"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "453E582FAD1B4F2C"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1C443E9F52B486FF"
+					type: "checkmark"
+				}
+			]
+			x: -4.00d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"1920C4A3F72BF714"
+			]
+			icon: {
+				id: "minecraft:recovery_compass"
+			}
+			id: "63F1461757C062DE"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "185E775D541AF4F8"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12EFC61D30E78C4B"
+					type: "checkmark"
+				}
+			]
+			x: -2.40d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"7DC1277C297B0706"
+			]
+			hide_dependency_lines: true
+			id: "145859FC32CF9DCF"
+			rewards: [
+				{
+					id: "493E8314E09D6EE0"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "63FB2DB24EB551D1"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:arcane_crystal_obelisk"
+					}
+					type: "item"
+				}
+			]
+			x: 0.80d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"145859FC32CF9DCF"
+			]
+			id: "1FDBDC3EF3D848FF"
+			rewards: [
+				{
+					id: "6E9F31F626F90CCB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "2EC3AB837E53A829"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "6BBFE5FA32157E7E"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "273AFB07B0F67043"
+					item: {
+						count: 1
+						id: "runicforge:reactor_core"
+					}
+					type: "item"
+				}
+			]
+			x: 2.40d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"1FDBDC3EF3D848FF"
+			]
+			icon: {
+				id: "runicforge:reactor_core"
+			}
+			id: "6E5CE76A488E8B72"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "59A221CDF25952B2"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "16CDA6FC8E5653BD"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6C7A07CBC4CC5B8F"
+					type: "checkmark"
+				}
+			]
+			x: 4.00d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"6E5CE76A488E8B72"
+			]
+			icon: {
+				id: "forbidden_arcanus:arcane_crystal"
+			}
+			id: "5BF79E4A43E39DA2"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "2F6A8828259DE257"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "488DD97501D6893B"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3FDE68799895DDF2"
+					type: "checkmark"
+				}
+			]
+			x: 5.60d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"6E5CE76A488E8B72"
+			]
+			icon: {
+				id: "create_wizardry:mana_bucket"
+			}
+			id: "38EC2BF2AF483237"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "76E9DFF8DA46CB52"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3C435527AC6BB214"
+					type: "checkmark"
+				}
+			]
+			x: 4.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"7DC1277C297B0706"
+			]
+			hide_dependency_lines: true
+			id: "2FE65EE457EA2340"
+			rewards: [
+				{
+					id: "7413FB184D64555F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6DF7F4C55D361E2A"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "6BE138370AF5E817"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "39824657AF772C2D"
+					item: {
+						count: 1
+						id: "runicforge:accelerator_core"
+					}
+					type: "item"
+				}
+			]
+			x: -7.20d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"2FE65EE457EA2340"
+			]
+			icon: {
+				id: "runicforge:accelerator_core"
+			}
+			id: "5488510F689156B3"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "509FC235D156563E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "374D21776C06FFB2"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6BC0BFCB4A97296D"
+					type: "checkmark"
+				}
+			]
+			x: -5.60d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"5488510F689156B3"
+			]
+			id: "6D0142A679CBB82F"
+			rewards: [
+				{
+					id: "57C5A8747ED6F5B0"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "51240593DF6A7BB7"
+					item: {
+						count: 1
+						id: "create_fantasizing:alternative_chromatic_compound"
+					}
+					type: "item"
+				}
+			]
+			x: -4.00d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"6D0142A679CBB82F"
+			]
+			id: "224B382246D1E2B7"
+			rewards: [
+				{
+					id: "3D7DB254355B8CE0"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3EAA4A6D6BF30756"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "6B2EA64606932496"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					count: 2L
+					id: "481A2F61BA1E8041"
+					item: {
+						count: 1
+						id: "create:shadow_steel"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4251B72C4691A0C1"
+					item: {
+						count: 1
+						id: "create:refined_radiance"
+					}
+					type: "item"
+				}
+			]
+			x: -2.40d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"5488510F689156B3"
+			]
+			id: "2C80269863B6C364"
+			rewards: [
+				{
+					id: "7190FFC4C9B6EFE9"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "53E7D1A77345C134"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:stellarite_piece"
+					}
+					type: "item"
+				}
+			]
+			x: -4.00d
+			y: 4.15d
+		}
+		{
+			dependencies: [
+				"7DC1277C297B0706"
+			]
+			hide_dependency_lines: true
+			id: "2E15B61059B3BE92"
+			rewards: [
+				{
+					id: "1A601C467ACC35B6"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 40L
+					id: "48A1851CE274EF3B"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:runic_deepslate"
+					}
+					type: "item"
+				}
+			]
+			x: 0.80d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"2E15B61059B3BE92"
+			]
+			id: "3DB3A526C7E2C12B"
+			rewards: [
+				{
+					id: "130C07C78D908D17"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1645A677AB46D997"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "6B837F3FCACED771"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "5AE2B97D793233FE"
+					item: {
+						count: 1
+						id: "runicforge:forge_core"
+					}
+					type: "item"
+				}
+			]
+			x: 2.40d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"3DB3A526C7E2C12B"
+			]
+			icon: {
+				id: "runicforge:forge_core"
+			}
+			id: "2DF30E517EB5D54B"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "48446759B5F51A40"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7EBACE478668C790"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "73B7393415FCC2A0"
+					type: "checkmark"
+				}
+			]
+			x: 4.00d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"2DF30E517EB5D54B"
+			]
+			id: "611B4504F9406042"
+			rewards: [
+				{
+					id: "2A7E75CD5D173307"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3821573EC677A51A"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "2CAEB08BA9998273"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "3C9724852DF310B9"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:dark_nether_star"
+					}
+					type: "item"
+				}
+			]
+			x: 5.60d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"611B4504F9406042"
+			]
+			icon: {
+				id: "irons_spellbooks:pyrium_ingot"
+			}
+			id: "7A9B8472BE1C0CDC"
+			rewards: [
+				{
+					id: "59B4CD55EFF152E2"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6205F3C6BDC5902A"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "6B74748D83DF2E2F"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "35B0FA554F47AF80"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(irons_spellbooks:pyrium_ingot)item(irons_spellbooks:divine_soulshard)item(discerning_the_eldritch:starmetal_ingot)item(forbidden_arcanus:eternal_stella))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"611B4504F9406042"
+			]
+			id: "2BBCCF6177E22B7D"
+			rewards: [
+				{
+					id: "3C961C1AFF0D3769"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "51B1EADC1692C1D6"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:stack_upgrade_omega_tier"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 4.15d
+		}
+		{
+			dependencies: [
+				"611B4504F9406042"
+			]
+			icon: {
+				id: "createcraftedbeginning:airtight_chestplate"
+			}
+			id: "4760B96734529E2A"
+			rewards: [
+				{
+					id: "70BCFB2A2DABA57A"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "40DFFB1B927FCE7D"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "3E1952212A4755B5"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "7534CDAA3D95870F"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(createcraftedbeginning:airtight_chestplate)item(justdirethings:upgrade_invulnerability)item(justdirethings:upgrade_instabreak)item(justdirethings:paradoxmachine)item(apotheosis:pinnacle_spawner_upgrade_rune))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 7.20d
+			y: 5.55d
+		}
+		{
+			dependencies: [
+				"7DC1277C297B0706"
+			]
+			hide_dependency_lines: true
+			id: "24FE44E00EE37C9C"
+			rewards: [
+				{
+					id: "289DFE3EA5C6A608"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "61B40A5D649AC8C1"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "6BE3644FD82828C4"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "21FA50D1A4137BB8"
+					item: {
+						count: 1
+						id: "runicforge:pentagram_core"
+					}
+					type: "item"
+				}
+			]
+			x: -7.20d
+			y: 8.30d
+		}
+		{
+			dependencies: [
+				"24FE44E00EE37C9C"
+			]
+			icon: {
+				id: "runicforge:pentagram_core"
+			}
+			id: "5C9D07D720B1D93B"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "694CE7B7283511CD"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "45A19F6876C4F8AC"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "4CBFF006E3884772"
+					type: "checkmark"
+				}
+			]
+			x: -5.60d
+			y: 8.30d
+		}
+		{
+			dependencies: [
+				"5C9D07D720B1D93B"
+			]
+			icon: {
+				id: "discerning_the_eldritch:diary_of_decay"
+			}
+			id: "376143A38DDDC0B6"
+			rewards: [
+				{
+					id: "5763B153BBA477D6"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "41102E15EEA19EB1"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "6401A0816427688E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "19297E6EAE952871"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(discerning_the_eldritch:crimson_stag_antlers)item(discerning_the_eldritch:crimson_stag_robes)item(discerning_the_eldritch:crimson_stag_leggings)item(discerning_the_eldritch:crimson_stag_boots)item(discerning_the_eldritch:diary_of_decay)item(discerning_the_eldritch:tempestuous_tome)item(discerning_the_eldritch:frozen_folio)item(discerning_the_eldritch:guardian_guidebook)item(discerning_the_eldritch:kings_effigy)item(discerning_the_eldritch:forlorn_rapier)item(discerning_the_eldritch:razor_sheath))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -4.00d
+			y: 8.30d
+		}
+		{
+			dependencies: [
+				"5C9D07D720B1D93B"
+			]
+			icon: {
+				id: "discerning_the_eldritch:cataclysm_awakened"
+			}
+			id: "392B158B3C435AD2"
+			rewards: [
+				{
+					id: "200E5DE672158F82"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5B597ED513032D3C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(discerning_the_eldritch:cataclysm_awakened)item(discerning_the_eldritch:devourer_awakened)item(discerning_the_eldritch:mourning_star_awakened)item(discerning_the_eldritch:the_apocrypha_spellbook))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -2.40d
+			y: 8.30d
+		}
+		{
+			dependencies: [
+				"29D743FE8EE6FBA4"
+				"1A7A2C1AE7276701"
+				"7462E6642A7DF526"
+				"67F4E35866108D30"
+				"2A5D578D35B39145"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6CF3FCEA75ACEDFA"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C6F62D78FAC70FA"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "6CCA99E58B45A8D3"
+					item: {
+						count: 2
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C8CFDF09F77081F"
+					item: {
+						count: 4
+						id: "irons_spellbooks:arcane_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6CFCEA4787E44187"
+					item: {
+						count: 4
+						id: "forbidden_arcanus:arcane_crystal"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6CC14B33F5C5B315"
+					type: "checkmark"
+				}
+			]
+			x: -2.48d
+			y: -4.23d
+		}
+		{
+			dependencies: [
+				"2E5CDD213998963D"
+				"26FB7DF0F23FC8E7"
+				"5C15D465430402BE"
+				"23F16B20F1AAD449"
+				"2C889C2E171A6533"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6C0970907A2918FC"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6CD62161D72D616E"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "6C232D8BE59200F7"
+					item: {
+						count: 3
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6CF08F59E0A6A3AD"
+					item: {
+						count: 4
+						id: "forbidden_arcanus:deorum_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6C21D95128CE53E2"
+					item: {
+						count: 2
+						id: "irons_spellbooks:rare_ink"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6CE0D52CC09CADD1"
+					type: "checkmark"
+				}
+			]
+			x: 4.32d
+			y: -4.23d
+		}
+		{
+			dependencies: [
+				"666E3A68EF646158"
+				"24AEDD41E5226F79"
+				"1920C4A3F72BF714"
+				"63F1461757C062DE"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6C0DC01BC2D83CA2"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C293E1BAAD0C16C"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "6C2BA15E04DD38B5"
+					item: {
+						count: 4
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C13A7F7B26D5D17"
+					item: {
+						count: 2
+						id: "irons_spellbooks:mithril_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6C3F1307709DFB98"
+					item: {
+						count: 2
+						id: "irons_spellbooks:epic_ink"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6C388CDD51AB0F6D"
+					type: "checkmark"
+				}
+			]
+			x: -0.93d
+			y: -1.61d
+		}
+		{
+			dependencies: [
+				"145859FC32CF9DCF"
+				"1FDBDC3EF3D848FF"
+				"6E5CE76A488E8B72"
+				"5BF79E4A43E39DA2"
+				"38EC2BF2AF483237"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6C6ADD39FEC17205"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C0AF0DABE5E5EA0"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "6C9154307073F9B1"
+					item: {
+						count: 4
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C369E8EE1476124"
+					item: {
+						count: 2
+						id: "irons_spellbooks:mithril_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6C1F320C17A66405"
+					item: {
+						count: 2
+						id: "irons_spellbooks:epic_ink"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6CA569DBB65F0725"
+					type: "checkmark"
+				}
+			]
+			x: 5.52d
+			y: -0.08d
+		}
+		{
+			dependencies: [
+				"2FE65EE457EA2340"
+				"5488510F689156B3"
+				"6D0142A679CBB82F"
+				"224B382246D1E2B7"
+				"2C80269863B6C364"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6C0040BE66F29F6F"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C8E473057D4B16D"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "6C3E33EE0D8C1CA5"
+					item: {
+						count: 5
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C3C4379FA449D44"
+					item: {
+						count: 2
+						id: "forbidden_arcanus:stellarite_piece"
+					}
+					type: "item"
+				}
+				{
+					id: "6C22D87DD739155B"
+					item: {
+						count: 3
+						id: "irons_spellbooks:epic_ink"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6C2C6CF9A93671B7"
+					type: "checkmark"
+				}
+			]
+			x: -2.48d
+			y: 4.07d
+		}
+		{
+			dependencies: [
+				"2E15B61059B3BE92"
+				"3DB3A526C7E2C12B"
+				"2DF30E517EB5D54B"
+				"611B4504F9406042"
+				"7A9B8472BE1C0CDC"
+				"2BBCCF6177E22B7D"
+				"4760B96734529E2A"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6C2124B888F69F5D"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C4E91070E76F316"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "6C9CD52471984BC4"
+					item: {
+						count: 6
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6CE28A6D7AE5DC6D"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:eternal_stella"
+					}
+					type: "item"
+				}
+				{
+					id: "6CE0D1640345BDCD"
+					item: {
+						count: 1
+						id: "irons_spellbooks:legendary_ink"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6CA3ACCDD526C570"
+					type: "checkmark"
+				}
+			]
+			x: 5.92d
+			y: 5.47d
+		}
+		{
+			dependencies: [
+				"24FE44E00EE37C9C"
+				"5C9D07D720B1D93B"
+				"376143A38DDDC0B6"
+				"392B158B3C435AD2"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6CDEFF2D0E01E4F7"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6CCB5AE40639D8D2"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "6CDF83428F589A87"
+					item: {
+						count: 6
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C2E09C0F82AD727"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:eternal_stella"
+					}
+					type: "item"
+				}
+				{
+					id: "6CF3972FD49CE2A7"
+					item: {
+						count: 1
+						id: "irons_spellbooks:legendary_ink"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6C853B591191CD77"
+					type: "checkmark"
+				}
+			]
+			x: -0.93d
+			y: 8.09d
+		}
+		{
+			dependencies: [
+				"7DC1277C297B0706"
+				"517BD46A7AF5F34B"
+				"29D743FE8EE6FBA4"
+				"1A7A2C1AE7276701"
+				"7462E6642A7DF526"
+				"67F4E35866108D30"
+				"2A5D578D35B39145"
+				"2E5CDD213998963D"
+				"26FB7DF0F23FC8E7"
+				"5C15D465430402BE"
+				"23F16B20F1AAD449"
+				"2C889C2E171A6533"
+				"666E3A68EF646158"
+				"24AEDD41E5226F79"
+				"1920C4A3F72BF714"
+				"63F1461757C062DE"
+				"145859FC32CF9DCF"
+				"1FDBDC3EF3D848FF"
+				"6E5CE76A488E8B72"
+				"5BF79E4A43E39DA2"
+				"38EC2BF2AF483237"
+				"2FE65EE457EA2340"
+				"5488510F689156B3"
+				"6D0142A679CBB82F"
+				"224B382246D1E2B7"
+				"2C80269863B6C364"
+				"2E15B61059B3BE92"
+				"3DB3A526C7E2C12B"
+				"2DF30E517EB5D54B"
+				"611B4504F9406042"
+				"7A9B8472BE1C0CDC"
+				"2BBCCF6177E22B7D"
+				"4760B96734529E2A"
+				"24FE44E00EE37C9C"
+				"5C9D07D720B1D93B"
+				"376143A38DDDC0B6"
+				"392B158B3C435AD2"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "6CAB92FE47A0986A"
+			min_required_dependencies: 34
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C04DF58C27799A2"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "6CA249AFD9C40420"
+					item: {
+						count: 12
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6CF8DF86B5156A81"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:eternal_stella"
+					}
+					type: "item"
+				}
+				{
+					id: "6C49E8AAAAD9D27E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:legendary_ink"
+					}
+					type: "item"
+				}
+				{
+					id: "6CABDFEB933A75A3"
+					table_id: 7838147910561901674L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [
+				{
+					id: "6C737486DFDCA954"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 10.52d
+		}
+	]
+}

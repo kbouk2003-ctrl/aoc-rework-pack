@@ -2,7 +2,7 @@
 # Usage: update-pack.bat [-DryRun] [-Yes] [-NoWait] [-InstanceDir <path>]
 # Windows PowerShell 5.1 compatible. Needs node and git on PATH.
 param(
-  [string]$InstanceDir = 'C:\Users\kbouk\curseforge\minecraft\Instances\AOC Rework (test)',
+  [string]$InstanceDir = 'C:\Users\kbouk\curseforge\minecraft\Instances\All of Creation',
   [switch]$DryRun,  # show what would change, then put the repo back exactly as it was
   [switch]$Yes,     # publish without asking
   [switch]$NoWait   # don't wait for GitHub's raw cache to serve the new files

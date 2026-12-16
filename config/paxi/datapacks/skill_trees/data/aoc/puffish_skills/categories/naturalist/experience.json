@@ -1,0 +1,135 @@
+{
+ "experience_per_level": {
+  "type": "values",
+  "data": {
+   "values": [
+    500,
+    780,
+    1060,
+    1340,
+    1620,
+    1900,
+    2180,
+    2460,
+    2740,
+    3020,
+    3300,
+    3580,
+    3860,
+    4140,
+    4420,
+    4700,
+    4980,
+    5260,
+    5540,
+    5820,
+    6100
+   ]
+  }
+ },
+ "level_limit": 21,
+ "sources": [
+  {
+   "type": "puffish_skills:mine_block",
+   "data": {
+    "variables": {
+     "tall": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_mined_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "#minecraft:crops",
+         "state": {
+          "age": "7"
+         }
+        }
+       }
+      ]
+     },
+     "short": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_mined_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "#aoc:short_crops",
+         "state": {
+          "age": "3"
+         }
+        }
+       }
+      ]
+     }
+    },
+    "experience": "max(tall, short) * 1"
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "40",
+    "criterion": {
+     "trigger": "minecraft:bred_animals",
+     "conditions": {}
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "40",
+    "criterion": {
+     "trigger": "minecraft:tame_animal",
+     "conditions": {}
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:fish_item",
+   "data": {
+    "experience": "20"
+   }
+  },
+  {
+   "type": "puffish_skills:eat_food",
+   "data": {
+    "experience": "2"
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "15",
+    "criterion": {
+     "trigger": "minecraft:item_used_on_block",
+     "conditions": {
+      "location": [
+       {
+        "condition": "minecraft:location_check",
+        "predicate": {
+         "block": {
+          "blocks": "#minecraft:beehives"
+         }
+        }
+       },
+       {
+        "condition": "minecraft:match_tool",
+        "predicate": {
+         "items": [
+          "minecraft:glass_bottle",
+          "minecraft:shears"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

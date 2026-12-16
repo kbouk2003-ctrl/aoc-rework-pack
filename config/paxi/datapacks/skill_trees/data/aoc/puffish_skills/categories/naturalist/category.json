@@ -1,0 +1,20 @@
+{
+ "title": "Naturalist",
+ "description": "Earn points by harvesting ripe crops, breeding and taming animals, honey, fishing and eating. You can spend 28 points over all four trees together. Hold Shift on a skill for exact numbers.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:wheat"
+  }
+ },
+ "background": "undergarden:textures/block/depthrock_bricks.png",
+ "spent_points_limit": 21,
+ "colors": {
+  "connections": {
+   "locked": "#8a8a8a",
+   "unlocked": "#7fcf4f",
+   "excluded": "#ff4040"
+  },
+  "points": "#7fcf4f"
+ }
+}

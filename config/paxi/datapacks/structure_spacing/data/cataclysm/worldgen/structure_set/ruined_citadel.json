@@ -1,0 +1,28 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "cataclysm"
+  }
+ ],
+ "structures": [
+  {
+   "structure": "cataclysm:ruined_citadel",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "salt": 367895146,
+  "spacing": 8,
+  "separation": 4,
+  "type": "minecraft:random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:end_cities",
+   "chunk_count": 7
+  }
+ },
+ "exclusion_zone": {
+  "chunk_count": 10,
+  "other_set": "minecraft:end_city"
+ }
+}

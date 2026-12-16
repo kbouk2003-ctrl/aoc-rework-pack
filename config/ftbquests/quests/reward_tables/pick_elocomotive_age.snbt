@@ -1,0 +1,28 @@
+{
+	id: "6CF2F268BBF4CA71"
+	loot_size: 1
+	order_index: 25
+	rewards: [
+		{
+			id: "6C076522A411F44F"
+			item: {
+				count: 1
+				id: "create:schematicannon"
+			}
+		}
+		{
+			id: "6CA7E677A218739D"
+			item: {
+				count: 1
+				id: "artifacts:running_shoes"
+			}
+		}
+		{
+			id: "6C8534E8194ACEA0"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+			}
+		}
+	]
+}

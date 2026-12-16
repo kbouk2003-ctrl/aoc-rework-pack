@@ -33,16 +33,16 @@
 		"Middle Y" = 0
 
 [categories]
-	automation = true
+	automation = false
 	building = true
-	management = true
+	management = false
 	tools = true
-	tweaks = true
-	world = true
-	mobs = true
-	client = true
-	experimental = true
-	oddities = true
+	tweaks = false
+	world = false
+	mobs = false
+	client = false
+	experimental = false
+	oddities = false
 
 [automation]
 	"Chains Connect Blocks" = true
@@ -329,20 +329,20 @@
 		"Swap Off Hand" = true
 
 [tools]
-	Abacus = true
-	"Ambient Discs" = true
-	"Ancient Tomes" = true
-	"Beacon Redirection" = true
-	"Bottled Cloud" = true
-	"Color Runes" = true
-	"Endermosh Music Disc" = true
-	"Parrot Eggs" = true
-	"Pathfinder Maps" = true
+	Abacus = false
+	"Ambient Discs" = false
+	"Ancient Tomes" = false
+	"Beacon Redirection" = false
+	"Bottled Cloud" = false
+	"Color Runes" = false
+	"Endermosh Music Disc" = false
+	"Parrot Eggs" = false
+	"Pathfinder Maps" = false
 	Pickarang = false
-	"Seed Pouch" = true
-	"Skull Pikes" = true
-	"Slime In A Bucket" = true
-	"Torch Arrow" = true
+	"Seed Pouch" = false
+	"Skull Pikes" = false
+	"Slime In A Bucket" = false
+	"Torch Arrow" = false
 	Trowel = true
 
 		[tools.abacus.highlight_color]

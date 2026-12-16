@@ -1,0 +1,28 @@
+{
+	id: "6C6A19B6C65E9C9A"
+	loot_size: 1
+	order_index: 47
+	rewards: [
+		{
+			id: "6C76B1F79275F972"
+			item: {
+				count: 1
+				id: "create:extendo_grip"
+			}
+		}
+		{
+			id: "6C3FE47E64BA4428"
+			item: {
+				count: 1
+				id: "artifacts:running_shoes"
+			}
+		}
+		{
+			id: "6C2A3CCE73D4AAAC"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:pickup_upgrade"
+			}
+		}
+	]
+}

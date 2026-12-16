@@ -1,0 +1,13 @@
+name = "Cute Cats"
+filename = "cutecats-neoforge-1.21.1-).jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/xVD4Kzbq/versions/pkLgQywC/cutecats-neoforge-1.21.1-%29.jar"
+hash-format = "sha512"
+hash = "425001ed84699c65d7c17fd8cc66f48cedb46848717573febd5d925591be7b4bd1722c6a8c6f62e59c1d0ad75743c77bddd3dcfdea111c7ab2315b27d5ace9fd"
+
+[update]
+[update.modrinth]
+mod-id = "xVD4Kzbq"
+version = "pkLgQywC"

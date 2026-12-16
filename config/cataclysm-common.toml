@@ -1,0 +1,4 @@
+# Only what we change. The mod adds every other setting itself, with its own default.
+[blocks.cursed_tombstone]
+	# Minutes until Maledictus can be called again (0 to 30, the mod uses 1). He drops 3 or 4 Cursium, and 3 make a Nether Star, so 1 minute was a star farm.
+	cursed_tombstone_cooldown = 20

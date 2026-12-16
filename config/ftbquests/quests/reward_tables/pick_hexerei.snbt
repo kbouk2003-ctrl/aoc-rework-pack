@@ -1,0 +1,28 @@
+{
+	id: "6CF066A67832222A"
+	loot_size: 1
+	order_index: 48
+	rewards: [
+		{
+			id: "6CDF02F84CBDDD72"
+			item: {
+				count: 1
+				id: "artifacts:charm_of_shrinking"
+			}
+		}
+		{
+			id: "6C8AB31533B88E61"
+			item: {
+				count: 1
+				id: "artifacts:lucky_scarf"
+			}
+		}
+		{
+			id: "6CD951BFCA283B65"
+			item: {
+				count: 1
+				id: "irons_spellbooks:cooldown_ring"
+			}
+		}
+	]
+}

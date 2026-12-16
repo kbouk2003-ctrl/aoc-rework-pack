@@ -1,0 +1,13 @@
+name = "Kaleidoscope Orchard"
+filename = "kaleidoscope_orchard-0.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UQJIT5UV/versions/knjmoq9K/kaleidoscope_orchard-0.0.2.jar"
+hash-format = "sha512"
+hash = "06308575755090a2b8c7cda4460db629836874aba08a6a9d9f5d072750082872eeac4b74a305bd4b87244d742904292d662dddd42fb27d4033cc810f5f377ea7"
+
+[update]
+[update.modrinth]
+mod-id = "UQJIT5UV"
+version = "knjmoq9K"

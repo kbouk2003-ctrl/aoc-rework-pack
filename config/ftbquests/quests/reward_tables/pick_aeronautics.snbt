@@ -1,0 +1,28 @@
+{
+	id: "6CF4B5AF4A3CA679"
+	loot_size: 1
+	order_index: 38
+	rewards: [
+		{
+			id: "6C216312A43122E1"
+			item: {
+				count: 1
+				id: "artifacts:umbrella"
+			}
+		}
+		{
+			id: "6C881E78714D549D"
+			item: {
+				count: 1
+				id: "artifacts:cloud_in_a_bottle"
+			}
+		}
+		{
+			id: "6C22259C00687666"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+			}
+		}
+	]
+}

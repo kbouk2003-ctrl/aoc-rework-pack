@@ -1,0 +1,13 @@
+name = "Craft & Find"
+filename = "craftandfind-1.4.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AcxQ8c0S/versions/ESQZ7Vrx/craftandfind-1.4.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "914d955b49eda74a6106b97f6dacc301e35a264fdcf9038615ef392ab1149ef072b4e35316ad9159159e2a225a52199b2500345bae2c30b75423217e397bacf2"
+
+[update]
+[update.modrinth]
+mod-id = "AcxQ8c0S"
+version = "ESQZ7Vrx"

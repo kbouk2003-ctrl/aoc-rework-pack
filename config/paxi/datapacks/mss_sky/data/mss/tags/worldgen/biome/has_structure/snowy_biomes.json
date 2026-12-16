@@ -1,0 +1,10 @@
+{
+ "replace": true,
+ "values": [
+  "aoc:sky_snowy_slopes",
+  "aoc:sky_snowy_plains",
+  "aoc:sky_snowy_taiga",
+  "aoc:sky_ice_spikes",
+  "aoc:sky_frozen_peaks"
+ ]
+}

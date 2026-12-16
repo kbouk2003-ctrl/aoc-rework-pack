@@ -1,0 +1,13 @@
+name = "Blueprint Lab"
+filename = "blueprintlab-neoforge-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b59150730a9d14f2012878d66dd15bf09797bc53"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8818455
+project-id = 1680686

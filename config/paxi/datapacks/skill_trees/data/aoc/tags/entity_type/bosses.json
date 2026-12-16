@@ -1,0 +1,96 @@
+{
+ "values": [
+  {
+   "id": "#c:bosses",
+   "required": false
+  },
+  {
+   "id": "minecraft:elder_guardian",
+   "required": false
+  },
+  {
+   "id": "minecraft:warden",
+   "required": false
+  },
+  {
+   "id": "aquamirae:captain_cornelia",
+   "required": false
+  },
+  {
+   "id": "aquamirae:maze_mother",
+   "required": false
+  },
+  {
+   "id": "hybrid_aquatic:karkinos",
+   "required": false
+  },
+  {
+   "id": "hybrid_aquatic:shell_beast",
+   "required": false
+  },
+  {
+   "id": "deeperdarker:stalker",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:archevoker",
+   "required": false
+  },
+  {
+   "id": "illusioner:illusioner",
+   "required": false
+  },
+  {
+   "id": "discerning_the_eldritch:ascended_one",
+   "required": false
+  },
+  {
+   "id": "discerning_the_eldritch:blood_matriarch",
+   "required": false
+  },
+  {
+   "id": "discerning_the_eldritch:blood_cultist_captain",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:ancient_ancient_remnant",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ancient_ancient_remnant",
+   "required": false
+  },
+  {
+   "id": "cataclysm:wadjet",
+   "required": false
+  },
+  {
+   "id": "cataclysm:kobolediator",
+   "required": false
+  },
+  {
+   "id": "cataclysm:aptrgangr",
+   "required": false
+  },
+  {
+   "id": "cataclysm:clawdian",
+   "required": false
+  },
+  {
+   "id": "cataclysm:amethyst_crab",
+   "required": false
+  },
+  {
+   "id": "cataclysm:the_prowler",
+   "required": false
+  },
+  {
+   "id": "cataclysm:coralssus",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ender_golem",
+   "required": false
+  }
+ ]
+}

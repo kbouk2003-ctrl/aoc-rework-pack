@@ -3,11 +3,11 @@ filename = "createaeronauticscurios-neoforge-1.21.1-2.3.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "cb04ac36f4b542a072c860297dfe8b273228a41c"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/XdeUdp2p/versions/vE0e9VSi/createaeronauticscurios-neoforge-1.21.1-2.3.jar"
+hash-format = "sha512"
+hash = "8a95c0fb08e85b9e0696765fcb9c18991bede5567a314711a166ee85f55d9f70e3c66374566cc74de658cf526f1468f3fe6e878033069cf5656a9ff066dbc8e1"
 
 [update]
-[update.curseforge]
-file-id = 9076258
-project-id = 1532334
+[update.modrinth]
+mod-id = "XdeUdp2p"
+version = "vE0e9VSi"

@@ -1,0 +1,13 @@
+name = "Kaleidoscope Sculk"
+filename = "kaleidoscope_sculk-1.5.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ymmPNml2/versions/Qa5GB1jc/kaleidoscope_sculk-1.5.0-mc1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "f06121eb92040b9aaeae0da3724a8a60039507ff5ab69301c8165900751c7de145108dcc758a41fd29a0e590beba0afcc95c87edb28daedfa5175175fba5c1ac"
+
+[update]
+[update.modrinth]
+mod-id = "ymmPNml2"
+version = "Qa5GB1jc"

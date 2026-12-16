@@ -1,0 +1,13 @@
+name = "lunarinispread"
+filename = "lunarinispread-1.0.0-1.12.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MQqt3lhp/versions/SQ4n4PxJ/lunarinispread-1.0.0-1.12.1.jar"
+hash-format = "sha512"
+hash = "09046d5fa9df89f027af9bcc8ec285ca4a723907390c90dd49f7f1afeb2faa0ff3362a3e97e68228ec9a574770bd200b4e5ca73a696d0f19c75cf1070cc3f89c"
+
+[update]
+[update.modrinth]
+mod-id = "MQqt3lhp"
+version = "SQ4n4PxJ"

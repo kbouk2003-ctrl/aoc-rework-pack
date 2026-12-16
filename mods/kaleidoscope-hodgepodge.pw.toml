@@ -1,0 +1,13 @@
+name = "Kaleidoscope Hodgepodge"
+filename = "kaleidoscope_hodgepodge-1.1.0.3-neoforge+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5Qu2osmI/versions/34iTMtjv/kaleidoscope_hodgepodge-1.1.0.3-neoforge%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "10fe16f8753e63092eeac3223516a639960ae784e02459c078d877d182810174b9a649a4e9952723a3dae197d2f2e74ab6c827bf486c1bd1e26f77383a0433b2"
+
+[update]
+[update.modrinth]
+mod-id = "5Qu2osmI"
+version = "34iTMtjv"

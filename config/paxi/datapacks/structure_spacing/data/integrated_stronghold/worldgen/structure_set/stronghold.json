@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "integrated_stronghold"
+  }
+ ],
+ "structures": [
+  {
+   "structure": "integrated_stronghold:stronghold",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "salt": 68173563,
+  "spacing": 50,
+  "separation": 30,
+  "chunk_distance_to_first_ring": 80,
+  "ring_chunk_thickness": 96,
+  "type": "integrated_api:stronghold"
+ }
+}

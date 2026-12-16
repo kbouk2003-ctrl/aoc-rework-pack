@@ -1,0 +1,143 @@
+{
+ "item": "kaleidoscope_dim_wine:divine_energy_mist",
+ "effects": [
+  [
+   {
+    "effect": "minecraft:nausea",
+    "duration": 30,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 45,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:speed",
+    "duration": 60,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:invisibility",
+    "duration": 30,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:hunger",
+    "duration": 30,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 30,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:speed",
+    "duration": 180,
+    "amplifier": 1,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:invisibility",
+    "duration": 120,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:hunger",
+    "duration": 20,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 30,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:speed",
+    "duration": 300,
+    "amplifier": 1,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:invisibility",
+    "duration": 240,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:hunger",
+    "duration": 10,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 20,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:speed",
+    "duration": 600,
+    "amplifier": 1,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:invisibility",
+    "duration": 360,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:hunger",
+    "duration": 5,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 10,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:speed",
+    "duration": 600,
+    "amplifier": 1,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:invisibility",
+    "duration": 360,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:hunger",
+    "duration": 5,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ]
+ ]
+}

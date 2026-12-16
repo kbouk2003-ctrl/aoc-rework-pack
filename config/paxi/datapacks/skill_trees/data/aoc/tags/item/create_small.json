@@ -1,0 +1,96 @@
+{
+ "values": [
+  {
+   "id": "create:shaft",
+   "required": false
+  },
+  {
+   "id": "create:belt_connector",
+   "required": false
+  },
+  {
+   "id": "create:fluid_pipe",
+   "required": false
+  },
+  {
+   "id": "create:chute",
+   "required": false
+  },
+  {
+   "id": "create:andesite_funnel",
+   "required": false
+  },
+  {
+   "id": "create:brass_funnel",
+   "required": false
+  },
+  {
+   "id": "create:andesite_tunnel",
+   "required": false
+  },
+  {
+   "id": "create:brass_tunnel",
+   "required": false
+  },
+  {
+   "id": "create:electron_tube",
+   "required": false
+  },
+  {
+   "id": "create:super_glue",
+   "required": false
+  },
+  {
+   "id": "create:metal_girder",
+   "required": false
+  },
+  {
+   "id": "create:display_board",
+   "required": false
+  },
+  {
+   "id": "create:hand_crank",
+   "required": false
+  },
+  {
+   "id": "create:depot",
+   "required": false
+  },
+  {
+   "id": "create:analog_lever",
+   "required": false
+  },
+  {
+   "id": "create:turntable",
+   "required": false
+  },
+  {
+   "id": "create:nixie_tube",
+   "required": false
+  },
+  {
+   "id": "create:schematic_table",
+   "required": false
+  },
+  {
+   "id": "createaddition:connector",
+   "required": false
+  },
+  {
+   "id": "createaddition:capacitor",
+   "required": false
+  },
+  {
+   "id": "createaddition:redstone_relay",
+   "required": false
+  },
+  {
+   "id": "create_connected:crank_wheel",
+   "required": false
+  },
+  {
+   "id": "create_connected:brake",
+   "required": false
+  }
+ ]
+}

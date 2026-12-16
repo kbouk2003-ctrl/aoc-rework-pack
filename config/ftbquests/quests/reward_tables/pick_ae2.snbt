@@ -1,0 +1,28 @@
+{
+	id: "6C5479D72F7CED0C"
+	loot_size: 1
+	order_index: 33
+	rewards: [
+		{
+			id: "6C15928108779068"
+			item: {
+				count: 1
+				id: "ae2:cell_component_64k"
+			}
+		}
+		{
+			id: "6CFC3F181F033603"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_3"
+			}
+		}
+		{
+			id: "6C373AE7B052D544"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:stack_upgrade_tier_4"
+			}
+		}
+	]
+}

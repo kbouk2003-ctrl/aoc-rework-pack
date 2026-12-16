@@ -1,0 +1,1278 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "kaleidoscope_kitchen"
+	group: "2E7DE7DF3538D0B0"
+	icon: {
+		id: "kaleidoscope_cookery:pot"
+	}
+	id: "3445EBA03BDDEAC7"
+	images: [
+		{
+			height: 2.92d
+			id: "6B27ED68DD00FC8D"
+			image: "kubejs:textures/quest/kaleidoscope_kitchen_end.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.35d
+			x: 0.00d
+			y: 6.15d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "kaleidoscope_cookery:stove"
+			}
+			id: "39788E00C780C660"
+			rewards: [
+				{
+					id: "58E1B29CED185D82"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5B73EBFDD66B8991"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "4AC5D7D54FC2820C"
+					type: "checkmark"
+				}
+			]
+			x: -5.60d
+			y: -0.00d
+			progression_mode: "linear"
+		}
+		{
+			dependencies: [
+				"39788E00C780C660"
+			]
+			id: "4D9B72A89A37F41F"
+			rewards: [
+				{
+					id: "243A25416AF047FD"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "51792E684D63FBB8"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "6B5396A5167857CB"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "733D68408922729A"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:stove"
+					}
+					type: "item"
+				}
+			]
+			x: -4.00d
+			y: -0.00d
+		}
+		{
+			dependencies: [
+				"4D9B72A89A37F41F"
+			]
+			id: "547B907C3759436F"
+			rewards: [
+				{
+					id: "6B9C1CAACC296047"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1E18824A8C5294BC"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:oil"
+					}
+					type: "item"
+				}
+			]
+			x: -2.40d
+			y: -0.00d
+		}
+		{
+			dependencies: [
+				"547B907C3759436F"
+			]
+			id: "11B0E2E64E43B4F2"
+			rewards: [
+				{
+					id: "405F1ABC8E648603"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6FEDCC1647F7A498"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "6BB832E97714DF3E"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "2FA7D81B7AF3B700"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:pot"
+					}
+					type: "item"
+				}
+				{
+					id: "4250D17970089AE2"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:kitchen_shovel"
+					}
+					type: "item"
+				}
+			]
+			x: -0.80d
+			y: -0.00d
+		}
+		{
+			dependencies: [
+				"11B0E2E64E43B4F2"
+			]
+			id: "4F0A68AC8DD0329A"
+			rewards: [
+				{
+					id: "437B2FF5C998F413"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "49DF2F841BC04CC3"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "6B93276400809C11"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "762DA45B4BCDCC5A"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(kaleidoscope_cookery:scramble_egg_with_tomatoes)item(kaleidoscope_cookery:braised_beef)item(kaleidoscope_cookery:dongpo_pork)item(kaleidoscope_cookery:egg_fried_rice))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.80d
+			y: -0.00d
+		}
+		{
+			dependencies: [
+				"4D9B72A89A37F41F"
+			]
+			id: "2561E1A18098D664"
+			rewards: [
+				{
+					id: "508A3810CF37CBC2"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "599BA1890C9C8B36"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:iron_kitchen_knife"
+					}
+					type: "item"
+				}
+			]
+			x: -4.00d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"2561E1A18098D664"
+			]
+			id: "38416459A1090598"
+			rewards: [
+				{
+					id: "498D44E3CF687A96"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3E4C11DB5D84B732"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:chopping_board"
+					}
+					type: "item"
+				}
+			]
+			x: -2.40d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"39788E00C780C660"
+			]
+			id: "7A493B065246622F"
+			rewards: [
+				{
+					id: "46E55DD926479C05"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "67E40CEB2D6578A0"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:straw_hat"
+					}
+					type: "item"
+				}
+			]
+			x: -4.00d
+			y: -2.80d
+		}
+		{
+			dependencies: [
+				"7A493B065246622F"
+			]
+			id: "71635EA284D73781"
+			rewards: [
+				{
+					id: "703C29314F2FE141"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5BB70AACC5F38651"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:rice_panicle"
+					}
+					type: "item"
+				}
+			]
+			x: -2.40d
+			y: -2.80d
+		}
+		{
+			dependencies: [
+				"7A493B065246622F"
+			]
+			id: "773238EDB51F151D"
+			rewards: [
+				{
+					id: "34949A50FE1EDFEF"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "663AED022851141C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(kaleidoscope_orchard:strawberry)item(kaleidoscope_orchard:blueberry)item(kaleidoscope_orchard:orange)item(kaleidoscope_orchard:lemon)item(kaleidoscope_orchard:kiwi))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -2.40d
+			y: -4.20d
+		}
+		{
+			dependencies: [
+				"773238EDB51F151D"
+			]
+			id: "5091D15816EF1172"
+			rewards: [
+				{
+					id: "6A6CB82AE158F563"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "49D1798ECF6804B8"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(kaleidoscope_orchard:strawberry_cake)item(kaleidoscope_orchard:blueberry_cake)item(kaleidoscope_orchard:orange_cake)item(kaleidoscope_orchard:lemon_cake)item(kaleidoscope_orchard:kiwi_cake))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -0.80d
+			y: -4.20d
+		}
+		{
+			dependencies: [
+				"4D9B72A89A37F41F"
+			]
+			id: "2F0B44364A78795E"
+			rewards: [
+				{
+					id: "1A090361C01A50FD"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6980F15A513B0724"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:millstone"
+					}
+					type: "item"
+				}
+			]
+			x: -4.00d
+			y: 1.40d
+		}
+		{
+			dependencies: [
+				"2F0B44364A78795E"
+			]
+			id: "7CDAC4CC5FB9E291"
+			rewards: [
+				{
+					id: "643D4470640E34E5"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "24700C5CA858544D"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:raw_dough"
+					}
+					type: "item"
+				}
+			]
+			x: -4.00d
+			y: 2.80d
+		}
+		{
+			dependencies: [
+				"7CDAC4CC5FB9E291"
+			]
+			id: "56AEF057F55558EC"
+			rewards: [
+				{
+					id: "1EFCF16410F77843"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "779BB709EF58AA37"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:baozi"
+					}
+					type: "item"
+				}
+			]
+			x: -2.40d
+			y: 2.80d
+		}
+		{
+			dependencies: [
+				"11B0E2E64E43B4F2"
+			]
+			id: "787B6E5DCAFBB39B"
+			rewards: [
+				{
+					id: "509520823B37EBB5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1E8A34D6171099CE"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "6B396E2449229EDA"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "155C29DF40A7FC84"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:stockpot"
+					}
+					type: "item"
+				}
+				{
+					id: "605EDAA676A59504"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:stockpot_lid"
+					}
+					type: "item"
+				}
+			]
+			x: -0.80d
+			y: 1.40d
+		}
+		{
+			dependencies: [
+				"787B6E5DCAFBB39B"
+			]
+			id: "45086E203DBEF4B3"
+			rewards: [
+				{
+					id: "490BB94ADDAE404F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "432B15DF52A605C6"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "6B008B7A7D3C113C"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "61992A96227F1CB3"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:buddha_jumps_over_the_wall"
+					}
+					type: "item"
+				}
+			]
+			x: 0.80d
+			y: 2.80d
+		}
+		{
+			dependencies: [
+				"4F0A68AC8DD0329A"
+			]
+			id: "5D31F1A2765DA341"
+			rewards: [
+				{
+					id: "5CA8E3A29E1596D2"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "129AB4F9214AAFC2"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:recipe_item"
+					}
+					type: "item"
+				}
+			]
+			x: 2.40d
+			y: 1.40d
+		}
+		{
+			dependencies: [
+				"5D31F1A2765DA341"
+			]
+			id: "4659F71E961995B9"
+			rewards: [
+				{
+					id: "2145467FE8A41B1B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "480DC0903B1608C1"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "6B52E99427107E6C"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "183444192F945C0E"
+					item: {
+						count: 1
+						id: "create:mechanical_arm"
+					}
+					type: "item"
+				}
+			]
+			x: 4.00d
+			y: 1.40d
+		}
+		{
+			dependencies: [
+				"4659F71E961995B9"
+			]
+			icon: {
+				id: "kaleidoscope_cookery:kitchen_shelf"
+			}
+			id: "5BE402AA25E86533"
+			rewards: [
+				{
+					id: "6FF2C78ED13DF818"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5D2F442D1E9D2E04"
+					type: "checkmark"
+				}
+			]
+			x: 5.60d
+			y: 1.40d
+			progression_mode: "linear"
+		}
+		{
+			dependencies: [
+				"4F0A68AC8DD0329A"
+			]
+			id: "3E62526C68549755"
+			rewards: [
+				{
+					id: "79449E5EB2E606BB"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "21D490E115519FF3"
+					item: {
+						count: 1
+						id: "kaleidoscope_hodgepodge:porcelain_plate"
+					}
+					type: "item"
+				}
+				{
+					id: "48754A4526284FF8"
+					item: {
+						count: 1
+						id: "kaleidoscope_hodgepodge:wrapping_bag"
+					}
+					type: "item"
+				}
+			]
+			x: 0.80d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"3E62526C68549755"
+			]
+			id: "2EAA7CABE2311500"
+			rewards: [
+				{
+					id: "423953258D1C1FED"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2D16C466A19ABD6E"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:transmutation_lunch_bag"
+					}
+					type: "item"
+				}
+			]
+			x: 2.40d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"39788E00C780C660"
+			]
+			id: "3B9B1431AEDEA5D7"
+			rewards: [
+				{
+					id: "514D75EAE6E365F0"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3E0B30D63AF6B881"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "6BD20196DDEBBDA6"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7671BDE590DFAAAD"
+					item: {
+						count: 1
+						id: "kaleidoscope_grilling:grill"
+					}
+					type: "item"
+				}
+			]
+			x: -5.60d
+			y: 4.20d
+		}
+		{
+			dependencies: [
+				"22E2D4D117BF5231"
+			]
+			icon: {
+				id: "kaleidoscope_grilling:grilled_beef_skewer"
+			}
+			id: "4ECAB885AF5E972A"
+			rewards: [
+				{
+					id: "5EFF86BA42AEF0E1"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "kaleidoscope_grilling:eat_it_hot"
+					criterion: ""
+					id: "1E442DCE4CD5A343"
+					type: "advancement"
+				}
+			]
+			x: -2.40d
+			y: 4.20d
+		}
+		{
+			dependencies: [
+				"3B9B1431AEDEA5D7"
+			]
+			id: "22E2D4D117BF5231"
+			rewards: [
+				{
+					id: "3B779F7D5AA818D6"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12732C011A3E44A4"
+					item: {
+						count: 1
+						id: "kaleidoscope_grilling:special_seasoning"
+					}
+					type: "item"
+				}
+			]
+			x: -4.00d
+			y: 4.20d
+		}
+		{
+			dependencies: [
+				"4ECAB885AF5E972A"
+			]
+			id: "37C7FF125F9E07A2"
+			rewards: [
+				{
+					id: "3F8B8744EFB2CA44"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7D44272F15B28590"
+					item: {
+						count: 1
+						id: "kaleidoscope_grilling:canola_oil_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: -0.80d
+			y: 4.20d
+		}
+		{
+			dependencies: [
+				"787B6E5DCAFBB39B"
+			]
+			id: "533E13E4FA1B1D78"
+			rewards: [
+				{
+					id: "6CE8C2A18CDF5ED0"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "555B9AC2FE2EA897"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(kaleidoscope_chinesefood:chinese_sauerkraut)item(kaleidoscope_chinesefood:century_egg)item(kaleidoscope_chinesefood:salted_egg))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.80d
+			y: 4.20d
+		}
+		{
+			dependencies: [
+				"38416459A1090598"
+			]
+			id: "2BB19461CB0F71D5"
+			rewards: [
+				{
+					id: "5E67D0182C29D07B"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "13FBBF007DC760C7"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(kaleidoscope_nether:blaze_heart)item(kaleidoscope_nether:ghast_hide)item(kaleidoscope_nether:hoglin_tusk)item(kaleidoscope_nether:strider_rock_shell)item(kaleidoscope_nether:wither_rib))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.80d
+			y: -2.80d
+		}
+		{
+			dependencies: [
+				"2BB19461CB0F71D5"
+			]
+			id: "280DB5C10B3A4443"
+			rewards: [
+				{
+					id: "15434C566303E046"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "363B6080B285383E"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "6B03957519083647"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "720DAA2D1C1084DE"
+					item: {
+						count: 1
+						id: "kaleidoscope_nether:star_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 2.40d
+			y: -2.80d
+		}
+		{
+			dependencies: [
+				"2BB19461CB0F71D5"
+			]
+			id: "2265152C6AACB4F3"
+			rewards: [
+				{
+					id: "209ED2184CE13E40"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "47C46AF93C9F50E1"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "6B1232883A3F4B31"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "5682D23AED6A2797"
+					item: {
+						count: 1
+						id: "kaleidoscope_twilight:fiery_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 2.40d
+			y: -4.20d
+		}
+		{
+			dependencies: [
+				"2BB19461CB0F71D5"
+			]
+			id: "2561E32CD913AD24"
+			rewards: [
+				{
+					id: "2E3F430A1C116A9F"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6E6FA903A5A52747"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(kaleidoscope_end:void_conch)item(kaleidoscope_end:ender_mint)item(kaleidoscope_end:raw_ender_dragon_meat)item(kaleidoscope_end:dragon_dust))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.00d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"2BB19461CB0F71D5"
+			]
+			id: "375F8801ADAF24E1"
+			rewards: [
+				{
+					id: "5D24B49BDE988C46"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1F54D776781963B0"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(kaleidoscope_sculk:sculk_fungus)item(kaleidoscope_sculk:sculk_fungus_soup)item(kaleidoscope_sculk:warden_tendril))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.00d
+			y: -4.20d
+		}
+		{
+			dependencies: [
+				"4F0A68AC8DD0329A"
+			]
+			icon: {
+				id: "kaleidoscope_cookery:dongpo_pork"
+			}
+			id: "69DAC94A136688A6"
+			rewards: [
+				{
+					id: "66F6CF2B98CB0E31"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "64724EA697AFA092"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "1F288EECB9A761A7"
+					type: "checkmark"
+				}
+			]
+			x: 5.60d
+			y: -0.00d
+			progression_mode: "linear"
+		}
+		{
+			dependencies: [
+				"39788E00C780C660"
+				"4D9B72A89A37F41F"
+				"547B907C3759436F"
+				"11B0E2E64E43B4F2"
+				"4F0A68AC8DD0329A"
+				"2561E1A18098D664"
+				"38416459A1090598"
+				"7A493B065246622F"
+				"71635EA284D73781"
+				"773238EDB51F151D"
+				"5091D15816EF1172"
+				"2F0B44364A78795E"
+				"7CDAC4CC5FB9E291"
+				"56AEF057F55558EC"
+				"787B6E5DCAFBB39B"
+				"45086E203DBEF4B3"
+				"5D31F1A2765DA341"
+				"4659F71E961995B9"
+				"5BE402AA25E86533"
+				"3E62526C68549755"
+				"2EAA7CABE2311500"
+				"3B9B1431AEDEA5D7"
+				"4ECAB885AF5E972A"
+				"22E2D4D117BF5231"
+				"37C7FF125F9E07A2"
+				"533E13E4FA1B1D78"
+				"2BB19461CB0F71D5"
+				"280DB5C10B3A4443"
+				"2265152C6AACB4F3"
+				"2561E32CD913AD24"
+				"375F8801ADAF24E1"
+				"69DAC94A136688A6"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6CB38ABD529C0D3C"
+			min_required_dependencies: 11
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C91F812F292C9FC"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "6C059F8A76309A6D"
+					item: {
+						count: 2
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6CBF7AB02D2B0E25"
+					item: {
+						count: 3
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "6CB1CA7E8B8F8AEB"
+					item: {
+						count: 16
+						id: "minecraft:honeycomb"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6C0FCAC059B02E8C"
+					type: "checkmark"
+				}
+			]
+			x: -1.90d
+			y: 6.30d
+		}
+		{
+			dependencies: [
+				"39788E00C780C660"
+				"4D9B72A89A37F41F"
+				"547B907C3759436F"
+				"11B0E2E64E43B4F2"
+				"4F0A68AC8DD0329A"
+				"2561E1A18098D664"
+				"38416459A1090598"
+				"7A493B065246622F"
+				"71635EA284D73781"
+				"773238EDB51F151D"
+				"5091D15816EF1172"
+				"2F0B44364A78795E"
+				"7CDAC4CC5FB9E291"
+				"56AEF057F55558EC"
+				"787B6E5DCAFBB39B"
+				"45086E203DBEF4B3"
+				"5D31F1A2765DA341"
+				"4659F71E961995B9"
+				"5BE402AA25E86533"
+				"3E62526C68549755"
+				"2EAA7CABE2311500"
+				"3B9B1431AEDEA5D7"
+				"4ECAB885AF5E972A"
+				"22E2D4D117BF5231"
+				"37C7FF125F9E07A2"
+				"533E13E4FA1B1D78"
+				"2BB19461CB0F71D5"
+				"280DB5C10B3A4443"
+				"2265152C6AACB4F3"
+				"2561E32CD913AD24"
+				"375F8801ADAF24E1"
+				"69DAC94A136688A6"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6C038ABF78EC5D8A"
+			min_required_dependencies: 21
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C65719EA32F5C14"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "6CBA1C8822890495"
+					item: {
+						count: 3
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C5857D6EDCFAD56"
+					item: {
+						count: 5
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "6CA83AE520E1FB49"
+					item: {
+						count: 12
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6CD618DC0BBCA5ED"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 6.30d
+		}
+		{
+			dependencies: [
+				"39788E00C780C660"
+				"4D9B72A89A37F41F"
+				"547B907C3759436F"
+				"11B0E2E64E43B4F2"
+				"4F0A68AC8DD0329A"
+				"2561E1A18098D664"
+				"38416459A1090598"
+				"7A493B065246622F"
+				"71635EA284D73781"
+				"773238EDB51F151D"
+				"5091D15816EF1172"
+				"2F0B44364A78795E"
+				"7CDAC4CC5FB9E291"
+				"56AEF057F55558EC"
+				"787B6E5DCAFBB39B"
+				"45086E203DBEF4B3"
+				"5D31F1A2765DA341"
+				"4659F71E961995B9"
+				"5BE402AA25E86533"
+				"3E62526C68549755"
+				"2EAA7CABE2311500"
+				"3B9B1431AEDEA5D7"
+				"4ECAB885AF5E972A"
+				"22E2D4D117BF5231"
+				"37C7FF125F9E07A2"
+				"533E13E4FA1B1D78"
+				"2BB19461CB0F71D5"
+				"280DB5C10B3A4443"
+				"2265152C6AACB4F3"
+				"2561E32CD913AD24"
+				"375F8801ADAF24E1"
+				"69DAC94A136688A6"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "6CF9C4119727B0B4"
+			min_required_dependencies: 29
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C3AA9F3B184D9FB"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "6C7BAD45224585F4"
+					item: {
+						count: 8
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C252F05028BFA70"
+					item: {
+						count: 6
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "6C8B550F8891F8B6"
+					item: {
+						count: 4
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "6C972F7815413B56"
+					table_id: 7802150660233432938L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [
+				{
+					id: "6C35C856665F1733"
+					type: "checkmark"
+				}
+			]
+			x: 1.90d
+			y: 6.30d
+		}
+	]
+}

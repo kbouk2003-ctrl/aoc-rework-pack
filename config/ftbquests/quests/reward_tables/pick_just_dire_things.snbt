@@ -1,0 +1,28 @@
+{
+	id: "6C618768173B35D6"
+	loot_size: 1
+	order_index: 37
+	rewards: [
+		{
+			id: "6C6921BFD2A04D0A"
+			item: {
+				count: 1
+				id: "artifacts:digging_claws"
+			}
+		}
+		{
+			id: "6C1EB9DF8CB8B125"
+			item: {
+				count: 1
+				id: "artifacts:power_glove"
+			}
+		}
+		{
+			id: "6C1F2326EC3005AD"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_3"
+			}
+		}
+	]
+}

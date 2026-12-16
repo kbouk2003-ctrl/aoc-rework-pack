@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "aquamirae"
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "salt": 346836,
+  "spacing": 19,
+  "separation": 9,
+  "exclusion_zone": {
+   "other_set": "aquamirae:pirate_ship",
+   "chunk_count": 7
+  }
+ },
+ "structures": [
+  {
+   "structure": "aquamirae:pirate_outpost",
+   "weight": 1
+  }
+ ]
+}

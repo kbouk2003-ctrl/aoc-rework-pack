@@ -1,0 +1,7 @@
+{
+ "replace": true,
+ "values": [
+  "aoc:sky_birch_forest",
+  "aoc:sky_old_growth_birch_forest"
+ ]
+}

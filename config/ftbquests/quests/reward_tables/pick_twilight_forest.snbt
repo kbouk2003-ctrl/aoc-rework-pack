@@ -1,0 +1,28 @@
+{
+	id: "6C26278D2ED6E47B"
+	loot_size: 1
+	order_index: 72
+	rewards: [
+		{
+			id: "6C80D0D7F3B5BD09"
+			item: {
+				count: 1
+				id: "artifacts:power_glove"
+			}
+		}
+		{
+			id: "6C07FC5E68E566C0"
+			item: {
+				count: 1
+				id: "artifacts:panic_necklace"
+			}
+		}
+		{
+			id: "6C1333226B80684D"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_2"
+			}
+		}
+	]
+}

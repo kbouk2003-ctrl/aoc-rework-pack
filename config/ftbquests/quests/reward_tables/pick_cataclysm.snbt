@@ -1,0 +1,28 @@
+{
+	id: "6C93894938B6260C"
+	loot_size: 1
+	order_index: 69
+	rewards: [
+		{
+			id: "6CDE391A8A5CE2FB"
+			item: {
+				count: 1
+				id: "artifacts:crystal_heart"
+			}
+		}
+		{
+			id: "6CA2F95C4D92E1E9"
+			item: {
+				count: 1
+				id: "artifacts:vampiric_glove"
+			}
+		}
+		{
+			id: "6C469121DE20A5B7"
+			item: {
+				count: 1
+				id: "artifacts:thorn_pendant"
+			}
+		}
+	]
+}

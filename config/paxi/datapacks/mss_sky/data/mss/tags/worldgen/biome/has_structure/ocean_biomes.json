@@ -1,0 +1,7 @@
+{
+ "replace": true,
+ "values": [
+  "aoc:sky_mushroom_fields",
+  "aoc:sky_stony_shore"
+ ]
+}

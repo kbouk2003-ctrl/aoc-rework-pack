@@ -1,0 +1,10 @@
+{
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:consume_item"
+  }
+ },
+ "rewards": {
+  "function": "aoc:skills/eat"
+ }
+}

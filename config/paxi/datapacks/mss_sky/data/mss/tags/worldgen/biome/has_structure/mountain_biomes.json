@@ -1,0 +1,14 @@
+{
+ "replace": true,
+ "values": [
+  "aoc:sky_mangrove_swamp",
+  "aoc:sky_snowy_slopes",
+  "aoc:sky_windswept_gravelly_hills",
+  "aoc:sky_grove",
+  "aoc:sky_windswept_hills",
+  "aoc:sky_jagged_peaks",
+  "aoc:sky_stony_peaks",
+  "aoc:sky_cherry_grove",
+  "aoc:sky_frozen_peaks"
+ ]
+}

@@ -1,0 +1,9 @@
+scoreboard objectives add aoc_sk_spent dummy
+scoreboard objectives add aoc_sk_hp dummy
+scoreboard objectives add aoc_sk_t_table dummy
+scoreboard objectives add aoc_sk_t_honey dummy
+scoreboard objectives add aoc_sk_t_ward dummy
+scoreboard objectives add aoc_sk_t_stand dummy
+scoreboard objectives add aoc_sk_t_chute dummy
+scoreboard objectives add aoc_sk_t_world dummy
+scoreboard objectives add aoc_sk_t_pack dummy

@@ -1,0 +1,15 @@
+{
+	id: "6BA0A6FD44136BF9"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{ count: 6, id: "6B1CD457BD359795", item: { count: 1, id: "irons_spellbooks:arcane_essence" } }
+		{ count: 2, id: "6BC3DDD7299AF117", item: { count: 1, id: "irons_spellbooks:common_ink" } }
+		{ count: 16, id: "6B7659BCC0BBD29B", item: { count: 1, id: "minecraft:paper" } }
+		{ count: 12, id: "6B6FE29700BA3EEE", item: { count: 1, id: "minecraft:lapis_lazuli" } }
+		{ count: 12, id: "6B0D411B9561FC11", item: { count: 1, id: "minecraft:amethyst_shard" } }
+		{ count: 12, id: "6BF410D999AECBAE", item: { count: 1, id: "minecraft:glowstone_dust" } }
+		{ count: 8, id: "6B17B03634C4F555", item: { count: 1, id: "minecraft:glass_bottle" } }
+		{ count: 6, id: "6BE2099275137AF5", item: { count: 1, id: "minecraft:experience_bottle" } }
+	]
+}

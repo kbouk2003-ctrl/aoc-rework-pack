@@ -1,0 +1,13 @@
+name = "Bushier Flowers: Continued"
+filename = "BushierFlowers-NeoForge-1.21.1-v1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cc0405b9ae118a991f47e212cffb6c74d0e0cda4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9201729
+project-id = 1524964

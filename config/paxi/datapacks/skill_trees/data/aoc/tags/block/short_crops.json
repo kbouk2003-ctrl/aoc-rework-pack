@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "minecraft:beetroots",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_wart",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:rice_panicles",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:tomatoes",
+   "required": false
+  }
+ ]
+}

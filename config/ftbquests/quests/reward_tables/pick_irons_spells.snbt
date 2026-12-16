@@ -1,0 +1,28 @@
+{
+	id: "6CC899BE373F1852"
+	loot_size: 1
+	order_index: 49
+	rewards: [
+		{
+			id: "6CA557FB73D8BFFC"
+			item: {
+				count: 1
+				id: "irons_spellbooks:cooldown_ring"
+			}
+		}
+		{
+			id: "6CCCC1ED814984AA"
+			item: {
+				count: 1
+				id: "irons_spellbooks:cast_time_ring"
+			}
+		}
+		{
+			id: "6C49DA6BA62CFFC9"
+			item: {
+				count: 1
+				id: "irons_spellbooks:upgrade_orb"
+			}
+		}
+	]
+}

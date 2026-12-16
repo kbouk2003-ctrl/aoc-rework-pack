@@ -1,0 +1,88 @@
+{
+ "tinkerer": {
+  "x": 0,
+  "y": 18,
+  "definition": "tinkerer",
+  "root": true
+ },
+ "long_arm": {
+  "x": 0,
+  "y": -74,
+  "definition": "long_arm"
+ },
+ "soft_landing": {
+  "x": 110,
+  "y": 18,
+  "definition": "soft_landing"
+ },
+ "quick_pick": {
+  "x": 0,
+  "y": 110,
+  "definition": "quick_pick"
+ },
+ "air_tank": {
+  "x": -110,
+  "y": 18,
+  "definition": "air_tank"
+ },
+ "steady_feet": {
+  "x": -96,
+  "y": -28,
+  "definition": "steady_feet"
+ },
+ "sure_step": {
+  "x": -55,
+  "y": -62,
+  "definition": "sure_step"
+ },
+ "master_builder": {
+  "x": -124,
+  "y": -85,
+  "definition": "master_builder"
+ },
+ "hop_aboard": {
+  "x": 55,
+  "y": -62,
+  "definition": "hop_aboard"
+ },
+ "dock_hand": {
+  "x": 96,
+  "y": -28,
+  "definition": "dock_hand"
+ },
+ "parachute": {
+  "x": 124,
+  "y": -85,
+  "definition": "parachute"
+ },
+ "blast_shield": {
+  "x": 96,
+  "y": 64,
+  "definition": "blast_shield"
+ },
+ "heat_proof": {
+  "x": 55,
+  "y": 98,
+  "definition": "heat_proof"
+ },
+ "fortunes_eye": {
+  "x": 124,
+  "y": 121,
+  "definition": "fortunes_eye"
+ },
+ "sharp_bits": {
+  "x": -55,
+  "y": 98,
+  "definition": "sharp_bits"
+ },
+ "wet_work": {
+  "x": -96,
+  "y": 64,
+  "definition": "wet_work"
+ },
+ "momentum": {
+  "x": -124,
+  "y": 121,
+  "definition": "momentum"
+ }
+}

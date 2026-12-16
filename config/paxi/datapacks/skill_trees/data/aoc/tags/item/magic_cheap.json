@@ -1,0 +1,104 @@
+{
+ "values": [
+  {
+   "id": "irons_spellbooks:inscription_table",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:blank_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:fire_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:ice_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:lightning_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:ender_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:holy_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:blood_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:evocation_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:nature_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cooldown_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:protection_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:copper_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:iron_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:graybeard_staff",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:magic_cloth",
+   "required": false
+  },
+  {
+   "id": "apothic_enchanting:hellshelf",
+   "required": false
+  },
+  {
+   "id": "apothic_enchanting:seashelf",
+   "required": false
+  },
+  {
+   "id": "apothic_enchanting:endshelf",
+   "required": false
+  },
+  {
+   "id": "hexerei:mixing_cauldron",
+   "required": false
+  },
+  {
+   "id": "hexerei:herb_drying_rack",
+   "required": false
+  },
+  {
+   "id": "hexerei:book_of_shadows",
+   "required": false
+  },
+  {
+   "id": "hexerei:book_of_shadows_altar",
+   "required": false
+  },
+  {
+   "id": "create_wizardry:arcane_casing",
+   "required": false
+  },
+  {
+   "id": "create_wizardry:smart_arcane_pipe",
+   "required": false
+  }
+ ]
+}

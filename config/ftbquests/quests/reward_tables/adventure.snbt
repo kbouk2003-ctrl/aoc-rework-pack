@@ -1,0 +1,16 @@
+{
+	id: "6B059322E4F4B76C"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{ count: 32, id: "6B4B6B395D17FE9A", item: { count: 1, id: "minecraft:arrow" } }
+		{ count: 32, id: "6BE27E1AE15A2B1A", item: { count: 1, id: "minecraft:torch" } }
+		{ count: 6, id: "6B3D24F1C5C54116", item: { count: 1, id: "minecraft:golden_carrot" } }
+		{ count: 1, id: "6BF38E4539382396", item: { count: 1, id: "minecraft:golden_apple" } }
+		{ count: 4, id: "6BF4B055D7FDBB55", item: { count: 1, id: "minecraft:ender_pearl" } }
+		{ count: 8, id: "6BAE1751EB9948D8", item: { count: 1, id: "minecraft:experience_bottle" } }
+		{ count: 8, id: "6B9ADCA6CED62C6A", item: { count: 1, id: "minecraft:iron_ingot" } }
+		{ count: 6, id: "6BB9E3E57EF8E36A", item: { count: 1, id: "minecraft:gold_ingot" } }
+		{ count: 4, id: "6B17894450FE6DEF", item: { count: 1, id: "apotheosis:gem_dust" } }
+	]
+}

@@ -1,0 +1,28 @@
+{
+	id: "6C01DB4B06295984"
+	loot_size: 1
+	order_index: 56
+	rewards: [
+		{
+			id: "6C76888E80D7366F"
+			item: {
+				count: 1
+				id: "artifacts:universal_attractor"
+			}
+		}
+		{
+			id: "6C50344DE7757CB3"
+			item: {
+				count: 1
+				id: "artifacts:cowboy_hat"
+			}
+		}
+		{
+			id: "6C18188FDC9ADBC0"
+			item: {
+				count: 1
+				id: "artifacts:rooted_boots"
+			}
+		}
+	]
+}

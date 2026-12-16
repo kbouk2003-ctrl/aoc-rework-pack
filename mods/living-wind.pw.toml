@@ -1,0 +1,13 @@
+name = "Living Wind"
+filename = "LivingWind-NeoForge-1.21.1-v1.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "202d01476bd0c74f2c4bdee63498e65e6afc4bbc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10279136
+project-id = 1743716

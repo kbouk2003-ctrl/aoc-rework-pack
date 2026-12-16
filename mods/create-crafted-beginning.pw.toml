@@ -1,0 +1,13 @@
+name = "Create: Crafted Beginning"
+filename = "createcraftedbeginning-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "706d8f0398310ef9043ae3fc30e80ba69435891e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10279473
+project-id = 1802168

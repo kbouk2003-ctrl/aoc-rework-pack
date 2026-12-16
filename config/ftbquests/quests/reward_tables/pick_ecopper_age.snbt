@@ -1,0 +1,28 @@
+{
+	id: "6C97CD14E34271CD"
+	loot_size: 1
+	order_index: 23
+	rewards: [
+		{
+			id: "6C02D93A10D0778B"
+			item: {
+				count: 1
+				id: "create:copper_backtank"
+			}
+		}
+		{
+			id: "6CF16165B6C08D67"
+			item: {
+				count: 1
+				id: "artifacts:snorkel"
+			}
+		}
+		{
+			id: "6C95AF6CE6DE7004"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:pump_upgrade"
+			}
+		}
+	]
+}

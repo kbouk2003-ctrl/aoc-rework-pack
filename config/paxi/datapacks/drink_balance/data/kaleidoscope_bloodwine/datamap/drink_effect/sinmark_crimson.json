@@ -1,0 +1,143 @@
+{
+ "item": "kaleidoscope_bloodwine:sinmark_crimson",
+ "effects": [
+  [
+   {
+    "effect": "minecraft:nausea",
+    "duration": 30,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 50,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:luck",
+    "duration": 80,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:night_vision",
+    "duration": 80,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:speed",
+    "duration": 60,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 35,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:luck",
+    "duration": 200,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:night_vision",
+    "duration": 200,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:speed",
+    "duration": 160,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 35,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:luck",
+    "duration": 350,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:night_vision",
+    "duration": 350,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:speed",
+    "duration": 300,
+    "amplifier": 0,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 25,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:luck",
+    "duration": 450,
+    "amplifier": 1,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:night_vision",
+    "duration": 450,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:speed",
+    "duration": 400,
+    "amplifier": 1,
+    "probability": 1.0
+   }
+  ],
+  [
+   {
+    "effect": "kaleidoscope_tavern:slightly_tipsy",
+    "duration": 15,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:luck",
+    "duration": 600,
+    "amplifier": 1,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:night_vision",
+    "duration": 600,
+    "amplifier": 0,
+    "probability": 1.0
+   },
+   {
+    "effect": "minecraft:speed",
+    "duration": 600,
+    "amplifier": 1,
+    "probability": 1.0
+   }
+  ]
+ ]
+}

@@ -1,12 +1,12 @@
-name = "AOC Rework (test)"
+name = "Arcane Creation"
 author = "xTheAncientOne"
-version = "0.1.0"
+version = "0.3.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0c55a254a12db64c517eacd6b6d3bb6208985f6099c124725064db9f34adf637"
+hash = "dfeb43a4e3f8a0c02e2695bbbb83be399927c2873f0860d247fb54bc741ea0f5"
 
 [versions]
 minecraft = "1.21.1"

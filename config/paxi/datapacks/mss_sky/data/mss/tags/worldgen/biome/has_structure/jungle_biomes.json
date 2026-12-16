@@ -1,0 +1,8 @@
+{
+ "replace": true,
+ "values": [
+  "aoc:sky_jungle",
+  "aoc:sky_sparse_jungle",
+  "aoc:sky_bamboo_jungle"
+ ]
+}

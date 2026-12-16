@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "aquamirae"
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "salt": 9191766080,
+  "spacing": 6,
+  "separation": 1
+ },
+ "structures": [
+  {
+   "structure": "aquamirae:surface/arch",
+   "weight": 66
+  },
+  {
+   "structure": "aquamirae:surface/spiral",
+   "weight": 33
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+	id: "6CB88702298A2C45"
+	loot_size: 1
+	order_index: 71
+	rewards: [
+		{
+			id: "6CB07517AE297B22"
+			item: {
+				count: 1
+				id: "artifacts:cross_necklace"
+			}
+		}
+		{
+			id: "6CC056BCE365FD89"
+			item: {
+				count: 1
+				id: "artifacts:golden_hook"
+			}
+		}
+		{
+			id: "6C9A8F1E76A9EE94"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_2"
+			}
+		}
+	]
+}

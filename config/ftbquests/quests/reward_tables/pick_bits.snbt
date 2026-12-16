@@ -1,0 +1,28 @@
+{
+	id: "6CA71E04D22A92C2"
+	loot_size: 1
+	order_index: 45
+	rewards: [
+		{
+			id: "6C08EB12D55E9E41"
+			item: {
+				count: 1
+				id: "create:linked_controller"
+			}
+		}
+		{
+			id: "6C950A82D7EC842A"
+			item: {
+				count: 1
+				id: "artifacts:novelty_drinking_hat"
+			}
+		}
+		{
+			id: "6CAE85A2BABD09F7"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_starter_tier"
+			}
+		}
+	]
+}

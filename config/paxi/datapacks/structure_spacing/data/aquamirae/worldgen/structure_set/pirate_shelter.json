@@ -1,0 +1,20 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "aquamirae"
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "salt": 974248,
+  "spacing": 17,
+  "separation": 10
+ },
+ "structures": [
+  {
+   "structure": "aquamirae:pirate_shelter",
+   "weight": 1
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "killing_blow": {
+     "tags": [
+      {
+       "id": "aoc:spells",
+       "expected": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "aoc:skills/spell_kill"
+ }
+}

@@ -1,0 +1,24 @@
+{
+  "_comment": "DRAFT, untested. Biolith partial replacement: dry/hot biomes keep their patch size but appear about half as often. Confirm the Biolith 3.x schema and every Terralith id against Terralith's biome list in the test world; drop ids that don't exist.",
+  "replacements": [
+    { "dimension": "minecraft:overworld", "target": "minecraft:savanna", "biome": "minecraft:plains", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "minecraft:savanna_plateau", "biome": "minecraft:plains", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "minecraft:windswept_savanna", "biome": "minecraft:windswept_hills", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "minecraft:desert", "biome": "minecraft:plains", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "minecraft:badlands", "biome": "minecraft:plains", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "minecraft:eroded_badlands", "biome": "minecraft:windswept_hills", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "minecraft:wooded_badlands", "biome": "minecraft:forest", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "terralith:arid_highlands", "biome": "minecraft:plains", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "terralith:ashen_savanna", "biome": "minecraft:plains", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "terralith:fractured_savanna", "biome": "minecraft:windswept_hills", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "terralith:savanna_badlands", "biome": "minecraft:plains", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "terralith:savanna_slopes", "biome": "minecraft:meadow", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "terralith:desert_canyon", "biome": "minecraft:plains", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "terralith:desert_spires", "biome": "minecraft:plains", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "terralith:sandstone_valley", "biome": "minecraft:plains", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "terralith:red_oasis", "biome": "minecraft:plains", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "terralith:white_mesa", "biome": "minecraft:windswept_hills", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "terralith:painted_mountains", "biome": "minecraft:windswept_hills", "proportion": 0.5 },
+    { "dimension": "minecraft:overworld", "target": "terralith:bryce_canyon", "biome": "minecraft:windswept_hills", "proportion": 0.5 }
+  ]
+}

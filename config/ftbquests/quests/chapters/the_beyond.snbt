@@ -1,0 +1,946 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_beyond"
+	group: "5C1D3E7A90B24F68"
+	icon: {
+		id: "the_beyond:pearl_bead"
+	}
+	id: "1D72BF35AEEDB2EF"
+	images: [
+		{
+			height: 2.92d
+			id: "6BEEF0AD49420A0C"
+			image: "kubejs:textures/quest/the_beyond_end.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.13d
+			x: 0.00d
+			y: 6.15d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "the_beyond:void_crystal"
+			}
+			id: "4B1454E58FCD5DCA"
+			rewards: [
+				{
+					id: "57D8921D64782F15"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "29A4718DA9F44F83"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "4C361A35F2E1178E"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: -2.80d
+			progression_mode: "linear"
+		}
+		{
+			dependencies: [
+				"4B1454E58FCD5DCA"
+			]
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "323C2BFE228D590A"
+			rewards: [
+				{
+					id: "2E436D8A291C65A4"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/as_above"
+					criterion: ""
+					id: "5C429F70B09099DE"
+					type: "advancement"
+				}
+			]
+			x: 0.00d
+			y: -4.20d
+		}
+		{
+			dependencies: [
+				"4B1454E58FCD5DCA"
+			]
+			icon: {
+				id: "the_beyond:pearl_bead"
+			}
+			id: "34824B453D144223"
+			rewards: [
+				{
+					id: "16F861961EA94418"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/collect_pearl"
+					criterion: ""
+					id: "45DF4A41DCCBAF19"
+					type: "advancement"
+				}
+			]
+			x: -3.00d
+			y: -2.80d
+		}
+		{
+			dependencies: [
+				"34824B453D144223"
+			]
+			icon: {
+				id: "the_beyond:gellid_void_bucket"
+			}
+			id: "28BAAF080BA8F840"
+			rewards: [
+				{
+					id: "6DBD40B2203BD614"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/create_bauble"
+					criterion: ""
+					id: "3091C4B10CA11842"
+					type: "advancement"
+				}
+			]
+			x: -4.50d
+			y: -2.80d
+		}
+		{
+			dependencies: [
+				"28BAAF080BA8F840"
+			]
+			icon: {
+				id: "the_beyond:trinket_bucket"
+			}
+			id: "6A037FB31A2057C2"
+			rewards: [
+				{
+					id: "42A8D0A67A23A2F0"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/tame_bauble"
+					criterion: ""
+					id: "4119AA376CB55A10"
+					type: "advancement"
+				}
+			]
+			x: -4.50d
+			y: -4.20d
+		}
+		{
+			dependencies: [
+				"6A037FB31A2057C2"
+			]
+			id: "5DBDA0A2BFB05C41"
+			rewards: [
+				{
+					id: "3A50B4455D74E843"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "17AC3A3381B6EC27"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B4350A083E87901"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7A2677B67556975F"
+					item: {
+						count: 1
+						id: "the_beyond:ocarina"
+					}
+					type: "item"
+				}
+			]
+			x: -6.00d
+			y: -4.20d
+		}
+		{
+			dependencies: [
+				"4B1454E58FCD5DCA"
+			]
+			icon: {
+				id: "the_beyond:lantern_shed"
+			}
+			id: "4E6D061049A09203"
+			rewards: [
+				{
+					id: "6F6CB67C902753B8"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/brush_lantern"
+					criterion: ""
+					id: "3D6A26EBDD2FA0B3"
+					type: "advancement"
+				}
+			]
+			x: -3.00d
+			y: -0.00d
+		}
+		{
+			dependencies: [
+				"4E6D061049A09203"
+			]
+			icon: {
+				id: "the_beyond:live_flame"
+			}
+			id: "495DB03EE4BA510D"
+			rewards: [
+				{
+					id: "6CAB61895B19FDD2"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4B567709F8C0C46E"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B4CE7386BFE1960"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/pass_the_torch"
+					criterion: ""
+					id: "64610F680275C044"
+					type: "advancement"
+				}
+			]
+			x: -4.50d
+			y: 1.40d
+		}
+		{
+			dependencies: [
+				"495DB03EE4BA510D"
+			]
+			id: "350B94B178965DA7"
+			rewards: [
+				{
+					id: "10D138CF68D6ACB2"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "33B370638991E0E7"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6EF9D87C4FF4E416"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "21E931166BFEE290"
+					item: {
+						count: 1
+						id: "the_beyond:totem_of_respite"
+					}
+					type: "item"
+				}
+			]
+			x: -3.00d
+			y: 2.80d
+		}
+		{
+			dependencies: [
+				"4E6D061049A09203"
+				"71946A55660053DE"
+			]
+			id: "40390F9F46CD8139"
+			rewards: [
+				{
+					id: "26041C7842E3715F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6CF3782E39F8623F"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B1725E71EAC1F34"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "75D98A3371015968"
+					item: {
+						count: 1
+						id: "the_beyond:ether_cloak"
+					}
+					type: "item"
+				}
+			]
+			x: -1.50d
+			y: -0.00d
+		}
+		{
+			dependencies: [
+				"4B1454E58FCD5DCA"
+			]
+			id: "54B705947B3B1EFE"
+			rewards: [
+				{
+					id: "20F01A4FDC657420"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7827124D0ECE06CF"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(the_beyond:beads_remembrance)item(the_beyond:brace_remembrance)item(the_beyond:broche_remembrance)item(the_beyond:cloth_remembrance)item(the_beyond:eye_remembrance)item(the_beyond:hand_remembrance)item(the_beyond:home_remembrance)item(the_beyond:horn_remembrance)item(the_beyond:idol_remembrance)item(the_beyond:lace_remembrance)item(the_beyond:life_remembrance)item(the_beyond:memory_remembrance)item(the_beyond:mount_remembrance)item(the_beyond:ornament_remembrance)item(the_beyond:ring_remembrance)item(the_beyond:spike_remembrance))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"54B705947B3B1EFE"
+			]
+			icon: {
+				id: "the_beyond:abyssal_shroud"
+			}
+			id: "70FC06E767A5E1FC"
+			rewards: [
+				{
+					id: "36CB3E39B6167FD4"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2DF1A04B0D594B78"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "66C19D139B459FC0"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/offering_remembered"
+					criterion: ""
+					id: "5B648DE91FAA580B"
+					type: "advancement"
+				}
+			]
+			x: 0.00d
+			y: 1.40d
+		}
+		{
+			dependencies: [
+				"71946A55660053DE"
+			]
+			icon: {
+				id: "the_beyond:pathfinder_boots"
+			}
+			id: "667B4C59AF1BE226"
+			rewards: [
+				{
+					id: "5194CE56CA96CA37"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2542457024D23E8F"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "516F7A42BF059F40"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/so_below"
+					criterion: ""
+					id: "5832468C1B6A5EFD"
+					type: "advancement"
+				}
+			]
+			x: 0.00d
+			y: 4.20d
+		}
+		{
+			dependencies: [
+				"70FC06E767A5E1FC"
+			]
+			icon: {
+				id: "minecraft:saddle"
+			}
+			id: "280057377DD4EB72"
+			rewards: [
+				{
+					id: "25E83782CBB753AD"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/sacred_passage"
+					criterion: ""
+					id: "3ED3E863418ED00A"
+					type: "advancement"
+				}
+			]
+			x: 1.50d
+			y: 2.80d
+		}
+		{
+			dependencies: [
+				"70FC06E767A5E1FC"
+			]
+			icon: {
+				id: "the_beyond:memor_faucet"
+			}
+			id: "71946A55660053DE"
+			rewards: [
+				{
+					id: "45C956FCFD1AC730"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7833B5E3EA9838CE"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "206A24E66DBC27E2"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/memories_returned"
+					criterion: ""
+					id: "2F6C32D8BC3285D8"
+					type: "advancement"
+				}
+			]
+			x: 0.00d
+			y: 2.80d
+		}
+		{
+			dependencies: [
+				"4B1454E58FCD5DCA"
+			]
+			icon: {
+				id: "the_beyond:enadrake_hut"
+			}
+			id: "77BA1696BCF42927"
+			rewards: [
+				{
+					id: "14601AF2F6A5B80E"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/gift_enadrake"
+					criterion: ""
+					id: "49226F9D8B8988DF"
+					type: "advancement"
+				}
+			]
+			x: 4.50d
+			y: -4.20d
+		}
+		{
+			dependencies: [
+				"77BA1696BCF42927"
+			]
+			icon: {
+				id: "the_beyond:refuge"
+			}
+			id: "61A0E94B9B276968"
+			rewards: [
+				{
+					id: "546D7CDA6DEC6B17"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7D474C3C3F463464"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "20026EF42B631EF4"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/use_refuge"
+					criterion: ""
+					id: "76EE2EE310C6A825"
+					type: "advancement"
+				}
+			]
+			x: 6.00d
+			y: -4.20d
+		}
+		{
+			dependencies: [
+				"4B1454E58FCD5DCA"
+			]
+			icon: {
+				id: "the_beyond:coiled_stalk"
+			}
+			id: "2053F5CE1C8DD02E"
+			rewards: [
+				{
+					id: "787928CF406624E1"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/walk_the_rope"
+					criterion: ""
+					id: "24C28183D3CA5741"
+					type: "advancement"
+				}
+			]
+			x: 3.00d
+			y: -2.80d
+		}
+		{
+			dependencies: [
+				"4B1454E58FCD5DCA"
+			]
+			icon: {
+				id: "the_beyond:brittle_metal"
+			}
+			id: "5DEDBF8F451E608A"
+			rewards: [
+				{
+					id: "7D3E9FCE4A22D625"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/casting"
+					criterion: ""
+					id: "12048E8163D16D87"
+					type: "advancement"
+				}
+			]
+			x: 4.50d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"5DEDBF8F451E608A"
+			]
+			id: "685212725A8C342D"
+			rewards: [
+				{
+					id: "489700563308955E"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "715EE9DABA38B297"
+					item: {
+						count: 1
+						id: "the_beyond:prismuth"
+					}
+					type: "item"
+				}
+			]
+			x: 6.00d
+			y: -1.40d
+		}
+		{
+			dependencies: [
+				"685212725A8C342D"
+			]
+			icon: {
+				id: "the_beyond:projector"
+			}
+			id: "71AC3BDCDB02CC8E"
+			rewards: [
+				{
+					id: "3FD9F8DEDF11AE0C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "709C01E78DE090D7"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B9B4B57E672DD4A"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/discover_projection"
+					criterion: ""
+					id: "7C4641572205C747"
+					type: "advancement"
+				}
+			]
+			x: 6.00d
+			y: -0.00d
+		}
+		{
+			dependencies: [
+				"4B1454E58FCD5DCA"
+			]
+			icon: {
+				id: "the_beyond:magnet"
+			}
+			id: "685ED53C822B8390"
+			rewards: [
+				{
+					id: "3885E6434F3320A7"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4F5CF631585005DC"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B1120B7F2172CEE"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					advancement: "the_beyond:the_beyond/full_power_magnet"
+					criterion: ""
+					id: "141D97D841AE6431"
+					type: "advancement"
+				}
+			]
+			x: 3.00d
+			y: -0.00d
+		}
+		{
+			dependencies: [
+				"685ED53C822B8390"
+			]
+			id: "1F8CF6F3FDE4984C"
+			rewards: [
+				{
+					id: "7910A83E622AB4EA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "613CD9374C3600C9"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6BCC5000D72206F2"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "5C45DAA481CA9EC4"
+					item: {
+						count: 1
+						id: "the_beyond:anchor_leggings"
+					}
+					type: "item"
+				}
+			]
+			x: 3.00d
+			y: 1.40d
+		}
+		{
+			dependencies: [
+				"4B1454E58FCD5DCA"
+				"323C2BFE228D590A"
+				"34824B453D144223"
+				"28BAAF080BA8F840"
+				"6A037FB31A2057C2"
+				"5DBDA0A2BFB05C41"
+				"4E6D061049A09203"
+				"495DB03EE4BA510D"
+				"350B94B178965DA7"
+				"40390F9F46CD8139"
+				"54B705947B3B1EFE"
+				"70FC06E767A5E1FC"
+				"667B4C59AF1BE226"
+				"280057377DD4EB72"
+				"71946A55660053DE"
+				"77BA1696BCF42927"
+				"61A0E94B9B276968"
+				"2053F5CE1C8DD02E"
+				"5DEDBF8F451E608A"
+				"685212725A8C342D"
+				"71AC3BDCDB02CC8E"
+				"685ED53C822B8390"
+				"1F8CF6F3FDE4984C"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6CA5EAC8AFC80DC9"
+			min_required_dependencies: 12
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C5CA718E69F4E34"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "6CA317C5B4B524D1"
+					item: {
+						count: 5
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C73981EA80A009C"
+					item: {
+						count: 2
+						id: "apotheosis:godforged_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "6C7E82BFEDF87BF9"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6CDA0ACE373A5CDE"
+					type: "checkmark"
+				}
+			]
+			x: -0.95d
+			y: 6.30d
+		}
+		{
+			dependencies: [
+				"4B1454E58FCD5DCA"
+				"323C2BFE228D590A"
+				"34824B453D144223"
+				"28BAAF080BA8F840"
+				"6A037FB31A2057C2"
+				"5DBDA0A2BFB05C41"
+				"4E6D061049A09203"
+				"495DB03EE4BA510D"
+				"350B94B178965DA7"
+				"40390F9F46CD8139"
+				"54B705947B3B1EFE"
+				"70FC06E767A5E1FC"
+				"667B4C59AF1BE226"
+				"280057377DD4EB72"
+				"71946A55660053DE"
+				"77BA1696BCF42927"
+				"61A0E94B9B276968"
+				"2053F5CE1C8DD02E"
+				"5DEDBF8F451E608A"
+				"685212725A8C342D"
+				"71AC3BDCDB02CC8E"
+				"685ED53C822B8390"
+				"1F8CF6F3FDE4984C"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "6C53B0BE8A9F512A"
+			min_required_dependencies: 21
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C769FCD26703BB2"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "6C49D0B14237E1FB"
+					item: {
+						count: 10
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C20CE8B5E6C2EA4"
+					item: {
+						count: 2
+						id: "apotheosis:godforged_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "6C3757065A9D4A02"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+				{
+					id: "6C409EC41E7A76A3"
+					table_id: 7807534629975425382L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [
+				{
+					id: "6C32202960A790DA"
+					type: "checkmark"
+				}
+			]
+			x: 0.95d
+			y: 6.30d
+		}
+	]
+}

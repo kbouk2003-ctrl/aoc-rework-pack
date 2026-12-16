@@ -1,0 +1,148 @@
+{
+ "values": [
+  {
+   "id": "create:basin",
+   "required": false
+  },
+  {
+   "id": "create:mechanical_press",
+   "required": false
+  },
+  {
+   "id": "create:mechanical_mixer",
+   "required": false
+  },
+  {
+   "id": "create:millstone",
+   "required": false
+  },
+  {
+   "id": "create:encased_fan",
+   "required": false
+  },
+  {
+   "id": "create:water_wheel",
+   "required": false
+  },
+  {
+   "id": "create:large_water_wheel",
+   "required": false
+  },
+  {
+   "id": "create:mechanical_drill",
+   "required": false
+  },
+  {
+   "id": "create:mechanical_saw",
+   "required": false
+  },
+  {
+   "id": "create:mechanical_harvester",
+   "required": false
+  },
+  {
+   "id": "create:mechanical_plough",
+   "required": false
+  },
+  {
+   "id": "create:mechanical_piston",
+   "required": false
+  },
+  {
+   "id": "create:mechanical_bearing",
+   "required": false
+  },
+  {
+   "id": "create:windmill_bearing",
+   "required": false
+  },
+  {
+   "id": "create:cart_assembler",
+   "required": false
+  },
+  {
+   "id": "create:gantry_carriage",
+   "required": false
+  },
+  {
+   "id": "create:rope_pulley",
+   "required": false
+  },
+  {
+   "id": "create:hose_pulley",
+   "required": false
+  },
+  {
+   "id": "create:mechanical_pump",
+   "required": false
+  },
+  {
+   "id": "create:item_drain",
+   "required": false
+  },
+  {
+   "id": "create:spout",
+   "required": false
+  },
+  {
+   "id": "create:portable_storage_interface",
+   "required": false
+  },
+  {
+   "id": "create:portable_fluid_interface",
+   "required": false
+  },
+  {
+   "id": "create:empty_blaze_burner",
+   "required": false
+  },
+  {
+   "id": "create:goggles",
+   "required": false
+  },
+  {
+   "id": "create:steam_whistle",
+   "required": false
+  },
+  {
+   "id": "create:smart_chute",
+   "required": false
+  },
+  {
+   "id": "create:mechanical_crafter",
+   "required": false
+  },
+  {
+   "id": "create:deployer",
+   "required": false
+  },
+  {
+   "id": "create:mechanical_roller",
+   "required": false
+  },
+  {
+   "id": "create:contraption_controls",
+   "required": false
+  },
+  {
+   "id": "createaddition:rolling_mill",
+   "required": false
+  },
+  {
+   "id": "petrochem:steel_fluid_tank",
+   "required": false
+  },
+  {
+   "id": "createpropulsion:solid_burner",
+   "required": false
+  },
+  {
+   "id": "createpropulsion:liquid_burner",
+   "required": false
+  },
+  {
+   "id": "createpropulsion:tilt_adapter",
+   "required": false
+  }
+ ]
+}

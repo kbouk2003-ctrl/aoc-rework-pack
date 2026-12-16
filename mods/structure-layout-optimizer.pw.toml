@@ -1,6 +1,6 @@
 name = "Structure Layout Optimizer"
 filename = "structure_layout_optimizer-neoforge-1.0.13.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/ayPU0OHc/versions/cn0D1llp/structure_layout_optimizer-neoforge-1.0.13.jar"

@@ -2,17 +2,30 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "transportation"
-	group: "62A749137B71D06F"
+	group: "408D0BD6C358F867"
 	icon: {
 		id: "immersive_aircraft:biplane"
 	}
 	id: "42A2A61E91FED9D3"
-	images: [ ]
-	order_index: 1
+	images: [
+		{
+			height: 2.92d
+			id: "6B6EA08D13586FCA"
+			image: "kubejs:textures/quest/transportation_end.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.13d
+			x: 1.00d
+			y: 4.95d
+		}
+	]
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["4230AD68B84A6FBE"]
+			dependencies: [
+				"4230AD68B84A6FBE"
+			]
 			id: "65EA25D2DDEE694F"
 			rewards: [
 				{
@@ -21,22 +34,28 @@
 					xp: 100
 				}
 				{
-					exclude_from_claim_all: true
 					id: "4CE309578D2A3919"
 					table_id: 5249651026717322459L
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "39D98162099B089B"
-				item: { count: 1, id: "immersive_aircraft:airship" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "39D98162099B089B"
+					item: {
+						count: 1
+						id: "immersive_aircraft:airship"
+					}
+					type: "item"
+				}
+			]
 			x: -2.0d
 			y: 0.5d
 		}
 		{
-			dependencies: ["4230AD68B84A6FBE"]
+			dependencies: [
+				"4230AD68B84A6FBE"
+			]
 			id: "438ACCE0D9FC0BF3"
 			rewards: [
 				{
@@ -45,22 +64,28 @@
 					xp: 100
 				}
 				{
-					exclude_from_claim_all: true
 					id: "7179A86BBA11228F"
 					table_id: 5249651026717322459L
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "7BD3EAA8151EDAAD"
-				item: { count: 1, id: "immersive_aircraft:cargo_airship" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "7BD3EAA8151EDAAD"
+					item: {
+						count: 1
+						id: "immersive_aircraft:cargo_airship"
+					}
+					type: "item"
+				}
+			]
 			x: -2.0d
 			y: 2.5d
 		}
 		{
-			dependencies: ["4230AD68B84A6FBE"]
+			dependencies: [
+				"4230AD68B84A6FBE"
+			]
 			id: "26D7ADB984AA5EB1"
 			rewards: [
 				{
@@ -69,22 +94,28 @@
 					xp: 100
 				}
 				{
-					exclude_from_claim_all: true
 					id: "44366FF10242C895"
 					table_id: 5249651026717322459L
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "160D7C8A249CD015"
-				item: { count: 1, id: "immersive_aircraft:biplane" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "160D7C8A249CD015"
+					item: {
+						count: 1
+						id: "immersive_aircraft:biplane"
+					}
+					type: "item"
+				}
+			]
 			x: -4.0d
 			y: 2.5d
 		}
 		{
-			dependencies: ["4230AD68B84A6FBE"]
+			dependencies: [
+				"4230AD68B84A6FBE"
+			]
 			id: "3A95793467582862"
 			rewards: [
 				{
@@ -93,17 +124,21 @@
 					xp: 100
 				}
 				{
-					exclude_from_claim_all: true
 					id: "4DC59875F2F8B790"
 					table_id: 5249651026717322459L
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "01E230A4AA53DBC3"
-				item: { count: 1, id: "immersive_aircraft:gyrodyne" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "01E230A4AA53DBC3"
+					item: {
+						count: 1
+						id: "immersive_aircraft:gyrodyne"
+					}
+					type: "item"
+				}
+			]
 			x: -4.0d
 			y: 0.5d
 		}
@@ -116,186 +151,371 @@
 					xp: 100
 				}
 				{
-					exclude_from_claim_all: true
 					id: "0CD8152D88BBDBC0"
 					table_id: 5001068052608706388L
 					type: "random"
 				}
+				{
+					id: "6B9431A44FBE66BC"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
 			]
 			shape: "hexagon"
 			size: 1.2d
-			tasks: [{
-				id: "4D168EFC75F0CDAE"
-				item: { count: 1, id: "create:propeller" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4D168EFC75F0CDAE"
+					item: {
+						count: 1
+						id: "create:propeller"
+					}
+					type: "item"
+				}
+			]
 			x: -3.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["4230AD68B84A6FBE"]
+			dependencies: [
+				"4230AD68B84A6FBE"
+			]
 			id: "63FF301B02B67929"
-			tasks: [{
-				id: "0F65EAB65CBF9112"
-				item: { count: 1, id: "immersive_aircraft:warship" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0F65EAB65CBF9112"
+					item: {
+						count: 1
+						id: "immersive_aircraft:warship"
+					}
+					type: "item"
+				}
+			]
 			x: -3.0d
 			y: 3.0d
-		}
-		{
-			dependencies: ["4230AD68B84A6FBE"]
-			id: "469C576B27224056"
-			tasks: [{
-				id: "7B061A0174671F39"
-				item: { components: { "ftbfiltersystem:filter": "or(item(createornithopterglider:ornithopterglider)item(createornithopterglider:ornithopterglider_orange)item(createornithopterglider:ornithopterglider_magenta)item(createornithopterglider:ornithopterglider_light_blue)item(createornithopterglider:ornithopterglider_yellow)item(createornithopterglider:ornithopterglider_lime)item(createornithopterglider:ornithopterglider_pink)item(createornithopterglider:ornithopterglider_gray)item(createornithopterglider:ornithopterglider_light_gray)item(createornithopterglider:ornithopterglider_cyan)item(createornithopterglider:ornithopterglider_purple)item(createornithopterglider:ornithopterglider_blue)item(createornithopterglider:ornithopterglider_brown)item(createornithopterglider:ornithopterglider_green)item(createornithopterglider:ornithopterglider_red)item(createornithopterglider:ornithopterglider_black))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -4.5d
-			y: 1.5d
+			rewards: [
+				{
+					id: "6B46450F77B381CC"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "2D0BBF1DF08E9BE4"
-			tasks: [{
-				id: "4A92390251842D4C"
-				item: { count: 1, id: "immersive_aircraft:improved_landing_gear" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4A92390251842D4C"
+					item: {
+						count: 1
+						id: "immersive_aircraft:improved_landing_gear"
+					}
+					type: "item"
+				}
+			]
 			x: 0.0d
 			y: 1.0d
+			rewards: [
+				{
+					id: "6BAE478206ADCBAC"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "5617843A53250073"
-			tasks: [{
-				id: "4D3FDD747532C624"
-				item: { count: 1, id: "immersive_aircraft:hull_reinforcement" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4D3FDD747532C624"
+					item: {
+						count: 1
+						id: "immersive_aircraft:hull_reinforcement"
+					}
+					type: "item"
+				}
+			]
 			x: 0.0d
 			y: 2.0d
+			rewards: [
+				{
+					id: "6B8F888CD17EC31C"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "54F822E2D1B7890D"
-			tasks: [{
-				id: "1FA3F7E3B8584F70"
-				item: { count: 1, id: "immersive_aircraft:gyroscope_dials" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1FA3F7E3B8584F70"
+					item: {
+						count: 1
+						id: "immersive_aircraft:gyroscope_dials"
+					}
+					type: "item"
+				}
+			]
 			x: 1.0d
 			y: 1.0d
+			rewards: [
+				{
+					id: "6B3140A2945B9A34"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "6E5D15D4DE6F5584"
-			tasks: [{
-				id: "50830924002D5A02"
-				item: { count: 1, id: "immersive_aircraft:gyroscope_hud" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "50830924002D5A02"
+					item: {
+						count: 1
+						id: "immersive_aircraft:gyroscope_hud"
+					}
+					type: "item"
+				}
+			]
 			x: 1.0d
 			y: 2.0d
+			rewards: [
+				{
+					id: "6B21C67CBA5BC078"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "466F53D10DF241FE"
-			tasks: [{
-				id: "6EABEADFF2CEF2D9"
-				item: { count: 1, id: "immersive_aircraft:gyroscope" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6EABEADFF2CEF2D9"
+					item: {
+						count: 1
+						id: "immersive_aircraft:gyroscope"
+					}
+					type: "item"
+				}
+			]
 			x: 2.0d
 			y: 1.0d
+			rewards: [
+				{
+					id: "6BE4085B51EB41AB"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "0D6431E6CC20CCC5"
-			tasks: [{
-				id: "478146320BE292D4"
-				item: { count: 1, id: "immersive_aircraft:sturdy_pipes" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "478146320BE292D4"
+					item: {
+						count: 1
+						id: "immersive_aircraft:sturdy_pipes"
+					}
+					type: "item"
+				}
+			]
 			x: 2.0d
 			y: 2.0d
+			rewards: [
+				{
+					id: "6BF612E29EFA27CB"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "2B51030D87EFB0A2"
-			tasks: [{
-				id: "66E6ED212CEA8A51"
-				item: { count: 1, id: "immersive_aircraft:industrial_gears" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "66E6ED212CEA8A51"
+					item: {
+						count: 1
+						id: "immersive_aircraft:industrial_gears"
+					}
+					type: "item"
+				}
+			]
 			x: 3.0d
 			y: 1.0d
+			rewards: [
+				{
+					id: "6B318BE8B407DCE4"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "2A1B37D9EA24777B"
-			tasks: [{
-				id: "08AD294FA61CAB63"
-				item: { count: 1, id: "immersive_aircraft:steel_boiler" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "08AD294FA61CAB63"
+					item: {
+						count: 1
+						id: "immersive_aircraft:steel_boiler"
+					}
+					type: "item"
+				}
+			]
 			x: 3.0d
 			y: 2.0d
+			rewards: [
+				{
+					id: "6B5B9C473F30A85A"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "474D2A76B634B21B"
-			tasks: [{
-				id: "6AA5C887A3996FEF"
-				item: { count: 1, id: "immersive_aircraft:nether_engine" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6AA5C887A3996FEF"
+					item: {
+						count: 1
+						id: "immersive_aircraft:nether_engine"
+					}
+					type: "item"
+				}
+			]
 			x: 4.0d
 			y: 1.0d
+			rewards: [
+				{
+					id: "6BD9DA1590387EC3"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "03CD30560CC82ACC"
-			tasks: [{
-				id: "418B7AC849725D4B"
-				item: { count: 1, id: "immersive_aircraft:eco_engine" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "418B7AC849725D4B"
+					item: {
+						count: 1
+						id: "immersive_aircraft:eco_engine"
+					}
+					type: "item"
+				}
+			]
 			x: 4.0d
 			y: 2.0d
+			rewards: [
+				{
+					id: "6B79F70100C89A77"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "278A665605D27418"
-			tasks: [{
-				id: "1E3B3EDBD5C071A4"
-				item: { count: 1, id: "immersive_aircraft:enhanced_propeller" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1E3B3EDBD5C071A4"
+					item: {
+						count: 1
+						id: "immersive_aircraft:enhanced_propeller"
+					}
+					type: "item"
+				}
+			]
 			x: 5.0d
 			y: 1.0d
+			rewards: [
+				{
+					id: "6BCFEB38AFD008F1"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "726800AC7F7C161F"
-			tasks: [{
-				id: "0509984417351639"
-				item: { count: 1, id: "immersive_aircraft:telescope" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0509984417351639"
+					item: {
+						count: 1
+						id: "immersive_aircraft:telescope"
+					}
+					type: "item"
+				}
+			]
 			x: 5.0d
 			y: 2.0d
+			rewards: [
+				{
+					id: "6B3F39E20D11DC62"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "1124C2ECF0808036"
-			tasks: [{
-				id: "5A7A6B1A0E44D996"
-				item: { count: 1, id: "immersive_aircraft:heavy_crossbow" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "5A7A6B1A0E44D996"
+					item: {
+						count: 1
+						id: "immersive_aircraft:heavy_crossbow"
+					}
+					type: "item"
+				}
+			]
 			x: 6.0d
 			y: 1.0d
+			rewards: [
+				{
+					id: "6BC1E88D7282C6C9"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
 			id: "2FDFF69D73F47CF8"
-			tasks: [{
-				id: "084D2DFA5362EA53"
-				item: { count: 1, id: "immersive_aircraft:rotary_cannon" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "084D2DFA5362EA53"
+					item: {
+						count: 1
+						id: "immersive_aircraft:rotary_cannon"
+					}
+					type: "item"
+				}
+			]
 			x: 6.0d
 			y: 2.0d
+			rewards: [
+				{
+					id: "6B6667CF2B512075"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 		{
-			dependencies: ["4230AD68B84A6FBE"]
+			dependencies: [
+				"4230AD68B84A6FBE"
+			]
 			id: "673368ABD9144D6D"
 			rewards: [
 				{
@@ -304,19 +524,174 @@
 					xp: 100
 				}
 				{
-					exclude_from_claim_all: true
 					id: "5D4CA4CFB0E3C467"
 					table_id: 5001068052608706388L
 					type: "random"
 				}
 			]
-			tasks: [{
-				id: "70CA51D678D2C924"
-				item: { count: 1, id: "immersive_aircraft:quadrocopter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "70CA51D678D2C924"
+					item: {
+						count: 1
+						id: "immersive_aircraft:quadrocopter"
+					}
+					type: "item"
+				}
+			]
 			x: -3.0d
 			y: 0.0d
+		}
+		{
+			dependencies: [
+				"65EA25D2DDEE694F"
+				"438ACCE0D9FC0BF3"
+				"26D7ADB984AA5EB1"
+				"3A95793467582862"
+				"4230AD68B84A6FBE"
+				"63FF301B02B67929"
+				"2D0BBF1DF08E9BE4"
+				"5617843A53250073"
+				"54F822E2D1B7890D"
+				"6E5D15D4DE6F5584"
+				"466F53D10DF241FE"
+				"0D6431E6CC20CCC5"
+				"2B51030D87EFB0A2"
+				"2A1B37D9EA24777B"
+				"474D2A76B634B21B"
+				"03CD30560CC82ACC"
+				"278A665605D27418"
+				"726800AC7F7C161F"
+				"1124C2ECF0808036"
+				"2FDFF69D73F47CF8"
+				"673368ABD9144D6D"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6CEF93AFB50B5C91"
+			min_required_dependencies: 11
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C2B95535EA065E2"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					id: "6CF4EAEEA6721E01"
+					item: {
+						count: 2
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C7E223B73BF35C5"
+					item: {
+						count: 16
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6CD5A9056423E58E"
+					item: {
+						count: 8
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6C5C5CF7385319DC"
+					type: "checkmark"
+				}
+			]
+			x: 0.05d
+			y: 5.10d
+		}
+		{
+			dependencies: [
+				"65EA25D2DDEE694F"
+				"438ACCE0D9FC0BF3"
+				"26D7ADB984AA5EB1"
+				"3A95793467582862"
+				"4230AD68B84A6FBE"
+				"63FF301B02B67929"
+				"2D0BBF1DF08E9BE4"
+				"5617843A53250073"
+				"54F822E2D1B7890D"
+				"6E5D15D4DE6F5584"
+				"466F53D10DF241FE"
+				"0D6431E6CC20CCC5"
+				"2B51030D87EFB0A2"
+				"2A1B37D9EA24777B"
+				"474D2A76B634B21B"
+				"03CD30560CC82ACC"
+				"278A665605D27418"
+				"726800AC7F7C161F"
+				"1124C2ECF0808036"
+				"2FDFF69D73F47CF8"
+				"673368ABD9144D6D"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "6C58AAD82A0DEE09"
+			min_required_dependencies: 19
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C32D15BF393C1AB"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "6C8AC0AE8A023C4E"
+					item: {
+						count: 6
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C9AB78222407329"
+					item: {
+						count: 12
+						id: "petrochem:steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6C3A20B405BE691D"
+					item: {
+						count: 2
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+				{
+					id: "6C24227990B95BE7"
+					table_id: 7827755502992686950L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [
+				{
+					id: "6CC5AC996B0C89F2"
+					type: "checkmark"
+				}
+			]
+			x: 1.95d
+			y: 5.10d
 		}
 	]
 }

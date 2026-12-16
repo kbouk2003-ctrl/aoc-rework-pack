@@ -1,0 +1,28 @@
+{
+	id: "6C48A4B232499DFD"
+	loot_size: 1
+	order_index: 26
+	rewards: [
+		{
+			id: "6C3175A8E8AEE00B"
+			item: {
+				count: 1
+				id: "create:linked_controller"
+			}
+		}
+		{
+			id: "6C51AF8B2CB86C24"
+			item: {
+				count: 1
+				id: "create:wand_of_symmetry"
+			}
+		}
+		{
+			id: "6CEF785B332CF7FA"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_starter_tier"
+			}
+		}
+	]
+}

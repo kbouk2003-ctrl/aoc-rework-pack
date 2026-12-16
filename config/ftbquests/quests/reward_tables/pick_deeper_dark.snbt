@@ -1,0 +1,28 @@
+{
+	id: "6CAAC5E8A16F94FB"
+	loot_size: 1
+	order_index: 73
+	rewards: [
+		{
+			id: "6CE054E4A7231CBD"
+			item: {
+				count: 1
+				id: "artifacts:night_vision_goggles"
+			}
+		}
+		{
+			id: "6C0D0878AE47BC31"
+			item: {
+				count: 1
+				id: "artifacts:steadfast_spikes"
+			}
+		}
+		{
+			id: "6CC8726CB6E8200E"
+			item: {
+				count: 1
+				id: "irons_spellbooks:upgrade_orb"
+			}
+		}
+	]
+}

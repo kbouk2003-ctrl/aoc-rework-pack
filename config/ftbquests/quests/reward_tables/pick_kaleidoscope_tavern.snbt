@@ -1,0 +1,28 @@
+{
+	id: "6C7467C59546818B"
+	loot_size: 1
+	order_index: 59
+	rewards: [
+		{
+			id: "6C22EDEBCADD4375"
+			item: {
+				count: 1
+				id: "artifacts:novelty_drinking_hat"
+			}
+		}
+		{
+			id: "6C9BE06B5F50D63E"
+			item: {
+				count: 1
+				id: "artifacts:plastic_drinking_hat"
+			}
+		}
+		{
+			id: "6C2F9DF3BBA9AD85"
+			item: {
+				count: 1
+				id: "artifacts:antidote_vessel"
+			}
+		}
+	]
+}

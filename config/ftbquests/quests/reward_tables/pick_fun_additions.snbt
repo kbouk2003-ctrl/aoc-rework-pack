@@ -1,0 +1,28 @@
+{
+	id: "6C7AB9D0A1227D26"
+	loot_size: 1
+	order_index: 79
+	rewards: [
+		{
+			id: "6C493BF7714D3FED"
+			item: {
+				count: 1
+				id: "artifacts:whoopee_cushion"
+			}
+		}
+		{
+			id: "6CD199E3613AE5C1"
+			item: {
+				count: 1
+				id: "artifacts:helium_flamingo"
+			}
+		}
+		{
+			id: "6C786D04EAE6CD3D"
+			item: {
+				count: 1
+				id: "artifacts:kitty_slippers"
+			}
+		}
+	]
+}

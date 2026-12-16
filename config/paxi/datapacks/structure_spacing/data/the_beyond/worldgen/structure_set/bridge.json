@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "the_beyond"
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "salt": 14357921,
+  "separation": 16,
+  "spacing": 32,
+  "exclusion_zone": {
+   "other_set": "minecraft:end_cities",
+   "chunk_count": 7
+  }
+ },
+ "structures": [
+  {
+   "structure": "the_beyond:bridge",
+   "weight": 1
+  }
+ ]
+}

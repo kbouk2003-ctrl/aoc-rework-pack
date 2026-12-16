@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "netherexp"
+  }
+ ],
+ "structures": [
+  {
+   "structure": "netherexp:devils_misfortune",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "salt": 871259369,
+  "spread_type": "triangular",
+  "spacing": 30,
+  "separation": 8,
+  "exclusion_zone": {
+   "other_set": "minecraft:nether_complexes",
+   "chunk_count": 7
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "values": [
+  {
+   "id": "irons_spellbooks:arcane_anvil",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:scroll_forge",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:alchemist_cauldron",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:upgrade_orb",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:gold_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:diamond_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:netherite_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:mana_ring",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cast_time_ring",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cooldown_ring",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:ice_staff",
+   "required": false
+  },
+  {
+   "id": "apothic_enchanting:library",
+   "required": false
+  }
+ ]
+}

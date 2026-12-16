@@ -2,358 +2,659 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "modular_bees"
-	group: "0ED9F00893D42C69"
+	group: "2E7DE7DF3538D0B0"
 	icon: {
 		id: "modularbees:modular_beehive_core"
 	}
 	id: "2A855CC7E9B761C4"
-	images: [ ]
-	order_index: 3
+	images: [
+		{
+			height: 2.92d
+			id: "6BCAC7B1C40B2C76"
+			image: "kubejs:textures/quest/modular_bees_end.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.97d
+			x: 4.05d
+			y: 4.95d
+		}
+	]
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
 			id: "6EE161CDE9AB1111"
-			rewards: [{
-				id: "65859D0415568469"
-				type: "xp"
-				xp: 150
-			}, {
-				exclude_from_claim_all: true
-				id: "45DC31EB84272FFF"
-				table_id: 5249651026717322459L
-				type: "random"
-			}, {
-				id: "210794480BCED603"
-				item: { count: 16, id: "modularbees:scented_plank" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "65859D0415568469"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "45DC31EB84272FFF"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "210794480BCED603"
+					item: {
+						count: 16
+						id: "modularbees:scented_plank"
+					}
+					type: "item"
+				}
+				{
+					id: "6B19E2C140B78163"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				count: 4L
-				id: "3D11DF5922F8DB68"
-				item: { count: 1, id: "modularbees:scented_plank" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 4L
+					id: "3D11DF5922F8DB68"
+					item: {
+						count: 1
+						id: "modularbees:scented_plank"
+					}
+					type: "item"
+				}
+			]
 			x: 0.00d
 			y: 1.65d
 		}
 		{
-			dependencies: ["6EE161CDE9AB1111"]
+			dependencies: [
+				"6EE161CDE9AB1111"
+			]
 			id: "54E97286C99E5C98"
-			rewards: [{
-				id: "6819395A242C3B16"
-				type: "xp"
-				xp: 150
-			}, {
-				exclude_from_claim_all: true
-				id: "3250950DD311CCB0"
-				table_id: 5249651026717322459L
-				type: "random"
-			}, {
-				id: "5E7B2AC819EB8091"
-				item: { count: 20, id: "modularbees:modular_beehive_part" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "6819395A242C3B16"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3250950DD311CCB0"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "5E7B2AC819EB8091"
+					item: {
+						count: 20
+						id: "modularbees:modular_beehive_part"
+					}
+					type: "item"
+				}
+				{
+					id: "6BE4F28D4C113C38"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "18FD4D8F726C7903"
-				item: { count: 1, id: "modularbees:modular_beehive_core" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "18FD4D8F726C7903"
+					item: {
+						count: 1
+						id: "modularbees:modular_beehive_core"
+					}
+					type: "item"
+				}
+			]
 			x: 1.35d
 			y: 0.30d
 		}
 		{
-			dependencies: ["54E97286C99E5C98"]
+			dependencies: [
+				"54E97286C99E5C98"
+			]
 			id: "6087A1DCF5904DFE"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "479EFF7989EDB6B2"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				count: 20L
-				id: "362FA6821FBA4986"
-				item: { count: 1, id: "modularbees:modular_beehive_part" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "479EFF7989EDB6B2"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 20L
+					id: "362FA6821FBA4986"
+					item: {
+						count: 1
+						id: "modularbees:modular_beehive_part"
+					}
+					type: "item"
+				}
+			]
 			x: 2.70d
 			y: 0.30d
 		}
 		{
-			dependencies: ["6087A1DCF5904DFE"]
+			dependencies: [
+				"6087A1DCF5904DFE"
+			]
 			id: "1A66AE7D962E63BE"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2954C07D589D9421"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}, {
-				id: "27766EB252AF5988"
-				item: { count: 5, id: "productivebees:bee_cage" }
-				type: "item"
-			}]
-			tasks: [{
-				id: "262713A9BAE344C0"
-				item: { count: 1, id: "modularbees:modular_beehive_alveary" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "2954C07D589D9421"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+				{
+					id: "27766EB252AF5988"
+					item: {
+						count: 5
+						id: "productivebees:bee_cage"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "262713A9BAE344C0"
+					item: {
+						count: 1
+						id: "modularbees:modular_beehive_alveary"
+					}
+					type: "item"
+				}
+			]
 			x: 4.05d
 			y: -1.20d
 		}
 		{
-			dependencies: ["6087A1DCF5904DFE"]
+			dependencies: [
+				"6087A1DCF5904DFE"
+			]
 			id: "3B86E195EF4EB4AD"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "43F06A91508EE83B"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "2E341AEE252C543F"
-				item: { count: 1, id: "modularbees:modular_beehive_feeder" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "43F06A91508EE83B"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2E341AEE252C543F"
+					item: {
+						count: 1
+						id: "modularbees:modular_beehive_feeder"
+					}
+					type: "item"
+				}
+			]
 			x: 4.05d
 			y: 1.80d
 		}
 		{
-			dependencies: ["1A66AE7D962E63BE"]
+			dependencies: [
+				"1A66AE7D962E63BE"
+			]
 			id: "49BF6ED619E56F24"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "4F31105A54271DB0"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "39A343A6B7853182"
-				item: { count: 1, id: "modularbees:modular_export" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "4F31105A54271DB0"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "39A343A6B7853182"
+					item: {
+						count: 1
+						id: "modularbees:modular_export"
+					}
+					type: "item"
+				}
+			]
 			x: 5.40d
 			y: -3.00d
 		}
 		{
-			dependencies: ["1A66AE7D962E63BE"]
+			dependencies: [
+				"1A66AE7D962E63BE"
+			]
 			id: "6830C5754496CB50"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "7FACB2F536374D19"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "31C4991E696CFAA0"
-				item: { count: 1, id: "modularbees:modular_treater" }
-				type: "item"
-			}, {
-				id: "1A6F0C2262DD6EA6"
-				item: { count: 1, id: "modularbees:honey_jelly" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "7FACB2F536374D19"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "31C4991E696CFAA0"
+					item: {
+						count: 1
+						id: "modularbees:modular_treater"
+					}
+					type: "item"
+				}
+				{
+					id: "1A6F0C2262DD6EA6"
+					item: {
+						count: 1
+						id: "modularbees:honey_jelly"
+					}
+					type: "item"
+				}
+			]
 			x: 5.40d
 			y: -1.80d
 		}
 		{
-			dependencies: ["49BF6ED619E56F24"]
+			dependencies: [
+				"49BF6ED619E56F24"
+			]
 			id: "2F0A4E8B974F0BFA"
-			rewards: [{
-				id: "68EC3A3087C7A015"
-				type: "xp"
-				xp: 150
-			}, {
-				exclude_from_claim_all: true
-				id: "29EE770CAAB7B295"
-				table_id: 5249651026717322459L
-				type: "random"
-			}, {
-				id: "368B0209FC724D09"
-				item: { count: 1, id: "modularbees:electrode_iron" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "68EC3A3087C7A015"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "29EE770CAAB7B295"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "368B0209FC724D09"
+					item: {
+						count: 1
+						id: "modularbees:electrode_iron"
+					}
+					type: "item"
+				}
+				{
+					id: "6B9F765815E40DEF"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "655AF86E7A728533"
-				item: { count: 1, id: "modularbees:modular_beehive_overclocker" }
-				type: "item"
-			}, {
-				id: "7E10145757FDA8AB"
-				item: { count: 1, id: "modularbees:electrode_copper" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "655AF86E7A728533"
+					item: {
+						count: 1
+						id: "modularbees:modular_beehive_overclocker"
+					}
+					type: "item"
+				}
+				{
+					id: "7E10145757FDA8AB"
+					item: {
+						count: 1
+						id: "modularbees:electrode_copper"
+					}
+					type: "item"
+				}
+			]
 			x: 6.75d
 			y: -3.00d
 		}
 		{
-			dependencies: ["2F0A4E8B974F0BFA"]
+			dependencies: [
+				"2F0A4E8B974F0BFA"
+			]
 			id: "624A0F4076DC91A1"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "51D38A5F39154B86"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}, {
-				id: "106932776CE442CB"
-				item: { count: 1, id: "modularbees:electrode_gold" }
-				type: "item"
-			}]
-			tasks: [{
-				id: "237976A7DBBB8296"
-				item: { components: { "ftbfiltersystem:filter": "or(item(modularbees:electrode_iron)item(modularbees:electrode_gold)item(modularbees:electrode_netherite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "51D38A5F39154B86"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+				{
+					id: "106932776CE442CB"
+					item: {
+						count: 1
+						id: "modularbees:electrode_gold"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "237976A7DBBB8296"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(modularbees:electrode_iron)item(modularbees:electrode_gold)item(modularbees:electrode_netherite))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
 			x: 8.10d
 			y: -3.00d
 		}
 		{
-			dependencies: ["1A66AE7D962E63BE"]
+			dependencies: [
+				"1A66AE7D962E63BE"
+			]
 			id: "2FE5470FAD9F7C35"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "65A5D002015FA838"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "5A747BB2A585F36F"
-				item: { count: 1, id: "modularbees:modular_beehive_stacker" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "65A5D002015FA838"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5A747BB2A585F36F"
+					item: {
+						count: 1
+						id: "modularbees:modular_beehive_stacker"
+					}
+					type: "item"
+				}
+			]
 			x: 5.40d
 			y: -0.60d
 		}
 		{
-			dependencies: ["3B86E195EF4EB4AD"]
+			dependencies: [
+				"3B86E195EF4EB4AD"
+			]
 			id: "3623AD0A9ABCEB6E"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "55535C9A62445C4B"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "570546BE9C6E01E4"
-				item: { count: 1, id: "modularbees:modular_dragon_hive" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "55535C9A62445C4B"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "570546BE9C6E01E4"
+					item: {
+						count: 1
+						id: "modularbees:modular_dragon_hive"
+					}
+					type: "item"
+				}
+			]
 			x: 5.40d
 			y: 1.80d
 		}
 		{
-			dependencies: ["6EE161CDE9AB1111"]
+			dependencies: [
+				"6EE161CDE9AB1111"
+			]
 			id: "521A1F5B59448BAA"
-			rewards: [{
-				id: "5F94090284138DA7"
-				type: "xp"
-				xp: 150
-			}, {
-				exclude_from_claim_all: true
-				id: "19C478F5F4B56F84"
-				table_id: 5249651026717322459L
-				type: "random"
-			}, {
-				id: "3BB0F7A22E871E71"
-				item: { count: 20, id: "modularbees:modular_centrifuge_part" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "5F94090284138DA7"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "19C478F5F4B56F84"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "3BB0F7A22E871E71"
+					item: {
+						count: 20
+						id: "modularbees:modular_centrifuge_part"
+					}
+					type: "item"
+				}
+				{
+					id: "6BD8CFB9D67F2620"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "2F0CF7A37F083D04"
-				item: { count: 1, id: "modularbees:modular_centrifuge_core" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2F0CF7A37F083D04"
+					item: {
+						count: 1
+						id: "modularbees:modular_centrifuge_core"
+					}
+					type: "item"
+				}
+			]
 			x: 1.35d
 			y: 3.00d
 		}
 		{
-			dependencies: ["521A1F5B59448BAA"]
+			dependencies: [
+				"521A1F5B59448BAA"
+			]
 			id: "55A7B8DCD24DA828"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "788E69D50BA3971C"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				count: 20L
-				id: "5CCC3706BA909AF1"
-				item: { count: 1, id: "modularbees:modular_centrifuge_part" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "788E69D50BA3971C"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 20L
+					id: "5CCC3706BA909AF1"
+					item: {
+						count: 1
+						id: "modularbees:modular_centrifuge_part"
+					}
+					type: "item"
+				}
+			]
 			x: 2.70d
 			y: 3.00d
 		}
 		{
-			dependencies: ["55A7B8DCD24DA828"]
+			dependencies: [
+				"55A7B8DCD24DA828"
+			]
 			id: "764A3CAF41705034"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "3512718D18FEEBAC"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "3E4DE1812D101FF5"
-				item: { count: 1, id: "modularbees:modular_centrifuge_import" }
-				type: "item"
-			}, {
-				id: "15F9C0D76CE06AD1"
-				item: { count: 1, id: "modularbees:modular_centrifuge_export" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "3512718D18FEEBAC"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3E4DE1812D101FF5"
+					item: {
+						count: 1
+						id: "modularbees:modular_centrifuge_import"
+					}
+					type: "item"
+				}
+				{
+					id: "15F9C0D76CE06AD1"
+					item: {
+						count: 1
+						id: "modularbees:modular_centrifuge_export"
+					}
+					type: "item"
+				}
+			]
 			x: 4.05d
 			y: 3.00d
 		}
 		{
-			dependencies: ["764A3CAF41705034"]
+			dependencies: [
+				"764A3CAF41705034"
+			]
 			id: "6454930D1801CE8B"
-			rewards: [{
-				id: "5CDF7FA75876D4F7"
-				type: "xp"
-				xp: 300
-			}, {
-				exclude_from_claim_all: true
-				id: "1D5818887E768355"
-				table_id: 5249651026717322459L
-				type: "random"
-			}, {
-				id: "4838AB0E3D523FDD"
-				item: { count: 1, id: "modularbees:electrode_netherite" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "5CDF7FA75876D4F7"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1D5818887E768355"
+					table_id: 7750418719788660945L
+					type: "random"
+				}
+				{
+					id: "4838AB0E3D523FDD"
+					item: {
+						count: 1
+						id: "modularbees:electrode_netherite"
+					}
+					type: "item"
+				}
+				{
+					id: "6B6EE9E5821BF8B1"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [{
-				id: "29631F2759A16F88"
-				item: { components: { "ftbfiltersystem:filter": "or(item(modularbees:modular_centrifuge_gearbox)item(modularbees:modular_centrifuge_heater)item(modularbees:modular_centrifuge_overclocker))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "29631F2759A16F88"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(modularbees:modular_centrifuge_gearbox)item(modularbees:modular_centrifuge_heater)item(modularbees:modular_centrifuge_overclocker))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
 			x: 5.40d
 			y: 3.00d
 		}
 		{
-			dependencies: ["1A66AE7D962E63BE"]
+			dependencies: [
+				"1A66AE7D962E63BE"
+			]
 			id: "1E98C4B3E4937BAD"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "680CFD24F3B0005D"
-				table_id: 5001068052608706388L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "74DC6EF9F1492BD5"
-				item: { count: 1, id: "modularbees:bee_extractor" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "680CFD24F3B0005D"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "74DC6EF9F1492BD5"
+					item: {
+						count: 1
+						id: "modularbees:bee_extractor"
+					}
+					type: "item"
+				}
+			]
 			x: 5.40d
 			y: 0.60d
+		}
+		{
+			dependencies: [
+				"6EE161CDE9AB1111"
+				"54E97286C99E5C98"
+				"6087A1DCF5904DFE"
+				"1A66AE7D962E63BE"
+				"3B86E195EF4EB4AD"
+				"49BF6ED619E56F24"
+				"6830C5754496CB50"
+				"2F0A4E8B974F0BFA"
+				"624A0F4076DC91A1"
+				"2FE5470FAD9F7C35"
+				"3623AD0A9ABCEB6E"
+				"521A1F5B59448BAA"
+				"55A7B8DCD24DA828"
+				"764A3CAF41705034"
+				"6454930D1801CE8B"
+				"1E98C4B3E4937BAD"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "6CE5BC9E36BFBC16"
+			min_required_dependencies: 15
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C49E41D88BE6888"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "6C969FAA8E29BF22"
+					item: {
+						count: 6
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C4F66A7C2F256AA"
+					item: {
+						count: 5
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "6C497BFBB3EB06BE"
+					item: {
+						count: 12
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6C21755BF8BC26B6"
+					table_id: 7847804342904196674L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [
+				{
+					id: "6C05F5AD35B5291F"
+					type: "checkmark"
+				}
+			]
+			x: 4.05d
+			y: 5.10d
 		}
 	]
 }

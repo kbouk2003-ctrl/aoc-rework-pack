@@ -5,9 +5,9 @@
 	# Range: > 0
 	modpackProjectID = 26773
 	#The name of the modpack
-	modpackName = "All of Create Aeronautics"
+	modpackName = "All of Creation"
 	#The version of the modpack
-	modpackVersion = "v3.0HF"
+	modpackVersion = "0.2.0"
 	#Use the metadata.json to determine the modpack version
 	#ONLY ENABLE THIS IF YOU KNOW WHAT YOU ARE DOING
 	useMetadata = false

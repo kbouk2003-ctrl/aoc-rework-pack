@@ -1,0 +1,7 @@
+{
+ "replace": true,
+ "values": [
+  "aoc:sky_swamp",
+  "aoc:sky_mangrove_swamp"
+ ]
+}

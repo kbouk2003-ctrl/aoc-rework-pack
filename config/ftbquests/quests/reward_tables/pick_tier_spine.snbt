@@ -1,0 +1,28 @@
+{
+	id: "6C5387099AD51054"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{
+			id: "6CF268FB9639C975"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_4"
+			}
+		}
+		{
+			id: "6CF288FB2DE05DBD"
+			item: {
+				count: 1
+				id: "artifacts:crystal_heart"
+			}
+		}
+		{
+			id: "6C709BF0EF497F29"
+			item: {
+				count: 1
+				id: "apotheosis:potion_charm"
+			}
+		}
+	]
+}

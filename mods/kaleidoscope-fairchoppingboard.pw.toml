@@ -1,0 +1,13 @@
+name = "Kaleidoscope Fair Chopping Board"
+filename = "kaleidoscope_fairchoppingboard-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Evdx2Me1/versions/hwCutpbN/kaleidoscope_fairchoppingboard-1.0.0.jar"
+hash-format = "sha512"
+hash = "8ef331b50b519836d0ac26dfba869b613c778798d4a75aef5b6990f709162e1f02b63ffe4c7cacea8cf7f64eca01d9975c6ce9d8cc4de99ea5badd2f6839cad3"
+
+[update]
+[update.modrinth]
+mod-id = "Evdx2Me1"
+version = "hwCutpbN"

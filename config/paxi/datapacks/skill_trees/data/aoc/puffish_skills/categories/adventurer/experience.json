@@ -1,0 +1,146 @@
+{
+ "experience_per_level": {
+  "type": "values",
+  "data": {
+   "values": [
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2100,
+    2400,
+    2700,
+    3000,
+    3300,
+    3600,
+    3900,
+    4200,
+    4500,
+    4800,
+    5100,
+    5400,
+    5700,
+    6000,
+    6300,
+    6600
+   ]
+  }
+ },
+ "level_limit": 21,
+ "sources": [
+  {
+   "type": "puffish_skills:kill_entity",
+   "data": {
+    "variables": {
+     "drop": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_dropped_experience"
+       }
+      ]
+     },
+     "spell": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_damage_source"
+       },
+       {
+        "type": "minecraft:get_type"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "damage_type": "#aoc:spells"
+        }
+       }
+      ]
+     },
+     "hp": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_killed_living_entity"
+       },
+       {
+        "type": "minecraft:get_max_health"
+       }
+      ]
+     }
+    },
+    "experience": "(1 - spell) * (drop >= 4) * min(hp * 0.5, 100)",
+    "anti_farming_per_chunk": {
+     "limit_per_chunk": 40,
+     "reset_after_seconds": 600
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:shared_kill_entity",
+   "data": {
+    "variables": {
+     "spell": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_damage_source"
+       },
+       {
+        "type": "minecraft:get_type"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "damage_type": "#aoc:spells"
+        }
+       }
+      ]
+     },
+     "hp": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_killed_living_entity"
+       },
+       {
+        "type": "minecraft:get_max_health"
+       }
+      ]
+     },
+     "share": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_share"
+       }
+      ]
+     },
+     "people": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_participants"
+       }
+      ]
+     },
+     "boss": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_killed_living_entity"
+       },
+       {
+        "type": "minecraft:get_type"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "entity_type": "#aoc:bosses"
+        }
+       }
+      ]
+     }
+    },
+    "experience": "(1 - spell) * boss * min(hp * 1.5, 900) * min(share * people, 1)",
+    "anti_farming_per_chunk": {
+     "limit_per_chunk": 40,
+     "reset_after_seconds": 600
+    }
+   }
+  }
+ ]
+}

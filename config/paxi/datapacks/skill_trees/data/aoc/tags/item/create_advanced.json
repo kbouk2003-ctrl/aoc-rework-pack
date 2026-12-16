@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "create:mechanical_arm",
+   "required": false
+  },
+  {
+   "id": "create:rotation_speed_controller",
+   "required": false
+  },
+  {
+   "id": "create:schematicannon",
+   "required": false
+  },
+  {
+   "id": "create:flywheel",
+   "required": false
+  },
+  {
+   "id": "createpropulsion:ion_thruster",
+   "required": false
+  },
+  {
+   "id": "createpropulsion:vector_thruster",
+   "required": false
+  }
+ ]
+}

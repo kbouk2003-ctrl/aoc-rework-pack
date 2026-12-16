@@ -1,0 +1,5 @@
+[Menu]
+	"Enables menu selection button" = false
+
+["World Preview"]
+	"Enables toggle world button" = false

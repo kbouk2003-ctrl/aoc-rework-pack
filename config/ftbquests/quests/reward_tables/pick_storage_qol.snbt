@@ -1,0 +1,28 @@
+{
+	id: "6CBDAB65D2EAEB63"
+	loot_size: 1
+	order_index: 27
+	rewards: [
+		{
+			id: "6C31FF5928B0EFEA"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_2"
+			}
+		}
+		{
+			id: "6C1C2B9BD9B081EC"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:stack_upgrade_tier_2"
+			}
+		}
+		{
+			id: "6C9B9C77B4515B95"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:advanced_refill_upgrade"
+			}
+		}
+	]
+}

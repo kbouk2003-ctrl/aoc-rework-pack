@@ -1,0 +1,28 @@
+{
+	id: "6CDF6D77E0F1FFA1"
+	loot_size: 1
+	order_index: 53
+	rewards: [
+		{
+			id: "6C05E38C5F22250C"
+			item: {
+				count: 1
+				id: "irons_spellbooks:upgrade_orb"
+			}
+		}
+		{
+			id: "6C14C3548B087194"
+			item: {
+				count: 1
+				id: "artifacts:vampiric_glove"
+			}
+		}
+		{
+			id: "6CF157DF45385866"
+			item: {
+				count: 1
+				id: "artifacts:crystal_heart"
+			}
+		}
+	]
+}

@@ -3,11 +3,11 @@ filename = "farmerd_naturalist_compat-0.2-1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "581eb794c79ecad8e51ce0deb65a4d834f90c8f0"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/DiY1NKpP/versions/sQgPXj9F/farmerd_naturalist_compat-0.2-1.21.1.jar"
+hash-format = "sha512"
+hash = "8a3f8af8f8d3d91426301e67bc6bfe3c01b261780f54b0f5a9b94e061c3bebc9e14e2aa20c7121db61a57e7bd8cb3b92192b4756c34b31f32b2a55250c15e95d"
 
 [update]
-[update.curseforge]
-file-id = 8555764
-project-id = 1236964
+[update.modrinth]
+mod-id = "DiY1NKpP"
+version = "sQgPXj9F"

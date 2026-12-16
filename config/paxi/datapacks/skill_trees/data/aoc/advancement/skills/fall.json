@@ -1,0 +1,30 @@
+{
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:tick",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "movement": {
+        "fall_distance": {
+         "min": 8
+        }
+       },
+       "flags": {
+        "is_flying": false,
+        "is_sneaking": false
+       },
+       "periodic_tick": 2
+      }
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "function": "aoc:skills/fall"
+ }
+}

@@ -185,7 +185,7 @@
 ["Fuel Configuration"]
 	#Additional thruster fuel lines (same format as defaults: fluid_id=efficiencyPercent,burnRatePercent).
 	#Use for fluids that do not have a fuelProperties subsection. Entries here override matching fluids from the table above.
-	additionalThrusterFuelLines = []
+	additionalThrusterFuelLines = ["petrochem:gasoline=125,80", "petrochem:kerosene=150,90", "petrochem:desulfurized_kerosene=160,85", "petrochem:light_diesel=95,100", "petrochem:diesel=100,100"]
 
 	#Fuel properties by fluid id. Configure efficiency and burn rate separately as percentages.
 	["Fuel Configuration".fuelProperties]
