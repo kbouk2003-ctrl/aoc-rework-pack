@@ -7,4 +7,4 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · packwiz pack. Clients and the server sy
   `"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/kbouk2003-ctrl/aoc-rework-pack/main/pack.toml`
 - Server: `java -jar packwiz-installer-bootstrap.jar -g -s server <pack URL>` runs before the server starts (see run.bat).
 
-Mods are downloaded from Modrinth/CurseForge. The pack's own jars (summoner, runicforge, freezefix) are hosted in `mods/`.
+Mods are downloaded from Modrinth/CurseForge. The pack's own jars (runicforge, freezefix) are hosted in `mods/`.
