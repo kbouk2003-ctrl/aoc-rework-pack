@@ -1,0 +1,74 @@
+{
+ "type": "apotheosis:gem",
+ "unique": true,
+ "weights": {
+  "ascent": {
+   "quality": 2.0,
+   "weight": 50
+  },
+  "summit": {
+   "quality": 2.0,
+   "weight": 50
+  },
+  "pinnacle": {
+   "quality": 2.0,
+   "weight": 50
+  }
+ },
+ "bonuses": [
+  {
+   "type": "apotheosis:attribute",
+   "attribute": "apothic_attributes:armor_pierce",
+   "gem_class": {
+    "key": "light_weapon",
+    "types": [
+     "apotheosis:melee_weapon",
+     "apotheosis:trident"
+    ]
+   },
+   "operation": "add_value",
+   "values": {
+    "cracked": 1.0,
+    "chipped": 1.5,
+    "flawed": 2.5,
+    "normal": 3.5,
+    "flawless": 4.5,
+    "perfect": 6.0
+   }
+  },
+  {
+   "type": "apotheosis:attribute",
+   "attribute": "minecraft:player.block_interaction_range",
+   "gem_class": {
+    "key": "tools",
+    "types": [
+     "apotheosis:breaker",
+     "apotheosis:shears"
+    ]
+   },
+   "operation": "add_value",
+   "values": {
+    "cracked": 0.5,
+    "chipped": 1.0,
+    "flawed": 1.5,
+    "normal": 2.0,
+    "flawless": 2.5,
+    "perfect": 3.0
+   }
+  },
+  {
+   "type": "apotheosis:attribute",
+   "attribute": "apothic_attributes:prot_pierce",
+   "gem_class": "apotheosis:bow",
+   "operation": "add_value",
+   "values": {
+    "cracked": 4.0,
+    "chipped": 5.0,
+    "flawed": 7.0,
+    "normal": 8.0,
+    "flawless": 10.0,
+    "perfect": 15.0
+   }
+  }
+ ]
+}

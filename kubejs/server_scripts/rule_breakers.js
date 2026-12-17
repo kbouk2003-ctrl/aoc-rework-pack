@@ -6,11 +6,6 @@
     AOC.remove(e, ['justdirethings:energytransmitter', 'justdirethings:energytransmitter_nbtclear']) // wireless power
     AOC.expect('off', 0, ['justdirethings:energytransmitter'])
   })
-  AOC.recipes('reliquary', ['reliquary'], e => { // copies items, and two ways to cheat death
-    let off = ['alkahestry_tome', 'phoenix_down', 'angelheart_vial'].map(i => 'reliquary:' + i)
-    AOC.remove(e, off)
-    AOC.expect('off', 0, off)
-  })
 
   // The Kaleidoscope millstone gave 3 ingots per ore from the first day, more than every real ore machine. It stays a food and dye mill.
   AOC.recipes('kaleidoscope_cookery', ['kaleidoscope_cookery'], e => {

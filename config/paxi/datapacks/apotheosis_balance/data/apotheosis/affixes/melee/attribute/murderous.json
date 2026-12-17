@@ -1,0 +1,31 @@
+{
+ "type": "apotheosis:attribute",
+ "attribute": "minecraft:generic.attack_damage",
+ "categories": [
+  "apotheosis:melee_weapon",
+  "apotheosis:trident"
+ ],
+ "definition": {
+  "affix_type": "stat",
+  "exclusive_set": [],
+  "weights": {
+   "quality": 0.1,
+   "weight": 25
+  }
+ },
+ "operation": "add_multiplied_base",
+ "values": {
+  "apotheosis:rare": {
+   "min": 0.054,
+   "max": 0.155
+  },
+  "apotheosis:epic": {
+   "min": 0.065,
+   "max": 0.173
+  },
+  "apotheosis:mythic": {
+   "min": 0.09,
+   "max": 0.198
+  }
+ }
+}

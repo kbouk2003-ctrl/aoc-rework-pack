@@ -1,0 +1,41 @@
+{
+ "type": "apotheosis:attribute",
+ "attribute": "apothic_attributes:life_steal",
+ "categories": [
+  "apotheosis:melee_weapon",
+  "apotheosis:trident"
+ ],
+ "definition": {
+  "affix_type": "stat",
+  "exclusive_set": [
+   "apotheosis:melee/attribute/berserking"
+  ],
+  "weights": {
+   "quality": 0.1,
+   "weight": 25
+  }
+ },
+ "operation": "add_value",
+ "values": {
+  "apotheosis:common": {
+   "min": 0.017,
+   "max": 0.027
+  },
+  "apotheosis:uncommon": {
+   "min": 0.017,
+   "max": 0.027
+  },
+  "apotheosis:rare": {
+   "min": 0.017,
+   "max": 0.034
+  },
+  "apotheosis:epic": {
+   "min": 0.027,
+   "max": 0.044
+  },
+  "apotheosis:mythic": {
+   "min": 0.034,
+   "max": 0.051
+  }
+ }
+}

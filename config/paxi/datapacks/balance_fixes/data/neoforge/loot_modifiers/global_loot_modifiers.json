@@ -1,0 +1,9 @@
+{
+    "entries":  [
+                    "aoc:soulscraft_is_treasure",
+                    "aoc:soulscraft_is_armory",
+                    "aoc:oathbound_is_treasure",
+                    "aoc:oathbound_is_armory"
+                ],
+    "replace":  false
+}

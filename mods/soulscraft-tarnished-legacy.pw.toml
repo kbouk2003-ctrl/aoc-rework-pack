@@ -1,0 +1,13 @@
+name = "Soulscraft Tarnished Legacy"
+filename = "soulscraft-tarnished-legacy-neoforge-1.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a44a7a69692032216ef865329ea8ee4dba3e602d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10295412
+project-id = 1643668

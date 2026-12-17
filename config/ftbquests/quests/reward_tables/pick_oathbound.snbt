@@ -1,0 +1,28 @@
+{
+	id: "6CC68AE3757DFF74"
+	loot_size: 1
+	order_index: 69
+	rewards: [
+		{
+			id: "6C938904E24FADE4"
+			item: {
+				count: 1
+				id: "oathboundrelics:brandkeepers_mercy"
+			}
+		}
+		{
+			id: "6C4890675E66789E"
+			item: {
+				count: 1
+				id: "oathboundrelics:oblivion_stone"
+			}
+		}
+		{
+			id: "6C04B86AE6BD219D"
+			item: {
+				count: 1
+				id: "artifacts:crystal_heart"
+			}
+		}
+	]
+}

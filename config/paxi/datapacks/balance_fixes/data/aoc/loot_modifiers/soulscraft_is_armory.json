@@ -1,0 +1,10 @@
+{
+    "conditions":  [
+                       {
+                           "condition":  "neoforge:loot_table_id",
+                           "loot_table_id":  "integrated_stronghold:chests/armory"
+                       }
+                   ],
+    "table":  "soulscraft_tarnished_legacy:injections/crucible_stronghold",
+    "type":  "neoforge:add_table"
+}

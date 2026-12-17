@@ -1,0 +1,13 @@
+name = "Oathbound Relics"
+filename = "oathboundrelics-2.3.1-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "92a30a4956899e4956b181eb686a4add5e890665"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9876214
+project-id = 1503076

@@ -1681,27 +1681,6 @@
 	quest.572B5A1AE683B8B2.quest_desc: [
 		"Everlasting Beef and Eternal Steak never run out."
 	]
-	quest.6F8A50AC2CCA7966.title: "&5Reliquary"
-	quest.6F8A50AC2CCA7966.quest_subtitle: "Mob drops become magic items, potions and tools"
-	quest.6F8A50AC2CCA7966.quest_desc: [
-		"Many Reliquary items need rare mob parts like &6Zombie Hearts&r, &6Rib Bones&r and &6Catalyzing Glands&r."
-	]
-	quest.6A19AFDA06D228F9.title: "Monster Parts"
-	quest.6A19AFDA06D228F9.quest_subtitle: "Hunt mobs for their rare drops"
-	quest.6A19AFDA06D228F9.quest_desc: [
-		"Each part comes from a specific mob. JEI shows which mob drops what."
-	]
-	quest.46ECBC68EB046941.title: "Staffs and Rods"
-	quest.46ECBC68EB046941.quest_subtitle: "Powerful magic tools made from monster parts"
-	quest.46ECBC68EB046941.quest_desc: [
-		"Each staff and rod needs specific mob parts. JEI shows the recipes."
-		"The &6Ender Staff&r and the &6Rending Gale&r are about tier 5."
-	]
-	quest.526F62CFF8B4482C.title: "Hunter's Handgun"
-	quest.526F62CFF8B4482C.quest_subtitle: "Assembled from a barrel, grip and hammer. Shoots magazines of special bullets"
-	quest.526F62CFF8B4482C.quest_desc: [
-		"Craft the barrel, grip and hammer, then assemble. Load magazines."
-	]
 	quest.27503FCA82653687.title: "&6Iron's Arms 'n Artifice"
 	quest.27503FCA82653687.quest_subtitle: "First we arm, then we artifice. Blackpowder and mechanical parts power your first guns"
 	quest.27503FCA82653687.quest_desc: [
@@ -2261,6 +2240,11 @@
 	quest.22E2E4CAE2E08266.quest_desc: [
 		"Craft it, right-click to pick a biome, then follow the needle."
 	]
+	quest.7FE38A976D6DC787.title: "&6Explorer's Compass"
+	quest.7FE38A976D6DC787.quest_subtitle: "Pick any structure and the compass points you to the nearest one"
+	quest.7FE38A976D6DC787.quest_desc: [
+		"Craft it, right-click to pick a structure, then follow the needle."
+	]
 	quest.37D18E9128EA6F15.title: "Loot for Everyone"
 	quest.37D18E9128EA6F15.quest_subtitle: "With &6Lootr&r, every player gets their own loot from each structure chest. No need to race your friends"
 	quest.37D18E9128EA6F15.quest_desc: [
@@ -2360,6 +2344,11 @@
 	quest.2DD63C984B4FE0AF.quest_subtitle: "Something big died out here"
 	quest.2DD63C984B4FE0AF.quest_desc: [
 		"Search the outer End islands."
+	]
+	quest.5BA43F969FD2E888.title: "&6Ruin Raider"
+	quest.5BA43F969FD2E888.quest_subtitle: "You've explored the new structures of the world"
+	quest.5BA43F969FD2E888.quest_desc: [
+		"Visit every structure above to complete this."
 	]
 	quest.152BC6156B9160FE.title: "&bTempad"
 	quest.152BC6156B9160FE.quest_subtitle: "Save locations and open a time door to any of them. The explorer's reward"
@@ -4778,8 +4767,8 @@
 		"See &eForbidden and Arcanus&r for how to mine it safely."
 		"Later the Particle Accelerator makes it. See &eArcane Machines&r."
 	]
-	quest.791ACA4D8FAA5153.title: "&dDoors and Wind"
-	quest.791ACA4D8FAA5153.quest_subtitle: "Portal frame, door projector or a Reliquary staff"
+	quest.791ACA4D8FAA5153.title: "&dDoors"
+	quest.791ACA4D8FAA5153.quest_subtitle: "Portal frame or door projector"
 	quest.791ACA4D8FAA5153.quest_desc: [
 		"Magic can move you now. Each costs 4 tier 5 materials, or 2 from different paths."
 		"Ships and trains are still the best way to move cargo."
@@ -6808,7 +6797,6 @@
 		""
 		"&6Runic Crucible&r, tier 3: big batches of machine parts."
 		"&bStorm Spire&r, tier 3: runes and cores from lightning."
-		"&aWayfinder Observatory&r, tier 3: compasses to new places."
 		"&9Arcane Reactor&r, about tier 4: power and liquid mana."
 		"&eParticle Accelerator&r, about tier 5: turns power into rare materials."
 		"&dDark Star Forge&r, tier 5 to 6: turns those into a Dark Nether Star."
@@ -6890,43 +6878,12 @@
 		"They go into the Electromancer robe and the Lightning Upgrade Orb. See &eIron's Spells&r."
 	]
 	quest.2C889C2E171A6533.title: "&eLightning at Work"
-	quest.2C889C2E171A6533.quest_subtitle: "For spells, AE2 and Reliquary. One is enough"
+	quest.2C889C2E171A6533.quest_subtitle: "For spells and AE2. One is enough"
 	quest.2C889C2E171A6533.quest_desc: [
 		"&6Energized Core:&r a copper block and 2 bottles. With &bScylla's&r Essence of the Storm and 4 copper blocks you get 4."
 		"&bCharged Certus:&r 8 at once, without an AE2 charger."
 		"&9Eye of the Storm:&r a Catalyzing Gland from a creeper and 4 bottles, only in a thunderstorm. The Rending Gale needs it."
 		"It also makes oxidized copper new again, and turns a book and a bottle into a Channeling book in 3 minutes."
-	]
-	quest.666E3A68EF646158.title: "&aObservatory Core"
-	quest.666E3A68EF646158.quest_subtitle: "Two magic and two tech materials of tier 3"
-	quest.666E3A68EF646158.quest_desc: [
-		"Put a &eSpyglass&r in the middle and brass ingots on its four sides."
-		"Corners: two magic and two tech materials of tier 3, like Deorum and Steel."
-	]
-	quest.24AEDD41E5226F79.title: "&aWayfinder Observatory"
-	quest.24AEDD41E5226F79.quest_subtitle: "9 wide, 9 deep, 9 high"
-	quest.24AEDD41E5226F79.quest_desc: [
-		"It takes 223 blocks. The roof is oxidized copper shingles: wash copper shingles three times with a fan blowing through water."
-		"&eOpen sky:&r nothing may be above the telescope, not even glass."
-		"It needs no power and no rotation. On a clear night it works twice as fast."
-	]
-	quest.1920C4A3F72BF714.title: "&eA Find Shows the Way"
-	quest.1920C4A3F72BF714.quest_subtitle: "One find and one compass"
-	quest.1920C4A3F72BF714.quest_desc: [
-		"Put in a tier 2 find and a compass. After a minute the compass points to a place you have not been shown before: a mage tower, a far village, a pillager outpost and more."
-		"Tier 2 finds: Timeworn Fabric, Ironwood, Zanite or Cloggrum."
-		""
-		"You can use the same compass again. If there is nothing new within 6,000 blocks, you get both items back."
-	]
-	quest.63F1461757C062DE.title: "&dBigger Finds, Bigger Places"
-	quest.63F1461757C062DE.quest_subtitle: "What you bring home leads to the next trip"
-	quest.63F1461757C062DE.quest_desc: [
-		"&6Tier 3 find and a compass:&r castles, trial chambers, the Naga Courtyard, the Lich Tower."
-		"&9Tier 4 find and a compass:&r ancient cities, End cities, the Aurora Palace, the Acropolis."
-		"&dTier 4 find and an Eye of Ender:&r places of tier 5 and 6, like most bosses of Cataclysm, the Catacombs and the Final Castle. This one needs no compass."
-		""
-		"It only finds places in the world it stands in. For the &aTwilight Forest&r or the &bAether&r, build one there."
-		"&cNether:&r build it on top of the bedrock roof. Below the roof it cannot see the sky."
 	]
 	quest.145859FC32CF9DCF.title: "&bTwo Obelisks"
 	quest.145859FC32CF9DCF.quest_subtitle: "You cannot craft these, you wake them up"
@@ -8429,6 +8386,171 @@
 		"The last shelf. A table surrounded by these can give enchantments far above the normal limit."
 	]
 	chapter.3C4D8B0944683631.title: " &7T1-6&r &cApotheosis: Gear and World Tiers"
+	quest.5BDDFBCFC6F02BCA.title: "&5Oathbound Relics"
+	quest.5BDDFBCFC6F02BCA.quest_subtitle: "Cursed relics, the Brand and five sin weapons"
+	quest.5BDDFBCFC6F02BCA.quest_desc: [
+		"Old relics hide in temples, fortresses, bastions, strongholds, trial chambers, ancient cities and End cities."
+		"Some work for anyone. The strongest only wake for someone who wears the &5Oathbound Relic&r and carries the &5Brand&r."
+		"Here the Brand is the mark of the rift. It gives blessings and curses, and it stays until a &eRite of Severance&r takes it away."
+		"The &eOathbound Codex&r explains every relic. You get it the first time you join."
+	]
+	quest.333D7491DB987599.title: "&eYour First Relic"
+	quest.333D7491DB987599.quest_subtitle: "About half of those chests hold one"
+	quest.333D7491DB987599.quest_desc: [
+		"Desert and jungle temples, trail ruins and trial chambers are the easy places. Fortresses, bastions and End cities hold the stronger ones."
+		"Most of these work without the Brand. The Codex says which ones need it."
+	]
+	quest.5C4DFF1CE94090AF.title: "&6Gold Ring"
+	quest.5C4DFF1CE94090AF.quest_subtitle: "The first ring of three"
+	quest.5C4DFF1CE94090AF.quest_desc: [
+		"4 gold nuggets around a gold ingot."
+		"It also makes the &eBranded Time Checker&r with a book."
+	]
+	quest.16902179EB468EC6.title: "&8Oblivion Stone"
+	quest.16902179EB468EC6.quest_subtitle: "Almost every Oathbound recipe needs one"
+	quest.16902179EB468EC6.quest_desc: [
+		"The Wither, the Warden, the Ender Dragon and the Elder Guardian each drop one half the time."
+		"They always drop a &eTitan's Remnant&r. Smelt a fresh remnant and it becomes a stone, or keep it and let it grow."
+		"Chests sometimes hold one too."
+	]
+	quest.355F908D43360930.title: "&bCyan Ring"
+	quest.355F908D43360930.quest_subtitle: "Tier 3"
+	quest.355F908D43360930.quest_desc: [
+		"Prismarine, 2 diamonds, an Oblivion Stone and the Gold Ring."
+		"It also costs 4 tier 3 materials, or 2 when one is magic and one comes from another path."
+	]
+	quest.7AB8B0A529347A17.title: "&dNebula Ring"
+	quest.7AB8B0A529347A17.quest_subtitle: "Tier 4. Every sin weapon needs one"
+	quest.7AB8B0A529347A17.quest_desc: [
+		"Amethyst, an ender pearl, an Oblivion Stone and the Cyan Ring."
+		"It also costs 4 tier 4 materials, or 2 from different paths."
+	]
+	quest.4464A470F14E93AA.title: "&5Bear the Oath"
+	quest.4464A470F14E93AA.quest_subtitle: "Wear the Oathbound Relic. Think first"
+	quest.4464A470F14E93AA.quest_desc: [
+		"Once worn it stays on, even through death, and you become &5Branded&r."
+		"&aBlessings:&r more looting, fortune and XP, stronger enchanting, faster attacks, and absorption at low health."
+		"&cCurses:&r you take more damage, armor works less, neutral mobs attack, your first hit costs health, fire lasts longer, part of your soul stays where you die, and you cannot sleep."
+		"Branded Progress only grows while you play actively. The sin weapons need 99.5% of it."
+	]
+	quest.3D8265A78F1204BB.title: "&7Rite of Severance"
+	quest.3D8265A78F1204BB.quest_subtitle: "The way out of the Brand"
+	quest.3D8265A78F1204BB.quest_desc: [
+		"Crying obsidian, stone bricks, 2 Soul Gems and an Oblivion Stone."
+		"It stays cheap on purpose, so trying the Brand is never a trap."
+	]
+	quest.33833DDBFB28BF6C.title: "&9Rite of Repose"
+	quest.33833DDBFB28BF6C.quest_subtitle: "The Branded can only sleep beside one"
+	quest.33833DDBFB28BF6C.quest_desc: [
+		"Somnolent Dust (phantom membrane, amethyst and glowstone), polished deepslate and a bed."
+	]
+	quest.11847F3A20B41DC2.title: "&6A Titan's Remnant"
+	quest.11847F3A20B41DC2.quest_subtitle: "It grows through six stages"
+	quest.11847F3A20B41DC2.quest_desc: [
+		"Hold the remnant, hold the next catalyst in your other hand, and use it: Oblivion Stone, Void Ashes, Mirrorsteel Idol, Nether Star, then a Soul Gem."
+		"Anyone can grow one to the third stage. Higher stages need the Brand."
+		"Phantoms and shulkers drop the two small ones."
+	]
+	quest.154C703E8381EF9A.title: "&cAn Idol"
+	quest.154C703E8381EF9A.quest_subtitle: "One for each sin weapon"
+	quest.154C703E8381EF9A.quest_desc: [
+		"Each idol is made around a weapon: diamond or netherite swords, or a bow."
+		"The Mirrorsteel Idol also grows a Titan's Remnant."
+	]
+	quest.180CAF1CBF2A5E91.title: "&3Aredrite Armor"
+	quest.180CAF1CBF2A5E91.quest_subtitle: "Tier 5. A gem that only grows in the End"
+	quest.180CAF1CBF2A5E91.quest_desc: [
+		"Mine Aredrite Ore in the End with a diamond pickaxe or better."
+		"The chestplate and legguards also cost 4 tier 5 materials, or 2 from different paths."
+		"With all 4 pieces and the Brand, you survive one deadly hit, then wait a long time for the next."
+	]
+	quest.303827E41D43C783.title: "&4A Sin Weapon"
+	quest.303827E41D43C783.quest_subtitle: "Tier 6. Each is very strong, and each has a price"
+	quest.303827E41D43C783.quest_desc: [
+		"You need: 99.5% Branded Progress, the weapon's &eTablet&r (only in chests), its Idol, Void Ashes from shulkers and a Nebula Ring."
+		"It also costs 4 tier 6 materials, or 2 from different paths."
+		"Sloth, Pride, Envy, Wrath and Lust. The Codex explains each one's gift and drawback."
+	]
+	quest.7B00AA7EFADA07BD.title: "&4All Five Sins"
+	quest.7B00AA7EFADA07BD.quest_subtitle: "For collectors"
+	quest.7B00AA7EFADA07BD.quest_desc: [
+		"Every sin weapon at once. Nothing else needs this."
+	]
+	chapter.6E800D6C665B0CAB.title: " &7T2-6&r &5Oathbound Relics"
+	quest.66B81C131C2424FE.title: "&6Tarnished Legacy"
+	quest.66B81C131C2424FE.quest_subtitle: "Ten armor sets, each from a relic you find"
+	quest.66B81C131C2424FE.quest_desc: [
+		"Every set and weapon here needs a &erelic&r. Relics hide in chests of old structures, and Ghasts drop one."
+		"A relic is not used up at once. It lasts for several pieces of the same set."
+		"Each set also needs a material from the dimension its tier opens, and the chestplate costs tier materials. Without the full set there is no set bonus."
+	]
+	quest.6C951736BA86F96E.title: "&eYour First Relic"
+	quest.6C951736BA86F96E.quest_subtitle: "Check the tooltip: it says where it came from"
+	quest.6C951736BA86F96E.quest_desc: [
+		"&eTier 2:&r pillager outposts and ruined portals (Night Rider), Ghasts (Ronin)."
+		"&eTier 3:&r bastions and desert pyramids (Tree Sentinel), stronghold armories (Crucible)."
+		"&eTier 4:&r mansions and ancient cities (Blaidd), jungle temples (Malenia), fortresses and stronghold treasure rooms (Black Knife)."
+		"&eTier 5 and 6:&r End cities, bastion treasure and ancient city ice boxes (Radahn, Maliketh)."
+	]
+	quest.611138D5FE7F2329.title: "&8Night Rider"
+	quest.611138D5FE7F2329.quest_subtitle: "Tier 2, Aether zanite"
+	quest.611138D5FE7F2329.quest_desc: [
+		"20% faster movement. At night you also see in the dark."
+	]
+	quest.6CB6F9C73A4C8C99.title: "&7Ronin"
+	quest.6CB6F9C73A4C8C99.quest_subtitle: "Tier 2, Aether ambrosium"
+	quest.6CB6F9C73A4C8C99.quest_desc: [
+		"Blocking a hit with a shield gives Strength for 4 seconds."
+	]
+	quest.79F498BA7377C2B7.title: "&6Tree Sentinel"
+	quest.79F498BA7377C2B7.quest_subtitle: "Tier 3, Twilight steeleaf"
+	quest.79F498BA7377C2B7.quest_desc: [
+		"Absorption that comes back every 10 seconds. The halberd and the shield need the same crest."
+	]
+	quest.323EA3F3172D5A15.title: "&eA Greatshield"
+	quest.323EA3F3172D5A15.quest_subtitle: "Tier 3 or 4"
+	quest.323EA3F3172D5A15.quest_desc: [
+		"The Tree Sentinel shield gives Absorption when it blocks. The Crucible shield throws the attacker back."
+	]
+	quest.56659EAA2F457581.title: "&cCrucible Knight"
+	quest.56659EAA2F457581.quest_subtitle: "Tier 3 or 4, Undergarden metal"
+	quest.56659EAA2F457581.quest_desc: [
+		"Two sets share the same scale from stronghold armories."
+		"The tree-marked one (tier 3, froststeel) gives Fire Resistance. The plain one (tier 4, forgotten metal) gives Resistance."
+	]
+	quest.3EBE02B5BBC3E9FB.title: "&bBlaidd"
+	quest.3EBE02B5BBC3E9FB.quest_subtitle: "Tier 4, Twilight knightmetal"
+	quest.3EBE02B5BBC3E9FB.quest_desc: [
+		"+3 attack damage. His greatsword can slow targets hard."
+	]
+	quest.227A1CE36922603B.title: "&cMalenia"
+	quest.227A1CE36922603B.quest_subtitle: "Tier 4, Twilight fiery ingot"
+	quest.227A1CE36922603B.quest_desc: [
+		"10% faster attacks. Hits right after you get hurt heal you."
+	]
+	quest.5798B68E3AC6DB10.title: "&8Black Knife"
+	quest.5798B68E3AC6DB10.quest_subtitle: "Tier 4, echo shard"
+	quest.5798B68E3AC6DB10.quest_desc: [
+		"15% faster movement. Crouch to turn invisible. A hit from hiding deals extra damage."
+	]
+	quest.58F54DFFD6BC067D.title: "&4Blood Loss"
+	quest.58F54DFFD6BC067D.quest_subtitle: "Tier 4 and 5 weapons"
+	quest.58F54DFFD6BC067D.quest_desc: [
+		"Hits build Blood Loss. The fourth hit within 5 seconds bursts for 12% of the target's max health."
+		"Strong against big foes, so these cost a Soul in a Bottle or a needle and a full tier price."
+	]
+	quest.5AE3A99069B0696B.title: "&6Radahn"
+	quest.5AE3A99069B0696B.quest_subtitle: "Tier 5, shulker shell"
+	quest.5AE3A99069B0696B.quest_desc: [
+		"Landing from 4 or more blocks sends out a shockwave. The Starscourge Greatsword chains three slashes."
+	]
+	quest.219440C398E17FD2.title: "&4Maliketh"
+	quest.219440C398E17FD2.quest_subtitle: "Tier 6, Deeper Dark soul crystal"
+	quest.219440C398E17FD2.quest_desc: [
+		"The strongest set: +6 attack damage. The Black Blade withers what it hits."
+		"Its fragment hides in End cities and the ice boxes of ancient cities."
+	]
+	chapter.24D1A55C2EA7DDAD.title: " &7T2-6&r &6Tarnished Legacy"
 	quest.4024D62A6C096BE5.title: "&cL_Ender's Cataclysm"
 	quest.4024D62A6C096BE5.quest_subtitle: "Eight bosses in eight big structures"
 	quest.4024D62A6C096BE5.quest_desc: [
@@ -8664,121 +8786,6 @@
 		"Keep one thing from each boss for your trophy room."
 	]
 	chapter.20A0FFB93BF1CA65.title: " &7T4-6&r &cL_Ender's Cataclysm"
-	quest.63F7D4E3EB8F57DC.title: "&dSummoner"
-	quest.63F7D4E3EB8F57DC.quest_subtitle: "Fight with a crowd, not a sword"
-	quest.63F7D4E3EB8F57DC.quest_desc: [
-		"A staff calls a minion that follows you and attacks. Each minion uses one &eminion slot&r. You start with one."
-		""
-		"&eTop:&r minion staffs. &eBottom:&r sentries and whips. &eRight:&r armor and curios that give more slots."
-		""
-		"From tier 2 on, each staff needs a material of its tier, like other strong gear."
-	]
-	quest.2E1E7B7E3AA78820.title: "&eChoose the Target"
-	quest.2E1E7B7E3AA78820.quest_subtitle: "Sneak and right-click a mob"
-	quest.2E1E7B7E3AA78820.quest_desc: [
-		"Your minions attack the mob you marked first. Then the mob you last whipped, then the mob that hurt you, then the nearest monster."
-		"Sneak and right-click the air to clear the mark. Do it again to send that staff's minions away."
-	]
-	quest.687868A6896D4C9A.title: "&eFull Slots"
-	quest.687868A6896D4C9A.quest_subtitle: "The oldest minion leaves"
-	quest.687868A6896D4C9A.quest_desc: [
-		"Casting with full slots sends your oldest minion away. Take armor off and extra minions leave too."
-		"Minions never hit you, villagers or pets. They follow you to other worlds."
-	]
-	quest.37D0FEB022700743.title: "&aA First Minion"
-	quest.37D0FEB022700743.quest_subtitle: "Tier 1"
-	quest.37D0FEB022700743.quest_desc: [
-		"&fWren Staff:&r feathers, gold nuggets and a stick. &fStoat Staff:&r rabbit hide, gold and a snowball."
-		"Slimes and swamp frogs drop the other two."
-	]
-	quest.5CE9AAD2FBC05CFB.title: "&aHive Staff"
-	quest.5CE9AAD2FBC05CFB.quest_subtitle: "Tier 2: a hornet that shoots"
-	quest.5CE9AAD2FBC05CFB.quest_desc: [
-		"Honeycomb, a stick and a tier 2 material (brass or an arcane ingot)."
-	]
-	quest.2A0E3CA2276B51F0.title: "&aMiddle Minions"
-	quest.2A0E3CA2276B51F0.quest_subtitle: "Tier 3"
-	quest.2A0E3CA2276B51F0.quest_desc: [
-		"&fSpiderling Staff&r and &fGemini Lens&r are crafted with a tier 3 material."
-		"The others are found: evokers, jungle temples, desert pyramids, ancient cities and witches."
-		"&fSandstalker&r grows with each cast instead of making copies."
-	]
-	quest.60336ACEF30237AF.title: "&6Nether Minions"
-	quest.60336ACEF30237AF.quest_subtitle: "Tier 4"
-	quest.60336ACEF30237AF.quest_desc: [
-		"Crafted with a tier 4 material. The Clockwork Orb charges very fast."
-	]
-	quest.65978C789A301A64.title: "&dStar Wyrm"
-	quest.65978C789A301A64.quest_subtitle: "Tier 6: one serpent that grows"
-	quest.65978C789A301A64.quest_desc: [
-		"Each cast adds to the one serpent. It flies through walls."
-		"Tier 5 brings the Maelstrom (elder guardians), the Endwatcher (end cities), the Hollow Echo (the Warden) and the Clinging Seed (crafted)."
-	]
-	quest.63698D3A24842360.title: "&6Sentries"
-	quest.63698D3A24842360.quest_subtitle: "A guard that stays put"
-	quest.63698D3A24842360.quest_desc: [
-		"Right-click: the sentry lands on the ground where you look, up to 20 blocks away. It shoots at what your minions attack. You have one &esentry slot&r."
-		"Sentries stay when you leave and come back."
-	]
-	quest.50F3B4FB10041505.title: "&6Better Sentries"
-	quest.50F3B4FB10041505.quest_subtitle: "Tier 3"
-	quest.50F3B4FB10041505.quest_desc: [
-		"The Brood Sac throws poison eggs. The Rime Hydra fires three frost bolts."
-	]
-	quest.25908913E6A48170.title: "&6Boss Sentries"
-	quest.25908913E6A48170.quest_subtitle: "From the Wither and the Warden"
-	quest.25908913E6A48170.quest_desc: [
-		"The Wither drops the Rift Eye. The Warden drops the Prism Crystal, which hits everything in range."
-	]
-	quest.30A84019B218773F.title: "&cWhips"
-	quest.30A84019B218773F.quest_subtitle: "Right-click to lash"
-	quest.30A84019B218773F.quest_desc: [
-		"A whip hits every mob in a line and &etags&r them for a few seconds. Your minions and sentries hit tagged mobs harder and switch to the mob you whipped."
-		"Hit, then let the crowd do the work."
-	]
-	quest.42215C0A793C52E3.title: "&cWhips With Effects"
-	quest.42215C0A793C52E3.quest_subtitle: "Tiers 3 and 4"
-	quest.42215C0A793C52E3.quest_desc: [
-		"Frost slows, embers burn. One mob holds one tag; a &fLash Band&r gives a second."
-	]
-	quest.2562C05F6F7EA78B.title: "&dStar Whips"
-	quest.2562C05F6F7EA78B.quest_subtitle: "Tier 6"
-	quest.2562C05F6F7EA78B.quest_desc: [
-		"The Starlash is crafted. The Ender Dragon drops the Prismlash."
-	]
-	quest.4486CC3CAF35889E.title: "&9Waxweave"
-	quest.4486CC3CAF35889E.quest_subtitle: "Tier 1: +2 minion slots"
-	quest.4486CC3CAF35889E.quest_desc: [
-		"Honeycomb and leather. A full set lets you keep three minions."
-	]
-	quest.6104494A63F6761E.title: "&9Silkspinner or Bastion"
-	quest.6104494A63F6761E.quest_subtitle: "Tier 3"
-	quest.6104494A63F6761E.quest_desc: [
-		"&fSilkspinner&r: +3 minion slots. &fBastion&r: +2 sentry slots."
-		"Each piece needs a tier 3 material."
-	]
-	quest.6094D63678DB91E7.title: "&dStarweave"
-	quest.6094D63678DB91E7.quest_subtitle: "Tier 6: +5 minions, +1 sentry"
-	quest.6094D63678DB91E7.quest_desc: [
-		"The last armor. Each piece needs a tier 6 material."
-	]
-	quest.45B1ABABC060C040.title: "&eCurios"
-	quest.45B1ABABC060C040.quest_subtitle: "Small slots, big help"
-	quest.45B1ABABC060C040.quest_desc: [
-		"The &fBone Charm&r gives one more minion slot. Wandering traders sell it and jungle temples hide it. Curios go in the slots next to your inventory."
-		"The Potion of Binding (amethyst in an awkward potion) gives one more slot for 8 minutes."
-	]
-	quest.5736DADC76552E5C.title: "&eStronger Curios"
-	quest.5736DADC76552E5C.quest_subtitle: "Tiers 3 and 4"
-	quest.5736DADC76552E5C.quest_desc: [
-		"Witches drop the Binding Scroll. The Beetle Carapace is crafted from turtle scutes. Pillager captains drop the Watchkeeper's Scarf, the Wither the Summoner's Seal."
-	]
-	quest.4BC9FDD113E5D021.title: "&eScarab Sigil"
-	quest.4BC9FDD113E5D021.quest_subtitle: "Tier 5"
-	quest.4BC9FDD113E5D021.quest_desc: [
-		"A Binding Scroll, a Beetle Carapace and a tier 5 material in one charm."
-	]
-	chapter.795FD5FD960BECA2.title: " &7T1-6&r &dSummoner's Covenant"
 	quest.70C7D853BB0E0997.title: "&bThe Aether"
 	quest.70C7D853BB0E0997.quest_subtitle: "From tier 2. A world of floating islands"
 	quest.70C7D853BB0E0997.quest_desc: [
@@ -8954,7 +8961,6 @@
 	quest.4BE2EAB190668A4E.quest_desc: [
 		"Mine it with an iron pickaxe and smelt it. The boots stop Scintling goo from slowing you down."
 		"&eTake some home:&r one ingot on a stripped log makes a &6Brass Casing&r. In the &6Runic Crucible&r, 2 ingots help to make 8 Electron Tubes."
-		"The &aWayfinder Observatory&r takes one too, and shows you a new place in return."
 	]
 	quest.5058463CFC5D8B27.title: "&6Slingshot"
 	quest.5058463CFC5D8B27.quest_subtitle: "Shoots pebbles and fruit"
@@ -10644,42 +10650,34 @@
 		"&7- Spire Core   - Storm Spire   - Lightning in a Bottle"
 		"&7- Lightning Runes   - Lightning at Work"
 	]
-	quest.6C0DC01BC2D83CA2.title: "&6Finished: Wayfinder Observatory"
+	quest.6C0DC01BC2D83CA2.title: "&6Finished: Arcane Reactor"
 	quest.6C0DC01BC2D83CA2.quest_subtitle: "The reward for this whole box"
 	quest.6C0DC01BC2D83CA2.quest_desc: [
-		"&eFinish all 4&r, then tick the box and take your reward."
-		""
-		"&7- Observatory Core   - Wayfinder Observatory   - A Find Shows the Way"
-		"&7- Bigger Finds, Bigger Places"
-	]
-	quest.6C6ADD39FEC17205.title: "&6Finished: Arcane Reactor"
-	quest.6C6ADD39FEC17205.quest_subtitle: "The reward for this whole box"
-	quest.6C6ADD39FEC17205.quest_desc: [
 		"&eFinish all 5&r, then tick the box and take your reward."
 		""
 		"&7- Two Obelisks   - Reactor Core   - Arcane Reactor"
 		"&7- Burn Crystals   - Liquid Mana"
 	]
-	quest.6C0040BE66F29F6F.title: "&6Finished: Particle Accelerator"
-	quest.6C0040BE66F29F6F.quest_subtitle: "The reward for this whole box"
-	quest.6C0040BE66F29F6F.quest_desc: [
+	quest.6C6ADD39FEC17205.title: "&6Finished: Particle Accelerator"
+	quest.6C6ADD39FEC17205.quest_subtitle: "The reward for this whole box"
+	quest.6C6ADD39FEC17205.quest_desc: [
 		"&eFinish all 5&r, then tick the box and take your reward."
 		""
 		"&7- Accelerator Core   - Particle Accelerator   - Chromatic Compound"
 		"&7- Shadow and Radiance   - Stellarite Without Explosions"
 	]
-	quest.6C2124B888F69F5D.title: "&6Finished: Dark Star Forge"
-	quest.6C2124B888F69F5D.quest_subtitle: "The reward for this whole box"
-	quest.6C2124B888F69F5D.quest_desc: [
+	quest.6C0040BE66F29F6F.title: "&6Finished: Dark Star Forge"
+	quest.6C0040BE66F29F6F.quest_subtitle: "The reward for this whole box"
+	quest.6C0040BE66F29F6F.quest_desc: [
 		"&eFinish all 7&r, then tick the box and take your reward."
 		""
 		"&7- Runic Deepslate   - Forge Core   - Dark Star Forge"
 		"&7- Dark Nether Star   - Rare Materials   - Omega Stack Upgrade"
 		"&7- What a Star Is For"
 	]
-	quest.6CDEFF2D0E01E4F7.title: "&6Finished: Eldritch Pentagram"
-	quest.6CDEFF2D0E01E4F7.quest_subtitle: "The reward for this whole box"
-	quest.6CDEFF2D0E01E4F7.quest_desc: [
+	quest.6C2124B888F69F5D.title: "&6Finished: Eldritch Pentagram"
+	quest.6C2124B888F69F5D.quest_subtitle: "The reward for this whole box"
+	quest.6C2124B888F69F5D.quest_desc: [
 		"&eFinish all 4&r, then tick the box and take your reward."
 		""
 		"&7- Pentagram Core   - The Sunken Star   - Only From the Star"
@@ -10689,7 +10687,7 @@
 	quest.6CAB92FE47A0986A.title: "&6Chapter Complete"
 	quest.6CAB92FE47A0986A.quest_subtitle: "Nearly every quest of this chapter"
 	quest.6CAB92FE47A0986A.quest_desc: [
-		"&eFinish 34 of these 37 quests.&r Leave out the ones you do not like."
+		"&eFinish 30 of these 33 quests.&r Leave out the ones you do not like."
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 	]
@@ -10958,30 +10956,47 @@
 	quest.6C11BB131CDCFD2C.title: "&6Finished: Landmarks"
 	quest.6C11BB131CDCFD2C.quest_subtitle: "The reward for this whole box"
 	quest.6C11BB131CDCFD2C.quest_desc: [
-		"&eFinish all 8&r, then tick the box and take your reward."
+		"&eFinish all 9&r, then tick the box and take your reward."
 		""
-		"&7- Loot for Everyone   - Mage Tower   - Fortified Village"
-		"&7- The Spire   - Old Manor   - Fire Tower"
-		"&7- Graveyard   - Ancient Gateway"
+		"&7- Explorer's Compass   - Loot for Everyone   - Mage Tower"
+		"&7- Fortified Village   - The Spire   - Old Manor"
+		"&7- Fire Tower   - Graveyard   - Ancient Gateway"
 	]
 	reward_table.6CFAD07309B01605.title: "Pick one"
 	quest.6C201E3A54AF0883.title: "&6Chapter Complete"
 	quest.6C201E3A54AF0883.quest_subtitle: "Nearly every quest of this chapter"
 	quest.6C201E3A54AF0883.quest_desc: [
-		"&eFinish 24 of these 26 quests.&r Leave out the ones you do not like."
+		"&eFinish 26 of these 28 quests.&r Leave out the ones you do not like."
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 	]
 	quest.6CB1546E95351BB7.title: "&6Halfway"
-	quest.6CB1546E95351BB7.quest_subtitle: "Any 13 quests of this chapter"
+	quest.6CB1546E95351BB7.quest_subtitle: "Any 11 quests of this chapter"
 	quest.6CB1546E95351BB7.quest_desc: [
-		"&eFinish 13 of these 25 quests.&r Leave out the ones you do not like."
+		"&eFinish 11 of these 21 quests.&r Leave out the ones you do not like."
 	]
 	reward_table.6C8151A4E2B1C070.title: "Pick one"
 	quest.6CA29EF56003A918.title: "&6Chapter Complete"
 	quest.6CA29EF56003A918.quest_subtitle: "Nearly every quest of this chapter"
 	quest.6CA29EF56003A918.quest_desc: [
-		"&eFinish 23 of these 25 quests.&r Leave out the ones you do not like."
+		"&eFinish 19 of these 21 quests.&r Leave out the ones you do not like."
+		""
+		"&dPick one of three special items. Everyone in your team can pick their own."
+	]
+	reward_table.6CC68AE3757DFF74.title: "Pick one"
+	quest.6C5E377F12809CFE.title: "&6Chapter Complete"
+	quest.6C5E377F12809CFE.quest_subtitle: "Nearly every quest of this chapter"
+	quest.6C5E377F12809CFE.quest_desc: [
+		"&eFinish 12 of these 13 quests.&r Leave out the ones you do not like."
+		"Fights marked as optional do not count."
+		""
+		"&dPick one of three special items. Everyone in your team can pick their own."
+	]
+	reward_table.6CA6F6E3F7EEACAF.title: "Pick one"
+	quest.6CABF23FCA61866B.title: "&6Chapter Complete"
+	quest.6CABF23FCA61866B.quest_subtitle: "Nearly every quest of this chapter"
+	quest.6CABF23FCA61866B.quest_desc: [
+		"&eFinish 12 of these 13 quests.&r Leave out the ones you do not like."
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 	]
@@ -11000,57 +11015,6 @@
 	quest.6CCF994DD9B9750F.quest_subtitle: "Nearly every quest of this chapter"
 	quest.6CCF994DD9B9750F.quest_desc: [
 		"&eFinish 30 of these 33 quests.&r Leave out the ones you do not like."
-		""
-		"&dPick one of three special items. Everyone in your team can pick their own."
-	]
-	quest.6CA4D00CBCB0FCF2.title: "&6Finished: How It Works"
-	quest.6CA4D00CBCB0FCF2.quest_subtitle: "The reward for this whole box"
-	quest.6CA4D00CBCB0FCF2.quest_desc: [
-		"&eFinish all 3&r, then tick the box and take your reward."
-		""
-		"&7- Summoner   - Choose the Target   - Full Slots"
-	]
-	quest.6CCCA27F5A0AFE98.title: "&6Finished: Minions"
-	quest.6CCCA27F5A0AFE98.quest_subtitle: "The reward for this whole box"
-	quest.6CCCA27F5A0AFE98.quest_desc: [
-		"&eFinish all 5&r, then tick the box and take your reward."
-		""
-		"&7- A First Minion   - Hive Staff   - Middle Minions"
-		"&7- Nether Minions   - Star Wyrm"
-	]
-	quest.6CEF46A85408EC86.title: "&6Finished: Sentries"
-	quest.6CEF46A85408EC86.quest_subtitle: "The reward for this whole box"
-	quest.6CEF46A85408EC86.quest_desc: [
-		"&eFinish all 3&r, then tick the box and take your reward."
-		""
-		"&7- Sentries   - Better Sentries   - Boss Sentries"
-	]
-	quest.6C4E46D61C153B4F.title: "&6Finished: Whips"
-	quest.6C4E46D61C153B4F.quest_subtitle: "The reward for this whole box"
-	quest.6C4E46D61C153B4F.quest_desc: [
-		"&eFinish all 3&r, then tick the box and take your reward."
-		""
-		"&7- Whips   - Whips With Effects   - Star Whips"
-	]
-	quest.6CF36935E699C918.title: "&6Finished: Armor"
-	quest.6CF36935E699C918.quest_subtitle: "The reward for this whole box"
-	quest.6CF36935E699C918.quest_desc: [
-		"&eFinish all 3&r, then tick the box and take your reward."
-		""
-		"&7- Waxweave   - Silkspinner or Bastion   - Starweave"
-	]
-	quest.6C89B3D072CCD016.title: "&6Finished: Curios"
-	quest.6C89B3D072CCD016.quest_subtitle: "The reward for this whole box"
-	quest.6C89B3D072CCD016.quest_desc: [
-		"&eFinish all 3&r, then tick the box and take your reward."
-		""
-		"&7- Curios   - Stronger Curios   - Scarab Sigil"
-	]
-	reward_table.6C6774DA821209A6.title: "Pick one"
-	quest.6C309A5666ABE04A.title: "&6Chapter Complete"
-	quest.6C309A5666ABE04A.quest_subtitle: "Nearly every quest of this chapter"
-	quest.6C309A5666ABE04A.quest_desc: [
-		"&eFinish 18 of these 20 quests.&r Leave out the ones you do not like."
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 	]

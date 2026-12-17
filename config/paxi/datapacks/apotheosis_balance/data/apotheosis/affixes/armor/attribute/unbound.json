@@ -1,0 +1,21 @@
+{
+ "type": "apotheosis:attribute",
+ "attribute": "neoforge:creative_flight",
+ "categories": [
+  "apotheosis:chestplate"
+ ],
+ "definition": {
+  "affix_type": "stat",
+  "exclusive_set": [
+   "apotheosis:armor/attribute/winged"
+  ],
+  "weights": {
+   "weight": 0,
+   "quality": 0
+  }
+ },
+ "operation": "add_value",
+ "values": {
+  "apotheosis:mythic": 1.0
+ }
+}

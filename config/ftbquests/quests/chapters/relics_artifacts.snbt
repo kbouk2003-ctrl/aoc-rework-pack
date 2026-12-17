@@ -407,152 +407,6 @@
 			dependencies: [
 				"7EFAC13C0485C0D1"
 			]
-			id: "6F8A50AC2CCA7966"
-			rewards: [
-				{
-					id: "1919575DD49DE820"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "11F2F4A655503A59"
-					table_id: 7711731715021256556L
-					type: "random"
-				}
-				{
-					id: "6BC88DF78597ACED"
-					item: {
-						count: 8
-						id: "minecraft:nether_wart"
-					}
-					type: "item"
-				}
-				{
-					id: "263D131E62610CB6"
-					item: {
-						count: 8
-						id: "minecraft:glass_bottle"
-					}
-					type: "item"
-				}
-				{
-					id: "6BDA3241FC190C96"
-					item: {
-						count: 3
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-			]
-			shape: "gear"
-			size: 1.1d
-			tasks: [
-				{
-					id: "1B7620CEFFD554D7"
-					item: {
-						count: 1
-						id: "reliquary:apothecary_mortar"
-					}
-					type: "item"
-				}
-				{
-					id: "7817D77D61D4FC99"
-					item: {
-						count: 1
-						id: "reliquary:apothecary_cauldron"
-					}
-					type: "item"
-				}
-			]
-			x: 1.69d
-			y: 0.39d
-		}
-		{
-			dependencies: [
-				"6F8A50AC2CCA7966"
-			]
-			id: "6A19AFDA06D228F9"
-			rewards: [
-				{
-					id: "517688AF9B8DA144"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "30EF259F6DE69E44"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(reliquary:zombie_heart)item(reliquary:rib_bone)item(reliquary:catalyzing_gland)item(reliquary:chelicerae)item(reliquary:slime_pearl)item(reliquary:bat_wing)item(reliquary:squid_beak)item(reliquary:nebulous_heart)item(reliquary:molten_core)item(reliquary:frozen_core))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 3.26d
-			y: 2.77d
-		}
-		{
-			dependencies: [
-				"6A19AFDA06D228F9"
-			]
-			id: "46ECBC68EB046941"
-			rewards: [
-				{
-					id: "71ABCEC541BAE644"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5F96B1038927E711"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(reliquary:ender_staff)item(reliquary:glacial_staff)item(reliquary:pyromancer_staff)item(reliquary:sojourner_staff)item(reliquary:serpent_staff)item(reliquary:harvest_rod)item(reliquary:rending_gale)item(reliquary:ice_magus_rod))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 4.47d
-			y: -0.74d
-		}
-		{
-			dependencies: [
-				"6A19AFDA06D228F9"
-			]
-			id: "526F62CFF8B4482C"
-			rewards: [
-				{
-					id: "2EA686D0DD4BB936"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "6A050F386AA54BA2"
-					item: {
-						count: 1
-						id: "reliquary:handgun"
-					}
-					type: "item"
-				}
-			]
-			x: 4.59d
-			y: 0.39d
-		}
-		{
-			dependencies: [
-				"7EFAC13C0485C0D1"
-			]
 			id: "27503FCA82653687"
 			rewards: [
 				{
@@ -972,10 +826,6 @@
 				"1BBF51D246D459C2"
 				"1510BBDCD56B987A"
 				"572B5A1AE683B8B2"
-				"6F8A50AC2CCA7966"
-				"6A19AFDA06D228F9"
-				"46ECBC68EB046941"
-				"526F62CFF8B4482C"
 				"27503FCA82653687"
 				"37E95EED1CA024C8"
 				"17EA788DCEAE4BA9"
@@ -993,7 +843,7 @@
 				id: "minecraft:gold_block"
 			}
 			id: "6CB1546E95351BB7"
-			min_required_dependencies: 13
+			min_required_dependencies: 11
 			progression_mode: "linear"
 			rewards: [
 				{
@@ -1049,10 +899,6 @@
 				"1BBF51D246D459C2"
 				"1510BBDCD56B987A"
 				"572B5A1AE683B8B2"
-				"6F8A50AC2CCA7966"
-				"6A19AFDA06D228F9"
-				"46ECBC68EB046941"
-				"526F62CFF8B4482C"
 				"27503FCA82653687"
 				"37E95EED1CA024C8"
 				"17EA788DCEAE4BA9"
@@ -1070,7 +916,7 @@
 				id: "minecraft:nether_star"
 			}
 			id: "6CA29EF56003A918"
-			min_required_dependencies: 23
+			min_required_dependencies: 19
 			progression_mode: "linear"
 			rewards: [
 				{

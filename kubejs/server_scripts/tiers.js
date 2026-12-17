@@ -43,7 +43,7 @@
     if (!json) { AOC.failed.push([id, 'tier recipe not found']); return }
     if (edit) edit(json)
     AOC.remove(e, [id])
-    let pays = { '#': tag(tier, 'any'), '+': tag(tier, path), '*': tag(tier, path === 'tech' ? 'not_tech' : 'not_magic') }
+    let pays = { '#': tag(tier, 'any'), '+': tag(tier, path), '*': tag(tier, path === 'tech' ? 'not_tech' : path === 'magic' ? 'not_magic' : 'any') } // found items: the other material is tech or magic
     ;[['alone', alone], ['together', together]].forEach(v => {
       let j = JSON.parse(JSON.stringify(json)), used = v[1].join('')
       j.pattern = v[1]
@@ -132,10 +132,58 @@
     AOC.gate(e, 'tempad:time_steel_shaped', j => { j.key.i = magic })
     AOC.remove(e, ['tempad:time_steel_shapeless']) // the same price in another shape
   })
-  T('reliquary', ['reliquary'], e => {
-    loose(e, 'reliquary:rending_gale', 5, 'magic', ['#BE', '#VB', '#G#'], ['+BE', 'GVB', 'SG*'])
-    loose(e, 'reliquary:ender_staff', 5, 'magic', ['#BE', '#VB', '#N#'], ['+BE', 'NVB', 'SN*'])
-    AOC.expect('T5', 2, ['reliquary:rending_gale', 'reliquary:ender_staff'])
+  // Oathbound Relics (replaced Reliquary, Kole Dec 16). The mod already gates its best gear behind boss drops, End loot and 99.5% Branded Progress,
+  // so only the ring line, the End armor set and the five sin weapons get tier prices. The Rite of Severance (the way out) stays cheap.
+  T('oathbound rings', ['oathboundrelics'], e => {
+    let O = 'oathboundrelics:'
+    loose(e, O + 'cyan_ring', 3, 'magic', ['#P#', 'DOD', '#R#'], ['+P*', 'DOD', ' R '])
+    loose(e, O + 'nebula_ring', 4, 'magic', ['#A#', 'EOR', '#A#'], ['+A*', 'EOR', ' A ']) // every sin weapon needs one
+    AOC.expect('T3', 2, [O + 'cyan_ring'])
+    AOC.expect('T4', 2, [O + 'nebula_ring'])
+  })
+  T('oathbound aredrite', ['oathboundrelics'], e => { // End armor; its 4-piece bonus survives one lethal hit, so two pieces carry the tier
+    let O = 'oathboundrelics:'
+    loose(e, O + 'aredrite_chestplate', 5, 'magic', ['# #', 'AOA', '#A#'], ['+ *', 'AOA', 'AAA'])
+    loose(e, O + 'aredrite_leggings', 5, 'magic', ['#A#', '#O#', 'A A'], ['+A*', 'AOA', 'A A'])
+    AOC.expect('T5', 2, [O + 'aredrite_chestplate', O + 'aredrite_leggings'])
+  })
+  // SoulsCraft: Tarnished Legacy (Kole, Dec 16): exploring path. Every set and weapon needs a relic from a chest or a mob, so the tier price
+  // and a material from the dimension that tier opens are the only gates. The chestplate carries the tier price (no set bonus without it),
+  // the other three pieces only swap one ingredient for that dimension's material. Weapons pay the full tier price.
+  // Nagakiba and the Beasthunter Saif needed no relic at all; their Blood Loss burst (12% of max health) now asks for a Soul in a Bottle and tier 4.
+  T('soulscraft sets', ['soulscraft_tarnished_legacy'], e => {
+    let S = 'soulscraft_tarnished_legacy:'
+    // set, tier, dimension material, the letter of the plain ingredient it replaces in helmet/legs/boots
+    let SETS = [['night_rider', 2, 'aether:zanite_gemstone', 'S'], ['ronin', 2, 'aether:ambrosium_shard', 'S'],
+      ['tree_sentinel', 3, 'twilightforest:steeleaf_ingot', 'S'], ['crucible_knight_variant', 3, 'undergarden:froststeel_ingot', 'S'],
+      ['crucible_knight', 4, 'undergarden:forgotten_ingot', 'S'], ['blaidd', 4, 'twilightforest:knightmetal_ingot', 'S'],
+      ['malenia', 4, 'twilightforest:fiery_ingot', 'S'], ['black_knife', 4, 'minecraft:echo_shard', 'S'],
+      ['radahn', 5, 'minecraft:shulker_shell', 'I'], ['maliketh', 6, 'deeperdarker:soul_crystal', 'S']]
+    SETS.forEach(s => {
+      let set = s[0], tier = s[1], X = { item: s[2] }, k = s[3]
+      // chestplate: M M / MRM / MSM (radahn: G G / GRG / GIG); the plain ingredient k becomes the dimension material X
+      loose(e, S + set + '_chestplate', tier, 'found', ['# #', 'MRM', '#X#'], ['+ *', 'MRM', 'MXM'], j => {
+        let r = Object.keys(j.key).find(c => String(j.key[c].item).indexOf(S) === 0), m = Object.keys(j.key).find(c => c !== r && c !== k)
+        j.key = { R: j.key[r], M: j.key[m], X: X } // relic, plain metal, dimension material (Ronin calls its relic B)
+      })
+      ;['helmet', 'leggings', 'boots'].forEach(p => AOC.gate(e, S + set + '_' + p, j => { j.key[k] = X }))
+      AOC.expect('T' + tier, 2, [S + set + '_chestplate'])
+    })
+    // weapon, tier, dimension material, alone, together (letters: the mod's own; X = dimension material, Q = Soul in a Bottle)
+    let W = [['night_rider_glaive', 2, 'aether:zanite_gemstone', ['#IX', '#RI', 'B##'], ['+IX', '*RI', 'B  ']],
+      ['tree_sentinel_halberd', 3, 'twilightforest:steeleaf_ingot', ['#GX', '#RG', 'B##'], ['+GX', '*RG', 'B  ']],
+      ['tree_sentinel_shield', 3, 'twilightforest:steeleaf_ingot', ['#X#', 'GRG', '#G#'], ['+X*', 'GRG', ' G ']],
+      ['crucible_greatsword', 4, 'undergarden:forgotten_ingot', ['#N#', 'RNX', 'B##'], ['+NG', 'RNX', 'BG*']],
+      ['crucible_shield', 4, 'undergarden:forgotten_ingot', ['#N#', 'GRX', '#G#'], ['+N*', 'GRX', ' G ']],
+      ['blaidd_royal_greatsword', 4, 'twilightforest:knightmetal_ingot', ['#D#', '#RD', 'BX#'], ['+DD', 'IRD', 'BX*']],
+      ['nagakiba', 4, 'twilightforest:knightmetal_ingot', ['#QD', '#I#', 'B#X'], ['+QD', '*I ', 'B X']],
+      ['beasthunter_saif', 4, 'minecraft:echo_shard', ['IN#', 'XQ#', '#B#'], ['IN+', 'XQ*', ' B ']],
+      ['hand_of_malenia', 5, 'minecraft:shulker_shell', ['#GX', 'RG#', 'B##'], ['+GX', 'RG*', 'B  ']],
+      ['black_knife', 5, 'minecraft:shulker_shell', ['#XP', 'RN#', 'B##'], ['+XP', 'RN*', 'B  ']],
+      ['starscourge_greatsword', 5, 'minecraft:shulker_shell', ['#A#', 'XRN', 'B##'], ['+AN', 'XRN', 'B *']],
+      ['maliketh_black_blade', 6, 'deeperdarker:soul_crystal', ['#E#', 'RXN', 'B##'], ['+EN', 'RXN', 'B *']]]
+    W.forEach(w => loose(e, S + w[0], w[1], 'found', w[3], w[4], j => { j.key.X = { item: w[2] }; j.key.Q = { item: S + 'soul_in_a_bottle' } }))
+    W.forEach(w => AOC.expect('T' + w[1], 2, [S + w[0]]))
   })
   T('tempad door', ['tempad'], e => { // a two-way door, also between dimensions, for copper and iron
     loose(e, 'tempad:timedoor_projector', 5, 'magic', ['cc#', '#EC', '#I#'], ['cc*', 'gEC', 'I+I'])
@@ -152,6 +200,11 @@
     loose(e, 'extendedae:assembler_matrix_frame', 5, 'tech', ['#L#', 'LML', '#L#'], ['+LQ', 'LML', 'QL*'], j => { j.result.count = 2 }) // one matrix needs many frames
     loose(e, 'extendedae:cobblestone_cell', 6, 'tech', ['#L#', 'WXW', '#I#'], ['+L*', 'WXW', 'III']) // endless cobblestone at any speed
     AOC.expect('T6', 2, ['extendedae:assembler_matrix_frame', 'extendedae:infinity_cobblestone_cell'])
+  })
+  T('oathbound sin weapons', ['oathboundrelics'], e => { // the strongest gear in the mod, each with a heavy drawback
+    let O = 'oathboundrelics:', sins = ['lethargic_greatsword', 'vanitys_edge', 'covetfang', 'ruinwake', 'heartseeker']
+    sins.forEach(s => loose(e, O + s, 6, 'magic', ['#V#', 'TIT', '#N#'], ['+V*', 'TIT', 'VNV']))
+    AOC.expect('T6', 2, sins.map(s => O + s))
   })
   T('tempad', ['tempad'], e => {
     loose(e, 'tempad:tempad', 6, 'magic', ['#G#', 'QER', '#B#'], ['+G*', 'QER', 'TBT'])

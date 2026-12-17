@@ -2052,7 +2052,7 @@
 					id: "584C53727E42FF84"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(irons_spellbooks:portal_frame)item(tempad:timedoor_projector)item(reliquary:ender_staff)item(reliquary:rending_gale))"
+							"ftbfiltersystem:filter": "or(item(irons_spellbooks:portal_frame)item(tempad:timedoor_projector))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"

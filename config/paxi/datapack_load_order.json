@@ -1,12 +1,13 @@
 {
-  "loadOrder": [
-    "sky_land_0.01",
-    "biome_weights",
-    "idas_small",
-    "mss_sky",
-    "drink_balance",
-    "balance_fixes",
-    "skill_trees",
-    "structure_spacing"
-  ]
+    "loadOrder":  [
+                      "sky_land_0.01",
+                      "biome_weights",
+                      "idas_small",
+                      "mss_sky",
+                      "drink_balance",
+                      "balance_fixes",
+                      "skill_trees",
+                      "apotheosis_balance",
+                      "structure_spacing"
+                  ]
 }

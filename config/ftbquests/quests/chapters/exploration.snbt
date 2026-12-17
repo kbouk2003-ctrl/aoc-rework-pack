@@ -141,6 +141,55 @@
 				"38D6DE63325E6413"
 			]
 			hide_dependency_lines: true
+			id: "7FE38A976D6DC787"
+			rewards: [
+				{
+					id: "60BFA66BAC7DDE4B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "75393E7496D530A3"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "55E06FED2CFE74E2"
+					item: {
+						count: 32
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "6B966141C12B29E8"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "362F3AC15617D621"
+					item: {
+						count: 1
+						id: "explorerscompass:explorerscompass"
+					}
+					type: "item"
+				}
+			]
+			x: 9.72d
+			y: -0.84d
+		}
+		{
+			dependencies: [
+				"38D6DE63325E6413"
+			]
+			hide_dependency_lines: true
 			icon: {
 				id: "lootr:lootr_chest"
 			}
@@ -469,6 +518,9 @@
 			progression_mode: "linear"
 		}
 		{
+			dependencies: [
+				"7FE38A976D6DC787"
+			]
 			hide_dependency_lines: true
 			id: "3E5181C881FA5B51"
 			rewards: [
@@ -489,6 +541,9 @@
 			y: -2.64d
 		}
 		{
+			dependencies: [
+				"7FE38A976D6DC787"
+			]
 			hide_dependency_lines: true
 			id: "6F94CB102E20BA17"
 			rewards: [
@@ -509,6 +564,9 @@
 			y: -1.44d
 		}
 		{
+			dependencies: [
+				"7FE38A976D6DC787"
+			]
 			hide_dependency_lines: true
 			id: "38A094CF57376510"
 			rewards: [
@@ -529,6 +587,9 @@
 			y: -0.24d
 		}
 		{
+			dependencies: [
+				"7FE38A976D6DC787"
+			]
 			hide_dependency_lines: true
 			id: "22BC7CBECEC3DA94"
 			rewards: [
@@ -549,6 +610,9 @@
 			y: 0.96d
 		}
 		{
+			dependencies: [
+				"7FE38A976D6DC787"
+			]
 			hide_dependency_lines: true
 			id: "7AD46535B5DE1039"
 			rewards: [
@@ -569,6 +633,9 @@
 			y: -2.64d
 		}
 		{
+			dependencies: [
+				"7FE38A976D6DC787"
+			]
 			hide_dependency_lines: true
 			id: "71EAB4875A7AFAA3"
 			rewards: [
@@ -589,6 +656,9 @@
 			y: -1.44d
 		}
 		{
+			dependencies: [
+				"7FE38A976D6DC787"
+			]
 			hide_dependency_lines: true
 			id: "4190E0E6216E5AD5"
 			rewards: [
@@ -652,6 +722,52 @@
 			]
 			x: 4.86d
 			y: -3.4d
+		}
+		{
+			dependencies: [
+				"3E5181C881FA5B51"
+				"6F94CB102E20BA17"
+				"38A094CF57376510"
+				"22BC7CBECEC3DA94"
+				"7AD46535B5DE1039"
+				"71EAB4875A7AFAA3"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "5BA43F969FD2E888"
+			rewards: [
+				{
+					id: "293C2C08DCC0A4FD"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "50B1D491F8D79669"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "53905E4DFBFD3CC7"
+					item: {
+						count: 8
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "72AC85DE7A96771F"
+					type: "checkmark"
+				}
+			]
+			x: 12.42d
+			y: 0.96d
+			progression_mode: "linear"
 		}
 		{
 			dependencies: [
@@ -861,6 +977,7 @@
 		}
 		{
 			dependencies: [
+				"7FE38A976D6DC787"
 				"37D18E9128EA6F15"
 				"3E5181C881FA5B51"
 				"6F94CB102E20BA17"
@@ -922,6 +1039,7 @@
 			dependencies: [
 				"38D6DE63325E6413"
 				"22E2E4CAE2E08266"
+				"7FE38A976D6DC787"
 				"37D18E9128EA6F15"
 				"4F0054BB38282CD4"
 				"7AF1A969DA43931E"
@@ -942,6 +1060,7 @@
 				"71EAB4875A7AFAA3"
 				"4190E0E6216E5AD5"
 				"2DD63C984B4FE0AF"
+				"5BA43F969FD2E888"
 				"152BC6156B9160FE"
 				"481EF74B3FB6D50E"
 				"2D658F9FFFC81681"
@@ -952,7 +1071,7 @@
 				id: "minecraft:nether_star"
 			}
 			id: "6C201E3A54AF0883"
-			min_required_dependencies: 24
+			min_required_dependencies: 26
 			progression_mode: "linear"
 			rewards: [
 				{

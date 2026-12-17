@@ -1,0 +1,34 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "oathboundrelics:pilgrims_thorn",
+     "weight": 6
+    },
+    {
+     "type": "minecraft:item",
+     "name": "oathboundrelics:vulture_charm",
+     "weight": 6
+    },
+    {
+     "type": "minecraft:item",
+     "name": "oathboundrelics:executioners_coin",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "oathboundrelics:phial_of_quenched_embers",
+     "weight": 3
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 17
+    }
+   ]
+  }
+ ]
+}
