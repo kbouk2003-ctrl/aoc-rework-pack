@@ -11,3 +11,8 @@ hash = "f626fd4628e3ac45dffa622f2f75053dffdd596c03f2aed27b521389414528c9485cabb5
 [update.modrinth]
 mod-id = "KKb9KQzX"
 version = "VdqhROhV"
+
+[option]
+optional = true
+default = true
+description = "Dynamic lights on Sable ships. Needs LambDynamicLights: untick it whenever LambDynamicLights is off."

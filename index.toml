@@ -7038,6 +7038,11 @@ hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
 metafile = true
 
 [[files]]
+file = "mods/cirrus.pw.toml"
+hash = "39880b2866ea42fb9a885b4e82bd3f06e4a439f39dc0cd9d5b53f879c1e3e308"
+metafile = true
+
+[[files]]
 file = "mods/clientcrafting-1-21-2-1.pw.toml"
 hash = "c4222841169214cd4db3ee2347e3d41a0eb9451e6b09f80d0e2739f25b5ddd44"
 metafile = true
@@ -7499,7 +7504,7 @@ metafile = true
 
 [[files]]
 file = "mods/emf-compat-core-neoforge-1-21-1-2-4-0.pw.toml"
-hash = "02da0e08e5e62158b20f6c613562a273d5561d0e55340885049d4d09d701b94e"
+hash = "0c37d091cef299bc5e7f543b550f8a133cf526218793340e49ac7b3e02f937c4"
 metafile = true
 
 [[files]]
@@ -7514,12 +7519,12 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features-3-3-12-1-21-neoforge.pw.toml"
-hash = "c875585a3269432ba23b379665cb287bd88517c7dbc1a22d0b5df9294f0a2ba4"
+hash = "8ef5c914736ee462e0412bf03154efdff2aef0c441a611b788c9d69b4a19fea5"
 metafile = true
 
 [[files]]
 file = "mods/entity-texture-features-7-2-7-1-21-neoforge.pw.toml"
-hash = "ed1b9c3018ec4e6afbaafd1544138a4f11bc211683ecf9c5d28b42553f60e8c7"
+hash = "cca5dcad6b8f873fbf5edba9b6f6cd197b615f01050e4fb5f8adef7a3fd44daf"
 metafile = true
 
 [[files]]
@@ -8038,7 +8043,7 @@ metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights-4-8-11-1-21-1.pw.toml"
-hash = "ebf0dae777cc19c354a662dc8144009dff7269b2d05624b4591fcb7de56fc14e"
+hash = "90866e806f51e385725c0348ed922da69df2b95fd8763299a32cb6565a0fdf02"
 metafile = true
 
 [[files]]
@@ -8283,7 +8288,7 @@ metafile = true
 
 [[files]]
 file = "mods/particular-reforged.pw.toml"
-hash = "db41a7c1468ea4b50fbcb2635c299620e4564d9cc7b363f0f1e116cc4db827ed"
+hash = "9ebba3d9ede95f5cdbfdaac7f6ca91cf5878cd532e65b03c2c2ec5877af95e88"
 metafile = true
 
 [[files]]
@@ -8358,7 +8363,7 @@ metafile = true
 
 [[files]]
 file = "mods/pretty-rain.pw.toml"
-hash = "8319748b7c1a39462d159ed94da5c972b99958628c776be8d7c1e4c48fdaa5eb"
+hash = "29cc63c5a6cf7cfad494a6ff1047e2f1821ec00b95898320e463dac690b0ec4e"
 metafile = true
 
 [[files]]
@@ -8453,7 +8458,7 @@ metafile = true
 
 [[files]]
 file = "mods/roxy-1-21-1-neoforge-0-4-1.pw.toml"
-hash = "4d80d6f355e734640af943e967c8c002d4e39eac4bf01cf13dced92e8ba16db4"
+hash = "9021f1dabf741209c6af30d3a8dbc9d4aebdc0dbcae7abf8164e9835a1bf81f2"
 metafile = true
 
 [[files]]
@@ -8472,7 +8477,7 @@ hash = "c1f403aad4983446ee5635cc12bf3d91b0b9fc9367c8b650253932498515ade7"
 
 [[files]]
 file = "mods/sable-dynamic-lights-1-21-1-1-0-0.pw.toml"
-hash = "1c8fe04714ba2e1fb10dbf5ededa4563d96794b760481af801cc5496dec9240b"
+hash = "b0dfd96a0abb31aae6f6f99b03ca1efa07e04837e25126b2359c712ba6f499eb"
 metafile = true
 
 [[files]]
@@ -8627,7 +8632,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound-physics-remastered-neoforge-1-21-1-1-5-2.pw.toml"
-hash = "848923e74def7cd3996f95ac7f6a9c3fe47c3030f43ae650a74b0a77df96ee49"
+hash = "6947e1e0836ccdc56952b87cc10f45ef0f9f4979a6e470e0230ec7d2cf1b373b"
 metafile = true
 
 [[files]]
@@ -8727,7 +8732,7 @@ metafile = true
 
 [[files]]
 file = "mods/touch-n-motion-neoforge-1-21-1-1-0-5.pw.toml"
-hash = "36b429b6ff75b19e4a553acdf9dc24ccf1f9c10a1c1fd8bcaec2449a15e51be3"
+hash = "1178df91398a010b20c37e3e4c0bf6b272c7f60c229b7e1b8527fa06be3b33dd"
 metafile = true
 
 [[files]]
@@ -8782,7 +8787,7 @@ metafile = true
 
 [[files]]
 file = "mods/voxy-0-2-16-beta-1-21-11.pw.toml"
-hash = "1b15aa249e728fe7af88899bfa08ca4a7a629b0f440750138f74a9b36c607292"
+hash = "0f5e9317c4c8bc500b0064e6356ef9790ce4968358a6156d4568db39edf6eef7"
 metafile = true
 
 [[files]]

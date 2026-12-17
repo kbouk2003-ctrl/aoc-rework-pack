@@ -11,3 +11,8 @@ hash = "08928236e3bb873a2c2857f0eca950198c9a85ecaf7f6a44c93042bbb2911fcd15dcc38f
 [update.modrinth]
 mod-id = "hbGct5uU"
 version = "upzqIWB0"
+
+[option]
+optional = true
+default = true
+description = "Support for EMF. Touch'n Motion needs it: untick both together with EMF."

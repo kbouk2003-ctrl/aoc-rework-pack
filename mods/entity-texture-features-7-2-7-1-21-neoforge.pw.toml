@@ -11,3 +11,8 @@ hash = "eca787ad7c15819f9cb14e29a3748b49d0d2a6af01e3a18295293ccacac636090bf71d67
 [update.modrinth]
 mod-id = "BVzZfTc1"
 version = "1DVPB3a4"
+
+[option]
+optional = true
+default = true
+description = "Custom mob textures (ETF). EMF needs it: untick it only together with EMF."

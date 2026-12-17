@@ -11,3 +11,8 @@ mode = "metadata:curseforge"
 [update.curseforge]
 file-id = 9524859
 project-id = 1734204
+
+[option]
+optional = true
+default = true
+description = "Small hand and touch animations. Needs EMF: untick it whenever EMF is off."

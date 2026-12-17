@@ -11,3 +11,8 @@ hash = "387a6dcd59ea51834b5cc9b53f78b3825b4e3616a640c2c694b89d74962ea653d35d2b03
 [update.modrinth]
 mod-id = "pYFUU6cq"
 version = "cmqHOCrO"
+
+[option]
+optional = true
+default = true
+description = "Extra leaf, water and fire particles."

@@ -11,3 +11,8 @@ hash = "ed9d4257e43ca4eeb6cf2c0188f0f359c4b90f84650bba44971a1e7b2d4470f9113d46fc
 [update.modrinth]
 mod-id = "Ap78bKTp"
 version = "VnJRhuAn"
+
+[option]
+optional = true
+default = true
+description = "Needed by Voxy. Keep it the same as Voxy."
