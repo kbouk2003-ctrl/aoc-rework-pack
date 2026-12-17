@@ -26,16 +26,16 @@
    "max": 0.027
   },
   "apotheosis:rare": {
-   "min": 0.017,
-   "max": 0.034
+   "min": 0.02,
+   "max": 0.03
   },
   "apotheosis:epic": {
-   "min": 0.027,
-   "max": 0.044
+   "min": 0.03,
+   "max": 0.04
   },
   "apotheosis:mythic": {
-   "min": 0.034,
-   "max": 0.051
+   "min": 0.03,
+   "max": 0.05
   }
  }
 }

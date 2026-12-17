@@ -3466,7 +3466,7 @@ hash = "08d9c8516bbcebc50f77a36f9dc03b2e023494e0b8ce9169e4971cb64ba6d458"
 
 [[files]]
 file = "config/paxi/datapacks/apotheosis_balance/data/apotheosis/affixes/armor/attribute/windswept.json"
-hash = "088b73f963a79e356c76c7fb3862d2e517fc1946500290a571857c3cfbb80f27"
+hash = "446e70d82dc9c92b63cad2ed6d8fa09bf47f0fe396623a039641cbee87330689"
 
 [[files]]
 file = "config/paxi/datapacks/apotheosis_balance/data/apotheosis/affixes/melee/attribute/giant_slaying.json"
@@ -3478,7 +3478,7 @@ hash = "88fb61b808d1c64dd67d1f2013063eb814b0e0ffd8cffd7bcea0b2b400df7085"
 
 [[files]]
 file = "config/paxi/datapacks/apotheosis_balance/data/apotheosis/affixes/melee/attribute/graceful.json"
-hash = "3ebce36a7ee6522b8877e811afd46a2e4c62c3bf79eec9f0b2ac6b400d580abc"
+hash = "0b9b0004e062dda6f4317c7028a19744ab67448d4ccc96c4232e04fe8de230de"
 
 [[files]]
 file = "config/paxi/datapacks/apotheosis_balance/data/apotheosis/affixes/melee/attribute/infernal.json"
@@ -3486,15 +3486,15 @@ hash = "f0c3f0ef5ac2e040aa0ff666e1e093cfe4ff5fee89a339ab5f6a42462e97832f"
 
 [[files]]
 file = "config/paxi/datapacks/apotheosis_balance/data/apotheosis/affixes/melee/attribute/intricate.json"
-hash = "4463289261bfcb9c2d34ae0af79e397109c58bf09da98a22521071b6b2ca3628"
+hash = "6409d7efbe9243da37ca2194008799eacb82bcba86ca7b47a20346f3c0adb2cd"
 
 [[files]]
 file = "config/paxi/datapacks/apotheosis_balance/data/apotheosis/affixes/melee/attribute/lacerating.json"
-hash = "c6b6941e5d94a4ee143d43898ae7d29bbfa22c0d1d1377a87bc1b19278dcac43"
+hash = "f45d69510bbed2e98127fa2f01f4fcbe31d8775a575ae8a5309e94905fad70c6"
 
 [[files]]
 file = "config/paxi/datapacks/apotheosis_balance/data/apotheosis/affixes/melee/attribute/murderous.json"
-hash = "df916d115e82617ae533ef4a6da81758758a1d75aba3816af02cc9824e6d00d0"
+hash = "a8e36f9e120b857c79f314ed4618b2cd304957c878483eea39e578e37c84f2da"
 
 [[files]]
 file = "config/paxi/datapacks/apotheosis_balance/data/apotheosis/affixes/melee/attribute/piercing.json"
@@ -3502,7 +3502,7 @@ hash = "bd638a128ec5e4ecba0ecbbff7465a83b106629c3c026fbfc27fe46567a7c4cc"
 
 [[files]]
 file = "config/paxi/datapacks/apotheosis_balance/data/apotheosis/affixes/melee/attribute/vampiric.json"
-hash = "9afc3574d2ae4e75143f419e1e59bb4e5c2fafb2d77d34baa9969a56cf2ebacf"
+hash = "f27ddfd4e86b7acc23d019cd409356ab34f2a780697ff6c67e6a1662286398a7"
 
 [[files]]
 file = "config/paxi/datapacks/apotheosis_balance/data/apotheosis/affixes/melee/attribute/violent.json"
@@ -3518,7 +3518,7 @@ hash = "d8f554a23cb5c0fad9a2de42d77c9205538bc85fe6f60392e08624678df15606"
 
 [[files]]
 file = "config/paxi/datapacks/apotheosis_balance/data/apotheosis/affixes/ranged/attribute/windswept.json"
-hash = "9f2fc9d312b8f9b158b259d69b0dafcd1ecd2d963e3f64d0daef4ecd1fcbc224"
+hash = "3ed88f12c2cd5f89bdc3cf29888549949f40f9d15f2fee8935df1df41e4bb2f6"
 
 [[files]]
 file = "config/paxi/datapacks/apotheosis_balance/data/apotheosis/affixes/ranged/enchantment/prosperous.json"

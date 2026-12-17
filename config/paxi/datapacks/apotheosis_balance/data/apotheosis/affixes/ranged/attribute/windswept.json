@@ -20,11 +20,11 @@
    "max": 0.125
   },
   "apotheosis:uncommon": {
-   "min": 0.075,
+   "min": 0.08,
    "max": 0.15
   },
   "apotheosis:rare": {
-   "min": 0.075,
+   "min": 0.08,
    "max": 0.15
   },
   "apotheosis:epic": {

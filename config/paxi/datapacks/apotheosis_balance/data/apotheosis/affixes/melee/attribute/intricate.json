@@ -17,24 +17,24 @@
  "operation": "add_value",
  "values": {
   "apotheosis:common": {
-   "min": 0.055,
+   "min": 0.06,
    "max": 0.11
   },
   "apotheosis:uncommon": {
-   "min": 0.055,
+   "min": 0.06,
    "max": 0.11
   },
   "apotheosis:rare": {
-   "min": 0.055,
-   "max": 0.138
+   "min": 0.06,
+   "max": 0.14
   },
   "apotheosis:epic": {
    "min": 0.083,
    "max": 0.193
   },
   "apotheosis:mythic": {
-   "min": 0.138,
-   "max": 0.303
+   "min": 0.14,
+   "max": 0.3
   }
  }
 }
