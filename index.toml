@@ -158,7 +158,7 @@ hash = "9923b77b07293c6ae5363fde993daa3597423ded51756528d2830c01a5f716ea"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "c40f3b84260f5c33dca48a8cbe006954fb39c994f59dee849386939e5992ab23"
+hash = "fa425b6a6359adc7a5286030021678aba4e9edf461ca1a6f151bb77f214d29e9"
 
 [[files]]
 file = "config/beachparty-common.toml"
@@ -930,7 +930,7 @@ hash = "ddd1988807e1f67594a83ffda79dc378ecb5575a891339ec1bb469ab397b9833"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aeronautics.snbt"
-hash = "3ecf5c2147cb2dfec1d6e8d4ecbc700ef39c3f332404ea3daecf24e88f03c57c"
+hash = "6f5617ea41efa939ada2ee4cd5e0b50b9585c357c71bc9c4cbe05303285984e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aeronautics_addons.snbt"
@@ -950,7 +950,7 @@ hash = "6b06f32b9e31c2f95e8323ca9e65584fedef2b9fc3889d4a98154989613eb605"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "7749ed9a215065fef09d9f0ea4f7511d93f4c1b6bb67180f0ab9b521787f3a3a"
+hash = "193781e32f6d9f2f9c3513aa9522978e4fea93160f1e85e671c1cdf2f9a82cf7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bits.snbt"
@@ -998,7 +998,7 @@ hash = "a56ac483269526736fe8e6e5cbe320bacd6adaef82a224021459dc114a4cb6a8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/eandesite_age.snbt"
-hash = "0f60b65d45c0674134097b9b19b3d651e6902a055c574026d73d8bf0257ea646"
+hash = "681b94c9269e77cf874ee1f64ea92768e86413b29ede60bac31c373a34ccdf2f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ebrass_age.snbt"
@@ -1010,7 +1010,7 @@ hash = "c1df40a581ebb37a087b2424f7a444cea478c5a900714c551bc52a1e9ae20734"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/egetting_started.snbt"
-hash = "e6d7f90664c086a0fe1ec15355ece079be1f0c9b55534da247c1ad64f5dcc1d6"
+hash = "d9dd16649aeafb9ac4caa79ed16bc7edfaeea789b054fce854967159de948e63"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/elocomotive_age.snbt"
@@ -1182,7 +1182,7 @@ hash = "6b47478d923be2262f3332b5e41d64911b0241e4edbcac5d5613b6f3f1fc6664"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "e534c107fce297ba8816cd6b381830341feec289c8e0376288575db8f43dbdb7"
+hash = "dff0dbd801c0242983e2140e8c5bf904a9d2c71ffe0947b29e13842ff1da59c7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
@@ -3742,7 +3742,7 @@ hash = "95cd048c0bc509f752ea1ba208990fcaae8975b07de9dbeab284686efb5e15a8"
 
 [[files]]
 file = "config/paxi/datapacks/biome_weights/pack.mcmeta"
-hash = "9c4204d00a9c080f9b7ddd62bdcd5e6e041d144d1fee16583c35201e6c5702c4"
+hash = "2d126ec45c3461ba790c3128c975badd55a5b9fa0dfd7ad39d9fe285d500dbe3"
 
 [[files]]
 file = "config/paxi/datapacks/charcoal_to_coal_1.21.zip"
@@ -4550,7 +4550,7 @@ hash = "2be80b6ad23e69be146381c928277b41e741371af5b80f6046d9ce46214cf697"
 
 [[files]]
 file = "config/paxi/datapacks/skill_trees/data/aoc/function/skills/respec.mcfunction"
-hash = "84cfc87d1ca94ad476491500bf646035c119e8f396bc84f6f3140cbac9f1f527"
+hash = "2513adf1ebc6190f151490d2895ddcf945f44b3e93fe719581686185144406e0"
 
 [[files]]
 file = "config/paxi/datapacks/skill_trees/data/aoc/function/skills/shared_table.mcfunction"
@@ -4598,7 +4598,7 @@ hash = "f68198f677e78c7f20e0f90fe2833c1e02e12cc921a054850c53cb6814bc2dd5"
 
 [[files]]
 file = "config/paxi/datapacks/skill_trees/data/aoc/puffish_skills/categories/arcane/definitions.json"
-hash = "fe66729bfb7238d24f425665afcece47455f3ccef6886e7a183ec7cd3395f1cc"
+hash = "e7fa4fe8e0438835afb42b7bf95a08f9ee79cd4dd89d1751b2ae6ed57480feee"
 
 [[files]]
 file = "config/paxi/datapacks/skill_trees/data/aoc/puffish_skills/categories/arcane/experience.json"
@@ -5398,7 +5398,7 @@ hash = "b09b2e0e4c9e9c4aa9d9e91a58a3f154f9dba4199a328906adf121cc42f5e5b2"
 
 [[files]]
 file = "config/paxi/datapacks/sky_land_0.01/pack.mcmeta"
-hash = "6dc44b164e4f95fea2de47f241843fcfe01ea91ca68bbb52bf7fffb4e9a802d4"
+hash = "beedbe360de77f971d3f6ea3337c4e2638afccda3b1079ba67aad2f1b0df7bc7"
 
 [[files]]
 file = "config/paxi/datapacks/structure_spacing/data/apotheosis/worldgen/structure_set/towers.json"
@@ -6002,7 +6002,7 @@ hash = "d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "462fd55577d2b35ec40c00e8539c3d5c74244961e8f819466930b14e9de13e32"
+hash = "5f6425215e953246c415ca1c736d7c01dcabaad0953e9070e50c25d2aa3a92fc"
 
 [[files]]
 file = "config/stockmarket-server.toml"
@@ -6510,7 +6510,11 @@ hash = "323b924cc1b248cb7838c400fda4ef92b5b8944487aea609af0e8d0a8e274e5b"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/logo.png"
-hash = "46cb95e28feb4e3ab6982a393fe46f360fe5ce9bc9562f95ca2f7de8f64d44cc"
+hash = "07edde741f468a950cd3c1e2ed3d7c23725b99db92e17b5debf57e0f9dba8f7b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/logo_icon.png"
+hash = "33d9904b374948cd61126900e1aac3bc60716adf6bce3f014bb2e9be5f443715"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/modular_bees_end.png"
@@ -6730,11 +6734,11 @@ hash = "a2726adf7646fdee7e951ae15cf40737e41b04d098e04fa24eafaeaaead52833"
 
 [[files]]
 file = "kubejs/server_scripts/new_mods.js"
-hash = "332b0cbd66300be7aacbf482be4ea3ab07d7ab417a91c03028aaf3e895d5712c"
+hash = "78bf5f8cb6d499263c7449bd710b69f37ff1b55239d31d53745c242ab1ea9f8a"
 
 [[files]]
 file = "kubejs/server_scripts/rule_breakers.js"
-hash = "249cd1ba751394f283d945289ea30daa1acc7651c22891dc7850dd564a9d7653"
+hash = "036136131e1898e7a434988f994f67f7809a784c0a02a2e7c6681282259e05bb"
 
 [[files]]
 file = "kubejs/server_scripts/skills.js"
@@ -6750,7 +6754,7 @@ hash = "6c16f4632dba499e613c4ab62a803d14886986a509cfe24c7907e93b90a5a5b1"
 
 [[files]]
 file = "kubejs/server_scripts/tiers.js"
-hash = "89d8f90e4027bd7dc0cbbe60e53efc4f171a9e5ce040dd9f244374e62cc7138f"
+hash = "199f168521b2de82ba2249e48bdfb853f51beb223e5ab7bca187443e61870c14"
 
 [[files]]
 file = "kubejs/server_scripts/zz_selfcheck.js"
@@ -7459,6 +7463,11 @@ hash = "e9ecdd87df399e91e4343deff874600e99fad4aa87468eaa5e8f707332c20dcf"
 metafile = true
 
 [[files]]
+file = "mods/dimensional-dungeons.pw.toml"
+hash = "9264c185d29abc76263359eddf04f6ac5cc8405fda958e5f78c99d9f33d2de78"
+metafile = true
+
+[[files]]
 file = "mods/discerning-the-eldritch.pw.toml"
 hash = "e8fa3be30b026a6d742bda31ddebfad6edec6f3c666dfdf27ad6843715f9fecd"
 metafile = true
@@ -7556,6 +7565,11 @@ metafile = true
 [[files]]
 file = "mods/escalated-1-3-2-mc-1-21-1.pw.toml"
 hash = "528ae7ee97068e0250282f449ee8224ff6f3dfd3b66c50d7651590b43080c7a8"
+metafile = true
+
+[[files]]
+file = "mods/eternal-starlight.pw.toml"
+hash = "fbaa597e45fb0282081045515e512b2b92837d6f10a00ad467c9759aad803d99"
 metafile = true
 
 [[files]]

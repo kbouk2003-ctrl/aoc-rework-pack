@@ -17,10 +17,10 @@
       found: ['apotheosis:luminous_crystal_shard', 'twilightforest:steeleaf_ingot', 'undergarden:froststeel_ingot', 'twilightforest:naga_scale', 'cataclysm:ancient_metal_ingot'] },
     4: { tech: ['petrochem:plastic_bucket', 'createcraftedbeginning:end_alloy_block', 'createcasing:chorium_ingot'],
       magic: ['irons_spellbooks:mithril_ingot', 'forbidden_arcanus:obsidiansteel_ingot'],
-      found: ['apotheosis:arcane_sands', 'minecraft:echo_shard', 'twilightforest:knightmetal_ingot', 'undergarden:forgotten_ingot', 'twilightforest:fiery_ingot', 'cataclysm:cursium_ingot', 'cataclysm:essence_of_the_storm'] },
+      found: ['apotheosis:arcane_sands', 'minecraft:echo_shard', 'twilightforest:knightmetal_ingot', 'undergarden:forgotten_ingot', 'twilightforest:fiery_ingot', 'cataclysm:cursium_ingot', 'cataclysm:essence_of_the_storm', 'eternal_starlight:deepsilver_ingot', 'eternal_starlight:aethersent_ingot', 'eternal_starlight:thermal_springstone_ingot', 'eternal_starlight:glacite_shard', 'eternal_starlight:amaramber_ingot', 'eternal_starlight:thioquartz_shard', 'hazennstuff:chlorophyte_ingot', 'hazennstuff:dreadstone', 'hazennstuff:solar_core'] },
     5: { tech: ['justdirethings:celestigem_block', 'create_riftborne:noctite_ingot'],
       magic: ['forbidden_arcanus:stellarite_piece'],
-      found: ['apotheosis:godforged_pearl', 'cataclysm:witherite_block', 'deeperdarker:soul_crystal', 'cataclysm:abyssal_egg'] },
+      found: ['apotheosis:godforged_pearl', 'cataclysm:witherite_block', 'deeperdarker:soul_crystal', 'cataclysm:abyssal_egg', 'eternal_starlight:golem_steel_ingot', 'eternal_starlight:unrealium_ingot'] },
     6: { tech: ['justdirethings:eclipsealloy_block', 'create:shadow_steel', 'create:refined_radiance'],
       magic: ['forbidden_arcanus:eternal_stella'],
       found: ['irons_spellbooks:pyrium_ingot', 'discerning_the_eldritch:starmetal_ingot', 'cataclysm:ignitium_ingot', 'cataclysm:monstrous_horn', 'cataclysm:sandstorm_in_a_bottle'] }

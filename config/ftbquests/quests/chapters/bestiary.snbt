@@ -1006,7 +1006,7 @@
 				"77265A13D166CC50"
 			]
 			icon: {
-				id: "hybrid_aquatic:goldfish_spawn_egg"
+				id: "hybrid_aquatic:trout_spawn_egg"
 			}
 			id: "6F8095727F533056"
 			rewards: [
@@ -1021,7 +1021,7 @@
 					id: "64F7C6BF115AD4B5"
 					observe_type: 5
 					timer: 0L
-					to_observe: "hybrid_aquatic:goldfish"
+					to_observe: "hybrid_aquatic:trout"
 					type: "observation"
 				}
 				{

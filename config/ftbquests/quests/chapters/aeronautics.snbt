@@ -693,7 +693,7 @@
 					id: "0C0AE67B41C9D111"
 					item: {
 						count: 1
-						id: "dndecor:industrial_plating_block"
+						id: "create:industrial_iron_block"
 					}
 					type: "item"
 				}

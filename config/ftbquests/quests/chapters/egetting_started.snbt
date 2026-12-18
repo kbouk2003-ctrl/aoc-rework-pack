@@ -24,7 +24,7 @@
 		{
 			icon: {
 				components: {
-					"ftbquests:icon": "allofcreate:textures/logo_full.png"
+					"ftbquests:icon": "kubejs:textures/quest/logo_icon.png"
 				}
 				id: "ftbquests:custom_icon"
 			}

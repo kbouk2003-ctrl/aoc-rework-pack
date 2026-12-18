@@ -50,6 +50,12 @@
   AOC.recipes('steel without heat', ['hazentouvelib', 'petrochem'], e => { // a plain furnace made steel from crude metal, so the hot mixer and the Clibano had no use
     AOC.remove(e, ['hazentouvelib:smelting/steel_ingot_from_smelting_crude_metal', 'hazentouvelib:smelting/blasting/steel_ingot_from_blasting_crude_metal'])
   })
+  AOC.recipes('hazen steel without heat', ['hazennstuff', 'petrochem'], e => { // the same loophole in Hazen 'N Stuff: 4 iron and 4 coal, then a furnace. Almost Unified turns it into Petrochem steel
+    AOC.remove(e, ['minecraft:steel_ingot_from_smelting_crude_metal', 'minecraft:steel_ingot_from_blasting_crude_metal'])
+  })
+  AOC.recipes('starlight netherite', ['eternal_starlight'], e => { // its alloy furnace made netherite from 2 scrap and 4 gold, half the scrap of the smithing table
+    AOC.remove(e, ['eternal_starlight:alloy/netherite'])
+  })
   AOC.recipes('blaze rod loop', ['create'], e => { // one rod crushed into powder came back as up to 3 rods
     AOC.gate(e, 'create:mixing/blaze_rod_mixing', j => { j.ingredients = [{ item: 'minecraft:slime_ball' }].concat([1, 2, 3, 4].map(() => ({ item: 'minecraft:blaze_powder' }))) })
   })

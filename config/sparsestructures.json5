@@ -21,6 +21,10 @@
       "structure": "minecraft:mansion",
       "factor": 4
     },
+    // Eternal Starlight: normal spacing inside its own dimension (Kole, Dec 18). Overworld portal ruins stay sparse.
+    { "structure": "eternal_starlight:cursed_garden", "factor": 1 },
+    { "structure": "eternal_starlight:golem_forge", "factor": 1 },
+    { "structure": "eternal_starlight:stranghoul_den", "factor": 1 },
     // add the structures you want to modify in the format:
     // (don't forget to remove "//", and use dots for decimal numbers)
     //

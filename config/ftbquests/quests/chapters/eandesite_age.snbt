@@ -1246,8 +1246,11 @@
 				{
 					id: "32E5863865CD0884"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(create:mechanical_piston)item(create:sticky_mechanical_piston))"
+						}
 						count: 1
-						id: "create:sticky_mechanical_piston"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}

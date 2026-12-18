@@ -735,7 +735,7 @@
    "color": "#b77cff"
   },
   "description": "Everything you summon hits 25% harder",
-  "extra_description": "Works for all summon spells, whatever their school.",
+  "extra_description": "Works for all summon spells, whatever their school, and for summoner minions and sentries.",
   "icon": {
    "type": "item",
    "data": {
@@ -757,6 +757,15 @@
     "type": "puffish_skills:attribute",
     "data": {
      "attribute": "irons_spellbooks:summon_damage",
+     "value": 0.25,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "summoner:summon_damage",
      "value": 0.25,
      "operation": "add_multiplied_base"
     },

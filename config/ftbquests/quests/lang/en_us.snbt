@@ -78,7 +78,7 @@
 	quest.05422CBF447A8BB8.quest_subtitle: "An early-game, single-use connector that breaks when the network is overstressed"
 	quest.05422CBF447A8BB8.title: "&6Shear Pin"
 	quest.05C16E90B3E6304E.quest_desc: [
-		"Needs to rotate at at least &630 RPM&r to function."
+		"Needs to rotate at least &630 RPM&r to function."
 	]
 	quest.05C16E90B3E6304E.quest_subtitle: "A &6Mechanical Mixer&r can autocraft shapeless recipes as well as mix things like potions"
 	quest.0609D97DEB6E48BF.quest_subtitle: "An &6Encased Chain Drive&r allows for multiple parallel rotational outputs, and to change the axis of the rotational output once"
@@ -93,11 +93,11 @@
 	quest.08EA1AEF6AB1C266.quest_subtitle: "It's just a &6Seat&r, nothing more, nothing less. But if you're in a moving contraption, you might as well glue it to the contraption so you can sit and move along with it"
 	quest.08EA1AEF6AB1C266.title: "&dSeats"
 	quest.092494276E7FD582.title: "&cActivator Rail"
-	quest.094A700254F965DE.quest_subtitle: "A &6Encased Fan&r is a very versatile machine that can pull and push entities, as well as wash, haunt, blast, and smoke items"
+	quest.094A700254F965DE.quest_subtitle: "An &6Encased Fan&r is a very versatile machine that can pull and push entities, as well as wash, haunt, blast, and smoke items"
 	quest.0B75860976DB9B43.quest_subtitle: "A &6Radial Chassis&r is a useful block for building contraptions"
 	quest.0BCAAE3D64E3FF14.quest_subtitle: "A &6Schedule&r lets you schedule trains so that mobs or &6Blaze Burners&r can drive them"
 	quest.0C15B829B4F22CF0.quest_desc: [
-		"Obtained by putting through some &cMagma Blocks&r through a pair of &6Crushing Wheels&r"
+		"Obtained by putting some &cMagma Blocks&r through a pair of &6Crushing Wheels&r"
 	]
 	quest.0C15B829B4F22CF0.quest_subtitle: "Perfect fuel for very cheap"
 	quest.0C15B829B4F22CF0.title: "&cBlazing Rocks"
@@ -139,7 +139,7 @@
 		"&eRedstone signal:&r it gives that power back."
 	]
 	quest.12D0B21E10AEEDB4.title: "&5How to charge the Kinetic Battery"
-	quest.12E775AF8E963543.quest_subtitle: "An &7Propeller&r provides &6Propulsion&r when powered"
+	quest.12E775AF8E963543.quest_subtitle: "A &7Propeller&r provides &6Propulsion&r when powered"
 	quest.139DAA6E8CF4267A.quest_desc: [
 		"Open your inventory. At the bottom is the search bar of &dJust Enough Items&r, or &dJEI&r."
 		""
@@ -198,7 +198,7 @@
 	quest.1C901D6957027EB8.title: "&eWelcome to Create Kitchen"
 	quest.1C982C9E827813C5.title: "Steering and Sensors"
 	quest.1D0911E494CA0184.quest_subtitle: "A &6Mechanical Arm&r is an advanced item distribution machine that works by designating it to specific blocks the arm can reach. If it can't reach a location, the arm won't work. Requires &6SUs&r to operate"
-	quest.1D8DB9025EC63135.quest_subtitle: "An &8Hot Air Burner&r can be powered by &credstone&r to generate &aLift&r by filling balloons with hot air"
+	quest.1D8DB9025EC63135.quest_subtitle: "A &8Hot Air Burner&r can be powered by &credstone&r to generate &aLift&r by filling balloons with hot air"
 	quest.1D98174DC7159C28.quest_subtitle: "A &cPowered Toggle Latch&r toggles its state with every redstone pulse"
 	quest.1DAB0F69BE29D8C5.quest_desc: [
 		"Can also be used to create infinite &9water&r by extracting from a source block that has 2 source blocks adjacent to it"
@@ -207,7 +207,7 @@
 	quest.1DAB0F69BE29D8C5.title: "Fluid Pipes"
 	quest.1E3081292571CD31.title: "&cSoothing Hot Chocolate"
 	quest.1EE4A5C43CE2B840.title: "&lEmpty Fan Catalyst"
-	quest.1F4456568BDB3EAD.quest_subtitle: "A &6Contraption Control&r let you turn off parts of contraptions while they are formed"
+	quest.1F4456568BDB3EAD.quest_subtitle: "&6Contraption Controls&r let you turn off parts of contraptions while they are formed"
 	quest.1FE0DB58676C394D.title: "Craft All Tier 1 on Thrusters"
 	quest.1FFF9B91CA71694E.quest_subtitle: "Lava applies a small amount of fire damage to entities below in a radius"
 	quest.1FFF9B91CA71694E.title: "&cLava Bucket"
@@ -252,7 +252,7 @@
 	quest.281D6BAA6A343E88.title: "&aRails"
 	quest.289D978A3CB3FE69.quest_subtitle: "An &6Andesite Tunnel&r is used to manage the flow of items on belts by splitting or merging production lines"
 	quest.28E2042CD660FE69.quest_desc: [
-		"You can search in &d&lREI&r for the fluids that apply by typing &e\"$create:bottomless\"&r"
+		"You can search in &d&lJEI&r for the fluids that apply by typing &e\"$create:bottomless\"&r"
 	]
 	quest.28E2042CD660FE69.quest_subtitle: "Some fluids never run dry if the pool has 10,000 source blocks or more"
 	quest.28E2042CD660FE69.title: "Bottomless Lava"
@@ -267,7 +267,7 @@
 	quest.2958CA7FA6FD3E4F.title: "&2Inventory"
 	quest.29882BA136A365CC.title: "&eGolden Sheet"
 	quest.29BC2181C9AC3A60.quest_desc: [
-		"Needs to rotate at at least &630 RPM&r to function"
+		"Needs to rotate at least &630 RPM&r to function"
 	]
 	quest.29BC2181C9AC3A60.quest_subtitle: "A &6Mechanical Mixer&r can autocraft shapeless recipes as well as mix things like potions"
 	quest.29F3FCDB8B20E164.quest_subtitle: "A gearbox with shafts on all 6 sides. Conceptually uses the same internal mechanism as Parallel Gearbox, so top and bottom spins at half speed"
@@ -363,7 +363,7 @@
 	quest.391FA9B8D6B130A7.quest_subtitle: "Don't right click it or you'll absorb it all"
 	quest.391FA9B8D6B130A7.title: "&2Nuggets of Experience"
 	quest.3928FD010478D80E.title: "Craft All Tier 3 on Thrusters"
-	quest.39F463F266C9A44C.quest_subtitle: "Allowing you to relay &aRotational Force&r between two belts next to eachother in a smaller form factor"
+	quest.39F463F266C9A44C.quest_subtitle: "Allowing you to relay &aRotational Force&r between two belts next to each other in a smaller form factor"
 	quest.39F463F266C9A44C.title: "&6Transmission Chain"
 	quest.3A575A5853D61529.title: "Confectionery"
 	quest.3A86FB6788AF5201.title: "&eFan Sanding Catalyst"
@@ -379,7 +379,7 @@
 	quest.3D65C935CDC38F88.quest_subtitle: "The &6Mechanical Press&r is used for processing items provided beneath it on a depot or belt, or in a basin to compact"
 	quest.3D6ADF4135A3BE48.quest_subtitle: "An &8Tilt Adapter&r tilts rotational output based on an analog &credstone&r signal"
 	quest.3DADAD947C982C71.title: "Craft Gantry Equipment"
-	quest.3E68562B397B60E0.quest_subtitle: "A &6Deployer&r is a simple machine with massive potential. Acts as a psuedo-player, allowing you to right click with items you insert to use them, or left click to attack and mine with them"
+	quest.3E68562B397B60E0.quest_subtitle: "A &6Deployer&r is a simple machine with massive potential. Acts as a pseudo-player, allowing you to right click with items you insert to use them, or left click to attack and mine with them"
 	quest.3ED0226315017D8D.quest_subtitle: "A &aSticker&r sticks to blocks when powered by &credstone&r. Great for mobile anchors on airships"
 	quest.3F5C0F8E1B705059.title: "&eCandy Cane Sword"
 	quest.40C70D05C46DCF4E.title: "&2Detector Rail"
@@ -444,7 +444,7 @@
 	quest.4A4F682FF5FC3617.quest_subtitle: "A basic filter"
 	quest.4B24E4B0330823E0.quest_subtitle: "A &6Track Signal&r is used to control the flow of trains across tracks and track intersections"
 	quest.4B25075C31109A90.quest_subtitle: "A &6Thruster&r provides directional &6Propulsion&r when powered by &credstone&r and fueled with &eTurpentine&r"
-	quest.4B3DE2788D5D543C.quest_subtitle: "A collection of quality of life blocks to enchance your contraptions"
+	quest.4B3DE2788D5D543C.quest_subtitle: "A collection of quality of life blocks to enhance your contraptions"
 	quest.4B3DE2788D5D543C.title: "&l&dConnected"
 	quest.4B5020F5AA388FAA.quest_subtitle: "&6Mechanical Crafters&r allow for both automatic crafting of normal recipes and the crafting of recipes that are larger than a normal crafting table would allow"
 	quest.4B68D3819B6C8246.quest_subtitle: "An upgraded version of the &6Copper Backtank&r"
@@ -654,7 +654,7 @@
 	quest.709E90DDEFB25E66.title: "Craft Industrial Motor and Alternator"
 	quest.7123D5EC2157E788.quest_subtitle: "The &6Gearbox&r is sort of like an extension cord, but for &6Shafts&r. It can change the direction of shafts, and can have more than one shaft attached to a different side of the gearbox"
 	quest.715B648D1C6D34C1.quest_subtitle: "Lets you use &6SU&r to break blocks, and can also be attached to contraptions to make tunnel bores and other destructive machines"
-	quest.71B1BAA207E6B417.quest_subtitle: "A &6Gantry Carriage&r allows for contraptions that move across gantries. Multiple &6Gantry Carriages&r can be chained, allowing for muliple axes of movement"
+	quest.71B1BAA207E6B417.quest_subtitle: "A &6Gantry Carriage&r allows for contraptions that move across gantries. Multiple &6Gantry Carriages&r can be chained, allowing for multiple axes of movement"
 	quest.71ECD7EE0270484A.title: "Craft Smart Gearbox"
 	quest.72198C23A0D07A3B.quest_subtitle: "A clutch that uncouples after a set delay when the network is overstressed. Can be reset with a wrench."
 	quest.72198C23A0D07A3B.title: "&6Overstress Clutch"
@@ -679,7 +679,7 @@
 	quest.75BA8D3D6C0B9D1C.quest_subtitle: "The Basket and Cutting Board can be supported by the Mechanical Arm and Mechanical saw to manage numerous tasks, including supplying ingredients and cooking."
 	quest.75BA8D3D6C0B9D1C.title: "Craft Basket - Cutting Board and Mechanical Arm and Mechanical Saw"
 	quest.75CACD0EE12EFB13.quest_subtitle: "A &6Extendo Grip&r allows for increased reach for block mining and entity striking"
-	quest.760251538F4200CF.quest_subtitle: "Conduit Cage: a machine used for granting/removing effects in an area around itself."
+	quest.760251538F4200CF.quest_subtitle: "Brew potions in a Mechanical Mixer"
 	quest.760251538F4200CF.title: "&aObtain Any Potion on &6Mechanical Mixer "
 	quest.76685EA6C13CDC38.quest_subtitle: "They can be used as a light source or for crafting."
 	quest.76685EA6C13CDC38.title: "&aObtain &bPrismarine Crystals"
@@ -739,7 +739,7 @@
 	chapter.473F809FD2F0AB8C.title: " &7Bits 'n' Tracks&r"
 	quest.0DC56A3D98A90CE8.quest_subtitle: "Tank tracks that really drive"
 	quest.0DC56A3D98A90CE8.title: "Welcome to &6&lCreate: Bits 'n' Tracks&r!"
-	task.5407D44E832085B3.title: "Welcome To Bits N Bobs"
+	task.5407D44E832085B3.title: "Welcome to Bits 'n' Tracks!"
 	chapter.63DB18A4DE887E59.title: " &bFrostworks"
 	quest.0D0C4F619F6DA58D.title: "Obtain Iron Sheet"
 	quest.101D5B1E4F333861.quest_subtitle: "Blows the cold of a &bCold Fluid&r into a &bCold Room&r"
@@ -1077,6 +1077,7 @@
 	quest.340A317C76DEE79A.quest_subtitle: "The controller runs it, the core harnesses it, the cooler keeps it in check"
 	quest.340A317C76DEE79A.quest_desc: [
 		"The controller goes in the wall, the core in the middle, coolers around it. Ponder shows layouts."
+		"The controller costs 4 tier 5 materials, or 2 from different paths."
 	]
 	quest.4E148D954DE3AF01.title: "Reactor Blueprint"
 	quest.4E148D954DE3AF01.quest_subtitle: "Design the layout of rods inside your reactor"
@@ -1364,7 +1365,7 @@
 		"Tick the box once you have it. JEI shows every breeding pair: look up the bee or its comb."
 	]
 	quest.65388AB6E1F8AF1B.title: "Prismarine Bee"
-	quest.65388AB6E1F8AF1B.quest_subtitle: "Caught by fishing in an ocean biome"
+	quest.65388AB6E1F8AF1B.quest_subtitle: "Caught by fishing in a deep ocean biome (rare)"
 	quest.65388AB6E1F8AF1B.quest_desc: [
 		"Tick the box once you have it. JEI shows every breeding pair: look up the bee or its comb."
 	]
@@ -1566,7 +1567,7 @@
 	quest.67BB3345CD68522E.title: "&6Master Chef"
 	quest.67BB3345CD68522E.quest_subtitle: "Braised Beef on Rice: a proper meal"
 	quest.67BB3345CD68522E.quest_desc: [
-		"Cook braised beef in the stockpot and serve it over rice."
+		"Cook braised beef in the wok (3 raw beef and 3 red chilies), then put it on a bowl of rice."
 	]
 	quest.3E41D98CFB4B0302.title: "&6Create: Ratatouille"
 	quest.3E41D98CFB4B0302.quest_subtitle: "Automated food factories. The Oven is heated by a Blaze Burner and needs Oven Fans for air"
@@ -1671,7 +1672,7 @@
 		"A chest that attacks when opened. Defeat it for an artifact."
 	]
 	quest.1510BBDCD56B987A.title: "Curio Cabinet"
-	quest.1510BBDCD56B987A.quest_subtitle: "Collect five different artifacts"
+	quest.1510BBDCD56B987A.quest_subtitle: "Collect five artifacts"
 	quest.1510BBDCD56B987A.quest_desc: [
 		"Keep looting. Each artifact gives a different passive."
 	]
@@ -1872,7 +1873,7 @@
 	quest.10A883473C3DA899.title: "Crystal Ball"
 	quest.10A883473C3DA899.quest_subtitle: "Shows the phase of the moon. Handy for making moon dust"
 	quest.10A883473C3DA899.quest_desc: [
-		"Craft it in a heated cauldron with selenite."
+		"Craft it in a heated Mixing Cauldron: a diamond, 6 glass and a stone, with 250 mB of lava."
 	]
 	quest.16F8F7C9B4974B9C.title: "Infused Fabric"
 	quest.16F8F7C9B4974B9C.quest_subtitle: "Used for the witch armor and decorative fabric blocks"
@@ -2154,9 +2155,9 @@
 		"Find and look at: box jellyfish, crown jellyfish, firework jellyfish."
 	]
 	quest.6F8095727F533056.title: "Freshwater"
-	quest.6F8095727F533056.quest_subtitle: "Goldfish, carp, bettas and crayfish"
+	quest.6F8095727F533056.quest_subtitle: "Trout, carp, bettas and crayfish"
 	quest.6F8095727F533056.quest_desc: [
-		"Find and look at: goldfish, carp, betta, crayfish."
+		"Find and look at: trout, carp, betta, crayfish."
 	]
 	quest.42603B5DCB385E50.title: "&6Hybrid Birds"
 	quest.42603B5DCB385E50.quest_subtitle: "Peacocks, swans, pelicans and puffins"
@@ -2653,7 +2654,7 @@
 	]
 	quest.08D5EBEEC4FCBCD2.quest_desc: [
 		"A minecart and a hopper together, or a hopper with 5 iron ingots around it."
-		"It picks up items from the rails and from a chest above it. An active &cActivator Rail&r stops it."
+		"It picks up items from the rails and from a chest above it. An active &cActivator Rail&r turns its pickup off."
 	]
 	quest.323F20F8AFC2C633.quest_desc: [
 		"A minecart and TNT together, or TNT with 5 iron ingots around it."
@@ -2688,7 +2689,7 @@
 	]
 	quest.092494276E7FD582.quest_desc: [
 		"6 iron ingots, 2 sticks and a redstone torch make 6."
-		"With a redstone signal it lights TNT carts, stops hopper carts and throws riders out."
+		"With a redstone signal it lights TNT carts, turns hopper carts off and throws riders out."
 	]
 	quest.4F576C152529CBB1.quest_desc: [
 		"6 gold ingots, a stick and an Electron Tube make 6."
@@ -2756,7 +2757,7 @@
 		"Pump a fluid into its bottom to wake it up. With water it gives Conduit Power to those nearby."
 	]
 	quest.157DAE6EC4155F82.quest_desc: [
-		"You can also make it: mix 250 mB of honey and 250 mB of lava in a Basin."
+		"You can also make it: let honey flow into lava, the way water and lava make cobblestone."
 	]
 	quest.1970F0B8CFF70E5B.quest_desc: [
 		"A cogwheel on top, Andesite Casing in the middle, stone below."
@@ -2915,7 +2916,7 @@
 	]
 	quest.5071FAFF85324148.quest_desc: [
 		"Crafting table: 4 mud, 4 moss blocks and a water bucket make eight."
-		"A Basin under a Mechanical Press makes four from only one mud and one moss block."
+		"A Basin under a Mechanical Press makes four from one mud, one moss block and 250 mB of water."
 	]
 	quest.76B9A5C1355E0C38.quest_desc: [
 		"Crush netherrack for Cinder Flour. For Tinted Glass put four amethyst shards around glass."
@@ -2929,7 +2930,7 @@
 		"Press a brass ingot in a Mechanical Press."
 	]
 	quest.7A22F754E879815D.quest_desc: [
-		"Four cogwheels and two Rotation Speed Controllers."
+		"Four cogwheels around one Rotation Speed Controller."
 		"Click a side with a Wrench to turn that shaft around. Put it in the crafting grid for the standing version."
 	]
 	quest.309779606351AC6A.quest_desc: [
@@ -3602,7 +3603,7 @@
 		"Click it with a bell for sound, or with dye for another colour."
 	]
 	quest.25B0E3DC2762B231.quest_desc: [
-		"Six extra tasks for people who love trains. You do not need them for anything else."
+		"Seven extra tasks for people who love trains. You do not need them for anything else."
 	]
 	quest.7540EBEF0F004A13.quest_desc: [
 		"Build a very long line with a station at both ends. Sit down, ride to the other end, then stand up."
@@ -4201,7 +4202,7 @@
 		"You earn points by doing what a tree is about. You can spend &e28 points&r, at most 21 in one tree."
 		"The big skills are &ekeystones&r. 28 points buy about four of the 18, and some close others. So pick what fits you."
 		""
-		"&eChanged your mind?&r The &dPotion of Second Thoughts&r gives your points back: 4 cogs, 4 amethyst shards and a honey bottle."
+		"&eChanged your mind?&r The &dPotion of Second Thoughts&r gives your points back: 4 Cog coins (Numismatics), 4 amethyst shards and a honey bottle."
 	]
 	quest.7B160C9C2B55B414.title: "&6Play as a Team"
 	quest.7B160C9C2B55B414.quest_subtitle: "Teammates share quest progress"
@@ -4467,7 +4468,7 @@
 	quest.26294A82F573D3BB.quest_subtitle: "A small balloon with a burner under it"
 	quest.26294A82F573D3BB.quest_desc: [
 		"1. &6Physics Assembler&r: a lever above an andesite casing, andesite alloy on both sides of the casing."
-		"2. &8Adjustable Burner&r: iron sheets, coal block, andesite alloy and redstone."
+		"2. &8Hot Air Burner&r: iron sheets, coal block, andesite alloy and redstone."
 		"3. &fHot Air Envelope&r: wool and sticks, 2 by 2. Any colour works in the air, this quest wants white."
 		"4. Build a small deck, a closed balloon of envelope above it and the burner under the balloon. Then use the assembler."
 		"The &eSimulated&r and &eAeronautics&r chapters explain each part."
@@ -4725,7 +4726,7 @@
 	quest.6DED9A447D88A401.title: "&ePaths Meet: Jetpack or Suitcase"
 	quest.6DED9A447D88A401.quest_subtitle: "Tech makes one, magic the other"
 	quest.6DED9A447D88A401.quest_desc: [
-		"&6Jetpack:&r 4 tier 3 materials, or 1 steel and 1 deorum."
+		"&6Jetpack:&r 4 tier 3 materials, or 1 steel and 1 deorum. The copper one costs tier 4 materials."
 		"&dSuitcase:&r a room you can carry. It costs the same."
 		"A find like steeleaf can stand in for the other path's part."
 	]
@@ -4841,7 +4842,7 @@
 	quest.5D99B907F239A2D4.quest_desc: [
 		"The Invulnerability or Death Protection upgrade, the Airtight Chestplate, or the Omega stack upgrade."
 		"They cost tier 6 materials. The Chestplate and Invulnerability also take a &dDark Nether Star&r. See &eArcane Machines&r."
-		"Press &eR&r to see the short recipe and the long one."
+		"Press &eR&r on an upgrade to see its short recipe and its long one. The Chestplate has one recipe."
 	]
 	quest.152FC3EBE03AEA8E.title: "&dEternal Stella"
 	quest.152FC3EBE03AEA8E.quest_subtitle: "The magic material of tier 6"
@@ -5857,9 +5858,9 @@
 	quest.68734C0A9E45A2E0.quest_desc: [
 		"Parts from small Create add-ons. Nothing here is required, so pick what your ship or train needs."
 		""
-		"&eTop:&r flying. &eMiddle:&r trains. &eBelow:&r boats, then submarines at the bottom."
+		"&eTop:&r flying. &eMiddle:&r trains. &eBelow:&r catalyst sails."
 		""
-		"The oar is for day one. Sails and engines are tier 2, trains and submarines tier 3, flight computers tier 4."
+		"Sails are tier 2, trains tier 3, flight computers tier 4."
 	]
 	quest.2DDA8D46A9D76196.title: "&bDrive With a Gamepad"
 	quest.2DDA8D46A9D76196.quest_subtitle: "Tweaked Linked Controller"
@@ -6161,7 +6162,7 @@
 	quest.2698FE3DC71397DD.quest_desc: [
 		"Mithril ore sits below Y -38 and never touches open air, so you have to dig for it."
 		"You need a &8netherite pickaxe&r."
-		"Smelt it, then four pieces of mithril scrap make an ingot."
+		"Smelt raw mithril in a Blast Furnace, then four pieces of mithril scrap make an ingot."
 	]
 	quest.6AEB310DFE664858.title: "&dUpgrade Orb"
 	quest.6AEB310DFE664858.quest_subtitle: "One permanent boost for armor or a spell book"
@@ -6680,7 +6681,7 @@
 	quest.30A70DD58123CAA6.quest_subtitle: "Makes one item unbreakable for good"
 	quest.30A70DD58123CAA6.quest_desc: [
 		"&eMain item:&r diamond."
-		"&ePedestals:&r 3 Xpetrified Orbs and 3 Stellarite Pieces."
+		"&ePedestals:&r 3 Xpetrified Orbs and 1 Stellarite Piece."
 		"&eNeeds:&r 82 Aureal, 1000 Blood, 1 Soul."
 		"Add it with the Smithing Template. It does not work on an elytra or on an item with Unbreaking or Mending."
 	]
@@ -6707,8 +6708,8 @@
 	quest.7DC1277C297B0706.quest_desc: [
 		"Each machine is one core block that builds the rest around itself."
 		""
-		"&6Runic Crucible&r, tier 3: big batches of machine parts."
-		"&bStorm Spire&r, tier 3: runes and cores from lightning."
+		"&6Runic Crucible&r, tier 2: big batches of machine parts."
+		"&bStorm Spire&r, tier 2: runes and cores from lightning."
 		"&9Arcane Reactor&r, about tier 4: power and liquid mana."
 		"&eParticle Accelerator&r, about tier 5: turns power into rare materials."
 		"&dDark Star Forge&r, tier 5 to 6: turns those into a Dark Nether Star."
@@ -6735,7 +6736,7 @@
 	quest.1A7A2C1AE7276701.title: "&6Runic Crucible"
 	quest.1A7A2C1AE7276701.quest_subtitle: "9 wide, 7 deep, 8 high"
 	quest.1A7A2C1AE7276701.quest_desc: [
-		"It takes 296 blocks. Most of them are iron, glass and wool. The dear part is &e19 Sturdy Sheets&r: cut each into 2 Sturdy Sheet Blocks."
+		"It takes 292 blocks. Most of them are iron, glass and wool. The dear part is &e19 Sturdy Sheets&r: cut each into 2 Sturdy Sheet Blocks."
 		"Place the core &eone block above the floor&r. The furnace grows behind it."
 		"&eFire:&r put 1 to 4 Blaze Burners with fuel into the openings in the floor yourself, two in front and two at the back. Four burners work twice as fast as one. Without fire it waits and loses nothing."
 		"&eHoppers:&r ingredients go in at the top or the sides of the core, results come out below it."
@@ -6755,7 +6756,7 @@
 	quest.67F4E35866108D30.quest_subtitle: "8 iron ingots and 8 coal, no charcoal"
 	quest.67F4E35866108D30.quest_desc: [
 		"A Mixer makes steel one ingot at a time. The crucible makes 8 at once, in 30 seconds with one burner."
-		"Steel is a tier 3 tech material. The oil machines of Petrochem are made of it, and the cores of the next two machines can use it."
+		"Steel is a tier 3 tech material. The oil machines of Petrochem are made of it."
 	]
 	quest.2A5D578D35B39145.title: "&6Precision Without Luck"
 	quest.2A5D578D35B39145.quest_subtitle: "Four at a time, and it never fails"
@@ -6764,16 +6765,15 @@
 		"It also makes Arcane Ingots and Deorum in batches of four. Press &eU&r on the core to see every recipe."
 	]
 	quest.2E5CDD213998963D.title: "&bSpire Core"
-	quest.2E5CDD213998963D.quest_subtitle: "Two magic and two tech materials of tier 3"
+	quest.2E5CDD213998963D.quest_subtitle: "Two magic and two tech materials of tier 2"
 	quest.2E5CDD213998963D.quest_desc: [
-		"Put a &eLightning Rod&r in the middle and copper blocks on its four sides."
-		"Corners: two magic and two tech materials of tier 3, like Deorum and Steel. The &6Runic Crucible&r makes both."
+		"Put a &eLightning Rod&r in the middle and copper ingots on its four sides."
+		"Corners: two magic and two tech materials of tier 2, like Arcane Ingots and Brass."
 	]
 	quest.26FB7DF0F23FC8E7.title: "&bStorm Spire"
-	quest.26FB7DF0F23FC8E7.quest_subtitle: "9 wide, 9 deep, 18 high"
+	quest.26FB7DF0F23FC8E7.quest_subtitle: "7 wide, 7 deep, 13 high"
 	quest.26FB7DF0F23FC8E7.quest_desc: [
-		"It takes 320 blocks. The core sits at the front edge of the floor."
-		"&eRotation:&r bring a shaft to the left or right side of the core. It needs 64 RPM and 4,096 SU. At 256 RPM it works twice as fast, but takes 16,384 SU."
+		"It takes 155 blocks. It needs no rotation."
 		"&eStorm:&r a thunderstorm makes it twice as fast again, if the tip can see the sky."
 		"The lightning is only for show. It burns nothing."
 	]
@@ -6794,7 +6794,6 @@
 	quest.2C889C2E171A6533.quest_desc: [
 		"&6Energized Core:&r a copper block and 2 bottles. With &bScylla's&r Essence of the Storm and 4 copper blocks you get 4."
 		"&bCharged Certus:&r 8 at once, without an AE2 charger."
-		"&9Eye of the Storm:&r a Catalyzing Gland from a creeper and 4 bottles, only in a thunderstorm. The Rending Gale needs it."
 		"It also makes oxidized copper new again, and turns a book and a bottle into a Channeling book in 3 minutes."
 	]
 	quest.145859FC32CF9DCF.title: "&bTwo Obelisks"
@@ -6816,7 +6815,7 @@
 	quest.6E5CE76A488E8B72.quest_subtitle: "13 wide, 14 deep, 11 high"
 	quest.6E5CE76A488E8B72.quest_desc: [
 		"Most of it is darkstone, so you can build it before tier 5. The 4 Deorum Blocks are the expensive part."
-		"Leave room for pipes and cables: the top, the bottom and the open trench at the back."
+		"Power leaves only through the bottom: put a cable in the hole under the core. Liquid mana leaves only through the top."
 	]
 	quest.5BF79E4A43E39DA2.title: "&6Burn Crystals"
 	quest.5BF79E4A43E39DA2.quest_subtitle: "1,000 FE every tick"
@@ -6859,7 +6858,7 @@
 	quest.224B382246D1E2B7.quest_desc: [
 		"&9Shadow Steel:&r a compound and an Obsidiansteel Ingot."
 		"&eRefined Radiance:&r a compound and 2 Arcane Crystals."
-		"The tunnels of Create give only one for each compound."
+		"The tunnels of Create: Fantasizing give only one for each compound."
 		"Both count as tier 6 tech materials."
 	]
 	quest.2C80269863B6C364.title: "&eStellarite Without Explosions"
@@ -6917,7 +6916,7 @@
 	quest.24FE44E00EE37C9C.quest_subtitle: "Tier 5 materials around a Sculk Catalyst"
 	quest.24FE44E00EE37C9C.quest_desc: [
 		"Middle: a &3Sculk Catalyst&r. Sides: crying obsidian."
-		"Corners: two tier 5 magic materials, like echo shards, and two tier 5 tech materials, like netherite scrap."
+		"Corners: two tier 5 magic materials, like Stellarite Pieces, and two tier 5 tech materials, like Celestigem Blocks or Noctite Ingots."
 	]
 	quest.5C9D07D720B1D93B.title: "&cThe Sunken Star"
 	quest.5C9D07D720B1D93B.quest_subtitle: "25 wide, 25 deep, 5 high"
@@ -6926,15 +6925,16 @@
 		"&eDig the pit first:&r a round hole 25 wide and 3 deep. The top ring lies level with the ground."
 		"The core sits on the black altar in the middle, 2 blocks above the ground."
 		"Put the main item and up to five ingredients into the core, by hand or by hopper. Take the result out by hand or with a funnel on a side."
+		"&cA ritual needs blood.&r Right-click the core with a &eRitual Dagger&r or &eAthame&r (costs 3 hearts), or with a &eBlood Vial&r. Each gives 250 mB. Nothing starts without it."
 	]
 	quest.376143A38DDDC0B6.title: "&cOnly From the Star"
 	quest.376143A38DDDC0B6.quest_subtitle: "One of these is enough"
 	quest.376143A38DDDC0B6.quest_desc: [
 		"These have no other recipe in the pack."
-		"&cCrimson Stag&r armor: netherite armor, corrupted cloth, blood vials and liquid malice."
+		"&cCrimson Stag&r armor: netherite armor, corrupted cloth and liquid malice, plus blood from the bowl."
 		"&6Spell books:&r Diary of Decay, Stormweaver's Spell Tome, Frozen Folios and Guardian's Guidebook start from an Apprentice's Spell Book."
 		"&eKing's Visage&r from a Totem of Undying, &dForlorn Rapier&r from a netherite sword, &bSheath of The Razor&r from a Frostbourne Sheath."
-		"Each ritual takes 30 seconds. Press &eU&r on the core to see them all."
+		"Most rituals take 30 seconds. Press &eU&r on the core to see them all."
 	]
 	quest.392B158B3C435AD2.title: "&dAwaken a Weapon"
 	quest.392B158B3C435AD2.quest_subtitle: "A second way to the strongest eldritch gear"
@@ -6976,7 +6976,7 @@
 	quest.50ACDE93B075370C.title: "&dBismuth Candy"
 	quest.50ACDE93B075370C.quest_subtitle: "A crystal you can eat"
 	quest.50ACDE93B075370C.quest_desc: [
-		"One crystal in the middle, four sugar around it and two sticks make four."
+		"One crystal in the middle, four sugar around it and one stick in the corner make four."
 		"A snack for the long flight home."
 	]
 	quest.548776C370315EB2.title: "&6Bismuth Chisel"
@@ -7079,6 +7079,7 @@
 	quest.4C4E358E39929B22.quest_subtitle: "Choose your school of magic"
 	quest.4C4E358E39929B22.quest_desc: [
 		"Put four focus items of one school around a Divine Soulshard. You get four shards, enough for one full suit."
+		"&cBlood is different:&r Hemalite Shards are made in the &eEldritch Pentagram&r from a Divine Soulshard and 4 redstone, with 1250 blood."
 		"The focus is the item that the Scroll Forge uses for that school. Press &eR&r on a shard to see it."
 		""
 		"Pick the school whose spells you use most."
@@ -7102,7 +7103,7 @@
 	quest.3AD0CC298DEC684E.quest_desc: [
 		"Smithing table: the Fire Rune, the Pyromancer Robe and one &eVolcanite Shard&r."
 		"The helmet, leggings and boots work the same way."
-		"&eIts weapon:&r Inferno Disc, a burning chakram."
+		"&eIts weapon:&r Inferno Disc, a burning chakram. Made in the &eDark Star Forge&r: Weapon Parts, 2 Pyrium Ingots and 2 Volcanite Shards."
 	]
 	quest.3B3B64957D8F1421.title: "&9Electromancer"
 	quest.3B3B64957D8F1421.quest_subtitle: "The knight of lightning"
@@ -7114,9 +7115,9 @@
 	quest.4593A5ADFC674017.title: "&cHemomancer"
 	quest.4593A5ADFC674017.quest_subtitle: "The knight of blood"
 	quest.4593A5ADFC674017.quest_desc: [
-		"Smithing table: the Blood Rune, the Cultist Armor and one &eHemalite Shard&r."
+		"&eEldritch Pentagram&r (Runic Forge): the Cultist Armor in the middle, the Blood Rune and one &eHemalite Shard&r, plus 750 blood."
 		"The helmet, leggings and boots work the same way."
-		"&eIts weapon:&r Sanguine Edge, a scythe that casts Blood Slash."
+		"&eIts weapon:&r Sanguine Edge, a scythe that casts Blood Slash. Also made in the Pentagram: Weapon Parts, 2 Hemalite Shards and 2 bones."
 	]
 	quest.648AE8CFC34FB35E.title: "&dVoidwalker"
 	quest.648AE8CFC34FB35E.quest_subtitle: "The knight of the void"
@@ -7142,7 +7143,7 @@
 	quest.29CF4193C2DD3697.title: "&ePaladin's Shield"
 	quest.29CF4193C2DD3697.quest_subtitle: "A shield with a divinite heart"
 	quest.29CF4193C2DD3697.quest_desc: [
-		"Made from a Divinite Shard and iron. It has no spell."
+		"Made from two Divinite Shards and five iron ingots. It has no spell."
 		"Keep it in your other hand when you fight with a sword."
 	]
 	quest.2B273415B7D85433.title: "&6Weapon Parts"
@@ -7174,7 +7175,7 @@
 	quest.144B9A7FA9B3105C.title: "&dDiffraction Ring"
 	quest.144B9A7FA9B3105C.quest_subtitle: "20% more power for one school"
 	quest.144B9A7FA9B3105C.quest_desc: [
-		"Crafting table: a Divine Soulshard above two Pyrium Ingots."
+		"Crafting table: a Divine Soulshard and one Pyrium Ingot, corner to corner."
 		"Right-click to change the school. That costs 50 mana."
 		"&cIt only stays on while you wear the full Prismatic suit.&r"
 	]
@@ -7199,7 +7200,7 @@
 	quest.604FA101B828CE45.title: "&6Lens"
 	quest.604FA101B828CE45.quest_subtitle: "Shows what is close by and not scanned yet"
 	quest.604FA101B828CE45.quest_desc: [
-		"Crafting table: glass in the middle, 4 copper ingots around it in a plus shape."
+		"Crafting table: a glass pane in the middle, 4 copper ingots around it in a plus shape."
 		"Hold it to see things nearby that are missing from your guide."
 	]
 	quest.2944BF3CBEA3FAD8.title: "&eBirds"
@@ -7493,7 +7494,7 @@
 	quest.206119B19BBB656D.quest_subtitle: "For rare fish, or for treasure"
 	quest.206119B19BBB656D.quest_desc: [
 		"&aLucky Bait&r: 8 bait around a rabbit foot. It makes 16 and adds 2 luck."
-		"&9Magnetic Bait&r: needs prismarine, lapis, redstone and iron nuggets. Crates come up 5 times as often."
+		"&9Magnetic Bait&r: 2 bait with prismarine, lapis, redstone and iron nuggets. It makes 4. Crates come up 5 times as often."
 		"Better rods have 2 or more places for bait, so you can use both."
 	]
 	quest.403535B3D24F4FD2.title: "&6A Crate!"
@@ -7739,9 +7740,9 @@
 		"Roots need water and good soil close by. Six blocks of &eRich Soil&r from a Compost Bin never wear out."
 	]
 	quest.5091D15816EF1172.title: "&dJam and Cake"
-	quest.5091D15816EF1172.quest_subtitle: "Six fruit, sugar and a slice of lemon"
+	quest.5091D15816EF1172.quest_subtitle: "Six fruit, two sugar and a slice of lemon"
 	quest.5091D15816EF1172.quest_desc: [
-		"Cook jam in the stockpot. Put two jars on a cake base to make a cake."
+		"Cook jam in the stockpot. Fill the pot with that fruit's juice from the Pressing Tub, not water. Put two jars on a cake base to make a cake."
 	]
 	quest.2F0B44364A78795E.title: "&7Kitchen Millstone"
 	quest.2F0B44364A78795E.quest_subtitle: "An animal walks it round for you"
@@ -7847,7 +7848,7 @@
 		"Crimson food gives more damage in the Nether. With warped food, ghasts, piglins and hoglins leave you alone."
 	]
 	quest.280DB5C10B3A4443.title: "&eStar Stew"
-	quest.280DB5C10B3A4443.quest_subtitle: "&3Tier 3&r: a Nether Star ground into four portions"
+	quest.280DB5C10B3A4443.quest_subtitle: "&3Tier 4&r: a Nether Star ground into four portions"
 	quest.280DB5C10B3A4443.quest_desc: [
 		"The millstone turns one star into 4 Star Dust. Cook one dust with tomato, lettuce and hot spice."
 		"It clears bad effects and halves the damage you take. Save it for a boss."
@@ -8148,7 +8149,7 @@
 	quest.16F0A30AFFC165F0.quest_subtitle: "4 Arcane Sands"
 	quest.16F0A30AFFC165F0.quest_desc: [
 		"Salvage Epic affix items to get these."
-		"They are a &etier 4 find&r. One Arcane Sands and 1 plastic replace the 6 tier 4 materials in the &bInscriber&r, the machine that opens AE2."
+		"They are a &etier 4 find&r. One Arcane Sands and 1 plastic replace the 4 tier 4 materials in the &bInscriber&r, the machine that opens AE2."
 		"You also need 2 for the better Reforging Table."
 	]
 	quest.7A1010A045E99A9C.title: "&6Pinnacle"
@@ -8687,7 +8688,7 @@
 	quest.20BB3B14EC7FA61F.title: "&6Ignitium Gear"
 	quest.20BB3B14EC7FA61F.quest_subtitle: "Pick your first piece"
 	quest.20BB3B14EC7FA61F.quest_desc: [
-		"&6The Incinerator&r: 3 Ignitium, a netherite sword and 3 blaze rods."
+		"&6The Incinerator&r: 2 Ignitium, a netherite sword and 4 blaze rods."
 		"&6Bulwark of the Flame&r: a shield for 2 Ignitium."
 		"&6Ignitium Armor&r: the Ignitium Upgrade, a netherite piece and 1 ingot for each. The boots walk on lava."
 	]
@@ -9394,7 +9395,7 @@
 	quest.5DBDA0A2BFB05C41.title: "&fOcarina"
 	quest.5DBDA0A2BFB05C41.quest_subtitle: "Lead your Trinkets with music"
 	quest.5DBDA0A2BFB05C41.quest_desc: [
-		"Crafting table: 6 Pearl Beads, two columns of 3."
+		"Crafting table: 6 Pearl Beads in a C shape. Press &eR&r for the pattern."
 		"It has four songs: &eSelect, Guide, Follow and Scatter&r. Hold the use button to change the song."
 		"Select picks Trinkets close to you. Guide then sends them where you look."
 	]
@@ -10853,7 +10854,7 @@
 	quest.6C11BB131CDCFD2C.quest_desc: [
 		"&eFinish all 9&r, then tick the box and take your reward."
 		""
-		"&7- Explorer's Compass   - Loot for Everyone   - Mage Tower"
+		"&7- Compass   - Loot for Everyone   - Mage Tower"
 		"&7- Fortified Village   - The Spire   - Old Manor"
 		"&7- Fire Tower   - Graveyard   - Ancient Gateway"
 	]
