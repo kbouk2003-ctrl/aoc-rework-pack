@@ -2188,6 +2188,7 @@
 				{
 					id: "6C76566FB337843E"
 					table_id: 7813378247396929168L
+					team_reward: false
 					type: "choice"
 				}
 			]

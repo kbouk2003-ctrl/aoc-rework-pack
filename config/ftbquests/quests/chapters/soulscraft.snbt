@@ -551,6 +551,7 @@
 				{
 					id: "6C7052AF4315FCC3"
 					table_id: 7829216461207809199L
+					team_reward: false
 					type: "choice"
 				}
 			]

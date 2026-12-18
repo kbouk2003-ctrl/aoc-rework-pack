@@ -58,22 +58,6 @@
 					table_id: 5249651026717322459L
 					type: "random"
 				}
-				{
-					id: "2F038E35F2CF3B28"
-					item: {
-						count: 2
-						id: "create:precision_mechanism"
-					}
-					type: "item"
-				}
-				{
-					id: "3796A75BCD6B45DC"
-					item: {
-						count: 8
-						id: "create:brass_ingot"
-					}
-					type: "item"
-				}
 			]
 			shape: "gear"
 			size: 1.1d
@@ -741,6 +725,7 @@
 				{
 					id: "6CF81AF4C6EBE05D"
 					table_id: 7783326507425741621L
+					team_reward: false
 					type: "choice"
 				}
 			]

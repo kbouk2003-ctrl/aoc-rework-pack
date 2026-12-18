@@ -679,6 +679,7 @@
 				{
 					id: "6C24227990B95BE7"
 					table_id: 7827755502992686950L
+					team_reward: false
 					type: "choice"
 				}
 			]

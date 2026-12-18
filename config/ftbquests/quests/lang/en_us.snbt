@@ -888,7 +888,8 @@
 	quest.4C78389E8A39DCB7.title: "&dSomething From Nothing"
 	quest.4C78389E8A39DCB7.quest_subtitle: "Extremely dense matter made by the Nexus. Hold it while sneaking near the Nexus to fully heal"
 	quest.4C78389E8A39DCB7.quest_desc: [
-		"The Nexus makes Primordium over time. Compact it with obsidian into a Primordial Heavy Core."
+		"Fill the Nexus's &eGenesis&r to full, then feed it a &eRift Ichor Chunk&r. It turns into Primordium and empties Genesis and Ascension."
+		"Compact Primordium with obsidian into Primordial Heavy Cores."
 	]
 	chapter.44FD3934E90E5AB1.title: " &7T5-6&r &dRiftborne"
 	quest.4487E5A470B5E765.title: "&bBeyond the Basics"
@@ -10381,7 +10382,7 @@
 	quest.6C3CA81111E9F1B7.title: "&6Chapter Complete"
 	quest.6C3CA81111E9F1B7.quest_subtitle: "Nearly every quest of this chapter"
 	quest.6C3CA81111E9F1B7.quest_desc: [
-		"&eFinish 26 of these 28 quests.&r Leave out the ones you do not like."
+		"&eFinish 13 of these 15 quests.&r Leave out the ones you do not like."
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 	]

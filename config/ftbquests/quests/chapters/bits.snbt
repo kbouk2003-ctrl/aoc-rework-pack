@@ -760,6 +760,7 @@
 				{
 					id: "6C0866A06E2666C0"
 					table_id: 7829259483261604546L
+					team_reward: false
 					type: "choice"
 				}
 			]

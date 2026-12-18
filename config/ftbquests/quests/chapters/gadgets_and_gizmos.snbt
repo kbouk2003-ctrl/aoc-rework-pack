@@ -800,6 +800,7 @@
 				{
 					id: "6C1069A0E2B7E60E"
 					table_id: 7798950783653087511L
+					team_reward: false
 					type: "choice"
 				}
 			]

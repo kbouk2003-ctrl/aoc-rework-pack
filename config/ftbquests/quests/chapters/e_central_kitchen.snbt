@@ -555,6 +555,7 @@
 				{
 					id: "0F939382DC97A9FB"
 					table_id: 5001068052608706388L
+					team_reward: false
 					type: "choice"
 				}
 			]
@@ -660,6 +661,7 @@
 				{
 					id: "6C9568362FCA4AF2"
 					table_id: 7840384125343811096L
+					team_reward: false
 					type: "choice"
 				}
 			]

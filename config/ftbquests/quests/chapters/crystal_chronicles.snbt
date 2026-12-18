@@ -1343,6 +1343,7 @@
 				{
 					id: "6C7E329DED3E77F4"
 					table_id: 7845109437545185185L
+					team_reward: false
 					type: "choice"
 				}
 			]

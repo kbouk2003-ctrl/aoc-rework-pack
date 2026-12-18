@@ -1901,6 +1901,7 @@
 				{
 					id: "6C400B446F44C518"
 					table_id: 7782742746345331076L
+					team_reward: false
 					type: "choice"
 				}
 			]

@@ -923,6 +923,7 @@
 				{
 					id: "6C4DE7315C80CE31"
 					table_id: 7846031728380864504L
+					team_reward: false
 					type: "choice"
 				}
 			]

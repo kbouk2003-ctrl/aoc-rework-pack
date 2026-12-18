@@ -2594,7 +2594,7 @@
 		}
 		{
 			dependencies: [
-				"1F87F79D3AABB55D"
+				"7487E676262D45ED"
 			]
 			icon: {
 				id: "cataclysm:monstrous_horn"
@@ -3316,6 +3316,7 @@
 				{
 					id: "6C0426C49265B6A8"
 					table_id: 7805731054485311572L
+					team_reward: false
 					type: "choice"
 				}
 			]
