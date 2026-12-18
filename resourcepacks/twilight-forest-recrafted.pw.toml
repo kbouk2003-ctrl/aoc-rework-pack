@@ -1,0 +1,13 @@
+name = "Twilight Forest Recrafted"
+filename = "Twilight Forest Recrafted 0.2.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "54df4547b6b348a7efc7d8d51844a5cf6bda4d5d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8176966
+project-id = 1415522

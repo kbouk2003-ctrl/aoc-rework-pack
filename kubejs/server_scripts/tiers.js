@@ -255,6 +255,19 @@
   })
   // The forge makes 2 Pyrium from 3 netherite. Blasting Pyrium gave 5 ancient debris each, which is free netherite.
   T('pyrium loop', ['irons_spellbooks'], e => AOC.remove(e, ['irons_spellbooks:ancient_debris_from_pyrium']))
+  // Kole, Dec 16: pyrium and starmetal weapons and the star and fire armor come from the Dark Star Forge,
+  // Hemalite and what is made from it from the Eldritch Pentagram. Runic Forge 1.12.0 has their new recipes.
+  T('forge only', ['irons_spellbooks'], e => AOC.remove(e, ['irons_spellbooks:decrepit_scythe_repair', 'irons_spellbooks:legionnaire_flamberge_repair',
+    'irons_spellbooks:pyrium_staff', 'irons_spellbooks:infernal_sorcerer_chestplate', 'irons_spellbooks:sequenced_assembly/hellrazor',
+    'irons_spellbooks:sequenced_assembly/legionnaire_flamberge', 'irons_spellbooks:sequenced_assembly/pyrium_staff',
+    'irons_spellbooks:sequenced_assembly/infernal_sorcerer_chestplate']))
+  T('forge only: starmetal', ['discerning_the_eldritch'], e => AOC.remove(e, ['discerning_the_eldritch:smithing/starmetal_odachi',
+    'discerning_the_eldritch:smithing/starmetal_scythe', 'discerning_the_eldritch:smithing/starvoid_helmet_smithing',
+    'discerning_the_eldritch:smithing/starvoid_chestplate_smithing', 'discerning_the_eldritch:smithing/starvoid_leggings_smithing',
+    'discerning_the_eldritch:smithing/starvoid_boots_smithing']))
+  T('pentagram only: hemalite', ['crystal_chronicles'], e => AOC.remove(e, ['crystal_chronicles:fire_chakram', 'crystal_chronicles:hemalite_shard',
+    'crystal_chronicles:blood_scythe', 'crystal_chronicles:smithing/blood_knight_helmet', 'crystal_chronicles:smithing/blood_knight_chestplate',
+    'crystal_chronicles:smithing/blood_knight_leggings', 'crystal_chronicles:smithing/blood_knight_boots']))
   let star = (mod, id, pattern, letter) => T('dark star: ' + id, [mod], e => {
     AOC.gate(e, id, j => { j.pattern = pattern || j.pattern; j.key[letter] = { item: STAR } })
   })

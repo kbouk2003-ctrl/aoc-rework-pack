@@ -177,7 +177,7 @@
 					id: "362F3AC15617D621"
 					item: {
 						count: 1
-						id: "explorerscompass:explorerscompass"
+						id: "minecraft:compass"
 					}
 					type: "item"
 				}
@@ -734,7 +734,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "explorerscompass:explorerscompass"
+				id: "minecraft:filled_map"
 			}
 			id: "5BA43F969FD2E888"
 			rewards: [

@@ -1,0 +1,13 @@
+name = "Twilight Forest - Fresh retexture"
+filename = "FreshRetextureTwilightForest-1.4.0.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ac9e4c7c7270d92a151c6e1aeee43d2eb45c9dba"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7369226
+project-id = 1329091

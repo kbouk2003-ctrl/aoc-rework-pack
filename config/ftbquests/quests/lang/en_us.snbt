@@ -21,7 +21,7 @@
 	chapter.69CCE99A776B2D66.title: " &7T2-3&r &eBrass Age"
 	chapter.7F45DA2E72597ACB.title: " &cConfectionery"
 	chapter.7FF2874A6AAD533C.title: " &dEnchantment Industry"
-	file.0000000000000001.title: " &6All of Creation"
+	file.0000000000000001.title: " &6Arcane Creation"
 	quest.0013FD56165BCB86.quest_desc: [
 		"You can also switch the look of your &6Water Wheel&r by right-clicking it with pretty much any &awood plank&r (including ones from other mods)"
 	]
@@ -495,12 +495,10 @@
 	quest.52E043CA3F3DADF1.quest_desc: [
 		"Hold &eW&r over a &6Create&r item to &bponder&r it. A short film shows how it works. It is good to try things yourself too."
 		""
-		"{image:allofcreate:textures/qb_image1.png width:397 height:140 align:center fit:true}"
-		""
 		"These chapters show what exists and a rough order. The rest is up to you."
 	]
 	quest.52E043CA3F3DADF1.quest_subtitle: "&6Machines&r, &5magic&r, &cbosses&r, &2nature&r and &dother worlds&r. Pick a path, or mix them"
-	quest.52E043CA3F3DADF1.title: "Welcome to &b&lAll of Creation&r!"
+	quest.52E043CA3F3DADF1.title: "Welcome to &b&lArcane Creation&r!"
 	quest.533C58555E4F1616.quest_subtitle: "Get some cheese and dip in it"
 	quest.533C58555E4F1616.title: "&6Chocolate Fountain"
 	quest.53680D911DA3DF42.quest_subtitle: "Run a red &cTrain Signal"
@@ -623,7 +621,7 @@
 		"If no new quests appear, rejoin your world."
 	]
 	quest.6A52090D6BC064D7.quest_subtitle: "To start the tutorial, click on this quest and read the description."
-	quest.6A52090D6BC064D7.title: "Welcome to &b&lAll of Creation&r!"
+	quest.6A52090D6BC064D7.title: "Welcome to &b&lArcane Creation&r!"
 	quest.6A7CDF204DB01A20.quest_subtitle: "A &6Mechanical Roller&r lets you clear blocks in front and pave with desired blocks underneath the tracks while riding a train"
 	quest.6A7CDF204DB01A20.title: "&6Mechanical Roller"
 	quest.6AE9AF77572C3F74.quest_subtitle: "As the name implies, &aSuper Glue&r allows you to glue blocks together. Particularly useful when making contraptions"
@@ -2240,10 +2238,10 @@
 	quest.22E2E4CAE2E08266.quest_desc: [
 		"Craft it, right-click to pick a biome, then follow the needle."
 	]
-	quest.7FE38A976D6DC787.title: "&6Explorer's Compass"
-	quest.7FE38A976D6DC787.quest_subtitle: "Pick any structure and the compass points you to the nearest one"
+	quest.7FE38A976D6DC787.title: "&6Compass"
+	quest.7FE38A976D6DC787.quest_subtitle: "The first step to finding the structures of the world"
 	quest.7FE38A976D6DC787.quest_desc: [
-		"Craft it, right-click to pick a structure, then follow the needle."
+		"Craft a compass. Cartographer villagers sell maps that lead to structures, and the Nature's Compass finds biomes."
 	]
 	quest.37D18E9128EA6F15.title: "Loot for Everyone"
 	quest.37D18E9128EA6F15.quest_subtitle: "With &6Lootr&r, every player gets their own loot from each structure chest. No need to race your friends"
@@ -5949,93 +5947,6 @@
 		"Glue the blocks with the track to it, right-click to assemble, and put a cogwheel beside it."
 		"Each redstone pulse turns it by a set angle and it stays there."
 		"Sneak and click it with a Train Signal. That signal stays red while the plate is turned away or a train stands on it."
-	]
-	quest.6F9A5B4E51D23339.title: "&9Oar"
-	quest.6F9A5B4E51D23339.quest_subtitle: "Two sticks and a plank"
-	quest.6F9A5B4E51D23339.quest_desc: [
-		"The cheapest way to move a ship you built. Stand near the water and right-click for one stroke, or hold it to keep rowing."
-	]
-	quest.53FDE1475F1780B4.title: "&fSails"
-	quest.53FDE1475F1780B4.quest_subtitle: "Free speed from the wind"
-	quest.53FDE1475F1780B4.quest_desc: [
-		"Two normal sails and a string make two."
-		"&eAcross&r the deck: best with the wind from behind."
-		"&eAlong&r the deck: best with the wind from the side."
-		"Rain and thunder bring more wind. Dye changes the colour."
-	]
-	quest.3EDF4926E75C4CF7.title: "&9Rudder and Wind Vane"
-	quest.3EDF4926E75C4CF7.quest_subtitle: "Sails need to know the front"
-	quest.3EDF4926E75C4CF7.quest_desc: [
-		"Put the &eRudder&r at the back, below the water line. The sails then push away from it and the ship stops sliding sideways."
-		"Hang it under a Swivel Bearing to steer."
-		"The &eWind Vane&r shows where the wind blows."
-	]
-	quest.3EFC91C62B4C87D4.title: "&cBoat Engine"
-	quest.3EFC91C62B4C87D4.quest_subtitle: "When the wind is not enough"
-	quest.3EFC91C62B4C87D4.quest_desc: [
-		"Put it on the back with the propeller in the water."
-		"1. Sneak and right-click to open the fuel slot."
-		"2. Right-click to take the helm, sneak to let go."
-		"3. Hold right-click and move the mouse to set the top speed."
-	]
-	quest.3AB05F2931D39FEC.title: "&7Anchor"
-	quest.3AB05F2931D39FEC.quest_subtitle: "So your ship is still there later"
-	quest.3AB05F2931D39FEC.quest_desc: [
-		"Light while it hangs, very heavy once it touches the bottom."
-		"Right-click it with a &eSteel Cable&r to hang it on a Rope Winch. Use the cable made from a Rope Coupling. Normal rope does not work."
-	]
-	quest.18AA56C4FE5918A7.title: "&3Seaglide"
-	quest.18AA56C4FE5918A7.quest_subtitle: "A hand motor for swimmers"
-	quest.18AA56C4FE5918A7.quest_desc: [
-		"Hold left-click and it pulls you through the water. It needs no fuel but makes you hungry."
-		"It also pulls you along while you glide with an elytra, but you get hungry twice as fast."
-	]
-	quest.666B5A1C11C2F418.title: "&6Copper Diving Suit"
-	quest.666B5A1C11C2F418.quest_subtitle: "Wear all four pieces and bring a backtank"
-	quest.666B5A1C11C2F418.quest_desc: [
-		"&cDeep water hurts below 120 blocks and kills at 180.&r The full suit is safe down to 280."
-		"The helmet takes air from a Copper Backtank in your inventory."
-	]
-	quest.234864FBEE826CBD.title: "&bA Hull That Holds"
-	quest.234864FBEE826CBD.quest_subtitle: "Pressurized glass and goggles"
-	quest.234864FBEE826CBD.quest_desc: [
-		"Every block breaks at its own depth. Iron goes deeper than wood, and this glass is made for windows."
-		"Wear the &ePressure Goggles&r inside. Red blocks are about to crack."
-		"&cA block that breaks floods the room. Deeper than 120 blocks it crushes the whole submarine.&r"
-	]
-	quest.4F5FBEBBEF4A69D8.title: "&9Ballast"
-	quest.4F5FBEBBEF4A69D8.quest_subtitle: "Water in to dive, water out to rise"
-	quest.4F5FBEBBEF4A69D8.quest_desc: [
-		"1. Put a &eBallast Vent&r in the hull with one side touching the sea."
-		"2. Pipe it through a pump to the &eBallast Tanks&r inside."
-		"3. Pump in and you sink. Turn the pump around and you rise."
-		"A heavier ship needs more tanks."
-	]
-	quest.2CF1062A727E8A13.title: "&bOnboard Computer"
-	quest.2CF1062A727E8A13.quest_subtitle: "Type in a depth and it goes there"
-	quest.2CF1062A727E8A13.quest_desc: [
-		"Use a &ePump Controller&r between the vent and the tanks and give it rotation. The computer finds it by itself."
-		"Then click the screen to set a depth and a speed."
-	]
-	quest.587DBCA8ECCAA879.title: "&3Air to Breathe"
-	quest.587DBCA8ECCAA879.quest_subtitle: "Make oxygen from sea water"
-	quest.587DBCA8ECCAA879.quest_desc: [
-		"The &eElectrolyzer&r turns water and power into oxygen. With a shaft in its slot it runs on rotation."
-		"Pipe the oxygen to a &eDiffuser&r and give it a redstone signal. It fills the rooms with air."
-	]
-	quest.2A740FD0BFEA1C6D.title: "&eAirlock"
-	quest.2A740FD0BFEA1C6D.quest_subtitle: "Leave without drowning your ship"
-	quest.2A740FD0BFEA1C6D.quest_desc: [
-		"1. Build a small room with an inner and an outer door."
-		"2. Let one chamber open into the room and the other into the sea."
-		"3. Join their backs with pipes and a pump. Pump in to flood the room, pump out to dry it."
-		"&cFlood it before you open the outer door. Never open the outer door deep down while there is air inside.&r"
-	]
-	quest.5C66E4B32F73070A.title: "&3Sonar"
-	quest.5C66E4B32F73070A.quest_subtitle: "See the sea floor in the dark"
-	quest.5C66E4B32F73070A.quest_desc: [
-		"It maps the bottom, other ships and mines around you."
-		"With an Onboard Computer the submarine can follow the bottom by itself and stays 4 blocks above it."
 	]
 	quest.188719A1A538DE6C.title: "&aCatalyst Sails"
 	quest.188719A1A538DE6C.quest_subtitle: "Fan work without water or lava"
@@ -10465,23 +10376,6 @@
 		""
 		"&7- A Train With a Real Engine   - Analog Controller   - Build and Drive It"
 		"&7- Knuckle Coupler   - Turntable"
-	]
-	quest.6CDD85960E897100.title: "&6Finished: Sea"
-	quest.6CDD85960E897100.quest_subtitle: "The reward for this whole box"
-	quest.6CDD85960E897100.quest_desc: [
-		"&eFinish all 6&r, then tick the box and take your reward."
-		""
-		"&7- Oar   - Sails   - Rudder and Wind Vane"
-		"&7- Boat Engine   - Anchor   - Seaglide"
-	]
-	quest.6C4E406915DEB7FC.title: "&6Finished: Deep sea"
-	quest.6C4E406915DEB7FC.quest_subtitle: "The reward for this whole box"
-	quest.6C4E406915DEB7FC.quest_desc: [
-		"&eFinish all 7&r, then tick the box and take your reward."
-		""
-		"&7- Copper Diving Suit   - A Hull That Holds   - Ballast"
-		"&7- Onboard Computer   - Air to Breathe   - Airlock"
-		"&7- Sonar"
 	]
 	reward_table.6C15BF430D56A0A5.title: "Pick one"
 	quest.6C3CA81111E9F1B7.title: "&6Chapter Complete"
