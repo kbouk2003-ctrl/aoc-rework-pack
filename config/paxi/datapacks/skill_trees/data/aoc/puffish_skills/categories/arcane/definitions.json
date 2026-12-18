@@ -763,6 +763,15 @@
     "required": false
    },
    {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "summoner:summon_damage",
+     "value": 0.25,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
     "type": "puffish_skills:command",
     "data": {
      "command": "function aoc:skills/cap {c:\"aoc:arcane\",s:\"summoner\"}"

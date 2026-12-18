@@ -7,6 +7,9 @@
   let clibano = (first, second, result) => ({ type: 'forbidden_arcanus:clibano_combustion', category: 'misc', cooking_time: 100, experience: 0.4, fire_type: 'fire',
     ingredients: { first: first, second: second }, residue: { type: 'forbidden_arcanus:arcane_crystal', chance: 0.05 }, result: result })
 
+  // Hazen 'N Stuff lists a Hydro Rune jewelry material it never ships (no material file, no palette), which breaks this tag.
+  ServerEvents.tags('irons_jewelry:material', e => e.remove('irons_spellbooks:rune', 'hazennstuff:hydro_rune'))
+
   ServerEvents.tags('item', e => {
     if (Item.exists('netherexp:black_ice')) e.add('irons_spellbooks:ice_focus', 'netherexp:black_ice') // ice from the Nether makes an ice rune too
     // Repairs: these tags name items that do not exist, and a tag with a bad entry can fail to load as a whole.
