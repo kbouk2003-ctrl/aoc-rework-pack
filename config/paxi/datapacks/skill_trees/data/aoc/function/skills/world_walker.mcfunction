@@ -5,4 +5,4 @@ scoreboard players add @s aoc_sk_t_world 6000
 effect give @s minecraft:speed 60 0 true
 effect give @s minecraft:resistance 60 0 false
 effect give @s minecraft:night_vision 60 0 false
-title @s actionbar {"text":"World Walker","color":"#ea5a48"}
+title @s actionbar {"text":"World Walker","color":"#35B96A"}

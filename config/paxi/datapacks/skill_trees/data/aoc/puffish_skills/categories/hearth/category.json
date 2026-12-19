@@ -1,0 +1,20 @@
+{
+ "title": "Hearth",
+ "description": "Earn points by cooking and eating, and by trading with villagers. You can spend 28 points over all twelve trees together. Hold Shift on a skill for exact numbers.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "farmersdelight:cooking_pot"
+  }
+ },
+ "background": "minecraft:textures/block/bricks.png",
+ "spent_points_limit": 8,
+ "colors": {
+  "connections": {
+   "locked": "#8a8a8a",
+   "unlocked": "#FFFFFF",
+   "excluded": "#ff4040"
+  },
+  "points": "#FFFFFF"
+ }
+}

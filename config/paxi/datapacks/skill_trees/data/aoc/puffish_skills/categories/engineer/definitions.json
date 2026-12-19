@@ -1,0 +1,836 @@
+{
+ "mechanic": {
+  "title": "Mechanic",
+  "description": "Break blocks 3% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:andesite_alloy"
+   }
+  },
+  "frame": "goal",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_mechanic"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.03,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"mechanic\"}"
+    }
+   }
+  ]
+ },
+ "tool_belt": {
+  "title": "Tool Belt",
+  "description": "Reach blocks 0.25 further",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:brass_ingot"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_tool_belt"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.25,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"tool_belt\"}"
+    }
+   }
+  ]
+ },
+ "shop_floor": {
+  "title": "Shop Floor",
+  "description": "Sneak 15% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:brass_casing"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_shop_floor"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "value": 0.15,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"shop_floor\"}"
+    }
+   }
+  ]
+ },
+ "hard_hat": {
+  "title": "Hard Hat",
+  "description": "Explosions push you 15% less",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:copper_casing"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_hard_hat"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.explosion_knockback_resistance",
+     "value": 0.15,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"hard_hat\"}"
+    }
+   }
+  ]
+ },
+ "deck_legs": {
+  "title": "Deck Legs",
+  "description": "Push ships 15% harder by hand",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:propeller"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_deck_legs"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "sable:player.sub_level_punch_strength",
+     "value": 0.15,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"deck_legs\"}"
+    }
+   }
+  ]
+ },
+ "heat_gloves": {
+  "title": "Heat Gloves",
+  "description": "Burn for 15% less time",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:blaze_burner"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_heat_gloves"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.burning_time",
+     "value": -0.15,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"heat_gloves\"}"
+    }
+   }
+  ]
+ },
+ "oiled_gears": {
+  "title": "Oiled Gears",
+  "description": "Break blocks 4% faster",
+  "extra_description": "Automator. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:large_cogwheel"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_oiled_gears"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"oiled_gears\"}"
+    }
+   }
+  ]
+ },
+ "clean_line": {
+  "title": "Clean Line",
+  "description": "Reach blocks 0.25 further",
+  "extra_description": "Automator.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:brass_funnel"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_clean_line"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.25,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"clean_line\"}"
+    }
+   }
+  ]
+ },
+ "master_mechanic": {
+  "title": {
+   "text": "Master Mechanic",
+   "color": "#E8703A"
+  },
+  "description": "Break blocks 6% faster and reach 0.25 further",
+  "extra_description": "Automator.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:mechanical_crafter"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_master_mechanic"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.06,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.25,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"master_mechanic\"}"
+    }
+   }
+  ]
+ },
+ "insulated": {
+  "title": "Insulated",
+  "description": "Burn for 15% less time",
+  "extra_description": "Power Technician. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:steam_engine"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_insulated"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.burning_time",
+     "value": -0.15,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"insulated\"}"
+    }
+   }
+  ]
+ },
+ "braced_frame": {
+  "title": "Braced Frame",
+  "description": "Get 5% knockback resistance",
+  "extra_description": "Power Technician.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:flywheel"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_braced_frame"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "value": 0.05,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"braced_frame\"}"
+    }
+   }
+  ]
+ },
+ "surge_proof": {
+  "title": {
+   "text": "Surge Proof",
+   "color": "#E8703A"
+  },
+  "description": "Explosions push you 20% less and you burn 20% shorter",
+  "extra_description": "Power Technician.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:steam_whistle"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_surge_proof"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.explosion_knockback_resistance",
+     "value": 0.2,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.burning_time",
+     "value": -0.2,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"surge_proof\"}"
+    }
+   }
+  ]
+ },
+ "sorted": {
+  "title": "Sorted",
+  "description": "Sneak 15% faster",
+  "extra_description": "Logistician. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:brass_tunnel"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_sorted"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "value": 0.15,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"sorted\"}"
+    }
+   }
+  ]
+ },
+ "light_load": {
+  "title": "Light Load",
+  "description": "Move 2% faster",
+  "extra_description": "Logistician.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:smart_chute"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_light_load"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.02,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"light_load\"}"
+    }
+   }
+  ]
+ },
+ "stock_keeper": {
+  "title": {
+   "text": "Stock Keeper",
+   "color": "#E8703A"
+  },
+  "description": "Reach blocks 0.25 further and sneak 25% faster",
+  "extra_description": "Logistician.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:stock_ticker"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_stock_keeper"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.25,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "value": 0.25,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"stock_keeper\"}"
+    }
+   }
+  ]
+ },
+ "brakeman": {
+  "title": "Brakeman",
+  "description": "Get 5% knockback resistance",
+  "extra_description": "Rail Conductor. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:train_door"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_brakeman"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "value": 0.05,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"brakeman\"}"
+    }
+   }
+  ]
+ },
+ "platform_jump": {
+  "title": "Platform Jump",
+  "description": "Jump 5% higher",
+  "extra_description": "Rail Conductor.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:track_station"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_platform_jump"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.jump_strength",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"platform_jump\"}"
+    }
+   }
+  ]
+ },
+ "conductor": {
+  "title": {
+   "text": "Conductor",
+   "color": "#E8703A"
+  },
+  "description": "Move 3% faster and fall 2 more blocks safely",
+  "extra_description": "Rail Conductor.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:controls"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_conductor"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.03,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"conductor\"}"
+    }
+   }
+  ]
+ },
+ "sea_legs": {
+  "title": "Sea Legs",
+  "description": "Push ships 15% harder by hand",
+  "extra_description": "Shipwright. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:sail_frame"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_sea_legs"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "sable:player.sub_level_punch_strength",
+     "value": 0.15,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"sea_legs\"}"
+    }
+   }
+  ]
+ },
+ "rigger": {
+  "title": "Rigger",
+  "description": "Fall 2 more blocks without damage",
+  "extra_description": "Shipwright.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lead"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_rigger"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"rigger\"}"
+    }
+   }
+  ]
+ },
+ "deck_boss": {
+  "title": {
+   "text": "Deck Boss",
+   "color": "#E8703A"
+  },
+  "description": "Push ships 30% harder and fall 2 more blocks safely",
+  "extra_description": "Shipwright. Hit a ship from outside to push it, like always. It does not work on the ship you stand on.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:white_sail"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_engineer_deck_boss"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "sable:player.sub_level_punch_strength",
+     "value": 0.3,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:engineer\",s:\"deck_boss\"}"
+    }
+   }
+  ]
+ }
+}

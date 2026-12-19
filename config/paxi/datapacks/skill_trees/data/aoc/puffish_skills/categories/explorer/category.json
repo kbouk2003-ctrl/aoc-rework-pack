@@ -1,0 +1,20 @@
+{
+ "title": "Explorer",
+ "description": "Earn points by opening loot chests for the first time, finding strongholds and travelling to other worlds. You can spend 28 points over all twelve trees together. Hold Shift on a skill for exact numbers.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:filled_map"
+  }
+ },
+ "background": "minecraft:textures/block/spruce_planks.png",
+ "spent_points_limit": 12,
+ "colors": {
+  "connections": {
+   "locked": "#8a8a8a",
+   "unlocked": "#D9A343",
+   "excluded": "#ff4040"
+  },
+  "points": "#D9A343"
+ }
+}

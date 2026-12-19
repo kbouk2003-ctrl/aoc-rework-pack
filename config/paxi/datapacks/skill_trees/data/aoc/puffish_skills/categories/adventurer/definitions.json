@@ -5,7 +5,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:compass"
+    "item": "minecraft:rabbit_hide"
    }
   },
   "frame": "goal",
@@ -37,11 +37,11 @@
  },
  "light_feet": {
   "title": "Light Feet",
-  "description": "Move 4% faster",
+  "description": "Move 2% faster",
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:rabbit_hide"
+    "item": "minecraft:leather_boots"
    }
   },
   "frame": "task",
@@ -59,7 +59,7 @@
     "type": "puffish_skills:attribute",
     "data": {
      "attribute": "minecraft:generic.movement_speed",
-     "value": 0.04,
+     "value": 0.02,
      "operation": "add_multiplied_base"
     }
    },
@@ -77,7 +77,7 @@
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:leather_boots"
+    "item": "minecraft:chainmail_boots"
    }
   },
   "frame": "task",
@@ -143,77 +143,9 @@
    }
   ]
  },
- "world_walker": {
-  "title": {
-   "text": "World Walker",
-   "color": "#ea5a48"
-  },
-  "description": "Arriving in another world gives you a strong start",
-  "extra_description": "Speed I, Resistance I and Night Vision for 60 seconds. Again after 5 minutes. Skyreach counts too.",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:ender_pearl"
-   }
-  },
-  "frame": "challenge",
-  "size": 1.4,
-  "cost": 3,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_adventurer_world_walker"
-    }
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"world_walker\"}"
-    }
-   }
-  ]
- },
- "thick_skin": {
-  "title": "Thick Skin",
-  "description": "Get 2 armor",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:iron_chestplate"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_adventurer_thick_skin"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:generic.armor",
-     "value": 2,
-     "operation": "add_value"
-    }
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"thick_skin\"}"
-    }
-   }
-  ]
- },
  "firm_stance": {
   "title": "Firm Stance",
-  "description": "Get 15% knockback resistance",
+  "description": "Get 10% knockback resistance",
   "icon": {
    "type": "item",
    "data": {
@@ -235,7 +167,7 @@
     "type": "puffish_skills:attribute",
     "data": {
      "attribute": "minecraft:generic.knockback_resistance",
-     "value": 0.15,
+     "value": 0.1,
      "operation": "add_value"
     }
    },
@@ -247,45 +179,13 @@
    }
   ]
  },
- "last_stand": {
-  "title": {
-   "text": "Last Stand",
-   "color": "#ea5a48"
-  },
-  "description": "When your health gets low, you take less damage for a moment",
-  "extra_description": "A hit that leaves you at 5 hearts or less gives Resistance I (20% less damage) for 8 seconds. Again after 2 minutes. It does not stop a hit that kills.",
+ "hardy": {
+  "title": "Hardy",
+  "description": "Get 1 more heart",
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:totem_of_undying"
-   }
-  },
-  "frame": "challenge",
-  "size": 1.4,
-  "cost": 3,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_adventurer_last_stand"
-    }
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"last_stand\"}"
-    }
-   }
-  ]
- },
- "steady_draw": {
-  "title": "Steady Draw",
-  "description": "Draw bows 15% faster",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:bow"
+    "item": "minecraft:apple"
    }
   },
   "frame": "task",
@@ -296,33 +196,32 @@
    {
     "type": "puffish_skills:tag",
     "data": {
-     "tag": "aoc_sk_adventurer_steady_draw"
+     "tag": "aoc_sk_adventurer_hardy"
     }
    },
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "apothic_attributes:draw_speed",
-     "value": 0.15,
-     "operation": "add_multiplied_base"
-    },
-    "required": false
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "add_value"
+    }
    },
    {
     "type": "puffish_skills:command",
     "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"steady_draw\"}"
+     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"hardy\"}"
     }
    }
   ]
  },
- "sharp_arrows": {
-  "title": "Sharp Arrows",
-  "description": "Arrows deal 5% more damage",
+ "field_sense": {
+  "title": "Field Sense",
+  "description": "Get 5% more experience",
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:arrow"
+    "item": "minecraft:spyglass"
    }
   },
   "frame": "task",
@@ -333,13 +232,13 @@
    {
     "type": "puffish_skills:tag",
     "data": {
-     "tag": "aoc_sk_adventurer_sharp_arrows"
+     "tag": "aoc_sk_adventurer_field_sense"
     }
    },
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "apothic_attributes:projectile_damage",
+     "attribute": "apothic_attributes:experience_gained",
      "value": 0.05,
      "operation": "add_multiplied_base"
     },
@@ -348,341 +247,39 @@
    {
     "type": "puffish_skills:command",
     "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"sharp_arrows\"}"
+     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"field_sense\"}"
     }
    }
   ]
  },
- "eagle_eye": {
+ "world_walker": {
   "title": {
-   "text": "Eagle Eye",
-   "color": "#ea5a48"
+   "text": "World Walker",
+   "color": "#35B96A"
   },
-  "description": "Arrows fly 25% faster and deal 8% more damage",
-  "extra_description": "Faster arrows fly further and straighter, and hit harder because of it.",
+  "description": "Arriving in another world gives you a strong start",
+  "extra_description": "Speed I, Resistance I and Night Vision for 60 seconds. Again after 5 minutes. Skyreach counts too.",
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:spectral_arrow"
+    "item": "minecraft:ender_pearl"
    }
   },
   "frame": "challenge",
   "size": 1.4,
-  "cost": 3,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_adventurer_eagle_eye"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "apothic_attributes:arrow_velocity",
-     "value": 0.25,
-     "operation": "add_multiplied_base"
-    },
-    "required": false
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "apothic_attributes:projectile_damage",
-     "value": 0.08,
-     "operation": "add_multiplied_base"
-    },
-    "required": false
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"eagle_eye\"}"
-    }
-   }
-  ]
- },
- "heavy_hand": {
-  "title": "Heavy Hand",
-  "description": {
-   "text": "Deal 8% more attack damage, but attack 4% slower",
-   "extra": [
-    {
-     "text": "\nYou cannot also take Quick Hand.",
-     "color": "red"
-    }
-   ]
-  },
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:iron_axe"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
   "cost": 1,
   "required_skills": 1,
   "rewards": [
    {
     "type": "puffish_skills:tag",
     "data": {
-     "tag": "aoc_sk_adventurer_heavy_hand"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:generic.attack_damage",
-     "value": 0.08,
-     "operation": "add_multiplied_base"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:generic.attack_speed",
-     "value": -0.04,
-     "operation": "add_multiplied_base"
+     "tag": "aoc_sk_adventurer_world_walker"
     }
    },
    {
     "type": "puffish_skills:command",
     "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"heavy_hand\"}"
-    }
-   }
-  ]
- },
- "weak_spot": {
-  "title": "Weak Spot",
-  "description": "Critical hits deal 10% more damage",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:spider_eye"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_adventurer_weak_spot"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "apothic_attributes:crit_damage",
-     "value": 0.1,
-     "operation": "add_multiplied_base"
-    },
-    "required": false
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"weak_spot\"}"
-    }
-   }
-  ]
- },
- "wide_swing": {
-  "title": "Wide Swing",
-  "description": "Sword sweeps pass on 25% more of your damage",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:diamond_sword"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_adventurer_wide_swing"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:player.sweeping_damage_ratio",
-     "value": 0.25,
-     "operation": "add_value"
-    }
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"wide_swing\"}"
-    }
-   }
-  ]
- },
- "quick_hand": {
-  "title": "Quick Hand",
-  "description": {
-   "text": "Attack 8% faster",
-   "extra": [
-    {
-     "text": "\nYou cannot also take Heavy Hand.",
-     "color": "red"
-    }
-   ]
-  },
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:golden_sword"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_adventurer_quick_hand"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:generic.attack_speed",
-     "value": 0.08,
-     "operation": "add_multiplied_base"
-    }
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"quick_hand\"}"
-    }
-   }
-  ]
- },
- "keen_edge": {
-  "title": "Keen Edge",
-  "description": "Get 4% more critical hit chance",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:flint"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_adventurer_keen_edge"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "apothic_attributes:crit_chance",
-     "value": 0.04,
-     "operation": "add_value"
-    },
-    "required": false
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"keen_edge\"}"
-    }
-   }
-  ]
- },
- "sidestep": {
-  "title": "Sidestep",
-  "description": "Dodge 4% of all hits",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:sugar"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_adventurer_sidestep"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "apothic_attributes:dodge_chance",
-     "value": 0.04,
-     "operation": "add_value"
-    },
-    "required": false
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"sidestep\"}"
-    }
-   }
-  ]
- },
- "giant_slayer": {
-  "title": {
-   "text": "Giant Slayer",
-   "color": "#ea5a48"
-  },
-  "description": "Your hits ignore 25% of the target's armor",
-  "extra_description": "Best against bosses in heavy armor. Also works for arrows and spells.",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:netherite_sword"
-   }
-  },
-  "frame": "challenge",
-  "size": 1.4,
-  "cost": 3,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_adventurer_giant_slayer"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "sinew:armor_piercing",
-     "value": 0.25,
-     "operation": "add_value"
-    },
-    "required": false
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"giant_slayer\"}"
+     "command": "function aoc:skills/cap {c:\"aoc:adventurer\",s:\"world_walker\"}"
     }
    }
   ]

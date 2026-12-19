@@ -1,0 +1,19 @@
+{
+  PresetMetadata:{author:"Arcane Creation",category:"Arcane Creation",created:1797600000000L,description:"Leads the Lantern Company. Spawn camp, map table in the keep.",entityTypeId:"easy_npc:humanoid",modified:1797600000000L,name:"Wren Halloway",variantType:"NOOR",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}],ON_DISTANCE_CLOSE:[{Msg:{T:4b,Texts:["New face. Good. Don't touch the maps."]},Type:"MESSAGE"}]}},
+    ArmorItems:[{},{},{},{}],
+    CustomName:"{\"color\": \"#E8B04B\", \"text\": \"Wren Halloway\"}",
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Cmd:"company",Type:"OPEN_NAMED_DIALOG"}],Label:"who",Name:"Who are you?"},{Actions:[{Cmd:"/advancement grant @initiator only aoc:npc/met_wren",Type:"COMMAND"},{Type:"CLOSE_DIALOG"}],Label:"ready",Name:"I'm ready"},{Actions:[{Cmd:"rings",Type:"OPEN_NAMED_DIALOG"}],Conditions:[{Name:"aoc:tier/t5",Type:"ADVANCEMENT"}],Label:"rings",Name:"Stone rings?"},{Actions:[{Cmd:"starlight",Type:"OPEN_NAMED_DIALOG"}],Conditions:[{Name:"eternal_starlight:enter_starlight",Type:"ADVANCEMENT"}],Label:"back",Name:"I went through"}],Label:"main",Name:"Wren",Priority:0,Conditions:[{Type:"FALLBACK"}],Texts:[{Text:"New face. Good. Don't touch the maps. Orrin broke the sky. We map what's left. Open your quest book. Start there."}]},{Buttons:[{Actions:[{Cmd:"pell",Type:"OPEN_NAMED_DIALOG"}],Conditions:[{Name:"dimdungeons:dungeons/enter_basic_dungeon",Type:"ADVANCEMENT"}],Label:"pell",Name:"Pell?"},{Actions:[{Cmd:"main",Type:"OPEN_NAMED_DIALOG"}],Label:"back_main",Name:"Back"}],Label:"company",Name:"The Lantern Company",Priority:-1,Texts:[{Text:"The Lantern Company. Scouts. Fern: animals. Ilse: walls. Marlo: food. Pip: everything, too fast. Corvane's in the keep. Don't get him started."}]},{Label:"rings",Name:"Stone rings",Priority:-1,Texts:[{Text:"Stone rings in the woods. Crystals in the gaps. Fern says an Orb of Prophecy wakes them. Fern says a lot. Go through. Come back. Tell me what's there."}]},{Label:"starlight",Name:"You came back",Priority:-1,Texts:[{Text:"You came back. Good. Starlight? Maelis will want to know. I want to know first. Draw me a map. Badly is fine."}]},{Label:"pell",Name:"Pell",Priority:-1,Texts:[{Text:"Pell mapped the vaults first. Find his notes, bring them to me."}]}],Type:"CUSTOM"},
+    CustomNameVisible:1b,
+    EasyNPCVersion:3,
+    EntityAttribute:{CanBeHitByProjectile:0b,CanBeLeashed:0b,CanUseNetherPortal:0b,IsAttackableByMonsters:0b,IsAttackableByPlayers:0b,IsInvulnerable:1b,IsPushable:0b,PushEntities:0b},
+    HandItems:[{},{}],
+    Invulnerable:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    PersistenceRequired:1b,
+    SkinData:{Name:"NOOR"},
+    VariantType:"NOOR",
+    id:"easy_npc:humanoid"
+  }
+}

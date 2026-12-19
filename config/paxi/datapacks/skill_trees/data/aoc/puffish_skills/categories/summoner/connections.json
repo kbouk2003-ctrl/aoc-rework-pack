@@ -1,0 +1,53 @@
+{
+ "normal": {
+  "bidirectional": [
+   [
+    "binder",
+    "old_arts"
+   ],
+   [
+    "old_arts",
+    "patient_call"
+   ],
+   [
+    "patient_call",
+    "deep_reserve"
+   ],
+   [
+    "old_arts",
+    "thick_hide"
+   ],
+   [
+    "thick_hide",
+    "kinship"
+   ],
+   [
+    "patient_call",
+    "grave_call"
+   ],
+   [
+    "grave_call",
+    "second_servant"
+   ],
+   [
+    "second_servant",
+    "necromancer"
+   ],
+   [
+    "thick_hide",
+    "watch_post"
+   ],
+   [
+    "watch_post",
+    "bond"
+   ],
+   [
+    "bond",
+    "pack_leader"
+   ]
+  ]
+ },
+ "exclusive": {
+  "bidirectional": []
+ }
+}

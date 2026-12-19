@@ -1,0 +1,1082 @@
+{
+ "brawler": {
+  "title": "Brawler",
+  "description": "Deal 3% more attack damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stone_sword"
+   }
+  },
+  "frame": "goal",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_brawler"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.03,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"brawler\"}"
+    }
+   }
+  ]
+ },
+ "tough_hide": {
+  "title": "Tough Hide",
+  "description": "Get 1 armor",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_chestplate"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_tough_hide"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"tough_hide\"}"
+    }
+   }
+  ]
+ },
+ "quick_hand": {
+  "title": "Quick Hand",
+  "description": "Attack 4% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_sword"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_quick_hand"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"quick_hand\"}"
+    }
+   }
+  ]
+ },
+ "keen_edge": {
+  "title": "Keen Edge",
+  "description": "Get 3% more critical hit chance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:flint"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_keen_edge"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:crit_chance",
+     "value": 0.03,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"keen_edge\"}"
+    }
+   }
+  ]
+ },
+ "steady_draw": {
+  "title": "Steady Draw",
+  "description": "Draw bows 10% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bow"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_steady_draw"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:draw_speed",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"steady_draw\"}"
+    }
+   }
+  ]
+ },
+ "sidestep": {
+  "title": "Sidestep",
+  "description": "Dodge 3% of all hits",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sugar"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_sidestep"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:dodge_chance",
+     "value": 0.03,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"sidestep\"}"
+    }
+   }
+  ]
+ },
+ "shield_wall": {
+  "title": "Shield Wall",
+  "description": "Get 10% knockback resistance",
+  "extra_description": "Vanguard. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shield"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_shield_wall"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "value": 0.1,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"shield_wall\"}"
+    }
+   }
+  ]
+ },
+ "bulwark": {
+  "title": "Bulwark",
+  "description": "Get 1 armor",
+  "extra_description": "Vanguard.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_chestplate"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_bulwark"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"bulwark\"}"
+    }
+   }
+  ]
+ },
+ "last_stand": {
+  "title": {
+   "text": "Last Stand",
+   "color": "#2E9E5B"
+  },
+  "description": "When your health gets low, you take less damage for a moment",
+  "extra_description": "Vanguard. A hit that leaves you at 5 hearts or less gives Resistance I (20% less damage) for 8 seconds. Again after 2 minutes. It does not stop a hit that kills.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:totem_of_undying"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_last_stand"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"last_stand\"}"
+    }
+   }
+  ]
+ },
+ "riposte": {
+  "title": "Riposte",
+  "description": "Attack 4% faster",
+  "extra_description": "Duelist. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stick"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_riposte"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"riposte\"}"
+    }
+   }
+  ]
+ },
+ "footwork": {
+  "title": "Footwork",
+  "description": "Dodge 3% of all hits",
+  "extra_description": "Duelist.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_footwork"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:dodge_chance",
+     "value": 0.03,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"footwork\"}"
+    }
+   }
+  ]
+ },
+ "duelist": {
+  "title": {
+   "text": "Duelist",
+   "color": "#2E9E5B"
+  },
+  "description": "Critical hits deal 10% more damage and you dodge 3% more",
+  "extra_description": "Duelist.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_sword"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_duelist"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:crit_damage",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:dodge_chance",
+     "value": 0.03,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"duelist\"}"
+    }
+   }
+  ]
+ },
+ "heavy_hand": {
+  "title": "Heavy Hand",
+  "description": "Deal 5% more attack damage, but attack 3% slower",
+  "extra_description": "Slayer. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_heavy_hand"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": -0.03,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"heavy_hand\"}"
+    }
+   }
+  ]
+ },
+ "weak_spot": {
+  "title": "Weak Spot",
+  "description": "Critical hits deal 5% more damage",
+  "extra_description": "Slayer.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spider_eye"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_weak_spot"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:crit_damage",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"weak_spot\"}"
+    }
+   }
+  ]
+ },
+ "giant_slayer": {
+  "title": {
+   "text": "Giant Slayer",
+   "color": "#2E9E5B"
+  },
+  "description": "Your hits ignore 25% of the target's armor",
+  "extra_description": "Slayer. Best against bosses in heavy armor. Also works for arrows and spells.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_sword"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_giant_slayer"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "sinew:armor_piercing",
+     "value": 0.25,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"giant_slayer\"}"
+    }
+   }
+  ]
+ },
+ "sharp_arrows": {
+  "title": "Sharp Arrows",
+  "description": "Arrows deal 5% more damage",
+  "extra_description": "Ranger. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:arrow"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_sharp_arrows"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:projectile_damage",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"sharp_arrows\"}"
+    }
+   }
+  ]
+ },
+ "fletcher": {
+  "title": "Fletcher",
+  "description": "Draw bows 10% faster",
+  "extra_description": "Ranger.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fletching_table"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_fletcher"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:draw_speed",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"fletcher\"}"
+    }
+   }
+  ]
+ },
+ "eagle_eye": {
+  "title": {
+   "text": "Eagle Eye",
+   "color": "#2E9E5B"
+  },
+  "description": "Arrows fly 20% faster and deal 8% more damage",
+  "extra_description": "Ranger. Faster arrows fly further and straighter, and hit harder because of it.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spectral_arrow"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_eagle_eye"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:arrow_velocity",
+     "value": 0.2,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:projectile_damage",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"eagle_eye\"}"
+    }
+   }
+  ]
+ },
+ "soft_soles": {
+  "title": "Soft Soles",
+  "description": "Sneak 15% faster",
+  "extra_description": "Rogue. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:black_wool"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_soft_soles"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "value": 0.15,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"soft_soles\"}"
+    }
+   }
+  ]
+ },
+ "slip_away": {
+  "title": "Slip Away",
+  "description": "Move 3% faster",
+  "extra_description": "Rogue.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:phantom_membrane"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_slip_away"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.03,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"slip_away\"}"
+    }
+   }
+  ]
+ },
+ "shadow": {
+  "title": {
+   "text": "Shadow",
+   "color": "#2E9E5B"
+  },
+  "description": "Move 3% faster and dodge 4% of all hits",
+  "extra_description": "Rogue.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:black_dye"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_shadow"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.03,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:dodge_chance",
+     "value": 0.04,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"shadow\"}"
+    }
+   }
+  ]
+ },
+ "arcane_edge": {
+  "title": "Arcane Edge",
+  "description": "All spells are 4% stronger",
+  "extra_description": "Spellblade. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:magic_cloth"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_arcane_edge"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_power",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"arcane_edge\"}"
+    }
+   }
+  ]
+ },
+ "blade_focus": {
+  "title": "Blade Focus",
+  "description": "Melee hits give you half their damage as mana",
+  "extra_description": "Spellblade.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:silver_ring"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_blade_focus"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "aces_spell_utils:mana_steal",
+     "value": 0.5,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"blade_focus\"}"
+    }
+   }
+  ]
+ },
+ "battlemage": {
+  "title": {
+   "text": "Battlemage",
+   "color": "#2E9E5B"
+  },
+  "description": "Walk while you cast, and melee hits give you mana",
+  "extra_description": "Spellblade. You move at 70% speed while casting instead of 20%. A melee hit gives mana equal to its damage.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:netherite_spell_book"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_battlemage"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:casting_movespeed",
+     "value": 0.5,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "aces_spell_utils:mana_steal",
+     "value": 1,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"battlemage\"}"
+    }
+   }
+  ]
+ },
+ "devotion": {
+  "title": "Devotion",
+  "description": "Holy spells are 8% stronger",
+  "extra_description": "Paladin. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:holy_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_devotion"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:holy_spell_power",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"devotion\"}"
+    }
+   }
+  ]
+ },
+ "steadfast": {
+  "title": "Steadfast",
+  "description": "Get 10% knockback resistance",
+  "extra_description": "Paladin.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bell"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_steadfast"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "value": 0.1,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"steadfast\"}"
+    }
+   }
+  ]
+ },
+ "paladin": {
+  "title": {
+   "text": "Paladin",
+   "color": "#2E9E5B"
+  },
+  "description": "Healing is 15% stronger and you get 1 armor",
+  "extra_description": "Paladin.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_chestplate"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_fighter_paladin"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.15,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:fighter\",s:\"paladin\"}"
+    }
+   }
+  ]
+ }
+}

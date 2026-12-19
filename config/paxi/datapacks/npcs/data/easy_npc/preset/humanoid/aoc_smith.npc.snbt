@@ -1,0 +1,19 @@
+{
+  PresetMetadata:{author:"Arcane Creation",category:"Arcane Creation",created:1797600000000L,description:"Nether outpost forge. Rematch ladder voice.",entityTypeId:"easy_npc:humanoid",modified:1797600000000L,name:"The Smith",variantType:"KNIGHT_02",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    ArmorItems:[{},{},{},{}],
+    CustomName:"{\"color\": \"#E07A5F\", \"text\": \"The Smith\"}",
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Cmd:"/advancement grant @initiator only aoc:npc/met_smith",Type:"COMMAND"},{Type:"CLOSE_DIALOG"}],Label:"noted",Name:"Noted"}],Label:"main",Name:"The Smith",Priority:0,Conditions:[{Type:"FALLBACK"}],Texts:[{Text:"Show me gear with dents in it. Then we talk. New armor is a promise. Used armor is a story."}]}],Type:"CUSTOM"},
+    CustomNameVisible:1b,
+    EasyNPCVersion:3,
+    EntityAttribute:{CanBeHitByProjectile:0b,CanBeLeashed:0b,CanUseNetherPortal:0b,IsAttackableByMonsters:0b,IsAttackableByPlayers:0b,IsInvulnerable:1b,IsPushable:0b,PushEntities:0b},
+    HandItems:[{},{}],
+    Invulnerable:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    PersistenceRequired:1b,
+    SkinData:{Name:"KNIGHT_02"},
+    VariantType:"KNIGHT_02",
+    id:"easy_npc:humanoid"
+  }
+}

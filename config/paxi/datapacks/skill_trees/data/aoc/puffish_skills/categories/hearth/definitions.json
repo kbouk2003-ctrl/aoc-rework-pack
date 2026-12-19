@@ -1,0 +1,302 @@
+{
+ "big_bites": {
+  "title": "Big Bites",
+  "description": "Eat 25% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "farmersdelight:hamburger"
+   }
+  },
+  "frame": "goal",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_hearth_big_bites"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "artifacts:generic.eating_speed",
+     "value": 0.25,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:hearth\",s:\"big_bites\"}"
+    }
+   }
+  ]
+ },
+ "thirsty": {
+  "title": "Thirsty",
+  "description": "Drink 25% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "farmersdelight:apple_cider"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_hearth_thirsty"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "artifacts:generic.drinking_speed",
+     "value": 0.25,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:hearth\",s:\"thirsty\"}"
+    }
+   }
+  ]
+ },
+ "hearty_meals": {
+  "title": "Hearty Meals",
+  "description": "All healing is 5% stronger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "farmersdelight:roast_chicken"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_hearth_hearty_meals"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:hearth\",s:\"hearty_meals\"}"
+    }
+   }
+  ]
+ },
+ "shared_table": {
+  "title": {
+   "text": "Shared Table",
+   "color": "#FFFFFF"
+  },
+  "description": "When you eat, you and the players near you heal",
+  "extra_description": "Regeneration II for 5 seconds, 2 hearts, for everyone within 8 blocks. Again after 30 seconds.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "farmersdelight:skillet"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_hearth_shared_table"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:hearth\",s:\"shared_table\"}"
+    }
+   }
+  ]
+ },
+ "steady_hands": {
+  "title": "Steady Hands",
+  "description": "Sneak 15% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:oak_stairs"
+   }
+  },
+  "frame": "goal",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_hearth_steady_hands"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "value": 0.15,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:hearth\",s:\"steady_hands\"}"
+    }
+   }
+  ]
+ },
+ "long_reach": {
+  "title": "Long Reach",
+  "description": "Reach blocks 0.25 further",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:oak_fence"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_hearth_long_reach"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.25,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:hearth\",s:\"long_reach\"}"
+    }
+   }
+  ]
+ },
+ "good_deal": {
+  "title": "Good Deal",
+  "description": "Get 5% more experience",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:emerald_block"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_hearth_good_deal"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:hearth\",s:\"good_deal\"}"
+    }
+   }
+  ]
+ },
+ "master_builder": {
+  "title": {
+   "text": "Master Builder",
+   "color": "#FFFFFF"
+  },
+  "description": "Reach blocks 0.5 further and sneak 25% faster",
+  "extra_description": "Works for placing, breaking, opening and wrenching. It does not change how far you can hit.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:super_glue"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_hearth_master_builder"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.5,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "value": 0.25,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:hearth\",s:\"master_builder\"}"
+    }
+   }
+  ]
+ }
+}

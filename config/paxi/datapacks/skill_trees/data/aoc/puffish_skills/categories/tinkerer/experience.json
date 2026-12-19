@@ -1,0 +1,45 @@
+{
+ "experience_per_level": {
+  "type": "values",
+  "data": {
+   "values": [
+    600,
+    600,
+    600,
+    600,
+    900,
+    900,
+    900,
+    900,
+    1200,
+    1200,
+    1200,
+    1200
+   ]
+  }
+ },
+ "level_limit": 12,
+ "sources": [
+  {
+   "type": "puffish_skills:craft_item",
+   "data": {
+    "variables": {
+     "gadget": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_crafted_item_stack"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "item": "#aoc:tinker_craft"
+        }
+       }
+      ]
+     }
+    },
+    "experience": "gadget * 25"
+   }
+  }
+ ]
+}

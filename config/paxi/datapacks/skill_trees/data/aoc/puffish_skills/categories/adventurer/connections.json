@@ -19,68 +19,23 @@
    ],
    [
     "wanderer",
-    "thick_skin"
-   ],
-   [
-    "thick_skin",
     "firm_stance"
    ],
    [
     "firm_stance",
-    "last_stand"
+    "hardy"
    ],
    [
-    "wanderer",
-    "steady_draw"
+    "hardy",
+    "field_sense"
    ],
    [
-    "steady_draw",
-    "sharp_arrows"
-   ],
-   [
-    "sharp_arrows",
-    "eagle_eye"
-   ],
-   [
-    "wanderer",
-    "heavy_hand"
-   ],
-   [
-    "heavy_hand",
-    "weak_spot"
-   ],
-   [
-    "weak_spot",
-    "wide_swing"
-   ],
-   [
-    "wide_swing",
-    "giant_slayer"
-   ],
-   [
-    "giant_slayer",
-    "sidestep"
-   ],
-   [
-    "sidestep",
-    "keen_edge"
-   ],
-   [
-    "keen_edge",
-    "quick_hand"
-   ],
-   [
-    "quick_hand",
-    "wanderer"
+    "field_sense",
+    "world_walker"
    ]
   ]
  },
  "exclusive": {
-  "bidirectional": [
-   [
-    "heavy_hand",
-    "quick_hand"
-   ]
-  ]
+  "bidirectional": []
  }
 }

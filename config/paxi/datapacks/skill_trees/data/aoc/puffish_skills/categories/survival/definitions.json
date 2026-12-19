@@ -1,0 +1,316 @@
+{
+ "tough": {
+  "title": "Tough",
+  "description": "Fall 2 more blocks without damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_leggings"
+   }
+  },
+  "frame": "goal",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_survival_tough"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:survival\",s:\"tough\"}"
+    }
+   }
+  ]
+ },
+ "fire_walker": {
+  "title": "Fire Walker",
+  "description": "Burn for 20% less time",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:magma_cream"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_survival_fire_walker"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.burning_time",
+     "value": -0.2,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:survival\",s:\"fire_walker\"}"
+    }
+   }
+  ]
+ },
+ "deep_breath": {
+  "title": "Deep Breath",
+  "description": "Your air lasts half as long again",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:turtle_scute"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_survival_deep_breath"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "value": 0.5,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:survival\",s:\"deep_breath\"}"
+    }
+   }
+  ]
+ },
+ "survivor": {
+  "title": {
+   "text": "Survivor",
+   "color": "#E6E6E6"
+  },
+  "description": "Get 1 more heart and bad effects end 10% sooner",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:enchanted_golden_apple"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_survival_survivor"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "sinew:negative_effect_duration",
+     "value": -0.1,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:survival\",s:\"survivor\"}"
+    }
+   }
+  ]
+ },
+ "first_aid": {
+  "title": "First Aid",
+  "description": "All healing is 5% stronger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sweet_berries"
+   }
+  },
+  "frame": "goal",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_survival_first_aid"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:survival\",s:\"first_aid\"}"
+    }
+   }
+  ]
+ },
+ "shake_off": {
+  "title": "Shake It Off",
+  "description": "Bad effects end 10% sooner",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:milk_bucket"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_survival_shake_off"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "sinew:negative_effect_duration",
+     "value": -0.1,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:survival\",s:\"shake_off\"}"
+    }
+   }
+  ]
+ },
+ "second_wind": {
+  "title": "Second Wind",
+  "description": "Get 5% knockback resistance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_boots"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_survival_second_wind"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "value": 0.05,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:survival\",s:\"second_wind\"}"
+    }
+   }
+  ]
+ },
+ "patched_up": {
+  "title": {
+   "text": "Patched Up",
+   "color": "#E6E6E6"
+  },
+  "description": "All healing is 10% stronger and you get 1 armor",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:honey_block"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_survival_patched_up"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:survival\",s:\"patched_up\"}"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "tough": {
+  "x": -80,
+  "y": 120,
+  "definition": "tough",
+  "root": true
+ },
+ "fire_walker": {
+  "x": -80,
+  "y": 72,
+  "definition": "fire_walker"
+ },
+ "deep_breath": {
+  "x": -80,
+  "y": 24,
+  "definition": "deep_breath"
+ },
+ "survivor": {
+  "x": -80,
+  "y": -28,
+  "definition": "survivor"
+ },
+ "first_aid": {
+  "x": 80,
+  "y": 120,
+  "definition": "first_aid",
+  "root": true
+ },
+ "shake_off": {
+  "x": 80,
+  "y": 72,
+  "definition": "shake_off"
+ },
+ "second_wind": {
+  "x": 80,
+  "y": 24,
+  "definition": "second_wind"
+ },
+ "patched_up": {
+  "x": 80,
+  "y": -28,
+  "definition": "patched_up"
+ }
+}

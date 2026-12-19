@@ -1,0 +1,30 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Arcane Creation 0.3.10 compatibility fixes and quest rewards"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "kaleidoscope_cookery",
+        "path": "tags/block/sickle_breakable_(with|no)_drops\\.json"
+      },
+      {
+        "namespace": "idas",
+        "path": "integrated_structure_spawners/dread_citadel\\.json"
+      },
+      {
+        "namespace": "loconautics",
+        "path": "data_maps/block/ghost_wheel\\.json"
+      },
+      {
+        "namespace": "blueprint",
+        "path": "data_maps/dimension/modded_biome_slice_sizes\\.json"
+      },
+      {
+        "namespace": "kaleidoscope_dim_wine",
+        "path": "datamap/drink_effect/(beeswax_honey_wine|cave_glowbrew|dawnlight_dew|dead_end_spittle|druids_secret_brew|embereye|fanta|frostvein_beastblood|giants_hymn|goblins_stash|honeythorn_mead|moorglow_birds_song|pepsi|perennial_frost|pollen_nectar|rangers_satchel|royal_honey_brew|snakeskin_liqueur|sprite|stagcall_monsoon|sweet_crystal_honey|thornheart)\\.json"
+      }
+    ]
+  }
+}

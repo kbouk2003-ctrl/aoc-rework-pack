@@ -1,0 +1,896 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aether"
+	group: "5C1D3E7A90B24F68"
+	icon: {
+		id: "aether:blue_aercloud"
+	}
+	id: "74314F2EB040DF92"
+	images: [
+		{
+			height: 10.98d
+			id: "26AAFC603B0C97B2"
+			image: "kubejs:textures/quest/other_worlds_0.png"
+			order: -1
+			rotation: 0.0d
+			width: 10.14d
+			x: -5.80d
+			y: -0.21d
+		}
+		{
+			height: 2.92d
+			id: "6B71E81AC028E449"
+			image: "kubejs:textures/quest/other_worlds_end.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.97d
+			x: 0.00d
+			y: 5.85d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:glowstone"
+			}
+			id: "70C7D853BB0E0997"
+			rewards: [
+				{
+					id: "7FC598DF93C5C69E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2BC23B9BB8915B3E"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "627BADEE02C7FBA0"
+					type: "checkmark"
+				}
+			]
+			x: -9.42d
+			y: -1.08d
+			progression_mode: "linear"
+		}
+		{
+			dependencies: [
+				"70C7D853BB0E0997"
+			]
+			icon: {
+				id: "aether:aether_grass_block"
+			}
+			id: "73C184BECE9C6CC0"
+			rewards: [
+				{
+					id: "758D8E4CAF97CD5B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "550602DE001B0A76"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B87E0017044F6EF"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					advancement: "aether:enter_aether"
+					criterion: ""
+					id: "20E412B69307B808"
+					type: "advancement"
+				}
+			]
+			x: -7.97d
+			y: -1.08d
+		}
+		{
+			dependencies: [
+				"73C184BECE9C6CC0"
+			]
+			id: "123ADFD1CADBA148"
+			rewards: [
+				{
+					id: "3E65F560932B9C39"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4E5EF7D9385E33A4"
+					item: {
+						count: 1
+						id: "aether:book_of_lore"
+					}
+					type: "item"
+				}
+			]
+			x: -6.52d
+			y: 1.08d
+		}
+		{
+			dependencies: [
+				"73C184BECE9C6CC0"
+			]
+			icon: {
+				id: "aether:phyg_spawn_egg"
+			}
+			id: "2EA31651732E4ABD"
+			rewards: [
+				{
+					id: "76C7C41CD7BDB4F1"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "574510935FC4C57C"
+					observe_type: 5
+					timer: 0L
+					to_observe: "aether:phyg"
+					type: "observation"
+				}
+			]
+			x: -9.42d
+			y: 1.08d
+		}
+		{
+			dependencies: [
+				"73C184BECE9C6CC0"
+			]
+			id: "655FDEB8184A0CD4"
+			rewards: [
+				{
+					id: "24B30E9069514BA2"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "6771DD0863B95631"
+					item: {
+						count: 1
+						id: "aether:cold_parachute"
+					}
+					type: "item"
+				}
+			]
+			x: -7.97d
+			y: 1.08d
+		}
+		{
+			dependencies: [
+				"73C184BECE9C6CC0"
+			]
+			id: "7069BE529CD4228E"
+			rewards: [
+				{
+					id: "1F3CA2B4595F2E80"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7D5E9AD34EFE0262"
+					item: {
+						count: 1
+						id: "aether:ambrosium_shard"
+					}
+					type: "item"
+				}
+			]
+			x: -6.52d
+			y: -1.08d
+		}
+		{
+			dependencies: [
+				"7069BE529CD4228E"
+			]
+			id: "670D899C3A00238B"
+			rewards: [
+				{
+					id: "5432369BE6C9290B"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "16616EA1E539A111"
+					item: {
+						count: 1
+						id: "aether:zanite_gemstone"
+					}
+					type: "item"
+				}
+			]
+			x: -5.08d
+			y: -1.08d
+		}
+		{
+			dependencies: [
+				"7069BE529CD4228E"
+			]
+			id: "7816E069CB896CCE"
+			rewards: [
+				{
+					id: "4F50DC71572CF219"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "44535DE34981264B"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B99FE03F12BF0C9"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7E905D92F96DD8D6"
+					item: {
+						count: 1
+						id: "aether:altar"
+					}
+					type: "item"
+				}
+			]
+			x: -6.52d
+			y: -2.43d
+		}
+		{
+			dependencies: [
+				"7816E069CB896CCE"
+				"670D899C3A00238B"
+			]
+			id: "48755C2F2D317307"
+			rewards: [
+				{
+					id: "1EF196EDD4352086"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "204A80F650D0B7A4"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B651A254DDE74E8"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "4C85F10C47030D79"
+					item: {
+						count: 1
+						id: "aether:enchanted_gravitite"
+					}
+					type: "item"
+				}
+			]
+			x: -5.08d
+			y: -2.43d
+		}
+		{
+			dependencies: [
+				"7816E069CB896CCE"
+			]
+			id: "7DC8098AB354A0BD"
+			rewards: [
+				{
+					id: "1E71A3519DB77976"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6F124D8AB1E217D6"
+					item: {
+						count: 1
+						id: "aether:incubator"
+					}
+					type: "item"
+				}
+			]
+			x: -7.97d
+			y: -2.43d
+		}
+		{
+			dependencies: [
+				"7DC8098AB354A0BD"
+			]
+			icon: {
+				id: "aether:blue_moa_egg"
+			}
+			id: "70C48DB158C36BD1"
+			rewards: [
+				{
+					id: "5DF190CEC8F2FA90"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5DD1E4722367410C"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(aether:blue_moa_egg)item(aether:white_moa_egg)item(aether:black_moa_egg))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -9.42d
+			y: -2.43d
+		}
+		{
+			dependencies: [
+				"70C48DB158C36BD1"
+			]
+			icon: {
+				id: "aether:blue_moa_egg"
+			}
+			id: "6F5B79C7119F1382"
+			rewards: [
+				{
+					id: "383DED57C1E96502"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "566B4D8E06DD3938"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B6C089FFE194FCF"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					advancement: "aether:incubate_moa"
+					criterion: ""
+					id: "28409E845080222C"
+					type: "advancement"
+				}
+			]
+			x: -7.97d
+			y: -3.78d
+		}
+		{
+			dependencies: [
+				"6F5B79C7119F1382"
+			]
+			id: "3E215DD35875C704"
+			rewards: [
+				{
+					id: "1EEA7D3DCA4FD076"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "257221774BBE290F"
+					item: {
+						count: 1
+						id: "deep_aether:moa_fodder"
+					}
+					type: "item"
+				}
+			]
+			x: -6.52d
+			y: -3.78d
+		}
+		{
+			dependencies: [
+				"670D899C3A00238B"
+			]
+			icon: {
+				id: "aether:bronze_dungeon_key"
+			}
+			id: "55DC6F58F47FBE1C"
+			rewards: [
+				{
+					id: "374DB7A70099A803"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1D41D0574FE62780"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B868AF88162B045"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					advancement: "aether:bronze_dungeon"
+					criterion: ""
+					id: "296503B5FC12BA00"
+					type: "advancement"
+				}
+			]
+			x: -3.63d
+			y: -1.08d
+		}
+		{
+			dependencies: [
+				"55DC6F58F47FBE1C"
+				"48755C2F2D317307"
+			]
+			icon: {
+				id: "aether:silver_dungeon_key"
+			}
+			id: "413E8CCED8D28D15"
+			rewards: [
+				{
+					id: "20F717F307D5F75C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "7DFF08101EDEA988"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B689A6624096652"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					advancement: "aether:silver_dungeon"
+					criterion: ""
+					id: "1F0B7763C0168367"
+					type: "advancement"
+				}
+			]
+			x: -2.17d
+			y: -2.43d
+		}
+		{
+			dependencies: [
+				"413E8CCED8D28D15"
+			]
+			icon: {
+				id: "aether:gold_dungeon_key"
+			}
+			id: "2E8A359691851C72"
+			rewards: [
+				{
+					id: "4D8D01E1AEB2E37B"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "4AEE92140422B017"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "60BD82CB43419AD4"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					advancement: "aether:gold_dungeon"
+					criterion: ""
+					id: "4D660F202E99D775"
+					type: "advancement"
+				}
+			]
+			x: -3.63d
+			y: -3.78d
+		}
+		{
+			dependencies: [
+				"73C184BECE9C6CC0"
+			]
+			icon: {
+				id: "deep_aether:aercloud_grass_block"
+			}
+			id: "1C4E8C8BB94A96ED"
+			rewards: [
+				{
+					id: "729427234055FAAD"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6C09265D1F2D30F2"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6BA6729F79F9206B"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					advancement: "deep_aether:explore_aether"
+					criterion: ""
+					id: "796195C4AE09C11C"
+					type: "advancement"
+				}
+			]
+			x: -5.08d
+			y: 1.08d
+		}
+		{
+			dependencies: [
+				"1C4E8C8BB94A96ED"
+			]
+			id: "77A7F2D1CC8AAE5D"
+			rewards: [
+				{
+					id: "3F475A3856401C8A"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "5AB6C4188BC30A32"
+					item: {
+						count: 1
+						id: "deep_aether:skyjade"
+					}
+					type: "item"
+				}
+			]
+			x: -6.52d
+			y: 2.43d
+		}
+		{
+			dependencies: [
+				"77A7F2D1CC8AAE5D"
+			]
+			id: "29A0059D0E9B3D06"
+			rewards: [
+				{
+					id: "2C5D8095688F0FB7"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6E7C895392BF331B"
+					item: {
+						count: 1
+						id: "deep_aether:combiner"
+					}
+					type: "item"
+				}
+			]
+			x: -5.08d
+			y: 2.43d
+		}
+		{
+			dependencies: [
+				"1C4E8C8BB94A96ED"
+			]
+			icon: {
+				id: "deep_aether:quail_spawn_egg"
+			}
+			id: "27F8EA1D334C241D"
+			rewards: [
+				{
+					id: "7012946F216B04E4"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1721F88FA610DBCB"
+					observe_type: 5
+					timer: 0L
+					to_observe: "deep_aether:quail"
+					type: "observation"
+				}
+			]
+			x: -3.63d
+			y: 2.43d
+		}
+		{
+			dependencies: [
+				"29A0059D0E9B3D06"
+			]
+			icon: {
+				id: "deep_aether:brass_dungeon_key"
+			}
+			id: "322852DA49C49DF4"
+			rewards: [
+				{
+					id: "745FBCC725535262"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3E123470FF6DBDA4"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B8456794414208A"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					advancement: "deep_aether:brass_dungeon"
+					criterion: ""
+					id: "1F632D28957438B0"
+					type: "advancement"
+				}
+			]
+			x: -5.08d
+			y: 3.78d
+		}
+		{
+			dependencies: [
+				"70C7D853BB0E0997"
+				"73C184BECE9C6CC0"
+				"123ADFD1CADBA148"
+				"2EA31651732E4ABD"
+				"655FDEB8184A0CD4"
+				"7069BE529CD4228E"
+				"670D899C3A00238B"
+				"7816E069CB896CCE"
+				"48755C2F2D317307"
+				"7DC8098AB354A0BD"
+				"70C48DB158C36BD1"
+				"6F5B79C7119F1382"
+				"3E215DD35875C704"
+				"55DC6F58F47FBE1C"
+				"413E8CCED8D28D15"
+				"2E8A359691851C72"
+				"1C4E8C8BB94A96ED"
+				"77A7F2D1CC8AAE5D"
+				"29A0059D0E9B3D06"
+				"27F8EA1D334C241D"
+				"322852DA49C49DF4"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6CDB43151A7F7957"
+			min_required_dependencies: 18
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6CAF47C3C15A9439"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "6CC4608BCBF24DD0"
+					item: {
+						count: 3
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C2E1F52B7722851"
+					item: {
+						count: 3
+						id: "apotheosis:luminous_crystal_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "6C427B2F6E060A6C"
+					item: {
+						count: 4
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6C689E42D9311F58"
+					type: "checkmark"
+				}
+			]
+			x: -2.25d
+			y: 3.70d
+		}
+		{
+			dependencies: [
+				"70C7D853BB0E0997"
+				"73C184BECE9C6CC0"
+				"123ADFD1CADBA148"
+				"2EA31651732E4ABD"
+				"655FDEB8184A0CD4"
+				"7069BE529CD4228E"
+				"670D899C3A00238B"
+				"7816E069CB896CCE"
+				"48755C2F2D317307"
+				"7DC8098AB354A0BD"
+				"70C48DB158C36BD1"
+				"6F5B79C7119F1382"
+				"3E215DD35875C704"
+				"55DC6F58F47FBE1C"
+				"413E8CCED8D28D15"
+				"2E8A359691851C72"
+				"1C4E8C8BB94A96ED"
+				"77A7F2D1CC8AAE5D"
+				"29A0059D0E9B3D06"
+				"27F8EA1D334C241D"
+				"322852DA49C49DF4"
+				"53E1408CDBB02B14"
+				"69B162815BFB4A16"
+				"4C35094390D80757"
+				"719C5A2A803268A1"
+				"31072FBC8ABA6FF9"
+				"30C17AE05234E0F4"
+				"7292C6577734F9E6"
+				"7FF2445C345FABDC"
+				"4BE2EAB190668A4E"
+				"5058463CFC5D8B27"
+				"55F9B651337BDEFB"
+				"26841872A294F297"
+				"1387AC2071D563E2"
+				"5C9C3612713A4B91"
+				"131F4757B7349D2F"
+				"55ED1F85A62DEFA8"
+				"6905F0FD21617247"
+				"4C9CC858ACC659AD"
+				"5946CBFC98860646"
+				"136CD1098F58AE8F"
+				"7DDCC7B996C50CD5"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "6CDCA5C414E5B2F8"
+			min_required_dependencies: 38
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C6FC1ACA204FC38"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "6CEE0A7371EB46BF"
+					item: {
+						count: 8
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C5E5DF483F2231F"
+					item: {
+						count: 3
+						id: "apotheosis:arcane_sands"
+					}
+					type: "item"
+				}
+				{
+					id: "6C8119C257032B73"
+					item: {
+						count: 2
+						id: "minecraft:echo_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "6C8BB6E690520967"
+					table_id: 7834159995167583301L
+					team_reward: false
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [
+				{
+					id: "6C9C602DB67A0332"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: 6.00d
+		}
+	]
+}

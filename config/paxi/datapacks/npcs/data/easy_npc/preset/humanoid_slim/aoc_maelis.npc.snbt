@@ -1,0 +1,19 @@
+{
+  PresetMetadata:{author:"Arcane Creation",category:"Arcane Creation",created:1797600000000L,description:"The Arcanist. Top of the Archmage's Tower, Eternal Starlight.",entityTypeId:"easy_npc:humanoid_slim",modified:1797600000000L,name:"Maelis",variantType:"MAGE_01",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    ArmorItems:[{Count:1b,id:"hazennstuff:supreme_witch_boots"},{Count:1b,id:"hazennstuff:supreme_witch_leggings"},{Count:1b,id:"hazennstuff:supreme_witch_chestplate"},{Count:1b,id:"hazennstuff:supreme_witch_helmet"}],
+    CustomName:"{\"color\": \"#B897FF\", \"text\": \"Maelis\"}",
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Cmd:"/advancement grant @initiator only aoc:npc/met_maelis",Type:"COMMAND"},{Type:"CLOSE_DIALOG"}],Label:"sit",Name:"Sit"}],Label:"main",Name:"Maelis",Priority:0,Conditions:[{Type:"FALLBACK"}],Texts:[{Text:"You climbed. Most turn back. Corvane talks too much. Sit. This place is thin. I live here so the Between can't."}]}],Type:"CUSTOM"},
+    CustomNameVisible:1b,
+    EasyNPCVersion:3,
+    EntityAttribute:{CanBeHitByProjectile:0b,CanBeLeashed:0b,CanUseNetherPortal:0b,IsAttackableByMonsters:0b,IsAttackableByPlayers:0b,IsInvulnerable:1b,IsPushable:0b,PushEntities:0b},
+    HandItems:[{},{}],
+    Invulnerable:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    PersistenceRequired:1b,
+    SkinData:{Name:"MAGE_01"},
+    VariantType:"MAGE_01",
+    id:"easy_npc:humanoid_slim"
+  }
+}

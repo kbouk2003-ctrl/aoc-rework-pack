@@ -1,0 +1,83 @@
+{
+ "experience_per_level": {
+  "type": "values",
+  "data": {
+   "values": [
+    600,
+    600,
+    600,
+    600,
+    900,
+    900,
+    900,
+    900
+   ]
+  }
+ },
+ "level_limit": 8,
+ "sources": [
+  {
+   "type": "puffish_skills:mine_block",
+   "data": {
+    "variables": {
+     "ore": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_mined_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "#c:ores"
+        }
+       }
+      ]
+     },
+     "silk": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_tool_item_stack"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "predicates": {
+          "minecraft:enchantments": [
+           {
+            "enchantments": "minecraft:silk_touch",
+            "levels": {
+             "min": 1
+            }
+           }
+          ]
+         }
+        }
+       }
+      ]
+     }
+    },
+    "experience": "ore * (1 - silk) * 10"
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "150",
+    "criterion": {
+     "trigger": "minecraft:cured_zombie_villager",
+     "conditions": {}
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "150",
+    "criterion": {
+     "trigger": "minecraft:used_totem",
+     "conditions": {}
+    }
+   }
+  }
+ ]
+}

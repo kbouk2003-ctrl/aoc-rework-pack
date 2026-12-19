@@ -1,0 +1,93 @@
+{
+ "wayfarer": {
+  "x": 0,
+  "y": 70,
+  "definition": "wayfarer",
+  "root": true
+ },
+ "surefoot": {
+  "x": 0,
+  "y": 18,
+  "definition": "surefoot"
+ },
+ "long_breath": {
+  "x": -85,
+  "y": 18,
+  "definition": "long_breath"
+ },
+ "quiet_steps": {
+  "x": -170,
+  "y": 18,
+  "definition": "quiet_steps"
+ },
+ "trail_legs": {
+  "x": 85,
+  "y": 18,
+  "definition": "trail_legs"
+ },
+ "pack_mule": {
+  "x": 170,
+  "y": 18,
+  "definition": "pack_mule"
+ },
+ "hop_aboard": {
+  "x": -170,
+  "y": -24,
+  "definition": "hop_aboard"
+ },
+ "dock_hand": {
+  "x": -170,
+  "y": -64,
+  "definition": "dock_hand"
+ },
+ "parachute": {
+  "x": -170,
+  "y": -104,
+  "definition": "parachute"
+ },
+ "pathfinder": {
+  "x": -85,
+  "y": -24,
+  "definition": "pathfinder"
+ },
+ "surveyor": {
+  "x": -85,
+  "y": -64,
+  "definition": "surveyor"
+ },
+ "cartographer": {
+  "x": -85,
+  "y": -104,
+  "definition": "cartographer"
+ },
+ "deep_miner": {
+  "x": 85,
+  "y": -24,
+  "definition": "deep_miner"
+ },
+ "cave_lungs": {
+  "x": 85,
+  "y": -64,
+  "definition": "cave_lungs"
+ },
+ "fortunes_eye": {
+  "x": 85,
+  "y": -104,
+  "definition": "fortunes_eye"
+ },
+ "swimmer": {
+  "x": 170,
+  "y": -24,
+  "definition": "swimmer"
+ },
+ "wet_work": {
+  "x": 170,
+  "y": -64,
+  "definition": "wet_work"
+ },
+ "pearl_diver": {
+  "x": 170,
+  "y": -104,
+  "definition": "pearl_diver"
+ }
+}

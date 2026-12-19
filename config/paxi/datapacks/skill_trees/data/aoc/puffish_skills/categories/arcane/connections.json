@@ -6,117 +6,36 @@
     "deep_well"
    ],
    [
-    "apprentice",
-    "quick_tongue"
-   ],
-   [
-    "apprentice",
-    "flowing_mana"
-   ],
-   [
-    "apprentice",
-    "warded"
-   ],
-   [
-    "apprentice",
-    "quick_mind"
-   ],
-   [
-    "glass_mage",
-    "ember"
-   ],
-   [
-    "ember",
-    "deep_well"
-   ],
-   [
     "deep_well",
-    "storm"
-   ],
-   [
-    "storm",
-    "battlemage"
-   ],
-   [
-    "battlemage",
-    "void"
-   ],
-   [
-    "void",
     "quick_tongue"
    ],
    [
     "quick_tongue",
-    "wild"
-   ],
-   [
-    "wild",
-    "summoner"
-   ],
-   [
-    "summoner",
-    "old_arts"
-   ],
-   [
-    "old_arts",
-    "flowing_mana"
-   ],
-   [
-    "flowing_mana",
-    "blood"
-   ],
-   [
-    "blood",
-    "arcane_ward"
-   ],
-   [
-    "arcane_ward",
-    "light"
-   ],
-   [
-    "light",
     "warded"
    ],
    [
     "warded",
-    "whispers"
-   ],
-   [
-    "whispers",
     "soul_siphon"
    ],
    [
-    "soul_siphon",
-    "circuits"
+    "apprentice",
+    "flowing_mana"
    ],
    [
-    "circuits",
+    "flowing_mana",
     "quick_mind"
    ],
    [
     "quick_mind",
-    "frost"
+    "focus"
    ],
    [
-    "frost",
-    "glass_mage"
+    "focus",
+    "soul_siphon"
    ]
   ]
  },
  "exclusive": {
-  "bidirectional": [
-   [
-    "ember",
-    "frost"
-   ],
-   [
-    "light",
-    "blood"
-   ],
-   [
-    "glass_mage",
-    "arcane_ward"
-   ]
-  ]
+  "bidirectional": []
  }
 }

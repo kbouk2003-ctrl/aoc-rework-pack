@@ -1,0 +1,77 @@
+{
+ "normal": {
+  "bidirectional": [
+   [
+    "wayfarer",
+    "surefoot"
+   ],
+   [
+    "surefoot",
+    "long_breath"
+   ],
+   [
+    "long_breath",
+    "quiet_steps"
+   ],
+   [
+    "surefoot",
+    "trail_legs"
+   ],
+   [
+    "trail_legs",
+    "pack_mule"
+   ],
+   [
+    "quiet_steps",
+    "hop_aboard"
+   ],
+   [
+    "hop_aboard",
+    "dock_hand"
+   ],
+   [
+    "dock_hand",
+    "parachute"
+   ],
+   [
+    "long_breath",
+    "pathfinder"
+   ],
+   [
+    "pathfinder",
+    "surveyor"
+   ],
+   [
+    "surveyor",
+    "cartographer"
+   ],
+   [
+    "trail_legs",
+    "deep_miner"
+   ],
+   [
+    "deep_miner",
+    "cave_lungs"
+   ],
+   [
+    "cave_lungs",
+    "fortunes_eye"
+   ],
+   [
+    "pack_mule",
+    "swimmer"
+   ],
+   [
+    "swimmer",
+    "wet_work"
+   ],
+   [
+    "wet_work",
+    "pearl_diver"
+   ]
+  ]
+ },
+ "exclusive": {
+  "bidirectional": []
+ }
+}

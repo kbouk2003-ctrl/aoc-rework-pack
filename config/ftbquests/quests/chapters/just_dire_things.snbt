@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "just_dire_things"
-	group: "3B8AF43E1258A852"
+	group: "78A51F76210E9975"
 	icon: {
 		id: "justdirethings:gooblock_tier1"
 	}
@@ -19,7 +19,7 @@
 			y: 5.43d
 		}
 	]
-	order_index: 8
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{

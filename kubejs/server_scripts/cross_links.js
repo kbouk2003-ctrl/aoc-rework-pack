@@ -46,7 +46,7 @@
       it('hexerei:mandrake_root'), it('hexerei:dried_sage'), tag('c:honeycombs'), tag('c:honeycombs')], out('irons_spellbooks:common_ink', 2)))
 
     // Exploring -> tech: a metal you bring home does the work of one brass ingot
-    ;['twilightforest:ironwood_ingot', 'undergarden:cloggrum_ingot', 'aether:zanite_gemstone'].forEach(m => { if (Item.exists(m)) // ponytail: logs only, like most players do it; the wood block has its own recipe
+    ;['undergarden:cloggrum_ingot', 'aether:zanite_gemstone'].forEach(m => { if (Item.exists(m)) // ponytail: logs only, like most players do it; the wood block has its own recipe
       AOC.add(e, k('brass_casing_from_' + m.split(':')[1]), { type: 'create:item_application', ingredients: [tag('c:stripped_logs'), it(m)], results: [out('create:brass_casing', 1)] }) })
     // Magic -> tech: a crystal from the ground instead of grinding rose quartz
     AOC.add(e, k('electron_tube_arcane'), { type: 'minecraft:crafting_shaped', category: 'misc', pattern: ['C', 'N'], key: { C: it('forbidden_arcanus:arcane_crystal'), N: tag('c:plates/iron') }, result: out('create:electron_tube', 1) })

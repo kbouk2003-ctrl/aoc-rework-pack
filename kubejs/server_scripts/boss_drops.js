@@ -15,13 +15,10 @@
   // Netherite Monstrosity, tier 6: 16 to 24 Lava Power Cells that had no use at all. One superheats a Blaze Burner, like a Blaze Cake.
   ServerEvents.tags('item', e => { if (Item.exists('cataclysm:lava_power_cell')) e.add('create:blaze_burner_fuel/special', 'cataclysm:lava_power_cell') })
 
-  // Tier 3. Naga: 6 scales instead of 8 diamonds, and she drops at least 6. Same recipe type, so the backpack keeps what is in it.
-  B('naga', ['sophisticatedbackpacks', 'twilightforest'], e => swap(e, 'sophisticatedbackpacks:diamond_backpack', 'diamond_backpack_from_naga', j => {
-    j.pattern = ['D D', 'DBD', 'D D']; j.key.D = it('twilightforest:naga_scale')
+  // Tier 3. Kobolediator and Wadjet (Cursed Pyramid): 6 Ancient Metal instead of 8 diamonds. Same recipe type, so the backpack keeps what is in it.
+  B('ancient_metal', ['sophisticatedbackpacks', 'cataclysm'], e => swap(e, 'sophisticatedbackpacks:diamond_backpack', 'diamond_backpack_from_ancient_metal', j => {
+    j.pattern = ['D D', 'DBD', 'D D']; j.key.D = it('cataclysm:ancient_metal_ingot')
   }))
-  // Lich: ink goes up one step by hand, one bottle for one. A cauldron takes four bottles for one.
-  B('lich', ['irons_spellbooks', 'twilightforest'], e => AOC.add(e, k('epic_ink_from_lich'),
-    AOC.shapeless('irons_spellbooks:epic_ink', 2, ['irons_spellbooks:rare_ink', 'irons_spellbooks:rare_ink', 'twilightforest:exanimate_essence'].map(it))))
   // Karkinos, the giant crab you fish up: its claw holds things for you. It stands in for the Precision Mechanism and gives two arms.
   B('karkinos', ['create', 'hybrid_aquatic'], e => swap(e, 'create:crafting/kinetics/mechanical_arm', 'mechanical_arm_from_karkinos', j => {
     j.key.I = it('hybrid_aquatic:karkinos_claw'); j.result.count = 2

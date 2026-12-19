@@ -37,6 +37,8 @@
     AOC.gate(e, 'productivebees:centrifuge/honeycomb_sculk', j => { j.outputs = j.outputs.filter(o => o.item.item !== 'minecraft:echo_shard') })
     AOC.gate(e, 'productivebees:centrifuge/raw_materials/honeycomb_netherite', j => { j.outputs[0].chance = 0.01 })
     AOC.gate(e, 'productivebees:centrifuge/raw_materials/honeycomb_mithril', j => { j.outputs[0].chance = 0.1 }) // the ore needs a netherite pickaxe, the bee did not
+    // Kole, Dec 18: the stellarite bee costs 2 Eternal Stella, then made more of it forever. It keeps its combs (stellarite, a tier below).
+    AOC.gate(e, 'productivebees:bee_produce/forbidden_arcanus/stellarite_bee', j => { j.results = j.results.filter(r => r.item.item !== 'forbidden_arcanus:eternal_stella') })
   })
   // Apotheosis turns the armor one metal down into this with 4 gold or diamonds, and the smeltery gave back up to 8. Now it gives those 4.
   AOC.recipes('hephaestus_armor', ['hephaestus', 'apotheosis'], e => {

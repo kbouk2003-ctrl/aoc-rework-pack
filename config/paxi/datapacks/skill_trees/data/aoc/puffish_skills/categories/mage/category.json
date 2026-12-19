@@ -1,0 +1,20 @@
+{
+ "title": "Mage",
+ "description": "Earn points by hurting and killing mobs with spells, enchanting, and crafting magic items. You can spend 28 points over all twelve trees together. Hold Shift on a skill for exact numbers.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "irons_spellbooks:iron_spell_book"
+  }
+ },
+ "background": "minecraft:textures/block/purpur_block.png",
+ "spent_points_limit": 12,
+ "colors": {
+  "connections": {
+   "locked": "#8a8a8a",
+   "unlocked": "#3F6FE0",
+   "excluded": "#ff4040"
+  },
+  "points": "#3F6FE0"
+ }
+}

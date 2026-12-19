@@ -1,24 +1,22 @@
 {
- "neoforge:conditions": [
-  {
-   "type": "neoforge:mod_loaded",
-   "modid": "cataclysm"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "structures": [
+    {
+      "structure": "cataclysm:cursed_pyramid",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "salt": 872267293,
+    "distance": 120,
+    "spread": 120,
+    "count": 120,
+    "preferred_biomes": "#cataclysm:has_structure/cursed_pyramid_biomes"
   }
- ],
- "structures": [
-  {
-   "structure": "cataclysm:cursed_pyramid",
-   "weight": 1
-  }
- ],
- "placement": {
-  "type": "cataclysm:cataclysm_random_spread",
-  "salt": 9167234589,
-  "spacing": 32,
-  "separation": 20,
-  "super_exclusion_zone": {
-   "chunk_count": 10,
-   "other_set": "#cataclysm:cursed_pyramid_avoid"
-  }
- }
 }

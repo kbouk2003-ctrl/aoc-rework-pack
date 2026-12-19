@@ -1,0 +1,33 @@
+{
+ "normal": {
+  "bidirectional": [
+   [
+    "tough",
+    "fire_walker"
+   ],
+   [
+    "fire_walker",
+    "deep_breath"
+   ],
+   [
+    "deep_breath",
+    "survivor"
+   ],
+   [
+    "first_aid",
+    "shake_off"
+   ],
+   [
+    "shake_off",
+    "second_wind"
+   ],
+   [
+    "second_wind",
+    "patched_up"
+   ]
+  ]
+ },
+ "exclusive": {
+  "bidirectional": []
+ }
+}

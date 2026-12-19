@@ -1,0 +1,18 @@
+{
+  PresetMetadata:{author:"Arcane Creation",category:"Arcane Creation",created:1797600000000L,description:"Camp folk: speech bubbles only.",entityTypeId:"easy_npc:humanoid",modified:1797600000000L,name:"Lookout",variantType:"KAI",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Msg:{T:4b,Texts:["Nothing out there. Nothing I like, anyway.","Sky's been odd since the shipwright went up.","Lanterns out by dusk.","Wren says the stone rings are off limits. Corvane says otherwise."]},Type:"MESSAGE"}],ON_DISTANCE_CLOSE:[{Msg:{T:4b,Texts:["Nothing out there. Nothing I like, anyway.","Sky's been odd since the shipwright went up.","Lanterns out by dusk.","Wren says the stone rings are off limits. Corvane says otherwise."]},Type:"MESSAGE"}]}},
+    ArmorItems:[{},{},{},{}],
+    CustomName:"{\"color\": \"#C9C2B0\", \"text\": \"Lookout\"}",
+    CustomNameVisible:1b,
+    EasyNPCVersion:3,
+    EntityAttribute:{CanBeHitByProjectile:0b,CanBeLeashed:0b,CanUseNetherPortal:0b,IsAttackableByMonsters:0b,IsAttackableByPlayers:0b,IsInvulnerable:1b,IsPushable:0b,PushEntities:0b},
+    HandItems:[{},{}],
+    Invulnerable:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    PersistenceRequired:1b,
+    SkinData:{Name:"KAI"},
+    VariantType:"KAI",
+    id:"easy_npc:humanoid"
+  }
+}

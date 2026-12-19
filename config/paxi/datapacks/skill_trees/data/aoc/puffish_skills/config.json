@@ -1,9 +1,17 @@
 {
  "version": 3,
  "categories": [
-  "engineering",
+  "tech",
+  "adventurer",
   "arcane",
+  "engineer",
+  "tinkerer",
+  "explorer",
+  "fighter",
   "naturalist",
-  "adventurer"
+  "mage",
+  "summoner",
+  "survival",
+  "hearth"
  ]
 }

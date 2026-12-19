@@ -1,0 +1,689 @@
+{
+ "wayfarer": {
+  "title": "Wayfarer",
+  "description": "Move 2% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather"
+   }
+  },
+  "frame": "goal",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_wayfarer"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.02,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"wayfarer\"}"
+    }
+   }
+  ]
+ },
+ "surefoot": {
+  "title": "Surefoot",
+  "description": "Fall 2 more blocks without damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:hay_block"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_surefoot"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"surefoot\"}"
+    }
+   }
+  ]
+ },
+ "long_breath": {
+  "title": "Long Breath",
+  "description": "Your air lasts a quarter longer under water",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:kelp"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_long_breath"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "value": 0.25,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"long_breath\"}"
+    }
+   }
+  ]
+ },
+ "quiet_steps": {
+  "title": "Quiet Steps",
+  "description": "Sneak 10% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:white_carpet"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_quiet_steps"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"quiet_steps\"}"
+    }
+   }
+  ]
+ },
+ "trail_legs": {
+  "title": "Trail Legs",
+  "description": "Jump 5% higher",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_trail_legs"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.jump_strength",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"trail_legs\"}"
+    }
+   }
+  ]
+ },
+ "pack_mule": {
+  "title": "Pack Mule",
+  "description": "Get 5% knockback resistance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:chest"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_pack_mule"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "value": 0.05,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"pack_mule\"}"
+    }
+   }
+  ]
+ },
+ "hop_aboard": {
+  "title": "Hop Aboard",
+  "description": "Jump 5% higher",
+  "extra_description": "Pilot. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "aeronautics:aviators_goggles"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_hop_aboard"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.jump_strength",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"hop_aboard\"}"
+    }
+   }
+  ]
+ },
+ "dock_hand": {
+  "title": "Dock Hand",
+  "description": "Push ships 20% harder by hand",
+  "extra_description": "Pilot.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "aeronautics:wooden_propeller"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_dock_hand"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "sable:player.sub_level_punch_strength",
+     "value": 0.2,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"dock_hand\"}"
+    }
+   }
+  ]
+ },
+ "parachute": {
+  "title": {
+   "text": "Parachute",
+   "color": "#D9A343"
+  },
+  "description": "A long fall opens a parachute that sets you down softly",
+  "extra_description": "Pilot. Slow Falling for 30 seconds once you have dropped 8 blocks. Again after 3 minutes. Sneak while falling to keep it closed.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "aether:cold_parachute"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_parachute"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"parachute\"}"
+    }
+   }
+  ]
+ },
+ "pathfinder": {
+  "title": "Pathfinder",
+  "description": "Move 3% faster",
+  "extra_description": "Cartographer. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:map"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_pathfinder"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.03,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"pathfinder\"}"
+    }
+   }
+  ]
+ },
+ "surveyor": {
+  "title": "Surveyor",
+  "description": "Get 5% more experience",
+  "extra_description": "Cartographer.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cartography_table"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_surveyor"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"surveyor\"}"
+    }
+   }
+  ]
+ },
+ "cartographer": {
+  "title": {
+   "text": "Cartographer",
+   "color": "#D9A343"
+  },
+  "description": "Move 3% faster and fall 2 more blocks safely",
+  "extra_description": "Cartographer.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lodestone"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_cartographer"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.03,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"cartographer\"}"
+    }
+   }
+  ]
+ },
+ "deep_miner": {
+  "title": "Deep Miner",
+  "description": "Break blocks 4% faster",
+  "extra_description": "Delver. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:deepslate"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_deep_miner"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"deep_miner\"}"
+    }
+   }
+  ]
+ },
+ "cave_lungs": {
+  "title": "Cave Lungs",
+  "description": "Your air lasts a quarter longer under water",
+  "extra_description": "Delver.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:glow_berries"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_cave_lungs"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "value": 0.25,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"cave_lungs\"}"
+    }
+   }
+  ]
+ },
+ "fortunes_eye": {
+  "title": {
+   "text": "Fortune's Eye",
+   "color": "#D9A343"
+  },
+  "description": "All you mine by hand counts as one more level of Fortune",
+  "extra_description": "Delver. Adds to the Fortune on your tool, and works without it. Silk Touch still gives the ore block.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:raw_gold"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_fortunes_eye"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "sinew:fortune",
+     "value": 1,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"fortunes_eye\"}"
+    }
+   }
+  ]
+ },
+ "swimmer": {
+  "title": "Swimmer",
+  "description": "Swim 15% faster",
+  "extra_description": "Mariner. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "artifacts:flippers"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_swimmer"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "neoforge:swim_speed",
+     "value": 0.15,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"swimmer\"}"
+    }
+   }
+  ]
+ },
+ "wet_work": {
+  "title": "Wet Work",
+  "description": "Mine twice as fast under water",
+  "extra_description": "Mariner.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:copper_diving_helmet"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_wet_work"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.submerged_mining_speed",
+     "value": 1,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"wet_work\"}"
+    }
+   }
+  ]
+ },
+ "pearl_diver": {
+  "title": {
+   "text": "Pearl Diver",
+   "color": "#D9A343"
+  },
+  "description": "Your air lasts twice as long and you swim 10% faster",
+  "extra_description": "Mariner.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "artifacts:snorkel"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_explorer_pearl_diver"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "value": 1,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "neoforge:swim_speed",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:explorer\",s:\"pearl_diver\"}"
+    }
+   }
+  ]
+ }
+}

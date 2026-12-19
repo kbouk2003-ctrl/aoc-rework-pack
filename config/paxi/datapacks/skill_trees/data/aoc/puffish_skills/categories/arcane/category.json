@@ -1,6 +1,6 @@
 {
  "title": "Arcane",
- "description": "Earn points by hurting and killing mobs with spells, enchanting, and crafting magic items. You can spend 28 points over all four trees together. Hold Shift on a skill for exact numbers.",
+ "description": "Earn points from Arcane quests: one for each tier proof, one for a project with another path, one for the last test. You can spend 28 points over all twelve trees together. Hold Shift on a skill for exact numbers.",
  "icon": {
   "type": "item",
   "data": {
@@ -8,13 +8,13 @@
   }
  },
  "background": "createcraftedbeginning:textures/block/obsidians/smooth_obsidian_bricks.png",
- "spent_points_limit": 21,
+ "spent_points_limit": 8,
  "colors": {
   "connections": {
    "locked": "#8a8a8a",
-   "unlocked": "#b77cff",
+   "unlocked": "#487FF2",
    "excluded": "#ff4040"
   },
-  "points": "#b77cff"
+  "points": "#487FF2"
  }
 }

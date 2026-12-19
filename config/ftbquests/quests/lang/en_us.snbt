@@ -1,26 +1,11 @@
 {
-	chapter.010F3251541FC7DC.title: "&7 Off-Road"
-	chapter.048AB9655BAEC29A.title: " &7T2-3&r &eSimulated"
-	chapter.101AD3797FD8468B.title: " &eConnected"
-	chapter.109548EFF2C9417E.title: " &7T1-2&r &cCopper Age"
-	chapter.1B0C12C08F8F51A6.title: " &7Minecarts"
-	chapter.24A48F8DA4024C8F.title: "&e Gadgets \\& Gizmos"
-	chapter.28E11357A94C6392.title: " &7T2+&r &aCreate Kitchen"
-	chapter.2E4EDF68FD3370DA.title: " &7T2-3&r &bAeronautics"
-	chapter.3264D70F279EF89B.title: " &eTo Know"
-	chapter.360DE41615A7530C.title: " &7T3&r &7Locomotive Age"
-	chapter.3E34934F09B08365.title: " &9Tutorial"
-	chapter.42A2A61E91FED9D3.title: " &7T2-3&r &bAircrafts"
-	chapter.4FC4A90AD91C4293.title: "&b Aquatic Ambitions"
-	chapter.4FCFB55555A03F58.title: " &7T3&r &eTrains"
-	chapter.51D2631964351F3A.title: "&d Propulsion"
-	chapter.575734E000B89C62.title: " &7T2-4&r &cBB Fuels"
-	chapter.5AEA78F0EB1C5190.title: " &6Fun Additions"
-	chapter.5DCD8A027DDCC18B.title: " &6Getting Started"
-	chapter.68332475542ACEA2.title: " &7T1&r &7Andesite Age"
-	chapter.69CCE99A776B2D66.title: " &7T2-3&r &eBrass Age"
-	chapter.7F45DA2E72597ACB.title: " &cConfectionery"
-	chapter.7FF2874A6AAD533C.title: " &dEnchantment Industry"
+	chapter.048AB9655BAEC29A.title: " &7T2-3&r &bCreate Aeronautics"
+	chapter.101AD3797FD8468B.title: " &7T2&r &6Create Addons: Connected Parts"
+	chapter.360DE41615A7530C.title: " &7T1-3&r &6Rail and Freight"
+	chapter.3E34934F09B08365.title: " &6Main Progression"
+	chapter.42A2A61E91FED9D3.title: " &7T1-5&r &bTransportation"
+	chapter.5DCD8A027DDCC18B.title: " &7T1-3&r &eCreate"
+	chapter.7FF2874A6AAD533C.title: " &7T2-6&r &dEnchanting, Reforging and Gems"
 	file.0000000000000001.title: " &6Arcane Creation"
 	quest.0013FD56165BCB86.quest_desc: [
 		"You can also switch the look of your &6Water Wheel&r by right-clicking it with pretty much any &awood plank&r (including ones from other mods)"
@@ -44,11 +29,6 @@
 	quest.02B0448DA14595B0.quest_subtitle: "The &6Contraption Diagram&r lets you visualize the forces acting on an attached simulated contraption, including &9Gravity&r, &8Drag&r, &bLevitation&r, &eBalloon Lift&r, &6Propulsion&r, &aLift&r, and &dMagnetic&r forces"
 	quest.02C47B1CE17E8DD5.quest_subtitle: "Hand cranks with a cogwheel installed. Handy for gear ratios and tight spaces"
 	quest.02C47B1CE17E8DD5.title: "&6Large Crank Wheel"
-	quest.02D5439ACE50EC34.quest_desc: [
-		"Obtained by &cBlasting&r or &cBulk-Blasting&r a piece of Coal Coke"
-	]
-	quest.02D5439ACE50EC34.quest_subtitle: "An even better upgrade"
-	quest.02D5439ACE50EC34.title: "&7Refined Coal Coke"
 	quest.0335A87D46B28982.quest_subtitle: "An item used to craft more advanced mechanical items"
 	quest.03795968E7FA18BA.quest_desc: [
 		"Place it and &eright-click&r it."
@@ -62,11 +42,6 @@
 	quest.04CE5B960FE826CA.quest_subtitle: "When placed in front of the &6Encased Fan&r, a &bSoul Fire&r allows it to haunt items"
 	quest.04CEE0CA932DF671.quest_subtitle: "New fuels for Blaze Burners, some of them renewable"
 	quest.04CEE0CA932DF671.title: "&2Blaze Burner Fuels"
-	quest.0512ADDB7E6659CA.quest_desc: [
-		"Obtained by compacting some &aCoal&r,&a a Clay Ball &rand&a a piece of Wheat&r with a &6Mechanical Press&r"
-	]
-	quest.0512ADDB7E6659CA.quest_subtitle: "To craft Briquettes "
-	quest.0512ADDB7E6659CA.title: "&eObtain Materials"
 	quest.05352FD080D95A2F.quest_desc: [
 		"You can press &eU&r on the &fStraw&r to see what liquids it accepts, as well as their burn times"
 	]
@@ -96,19 +71,9 @@
 	quest.094A700254F965DE.quest_subtitle: "An &6Encased Fan&r is a very versatile machine that can pull and push entities, as well as wash, haunt, blast, and smoke items"
 	quest.0B75860976DB9B43.quest_subtitle: "A &6Radial Chassis&r is a useful block for building contraptions"
 	quest.0BCAAE3D64E3FF14.quest_subtitle: "A &6Schedule&r lets you schedule trains so that mobs or &6Blaze Burners&r can drive them"
-	quest.0C15B829B4F22CF0.quest_desc: [
-		"Obtained by putting some &cMagma Blocks&r through a pair of &6Crushing Wheels&r"
-	]
-	quest.0C15B829B4F22CF0.quest_subtitle: "Perfect fuel for very cheap"
-	quest.0C15B829B4F22CF0.title: "&cBlazing Rocks"
 	quest.0C29CEB04D73AB53.quest_subtitle: "The &6Physics Assembler&r is used to assemble and disassemble simulated contraptions"
 	quest.0C59E0866E7EFBF3.quest_subtitle: "A &6Portable Fluid Interface&r allows contraptions to transfer fluids to blocks"
 	quest.0D04B64A3C45F2B6.title: "Craft Swivel Bearing"
-	quest.0D49595D9B86A794.quest_desc: [
-		"You will want plenty of &cLava Buckets&r to make sure you never run out of &3superheat fuel&r"
-	]
-	quest.0D49595D9B86A794.quest_subtitle: "Tastes like Dr. Pepper"
-	quest.0D49595D9B86A794.title: "&aFilling up the tank"
 	quest.0D6431E6CC20CCC5.quest_subtitle: "+8% Engine power, for when you need that extra oomph"
 	quest.0D6431E6CC20CCC5.title: "&aSturdy Pipes"
 	quest.0E4AC2D4FA50A4E2.quest_subtitle: "A Create add-on for crafting custom sandwiches. Compatible with Farmer's Delight. Build a Sandwich Station to begin"
@@ -172,26 +137,15 @@
 	quest.175099CF5696829E.quest_subtitle: "Read my description!"
 	quest.175099CF5696829E.title: "&6Quests"
 	quest.17E6DCDBEEBAEEAD.title: "&aMinecart"
-	quest.190FD2DF12D222C0.title: "&dBar of Ruby Chocolate"
 	quest.1970F0B8CFF70E5B.quest_subtitle: "Use the &6millstone&r to process &alimestone&r into &aSuspicious Rocks&r."
 	quest.1970F0B8CFF70E5B.title: "&6Craft a Millstone"
 	quest.19C5853C695A22A7.quest_subtitle: "A &6Wrench&r lets you instantly break most &6&lCreate&r blocks by &eShift + Right-clicking&r. And rotate them by &eRight-clicking&r. Your all-purpose friend you'll never leave home without again"
 	quest.1A389BBE7CDB0F96.quest_subtitle: "A &6Hose Pulley&r can be used to place or extract large bodies of liquid"
-	quest.1A9BDF6B88E5A7A9.quest_desc: [
-		"Obtained by &cSmoking&r or &eBulk-Smoking&r Peats"
-	]
-	quest.1A9BDF6B88E5A7A9.quest_subtitle: "Much better than Coal or Charcoal Briquettes"
-	quest.1A9BDF6B88E5A7A9.title: "&aPeat Briquettes "
 	quest.1AFEF2789E7179B1.quest_subtitle: "A &6Stressometer&r lets you see the current stress and stress capacity of the kinetic network it's connected to"
 	quest.1B3F3097CE12FE41.quest_subtitle: "The thing your trains go on"
 	quest.1B3F3097CE12FE41.title: "Train Track"
 	quest.1B4EA9D4B62D0237.quest_subtitle: "A &cRedstone Contact&r component that outputs a signal when in contact with another &cRedstone Contact&r. Particularly useful for building contraptions"
 	quest.1B67448AD335E5E4.quest_subtitle: "An &8Borehead Bearing&r is used to create boreheads"
-	quest.1B7DD4402C5CD447.quest_desc: [
-		"Obtained by using a Deployer equipped with a &eFlint and Steel&r and to deploy it onto a &aInactive Blaze Core&r"
-	]
-	quest.1B7DD4402C5CD447.quest_subtitle: "Most expensive way to cook steaks"
-	quest.1B7DD4402C5CD447.title: "&cBlaze Core"
 	quest.1C709492F2F78BB9.quest_subtitle: "Attach to any inventory to expand its surface area. Great for access in tight spaces and smart setups with threshold switches. - Provides an interface to access two inventories simultaneously. Also comes with filter slots to quickly sort incoming items"
 	quest.1C709492F2F78BB9.title: "&aInventory Access Port"
 	quest.1C901D6957027EB8.quest_subtitle: "Welcome to Create: Kitchen! It includes three different types of mods designed to help you automate food production, cooking, and farming"
@@ -209,8 +163,6 @@
 	quest.1EE4A5C43CE2B840.title: "&lEmpty Fan Catalyst"
 	quest.1F4456568BDB3EAD.quest_subtitle: "&6Contraption Controls&r let you turn off parts of contraptions while they are formed"
 	quest.1FE0DB58676C394D.title: "Craft All Tier 1 on Thrusters"
-	quest.1FFF9B91CA71694E.quest_subtitle: "Lava applies a small amount of fire damage to entities below in a radius"
-	quest.1FFF9B91CA71694E.title: "&cLava Bucket"
 	quest.2005FA370149167D.quest_subtitle: "An &6Item Drain&r allows for the extraction of liquids from items manually or automatically"
 	quest.2165E80C52C79992.quest_desc: [
 		"Press &bR&r while hovering over an item to view its Recipe"
@@ -243,7 +195,6 @@
 	quest.24D3F7C523F5AB0B.title: "&aObtain some &bPrismarine Alloy&r &aand &bPrismarine Rods&r"
 	quest.25B0E3DC2762B231.title: "&bChallenges"
 	quest.25DABD7C2D1C733C.quest_subtitle: "A &6Diving Helmet&r lets you use air from an equipped tank to breathe underwater"
-	quest.26250B86376A0525.title: "&eCandy Cane Axe"
 	quest.26448F616ABCCAF2.quest_subtitle: "A &6Fluid Tank&r is the main block used for bulk fluid storage"
 	quest.26D7ADB984AA5EB1.quest_subtitle: "Fast and rather reliable. Make sure your runway is long enough"
 	quest.26D7ADB984AA5EB1.title: "&bBiplane"
@@ -331,11 +282,6 @@
 	quest.326B2F79F3A9D8D7.quest_subtitle: "Produce more than 1000 &fTrain Tracks&r with the same Mechanical Press"
 	quest.326B2F79F3A9D8D7.title: "&6Track Factory"
 	quest.326BB81BA22F0E4E.title: "&d&lWelcome to the Fun Section"
-	quest.334E09BB534F212D.quest_desc: [
-		"Obtained by filling a piece of &aCoal or a Charcoal&r with a &6Spout filled with Lava&r"
-	]
-	quest.334E09BB534F212D.quest_subtitle: "Who in the world needs this much fuel"
-	quest.334E09BB534F212D.title: "&2Fiery Coal&r and &2Fiery Charcoal&r"
 	quest.3365EE30271B51FA.quest_subtitle: "Used for naming Simulated Contraptions"
 	quest.337BA8FE36665B99.quest_subtitle: "A flexible diode that can output precisely timed redstone pulses according to a configured sequence"
 	quest.337BA8FE36665B99.title: "&cSequenced Pulse Generator"
@@ -356,7 +302,6 @@
 	quest.37760181A25650CE.quest_subtitle: "Pattern schematics can be used to repeat schematic designs multiple times"
 	quest.37F3C6EA2B70D83A.quest_subtitle: "&6Connectors&r insert and extract energy from blocks, while &6Wires&r are used to link connectors"
 	quest.38419FFA03E72E3A.title: "&6Chain Pulley"
-	quest.38C6CA73A1BFB0CF.title: "&eCandy Cane Pickaxe"
 	quest.391FA9B8D6B130A7.quest_desc: [
 		"There are 3 main ways of getting &2Nuggets of Experiences&r: &6Crushing Wheels&r, &bdropped by slain Mobs&r or &dBottles of Experience&r."
 	]
@@ -369,8 +314,6 @@
 	quest.3A86FB6788AF5201.title: "&eFan Sanding Catalyst"
 	quest.3A95793467582862.quest_subtitle: "Muscle-powered copter that consumes hunger for fuel. Give it a good push and off it flies!"
 	quest.3A95793467582862.title: "&6Gyrodyne"
-	quest.3C2D6F3F116122BC.quest_subtitle: "A basic fuel for the furnace."
-	quest.3C2D6F3F116122BC.title: "&6Kindling Sticks"
 	quest.3C50975A0686EB72.quest_subtitle: "Used for creating different potions."
 	quest.3C50975A0686EB72.title: "&aObtain &5Awkward potion"
 	quest.3D041D8923064C9A.quest_subtitle: "A &6Mechanical Piston&r allows for the linear movement of structures using rotational force"
@@ -384,12 +327,8 @@
 	quest.3F5C0F8E1B705059.title: "&eCandy Cane Sword"
 	quest.40C70D05C46DCF4E.title: "&2Detector Rail"
 	quest.40EE8FC6E1A4E681.quest_subtitle: "A &6Display Link&r lets you display real-time information on a connected &6Display Board&r or &6Nixie Tube&r"
-	quest.4106CAF7FC1EF1ED.quest_subtitle: "Water makes the area below wet, making the world think it's raining there"
-	quest.4106CAF7FC1EF1ED.title: "&bWater Bucket"
 	quest.410C2567BCB30109.quest_subtitle: "The Slicer is used for automatic cutting and stripping when used with a Farmer's Delight Knife or any Axe, respectively."
 	quest.410C2567BCB30109.title: "&eCraft a &6Slicer"
-	quest.41374A60BC001BEE.quest_subtitle: "To make some peats"
-	quest.41374A60BC001BEE.title: "&eObtain Materials"
 	quest.41423783869CBE12.quest_subtitle: "Forecast a train's arrival on your &6Display Board&r with the help of your &6Display Links&r"
 	quest.41423783869CBE12.title: "&dForecasting a Train's Arrival"
 	quest.4230AD68B84A6FBE.title: "&l&eAircrafts!"
@@ -448,11 +387,6 @@
 	quest.4B3DE2788D5D543C.title: "&l&dConnected"
 	quest.4B5020F5AA388FAA.quest_subtitle: "&6Mechanical Crafters&r allow for both automatic crafting of normal recipes and the crafting of recipes that are larger than a normal crafting table would allow"
 	quest.4B68D3819B6C8246.quest_subtitle: "An upgraded version of the &6Copper Backtank&r"
-	quest.4BCFB8B54450D011.quest_desc: [
-		"Obtained by &cBlasting&r or &cBulk-Blasting&r a piece of Coal"
-	]
-	quest.4BCFB8B54450D011.quest_subtitle: "Decent upgrade to the boring coal"
-	quest.4BCFB8B54450D011.title: "&eCoal Coke"
 	quest.4C2CD6515EF0DD39.quest_subtitle: "A &6Rotational Speed Controller&r allows for fine tuning of &6RPM&r, meaning you can modify how fast or slow it will be"
 	quest.4C88AACD94986A30.quest_desc: [
 		"Powered through a &6Shaft&r from below, it will only rotate by a configured amount before stopping"
@@ -471,14 +405,7 @@
 	quest.4FFD9BAC2F94ADBB.quest_subtitle: "The thing your trains go on"
 	quest.4FFD9BAC2F94ADBB.title: "Train Tracks"
 	quest.505C272F43942FDA.title: "&2Minecart with Dispenser"
-	quest.5071FAFF85324148.quest_subtitle: "Can be used as building blocks or turned into &aPeat Briquettes "
-	quest.5071FAFF85324148.title: "&dPeat"
 	quest.509F43D5C5B9E7D6.quest_subtitle: "Essentially an upgrade to the &6Millstone&r, each of them provides some different recipes so it might be worth keeping both around"
-	quest.50AC5D9635367390.quest_desc: [
-		"Crafted with the help of 11 &6Mechanical Crafters&r this item is the first step towards renewable &4blaze fuels&r"
-	]
-	quest.50AC5D9635367390.quest_subtitle: "Now time to fuel it"
-	quest.50AC5D9635367390.title: "&2Inactive Blaze Core"
 	quest.5160C9AD28A09E93.title: "&bSturdy Sheet"
 	quest.516FAEEB8E9BC5EA.quest_subtitle: "&6&lCreate&r recipes using &aDried Kelp&r have been replaced with &8Pressed Rubber&r"
 	quest.5188F35E57A03EF2.quest_subtitle: "Generates twice as much &6SU&r as the regular &9Water Wheel&r but at a slower &6RPM&r. Just know that this is bigger and bulkier, so prepare a lot of space for it"
@@ -511,7 +438,6 @@
 	quest.54F157D3C8CB7557.title: "&6Welcome to Enchantment Industry."
 	quest.54F822E2D1B7890D.quest_subtitle: "+3% Stabilizing -100% Wind Effect with a mechanical dashboard. For when you need to feel like a WW1 fighter pilot"
 	quest.54F822E2D1B7890D.title: "&aAdvanced Gyroscope"
-	quest.555508F1582AF26C.title: "&eCandy Cane Shovel"
 	quest.5565EC42DFB73B73.title: "Craft Advanced Navigation Table"
 	quest.55BE81A7CBA9D72F.title: "Gather Supplies"
 	quest.55D143E89EAA9BAC.title: "Craft Thruster Lens"
@@ -535,7 +461,6 @@
 	quest.59BADF38D316E33E.quest_subtitle: "The strongest power of basic Create. It needs &9water&r and &6heat&r"
 	quest.59BADF38D316E33E.title: "Steam Engine"
 	quest.59BF777461296B9A.title: "&eObtain Eggs From the &bChicken Roost"
-	quest.5A013800B7F1E4C1.title: "&eCandy Cane Hoe"
 	quest.5A1B67C68500F828.title: "Auger Blocks"
 	quest.5A352C042058324D.quest_subtitle: "Grinding it all down to dust"
 	quest.5A576D629B37BEAF.quest_subtitle: "This turns the Blaze into a Super Blaze. Just place 2 rods and 2 Blocks of Experience so it won't explode."
@@ -543,11 +468,6 @@
 	quest.5A5A789CF38BA336.quest_subtitle: "An &6Accumulator&r is a multi-block structure that lets you store large amounts of &6Energy (E)&r"
 	quest.5A82E1993C9467B3.quest_subtitle: "&2Train Controls&r allows you to control the train"
 	quest.5A82E1993C9467B3.title: "&2Train Controls"
-	quest.5B1153E41E67209F.quest_desc: [
-		"Last step: put your &cBlaze Core&r on a Depot under a &6Spout&r filled with lava."
-	]
-	quest.5B1153E41E67209F.quest_subtitle: "Fuel used in well-done steak"
-	quest.5B1153E41E67209F.title: "&9Superheated Blaze Core"
 	quest.5B826E13BE0F7B0C.quest_desc: [
 		"A funnel on a chest can also drop items on the ground."
 		"It waits while the last item is still lying close to it."
@@ -558,14 +478,10 @@
 	quest.5C61D230E8A41A99.quest_subtitle: "Essential for everything we are about to craft"
 	quest.5C61D230E8A41A99.title: "&6Brass Sheet"
 	quest.5D2866B8B177B27E.quest_subtitle: "Lets you charge certain items"
-	quest.5DC6203AE9661C6A.quest_subtitle: "Hey, it's better than coal at least."
-	quest.5DC6203AE9661C6A.title: "&6Sticks Bundle"
 	quest.5E89E093362958B4.quest_subtitle: "&6Honey Glue&r is a convenient alternative to &aSuper Glue&r for simulated contraptions"
 	quest.5EB05566545D1E5C.quest_subtitle: "A &6Train Station&r is the block that deals with train assembly and disassembly"
 	quest.5EB05566545D1E5C.title: "&6Train Station"
 	quest.5F161C9839C62F0C.quest_subtitle: "A &6Clutch&r allows you to stop rotational force from passing through when powered by a &credstone&r signal"
-	quest.5F6C37E2546789BB.quest_subtitle: "Can be used as an efficient source of fuel"
-	quest.5F6C37E2546789BB.title: "&8Coal Briquettes&r and&r &8Charcoal Briquettes "
 	quest.628B4647AA410A19.quest_subtitle: "&6Mechanical Saws&r can fell trees or allow contraptions to fell trees, as well as perform recipes like cutting blocks or stripping &aLogs&r"
 	quest.639561EA12D5FADC.quest_subtitle: "A &bRedstone Converter&r converts &credstone&r signal strength into a configurable &credstone&r output signal"
 	quest.63D62E2A3E5FABD4.title: "Materials for the &dGrapplin Whisk"
@@ -589,7 +505,6 @@
 	quest.670EE1E72CCE9C2B.quest_subtitle: "A &6Throttle Lever&r allows precise control over its analog power output"
 	quest.673368ABD9144D6D.quest_subtitle: "Perfect for building, and that's about it"
 	quest.673368ABD9144D6D.title: "&eQuadrocopter"
-	quest.67E511B88ADFC5BC.title: "&dPotions"
 	quest.68567D80BF886B45.quest_subtitle: "A &6Schedule&r lets you schedule trains so that mobs or &6Blaze Burners&r can drive them"
 	quest.68567D80BF886B45.title: "&6Train Schedule&r"
 	quest.686C1705E2FEC061.quest_subtitle: "The Fishing Net is a contraption component designed to catch small aquatic animals while also allowing fishing at the same time."
@@ -658,7 +573,6 @@
 	quest.71ECD7EE0270484A.title: "Craft Smart Gearbox"
 	quest.72198C23A0D07A3B.quest_subtitle: "A clutch that uncouples after a set delay when the network is overstressed. Can be reset with a wrench."
 	quest.72198C23A0D07A3B.title: "&6Overstress Clutch"
-	quest.7236F44BE57B00C6.title: "&dRuby Chocolate Glazed Marshmallow"
 	quest.726800AC7F7C161F.quest_subtitle: "A bulkier version of the Spyglass"
 	quest.726800AC7F7C161F.title: "&aTelescope"
 	quest.726C3E3376580AF4.title: "&cFan Blasting Catalyst"
@@ -684,8 +598,6 @@
 	quest.76685EA6C13CDC38.quest_subtitle: "They can be used as a light source or for crafting."
 	quest.76685EA6C13CDC38.title: "&aObtain &bPrismarine Crystals"
 	quest.769351E6B5091327.quest_subtitle: "An &6Adjustable Chain Gearshift&r can be used to halve or double the rotational speed of connected chain drives when receiving a &credstone&r signal"
-	quest.76B9A5C1355E0C38.quest_subtitle: "To craft an &2Inactive Blaze Core"
-	quest.76B9A5C1355E0C38.title: "&eObtain Materials"
 	quest.76D805D38E84858C.title: "Engine"
 	quest.76E85F7EFA6EA920.quest_subtitle: "Suspicious indeed."
 	quest.76E85F7EFA6EA920.title: "&aObtain Suspicious Rock"
@@ -701,7 +613,7 @@
 	quest.7A6C4B3AAA08E85B.quest_subtitle: "A &6Track Signal&r is used to control the flow of trains across tracks and track intersections"
 	quest.7A6C4B3AAA08E85B.title: "&cTrain Signal"
 	quest.7B179AAB6FF5DA36.quest_subtitle: "Useful for cutting food or stripping logs."
-	quest.7B179AAB6FF5DA36.title: "&eInsert any axe or knife into the &6Slicer"
+	quest.7B179AAB6FF5DA36.title: "&eGet an axe and a knife for the &6Slicer"
 	quest.7B17ACDB9B2B94E5.title: "Craft All Controllers And Data Link"
 	quest.7C26D6CEC3139342.quest_subtitle: "A &6Mechanical Bearing&r allows for contraptions that rotate around a point in space, particularly useful for farms"
 	quest.7C490456FC7E561C.quest_subtitle: "The Sprinkler is a block that distributes fluid over a small area below when supplied via a pipe."
@@ -736,11 +648,9 @@
 	task.76956A772FFC0B26.title: "Continue"
 	task.7C54335CE07989C0.title: "Seat"
 	task.7D8E8ACF24CAC058.title: "Any Cogwheel"
-	chapter.473F809FD2F0AB8C.title: " &7Bits 'n' Tracks&r"
 	quest.0DC56A3D98A90CE8.quest_subtitle: "Tank tracks that really drive"
 	quest.0DC56A3D98A90CE8.title: "Welcome to &6&lCreate: Bits 'n' Tracks&r!"
 	task.5407D44E832085B3.title: "Welcome to Bits 'n' Tracks!"
-	chapter.63DB18A4DE887E59.title: " &bFrostworks"
 	quest.0D0C4F619F6DA58D.title: "Obtain Iron Sheet"
 	quest.101D5B1E4F333861.quest_subtitle: "Blows the cold of a &bCold Fluid&r into a &bCold Room&r"
 	quest.101D5B1E4F333861.title: "Craft Cold Vent"
@@ -891,7 +801,7 @@
 		"Fill the Nexus's &eGenesis&r to full, then feed it a &eRift Ichor Chunk&r. It turns into Primordium and empties Genesis and Ascension."
 		"Compact Primordium with obsidian into Primordial Heavy Cores."
 	]
-	chapter.44FD3934E90E5AB1.title: " &7T5-6&r &dRiftborne"
+	chapter.44FD3934E90E5AB1.title: " &7T5-6&r &5The Rift"
 	quest.4487E5A470B5E765.title: "&bBeyond the Basics"
 	quest.4487E5A470B5E765.quest_subtitle: "Addons that give your ships and vehicles better controls, new movement and new tools"
 	quest.4487E5A470B5E765.quest_desc: [
@@ -981,7 +891,6 @@
 	quest.13E92C3933678534.quest_desc: [
 		"Build it onto a ship and load it with connectors."
 	]
-	chapter.2FEAD1B31F2FE955.title: " &bAeronautics Addons"
 	quest.159CDB4C3D9EC20C.title: "&aRaw Uranium"
 	quest.159CDB4C3D9EC20C.quest_subtitle: "Mine uranium ore to start your way to nuclear power"
 	quest.159CDB4C3D9EC20C.quest_desc: [
@@ -1100,7 +1009,6 @@
 		"Bigger reactors (5x5, 7x7, 9x9) have higher danger thresholds and make more power."
 		"&cAlways be ready to stop the reactor before it overheats.&r Ponder shows how each part fits."
 	]
-	chapter.47924A464AF3CFE8.title: " &aCreate Nuclear"
 	quest.2AF0CE75A76ADD58.title: "&6Backpack"
 	quest.2AF0CE75A76ADD58.quest_subtitle: "Extra inventory you can wear. &eShift-right-click&r to place it, open it with a keybind"
 	quest.2AF0CE75A76ADD58.quest_desc: [
@@ -1432,7 +1340,7 @@
 	quest.37619BF6A47D69B4.quest_desc: [
 		"Wake an Inactive Dragon Egg with Dragon Breath, then hollow it out into a Dragon Egg Hive."
 	]
-	chapter.7AAE8A8FD9D47C6C.title: " &7T2+&r &eProductive Bees"
+	chapter.7AAE8A8FD9D47C6C.title: " &7T2-5&r &eBees and Breeding"
 	quest.6EE161CDE9AB1111.title: "&6Industrial Beekeeping"
 	quest.6EE161CDE9AB1111.quest_subtitle: "Modular Bees turns Productive Bees into big, fast, low-lag multiblocks"
 	quest.6EE161CDE9AB1111.quest_desc: [
@@ -1517,38 +1425,6 @@
 	quest.1E98C4B3E4937BAD.quest_desc: [
 		"Check JEI and the Modular Bees guide for how it works with your bees."
 	]
-	chapter.2A855CC7E9B761C4.title: " &7T2+&r &6Modular Bees"
-	quest.43DBB8B767D00D27.title: "&6Kitchen Knife"
-	quest.43DBB8B767D00D27.quest_subtitle: "Kaleidoscope Cookery brings real cooking: knives, woks, stockpots and dozens of dishes"
-	quest.43DBB8B767D00D27.quest_desc: [
-		"Craft an iron kitchen knife. You'll use it for cutting ingredients and getting oil."
-	]
-	quest.27C2B07345F503EC.title: "Chopping Board"
-	quest.27C2B07345F503EC.quest_subtitle: "Use your knife on the board to prepare new ingredients"
-	quest.27C2B07345F503EC.quest_desc: [
-		"Place a chopping board, put an ingredient on it, and use the knife on it."
-	]
-	quest.248D9DE0B3FF348A.title: "Cooking Oil"
-	quest.248D9DE0B3FF348A.quest_subtitle: "Kill pigs, piglins or hoglins with a kitchen knife to get oil"
-	quest.248D9DE0B3FF348A.quest_desc: [
-		"Kill pigs, piglins or hoglins with the kitchen knife."
-	]
-	quest.67DB60CD946ADC82.title: "Stove"
-	quest.67DB60CD946ADC82.quest_subtitle: "Light it up and start cooking"
-	quest.67DB60CD946ADC82.quest_desc: [
-		"Place it and light it. Woks and stockpots go on top."
-	]
-	quest.325FAFA7D023AFF2.title: "&6Stir-Fry"
-	quest.325FAFA7D023AFF2.quest_subtitle: "Place a wok over a heat source, add oil, then your ingredients"
-	quest.325FAFA7D023AFF2.quest_desc: [
-		"&eStir-fry&r with a kitchen shovel until it's cooked, then serve with a bowl."
-		"Don't grab the wrong ingredient out of a hot wok..."
-	]
-	quest.6FFC8ED3C24B0CF8.title: "&6Stockpot"
-	quest.6FFC8ED3C24B0CF8.quest_subtitle: "Add a broth first, then ingredients, then cover with the lid"
-	quest.6FFC8ED3C24B0CF8.quest_desc: [
-		"Lift the lid when the soup is ready and serve with a bowl."
-	]
 	quest.799EC478A8A07D8B.title: "Apprentice Chef"
 	quest.799EC478A8A07D8B.quest_subtitle: "Cook a bowl of borscht"
 	quest.799EC478A8A07D8B.quest_desc: [
@@ -1558,11 +1434,6 @@
 	quest.2BC78DC9C27A23EE.quest_subtitle: "Steamers, millstones and a shawarma spit, each with its own recipes in JEI"
 	quest.2BC78DC9C27A23EE.quest_desc: [
 		"Each tool has its own recipes. Look them up in JEI."
-	]
-	quest.5B01C8878A223ECA.title: "Rice Paddies"
-	quest.5B01C8878A223ECA.quest_subtitle: "Hoe farmland underwater for a paddy field. Fish in the field make rice grow faster"
-	quest.5B01C8878A223ECA.quest_desc: [
-		"Hoe farmland underwater to make a paddy, then plant rice. Fish in the water speed it up."
 	]
 	quest.67BB3345CD68522E.title: "&6Master Chef"
 	quest.67BB3345CD68522E.quest_subtitle: "Braised Beef on Rice: a proper meal"
@@ -1600,25 +1471,10 @@
 	quest.22910CECB2E118B3.quest_desc: [
 		"Mince meat into casings, then cook them. JEI shows each step."
 	]
-	quest.36545C8D7632CFF0.title: "Chef Hat"
-	quest.36545C8D7632CFF0.quest_subtitle: "Look the part. There's even a version with goggles"
-	quest.36545C8D7632CFF0.quest_desc: [
-		"Craft it. There's also a version with goggles built in."
-	]
 	quest.159AB46AE4279F5F.title: "&aOverweight Crops"
 	quest.159AB46AE4279F5F.quest_subtitle: "Sometimes crops grow into giant blocks. Harvest one!"
 	quest.159AB46AE4279F5F.quest_desc: [
 		"Grow carrots, potatoes, beets or other crops. Sometimes they grow into a giant block."
-	]
-	quest.4D837017BAB6A943.title: "Overweight Golden Apple"
-	quest.4D837017BAB6A943.quest_subtitle: "The most expensive apple of all"
-	quest.4D837017BAB6A943.quest_desc: [
-		"It does not grow. Put 8 Gold Blocks around an Overweight Apple in the crafting grid."
-	]
-	quest.1EABFF3BD71ABDE5.title: "&eBeach Party"
-	quest.1EABFF3BD71ABDE5.quest_subtitle: "Kick back on the beach"
-	quest.1EABFF3BD71ABDE5.quest_desc: [
-		"Craft beach furniture from the Beachparty tab in JEI."
 	]
 	quest.14440E03C546758F.title: "Cocktails"
 	quest.14440E03C546758F.quest_subtitle: "Mix up a drink at the palm bar"
@@ -1630,7 +1486,6 @@
 	quest.38A2EB0A33BB572F.quest_desc: [
 		"Craft it and store your drinks in it."
 	]
-	chapter.7CD79BECD400764D.title: " &6World Kitchen"
 	quest.7EFAC13C0485C0D1.title: "&dTreasure Hunting"
 	quest.7EFAC13C0485C0D1.quest_subtitle: "Dungeons, ruins and chests hide magical gear you can't craft"
 	quest.7EFAC13C0485C0D1.quest_desc: [
@@ -1712,7 +1567,7 @@
 	quest.6AB73F745DA07D66.quest_desc: [
 		"Wear them for shooting bonuses."
 	]
-	chapter.339A8B404A357A40.title: " &dRelics, Artifacts &7\\& &6Arms"
+	chapter.339A8B404A357A40.title: " &7T2-6&r &cArmory and Relics"
 	quest.3B286A2EDF02A87D.title: "&2The Witching World"
 	quest.3B286A2EDF02A87D.quest_subtitle: "Herbs, cauldrons, candles, brooms and familiars. Start here"
 	quest.3B286A2EDF02A87D.quest_desc: [
@@ -2051,7 +1906,7 @@
 	quest.1DF94D340DBB5C04.title: "&2Field Guide"
 	quest.1DF94D340DBB5C04.quest_subtitle: "Find every animal in the world. Each section below is one mod"
 	quest.1DF94D340DBB5C04.quest_desc: [
-		"&eLook at&r an animal (crosshair on it) to record it. You don't need to catch or kill anything."
+		"Zoom in with a &eSpyglass&r and keep the animal in view until the scan finishes. A &eLens&r works up close, too."
 		"Start with whichever section matches the biome you're in."
 	]
 	quest.65B6AB3B8EFF26C4.title: "&6Naturalist"
@@ -2229,7 +2084,6 @@
 	quest.2F027CF8E2BF9D23.quest_desc: [
 		"Find and look at: furnace golem, quartz crab, redstone bug."
 	]
-	chapter.52387962957940A8.title: " &7T1+&r &aBestiary"
 	quest.38D6DE63325E6413.title: "&aA Bigger World"
 	quest.38D6DE63325E6413.quest_subtitle: "Many new biomes and huge mountains"
 	quest.38D6DE63325E6413.quest_desc: [
@@ -2362,7 +2216,7 @@
 	quest.481EF74B3FB6D50E.quest_desc: [
 		"Expand the Tempad with location cards and chronon power. JEI shows each part."
 	]
-	chapter.68EAC271DD0DA72C.title: " &aExploration"
+	chapter.68EAC271DD0DA72C.title: " &cAdventurer Overview"
 	quest.588126E989FE5DAD.title: "&6Prehistoric Life"
 	quest.588126E989FE5DAD.quest_subtitle: "Dig up fossils and revive ancient creatures"
 	quest.588126E989FE5DAD.quest_desc: [
@@ -2428,7 +2282,6 @@
 	quest.5915C161D8B8A9E0.quest_desc: [
 		"Hatch them in water and find them."
 	]
-	chapter.211F0C386E6B10B8.title: " &6Fossils &7\\& &aDinosaurs"
 	quest.29870A65FB3F6CF6.title: "&6Heavy Components"
 	quest.29870A65FB3F6CF6.quest_subtitle: "The inside of a very big gun"
 	quest.29870A65FB3F6CF6.quest_desc: [
@@ -2484,15 +2337,12 @@
 	task.392C76070341FC18.title: "Look at a Fossil Bed"
 	task.159909716191684F.title: "Look at a matrix block"
 	task.5CF0BEBD0271D7AA.title: "Look at a Budding Time Crystal"
-	chapter_group.24D8C97C99F7384D.title: "&a&l&nStart Here"
-	chapter_group.78A51F76210E9975.title: "&e&l&nTech: Create"
-	chapter_group.3B8AF43E1258A852.title: "&6&l&nTech: Power and Factories"
-	chapter_group.408D0BD6C358F867.title: "&b&l&nTech: Ships and Trains"
-	chapter_group.3007F5F02BA780CD.title: "&d&l&nMagic"
-	chapter_group.2E7DE7DF3538D0B0.title: "&a&l&nNaturalist"
-	chapter_group.62A749137B71D06F.title: "&c&l&nAdventurer"
+	chapter_group.24D8C97C99F7384D.title: "&a&l&nStory and Playstyles"
+	chapter_group.78A51F76210E9975.title: "&e&l&nEngineering"
+	chapter_group.3007F5F02BA780CD.title: "&5&l&nArcane Arts"
+	chapter_group.2E7DE7DF3538D0B0.title: "&2&l&nField Guides and Hunts"
 	chapter_group.5C1D3E7A90B24F68.title: "&d&l&nDimensions"
-	chapter_group.0ED9F00893D42C69.title: "&7&l&nTravel and Extras"
+	chapter_group.0ED9F00893D42C69.title: "&7&l&nServices and Records"
 	quest.0FCA9B992F6FC084.quest_subtitle: "The parts that turn blocks into moving ships"
 	quest.0FCA9B992F6FC084.quest_desc: [
 		"A group of blocks that moves is called a &6Simulated Contraption&r."
@@ -2633,9 +2483,9 @@
 	]
 	quest.38830B6B945944C9.quest_subtitle: "The liquid that turns into floating crystal"
 	quest.38830B6B945944C9.quest_desc: [
-		"Heated mixer: 4 End Stone Powder, 2 zinc nuggets and 500 mB of water."
-		"Pour it out and put heat next to it. It turns into &bLevitite&r, which holds up a ship."
-		"&cYou cannot pick it up again as a liquid.&r"
+		"Mix 4 End Stone Powder, 2 zinc nuggets and 500 mB of water over a lit Blaze Burner. Make two batches to fill a bucket."
+		"Pour the blend into a mold beside a Magma Block. Wait for it to turn into &bLevitite&r. Look at the solid block to finish the next task."
+		"&cCast it where you need it. The block drops nothing when mined.&r"
 	]
 	quest.3E190A6DA59EB1E9.quest_subtitle: "A song from the sky"
 	quest.3E190A6DA59EB1E9.quest_desc: [
@@ -2899,28 +2749,9 @@
 		"Ctrl and left-click changes between one wheel and the whole track."
 	]
 	quest.04CEE0CA932DF671.quest_desc: [
-		"All of these also work in a normal furnace. Coal burns 80 seconds, so compare with that."
-	]
-	quest.3C2D6F3F116122BC.quest_desc: [
-		"Three sticks. It burns 20 seconds."
-	]
-	quest.5DC6203AE9661C6A.quest_desc: [
-		"Nine Kindling Sticks. It burns 3 minutes, more than two pieces of coal."
-	]
-	quest.5F6C37E2546789BB.quest_desc: [
-		"Three coal, a clay ball and wheat in a Basin under a Mechanical Press make nine."
-		"Nine burn almost twice as long as the three pieces of coal. Most times you get the clay back."
-	]
-	quest.41374A60BC001BEE.quest_desc: [
-		"Use a water bottle on dirt to make mud. Bone meal on a moss block gives more moss."
-	]
-	quest.5071FAFF85324148.quest_desc: [
-		"Crafting table: 4 mud, 4 moss blocks and a water bucket make eight."
-		"A Basin under a Mechanical Press makes four from one mud, one moss block and 250 mB of water."
-	]
-	quest.76B9A5C1355E0C38.quest_desc: [
-		"Crush netherrack for Cinder Flour. For Tinted Glass put four amethyst shards around glass."
-		"Sturdy Sheets need powdered obsidian and lava."
+		"A Blaze Burner heats a Basin. Some fuels make it &6hot&r, some make it &9superheated&r."
+		"Check the heat symbol in JEI first. A fuel that lasts longer may still leave the basin one heat level short."
+		"Kindling and stick bundles are cheap and short. Briquettes and coke last longer. A Blaze Core can be refilled and keeps a burner superheated."
 	]
 	quest.4B3DE2788D5D543C.quest_desc: [
 		"&eBrass side:&r smarter machines. &eAndesite side:&r clutches and gearboxes. &eFan Catalysts:&r washing and smelting in one block."
@@ -3287,7 +3118,7 @@
 	]
 	quest.73C8DAA9A9CBC28B.quest_desc: [
 		"Right-click a stripped log with a brass ingot."
-		"An Ironwood Ingot, a Cloggrum Ingot or a Zanite Gemstone works in place of the brass."
+		"A Cloggrum Ingot or a Zanite Gemstone works in place of the brass."
 	]
 	quest.3E68562B397B60E0.quest_desc: [
 		"It works on the spot &etwo blocks in front&r of it, so leave one block empty."
@@ -3638,24 +3469,15 @@
 		"Right-click it with a knife or an axe, give it rotation and put a Depot, Belt or Basin below."
 	]
 	quest.7B179AAB6FF5DA36.quest_desc: [
-		"Right-click the Slicer with the tool. The tool loses durability, so check it now and then."
+		"Collect both tools for this quest. Right-click the Slicer with the one the recipe needs. Check its durability now and then."
 	]
 	quest.7C490456FC7E561C.quest_desc: [
 		"4 copper sheets, a Fluid Pipe and iron bars make 3."
 		"Hang it above your field and pump a liquid in. It works on a small field below it."
 	]
-	quest.4106CAF7FC1EF1ED.quest_desc: [
-		"Pump water in to keep the field below wet."
-	]
-	quest.1FFF9B91CA71694E.quest_desc: [
-		"Good for a mob farm. Keep your animals and yourself away from it."
-	]
 	quest.006C2440BE69D73B.quest_desc: [
 		"Mix &eOrganic Compost&r with 250 mB of water in a Basin. &eTree Fertilizer&r with 500 mB works too."
 		"Pump it into a Sprinkler and the crops below grow faster. Fill the bucket with a Spout."
-	]
-	quest.67E511B88ADFC5BC.quest_desc: [
-		"Pump a potion into the Sprinkler and it gives the effect to everyone below."
 	]
 	quest.6933441D38037E5A.quest_desc: [
 		"Andesite Casing, a cogwheel and a Whisk."
@@ -3694,9 +3516,6 @@
 		"Sweets made with Create machines. Many give a short effect when you eat them."
 		"Build a heated mixer, a press and a Spout first. With those you can make almost everything here."
 	]
-	quest.1EB44121D6968D59.quest_desc: [
-		"Grind wheat in a Millstone."
-	]
 	quest.59D1636F8843063E.quest_desc: [
 		"Mixer: sugar, Cinder Flour, Wheat Flour and a quarter bucket of honey. No heat needed."
 		"Cinder Flour is crushed netherrack."
@@ -3706,9 +3525,6 @@
 	]
 	quest.60959BD560D5C3F6.quest_desc: [
 		"Put Gingerdough under a Mechanical Press. You do not need to bake it."
-	]
-	quest.06F20283C76C1D82.quest_desc: [
-		"Sugar cane in a Millstone gives two sugar, and sometimes a third."
 	]
 	quest.002E6872C7B7AF76.quest_desc: [
 		"Heated mixer: 2 sugar, a slime ball and a &eMundane Potion&r. Makes four."
@@ -3739,9 +3555,6 @@
 	quest.6BF926405F2D9D26.quest_desc: [
 		"Put a marshmallow under a Spout with dark chocolate."
 	]
-	quest.7236F44BE57B00C6.quest_desc: [
-		"Put a marshmallow under a Spout with ruby chocolate."
-	]
 	quest.1E3081292571CD31.quest_desc: [
 		"Hot chocolate in a bottle, with a marshmallow. It gives Regeneration."
 		"Hot chocolate: heated mixer with sugar, 2 cocoa powder and milk. Fill a glass bottle with a Spout."
@@ -3751,10 +3564,6 @@
 	]
 	quest.014BDCB9922886EF.quest_desc: [
 		"Heated mixer: 2 sugar and a quarter bucket of water. Then press the caramel in a Basin. It gives Speed."
-	]
-	quest.190FD2DF12D222C0.quest_desc: [
-		"Heated mixer: sugar, &dDragon Breath&r, a cocoa bean and milk. Then press it in a Basin."
-		"Catch Dragon Breath with a glass bottle in the End."
 	]
 	quest.3B64BED389B2CF9F.quest_desc: [
 		"Heated mixer: sugar, cocoa butter and milk. Then press it in a Basin."
@@ -3766,18 +3575,6 @@
 	]
 	quest.3F5C0F8E1B705059.quest_desc: [
 		"Three candy canes in a column. No stick needed."
-	]
-	quest.38C6CA73A1BFB0CF.quest_desc: [
-		"Five candy canes in the shape of a pickaxe."
-	]
-	quest.26250B86376A0525.quest_desc: [
-		"Five candy canes in the shape of an axe."
-	]
-	quest.555508F1582AF26C.quest_desc: [
-		"Four candy canes. Three in a column and one at the bottom left."
-	]
-	quest.5A013800B7F1E4C1.quest_desc: [
-		"Four candy canes. Three in a column and one at the top left."
 	]
 	quest.4F12514EC6E1165E.quest_desc: [
 		"You make cold gas, build a closed cold room and cool it. Machines inside may turn faster than Create normally allows."
@@ -4157,7 +3954,8 @@
 	quest.6331383D407D9072.title: "&6Welcome"
 	quest.6331383D407D9072.quest_subtitle: "Read this first. It takes one minute"
 	quest.6331383D407D9072.quest_desc: [
-		"There are &esix loose tiers&r. They show about how far you are. Nothing is locked."
+		"The &esix tiers&r help you plan. You can skip ahead."
+		"The &bEternal Starlight&r is the exception. Claim &eThe Briefing at the Ring&r to open it."
 		"There are four paths: &6Tech&r, &dMagic&r, &aNaturalist&r and &cAdventurer&r. You can mix them, and that is the fastest way."
 		""
 		"&eHow to use this book&r"
@@ -4198,9 +3996,9 @@
 	quest.7AA742F8751DD8FB.title: "&6Skill Trees"
 	quest.7AA742F8751DD8FB.quest_subtitle: "Press O. You have to choose, not everything fits"
 	quest.7AA742F8751DD8FB.quest_desc: [
-		"Four trees: &6Engineering&r (build, fly, mine), &dArcane&r (spells, summons), &aNaturalist&r (farm, fish, bees, pets) and &cAdventurer&r (fight, explore)."
-		"You earn points by doing what a tree is about. You can spend &e28 points&r, at most 21 in one tree."
-		"The big skills are &ekeystones&r. 28 points buy about four of the 18, and some close others. So pick what fits you."
+		"Twelve trees: three &ecores&r (&6Tech&r, &cAdventurer&r, &dArcane&r) that earn points from story quests, seven &eclasses&r (Engineer, Tinkerer, Explorer, Fighter, Naturalist, Mage, Summoner) that earn points by doing their work, and two shared trees (Survival, Hearth)."
+		"You can spend &e28 points&r in total: at most 8 in a core, 12 in a class and 8 in a shared tree."
+		"In a class, the subclass branches open after 4 points, and two full branches fit."
 		""
 		"&eChanged your mind?&r The &dPotion of Second Thoughts&r gives your points back: 4 Cog coins (Numismatics), 4 amethyst shards and a honey bottle."
 	]
@@ -4232,7 +4030,8 @@
 	quest.1AA97423C6FBE656.title: "&6A Place to Live"
 	quest.1AA97423C6FBE656.quest_subtitle: "Furnace, chest and light"
 	quest.1AA97423C6FBE656.quest_desc: [
-		"Build near flat ground and water. You will want space for a water wheel now and a train station later."
+		"Build near flat ground and water. Leave room for a water wheel and a train station."
+		"This task checks for a &eChest&r. If you made an Oak Chest, craft it by itself to get a Chest."
 		"Sleep in a bed so you come back here if you die."
 	]
 	quest.7A2B533C6FB786D6.title: "&6Choose a Path"
@@ -4297,7 +4096,7 @@
 	quest.78C1A683DC873461.quest_subtitle: "You like fights, dungeons and loot"
 	quest.78C1A683DC873461.quest_desc: [
 		"Bring a bow, a shield and food."
-		"Next: the &eApotheosis&r, &eExploration&r and &eTwilight Forest&r chapters."
+		"Next: the &eApotheosis&r, &eExploration&r and &eOther Worlds&r chapters."
 	]
 	quest.70A34CEE7940B19A.title: "&cFirst Special Find"
 	quest.70A34CEE7940B19A.quest_subtitle: "Pick up any affix item"
@@ -4308,7 +4107,7 @@
 	quest.14A0C3BC89F99D43.title: "&6The Six Tiers"
 	quest.14A0C3BC89F99D43.quest_subtitle: "A quick tour. The next chapter has more"
 	quest.14A0C3BC89F99D43.quest_desc: [
-		"A tier is a rough point in your progress, not a lock. No boss and no other world is needed to move up."
+		"Use the six tiers as a guide. The Starlight rings need a briefing first."
 		"Each box tells you where most players are by then, in tech, magic and exploring, and which bosses fit."
 	]
 	quest.49904F1D9D12E21A.title: "&a1: First Machines"
@@ -4324,31 +4123,31 @@
 	quest.12B240296AE21A35.quest_desc: [
 		"&6Tech:&r brass, steam and item vaults."
 		"&dMagic:&r arcane ingots, runes and robes."
-		"&aExploring:&r the Nether, the Aether and Skyreach."
-		"&cFights:&r the Slider, an Elder Guardian, your first Apothic Invader."
+		"&aExploring:&r Skyreach by airship, and the Nether."
+		"&cFights:&r an Elder Guardian, your first Apothic Invader."
 	]
 	quest.40DB730C00E23CED.title: "&63: Heat and Steel"
 	quest.40DB730C00E23CED.quest_subtitle: "A real factory, trains, strong spells"
 	quest.40DB730C00E23CED.quest_desc: [
 		"&6Tech:&r steel, trains and mechanical arms."
 		"&dMagic:&r liquid mana, deorum and the Arcane Anvil."
-		"&aExploring:&r the Twilight Forest and the Undergarden."
-		"&cFights:&r the Naga, the Lich, the Valkyrie Queen."
+		"&aExploring:&r the Aether and the Deep Aether."
+		"&cFights:&r the Slider, the Eye of the Storm, the Blood Matriarch, the Valkyrie Queen."
 	]
 	quest.68C9B2211DA2049E.title: "&94: Oil and Alchemy"
 	quest.68C9B2211DA2049E.quest_subtitle: "Oil, jetpacks and lasting upgrades"
 	quest.68C9B2211DA2049E.quest_desc: [
 		"&6Tech:&r oil, plastic, thrusters and jetpacks."
 		"&dMagic:&r mithril, upgrade orbs and rituals."
-		"&aExploring:&r the Deep Dark and the End."
-		"&cFights:&r Scylla, Maledictus, the Wither, the Ender Dragon."
+		"&aExploring:&r the Undergarden, the Deep Dark and the End."
+		"&cFights:&r Scylla, Maledictus, the Forgotten Guardian, the Wither, the Ender Dragon."
 	]
 	quest.462EEEF55EF0143D.title: "&35: Networks"
 	quest.462EEEF55EF0143D.quest_subtitle: "The whole base on one screen"
 	quest.462EEEF55EF0143D.quest_desc: [
 		"&6Tech:&r AE2 storage and nuclear power."
 		"&dMagic:&r eldritch spells, stellarite and magic doors."
-		"&aExploring:&r the outer End and the Otherside."
+		"&aExploring:&r the Deeper Dark, the Otherside and the outer End. At the end, the Starlight ring opens."
 		"&cFights:&r the Harbinger, the Ender Guardian, the Leviathan."
 	]
 	quest.7CE7B9C96714A6F4.title: "&d6: Mastery"
@@ -4356,8 +4155,8 @@
 	quest.7CE7B9C96714A6F4.quest_desc: [
 		"&6Tech:&r the Assembler Matrix and the best gear."
 		"&dMagic:&r Eternal Stella, the Tempad and master armor."
-		"&aExploring:&r full collections and your own big projects."
-		"&cFights:&r the Ancient Remnant, Ignis, the Netherite Monstrosity and Tyros."
+		"&aExploring:&r Eternal Starlight, full collections and your own big projects."
+		"&cFights:&r Starlight's bosses, the Ancient Remnant, Ignis, the Netherite Monstrosity and Tyros."
 	]
 	quest.2528F517C79DE24E.title: "&aField Guide"
 	quest.2528F517C79DE24E.quest_subtitle: "A book that fills itself in"
@@ -4372,12 +4171,11 @@
 		"You can start as soon as you find a village."
 		"See &eCoins and Shops&r in Travel and Extras."
 	]
-	chapter.32C4A39AF2D1A335.title: " &aStart Here"
 	quest.5F88A279B93F729A.title: "&aTier 1: First Machines"
 	quest.5F88A279B93F729A.quest_subtitle: "Where you are: a small base, iron tools, a few chests"
 	quest.5F88A279B93F729A.quest_desc: [
-		"A tier is a rough point in your progress. &eNothing is locked&r, and you can jump ahead whenever you like."
-		"Each box has four lanes: &6Tech&r, &dMagic&r, &aExploring&r and &cFights&r. Play the ones you like. You never need a fight to move up."
+		"You can jump ahead. To enter the Eternal Starlight, claim &eThe Briefing at the Ring&r."
+		"The four lanes are &6Tech&r, &dMagic&r, &aExploring&r and &cFights&r. Check each gold trophy to see how many tasks count."
 		"The hexagon on the right shows how the paths help each other. &eUsing more than one path is the fastest way up.&r"
 		""
 		"&eA normal day in tier 1:&r a water wheel turns one or two machines, you try your first scrolls, and you explore on foot, on a horse or in a boat."
@@ -4498,7 +4296,8 @@
 	quest.79244AAE5D79F04D.title: "&dRunes"
 	quest.79244AAE5D79F04D.quest_subtitle: "They choose a school of magic"
 	quest.79244AAE5D79F04D.quest_desc: [
-		"Put 8 focus items of one school around a blank rune."
+		"For your first &eBlank Rune&r, put 4 tuff, 2 Arcane Essence and 2 Selenite Shards in a Hexerei Mixing Cauldron with 250 mB of water."
+		"To make a school rune, surround the blank rune with 8 matching focus items."
 		"Runes turn wizard robes into the robes of that school."
 	]
 	quest.11B8F5011B08EC26.title: "&dArcane Crystals"
@@ -4552,7 +4351,7 @@
 	quest.37F26FBD5919A349.title: "&6Tier 3: Heat and Steel"
 	quest.37F26FBD5919A349.quest_subtitle: "Where you are: a real factory, trains, strong spells"
 	quest.37F26FBD5919A349.quest_desc: [
-		"&eA normal day in tier 3:&r a steam engine or a generator powers the factory and a train brings the ore. You cast from a good book and make your spells stronger. You explore the Twilight Forest or the Undergarden in good armor."
+		"&eA normal day in tier 3:&r a steam engine or a generator powers the factory and a train brings the ore. You cast from a good book and make your spells stronger. You raid dungeons in the Aether and the Deep Aether in good armor."
 	]
 	quest.1974E4CCD0D03A73.title: "&6Steel"
 	quest.1974E4CCD0D03A73.quest_subtitle: "Iron and coal, very hot"
@@ -4594,18 +4393,18 @@
 		"Better books hold more spells and give more mana."
 		"The Scroll Forge lets you write your own scrolls."
 	]
-	quest.7979896AE9387C6F.title: "&aThe Twilight Forest"
-	quest.7979896AE9387C6F.quest_subtitle: "Flowers, water and one diamond"
+	quest.7979896AE9387C6F.title: "&aThe Silver Dungeon"
+	quest.7979896AE9387C6F.quest_subtitle: "A big dungeon on the clouds of the Aether"
 	quest.7979896AE9387C6F.quest_desc: [
-		"1. Dig a 2 by 2 pool, one block deep, in grass. Fill it with water."
-		"2. Plant flowers, grass or mushrooms on every block around the edge."
-		"3. Throw one &bdiamond&r into the water and step back. Lightning strikes and the portal opens."
+		"Fly or build your way across the Aether until you see it."
+		"Valkyries guard the halls. Each one drops a &eVictory Medal&r."
+		"Ten medals let you challenge the &cValkyrie Queen&r. Her key opens the treasure."
 	]
 	quest.175DFE9C52B28051.title: "&aBring Something Home"
-	quest.175DFE9C52B28051.quest_subtitle: "Steeleaf, froststeel or a Luminous Crystal Shard"
+	quest.175DFE9C52B28051.quest_subtitle: "Skyjade, enchanted gravitite or a Luminous Crystal Shard"
 	quest.175DFE9C52B28051.quest_desc: [
 		"Finds like these count as tier 3. One of them replaces a part in a &eTogether&r recipe."
-		"&eSteeleaf:&r Twilight Forest. &eFroststeel:&r Undergarden. &eShard:&r salvage Rare affix gear."
+		"&eSkyjade:&r Deep Aether. &eEnchanted Gravitite:&r Aether gravitite, put in an Altar. &eShard:&r salvage Rare affix gear."
 		"Every tier has finds like this."
 	]
 	quest.3E828AC766D75D8B.title: "&cAscent"
@@ -4614,24 +4413,24 @@
 		"Wear a full set of Uncommon affix gear or better, and kill one &cApothic Invader&r."
 		"See the &eApotheosis&r chapter."
 	]
-	quest.2019841CA356A360.title: "&cThe Naga"
-	quest.2019841CA356A360.quest_subtitle: "Fight: 200 health, Twilight Forest"
+	quest.2019841CA356A360.title: "&cThe Eye of the Storm"
+	quest.2019841CA356A360.quest_subtitle: "Fight: 220 health, in the Deep Aether"
 	quest.2019841CA356A360.quest_desc: [
-		"Let it run into your shield, then hit it while it is dazed."
-		"Its scales are a &etier 3 find&r. Six of them also turn a Gold Backpack into a Diamond Backpack."
+		"The boss of the Brass Dungeon in the Deep Aether."
+		"It drops the key to the dungeon treasure."
 	]
-	quest.53E2D6EFFD85E031.title: "&cThe Lich"
-	quest.53E2D6EFFD85E031.quest_subtitle: "Fight: 100 health and 6 shields, Twilight Forest"
+	quest.53E2D6EFFD85E031.title: "&cThe Blood Matriarch"
+	quest.53E2D6EFFD85E031.quest_subtitle: "Fight: 130 health, in a Blood Cultist hut"
 	quest.53E2D6EFFD85E031.quest_desc: [
-		"Hit his glowing shots back at him to break the shields."
-		"He drops a scepter. His &dExanimate Essence&r turns 2 rare ink into 2 epic ink."
+		"A magic boss. The cultists in her hut stay calm until you attack."
+		"She drops 2 &dBlood Runes&r and ink for your spells."
 	]
 	quest.58E3F7ED093B07D0.title: "&cThe Valkyrie Queen"
 	quest.58E3F7ED093B07D0.quest_subtitle: "Fight: 500 health, in the Aether"
 	quest.58E3F7ED093B07D0.quest_desc: [
 		"Beat her valkyries first and bring her ten medals. Only then the real fight starts."
-		"&eShort on time?&r The Naga or the Lich is the quicker fight for tier 3."
-		"Other fights for tier 3: the &3Forgotten Guardian&r in the Undergarden and &3Captain Cornelia&r in the Ice Maze."
+		"&eShort on time?&r The Eye of the Storm or the Blood Matriarch is the quicker fight for tier 3."
+		"Another fight for tier 3: &3Captain Cornelia&r in the Ice Maze."
 	]
 	quest.3422590F32B086DE.title: "&ePaths Meet: The Arcane Anvil"
 	quest.3422590F32B086DE.quest_subtitle: "Your first item with two prices"
@@ -4721,14 +4520,14 @@
 	quest.222923F54DC67582.quest_desc: [
 		"Build a T from 4 soul sand, put 3 wither skeleton skulls on top and run."
 		"Fight it deep underground. Below half health it gets a shield against arrows."
-		"The &6Hydra&r and the &8Ur-Ghast&r in the Twilight Forest fit this tier too."
+		"The &3Forgotten Guardian&r in the Undergarden fits this tier too."
 	]
 	quest.6DED9A447D88A401.title: "&ePaths Meet: Jetpack or Suitcase"
 	quest.6DED9A447D88A401.quest_subtitle: "Tech makes one, magic the other"
 	quest.6DED9A447D88A401.quest_desc: [
 		"&6Jetpack:&r 4 tier 3 materials, or 1 steel and 1 deorum. The copper one costs tier 4 materials."
 		"&dSuitcase:&r a room you can carry. It costs the same."
-		"A find like steeleaf can stand in for the other path's part."
+		"A find like skyjade can stand in for the other path's part."
 	]
 	quest.7AF9EC379333512B.title: "&3Tier 5: Networks"
 	quest.7AF9EC379333512B.quest_subtitle: "Where you are: the whole base on one screen"
@@ -4850,10 +4649,10 @@
 		"A ritual in a level 3 &eHephaestus Forge&r. See &eForbidden and Arcanus&r."
 		"The Dark Star Forge makes 3 at once. See &eArcane Machines&r."
 	]
-	quest.5FB75D567ACFA7F1.title: "&6Legendary Ink"
+	quest.5FB75D567ACFA7F1.title: "&dLegendary Ink"
 	quest.5FB75D567ACFA7F1.quest_subtitle: "For spells at their highest level"
 	quest.5FB75D567ACFA7F1.quest_desc: [
-		"Put an amethyst shard in an Alchemist Cauldron with 4 bottles of &depic ink&r. You get one bottle."
+		"Pour 4 bottles of &dEpic Ink&r into an Alchemist Cauldron. Add an amethyst shard, wait for the ink to change, then use an empty bottle."
 		"Legendary scrolls turn into it too."
 	]
 	quest.7EF25553EDC1E2F4.title: "&dMaster of Magic"
@@ -4865,7 +4664,7 @@
 	quest.1F87F79D3AABB55D.title: "&aThe Full Field Guide"
 	quest.1F87F79D3AABB55D.quest_subtitle: "Every animal and every monster"
 	quest.1F87F79D3AABB55D.quest_desc: [
-		"You only have to look at them, not beat them. The guide shows what is still missing."
+		"Scan animals and monsters with a &eSpyglass&r or &eLens&r. The guide shows which ones you still need."
 		"Want more? Finish the &eFishing Journal&r too."
 	]
 	quest.5EA98B34E1597F0E.title: "&cEvery Cataclysm Boss"
@@ -4908,7 +4707,6 @@
 		"&cAdventure:&r a hall full of trophies."
 		"Light a beacon in the middle and invite the whole server."
 	]
-	chapter.646CA78A2A64CE03.title: " &6The Six Tiers"
 	quest.3D3B2B0536CC75DA.title: "&6Hephaestus"
 	quest.3D3B2B0536CC75DA.quest_subtitle: "Melt metal, cast it, and build your own tools"
 	quest.3D3B2B0536CC75DA.quest_desc: [
@@ -5134,7 +4932,7 @@
 		"It keeps its level, its path and its modifiers."
 		"Tick this when you hold it."
 	]
-	chapter.4BEEBF8E4354D56B.title: " &7T1-3&r &6Hephaestus: Forge Your Tools"
+	chapter.4BEEBF8E4354D56B.title: " &7T1-3&r &6Create Addons: Metalworking"
 	quest.7E275F9628D5F72D.title: "&6Oil"
 	quest.7E275F9628D5F72D.quest_subtitle: "From a hole in the ground to a running engine"
 	quest.7E275F9628D5F72D.quest_desc: [
@@ -5229,8 +5027,8 @@
 	quest.556659BF556F2A4D.quest_subtitle: "Tank 2 by 2, fed with steam"
 	quest.556659BF556F2A4D.quest_desc: [
 		"&eSteam&r: put water in a basin over a lit Blaze Burner, under a Mechanical Press."
-		"In: desalted oil and steam. No heat under the tower."
-		"Out: &6oil&r, light naphtha and LPG."
+		"Feed the Flash tower 1,200 mB of desalted oil. Start with a full bucket of steam. Each batch uses 500 mB. This tower needs no heat."
+		"One batch gives 1,000 mB of oil, 200 mB of light naphtha and 200 mB of LPG."
 	]
 	quest.4E3397917038984C.title: "&eLPG"
 	quest.4E3397917038984C.quest_subtitle: "Gas fuel. Keep it for later"
@@ -5241,7 +5039,7 @@
 	quest.47C196089CCBF73C.quest_subtitle: "Tank 3 by 3 with Blaze Burners under it"
 	quest.47C196089CCBF73C.quest_desc: [
 		"The heat must stay on the whole time."
-		"In: oil. Out: oil residue, &6diesel&r, &ekerosene&r and heavy naphtha."
+		"Feed it 2,000 mB of oil. From the bottom up, collect 800 mB of residue, 400 mB of diesel, 300 mB of kerosene and 500 mB of heavy naphtha."
 	]
 	quest.54353EECFD8E383B.title: "&6Tower 3: Vacuum"
 	quest.54353EECFD8E383B.quest_subtitle: "Tank 2 by 2, heat, and air pumped out"
@@ -5286,7 +5084,7 @@
 	quest.13F1057344BD0F45.title: "&fPlastic"
 	quest.13F1057344BD0F45.quest_subtitle: "Light naphtha, mixed over heat"
 	quest.13F1057344BD0F45.quest_desc: [
-		"Press &eU&r on it to see what uses it."
+		"Heat 500 mB of light naphtha in a mixer for 500 mB of plastic. Two batches fill a bucket. Press &eU&r to see what uses it."
 	]
 	quest.21F45F80DAEAEE37.title: "&cFlarestack"
 	quest.21F45F80DAEAEE37.quest_subtitle: "Burns off anything you do not need"
@@ -5397,7 +5195,7 @@
 		"Roll bamboo or paper in the Rolling Mill."
 		"Right-click a Blaze Burner with it, then pump in fuel."
 	]
-	chapter.6622A9945495623E.title: " &7T3-4&r &6Petrochem and Power"
+	chapter.6622A9945495623E.title: " &7T3-4&r &6Power"
 	quest.42713A47E59267FB.title: "&bAir Is a Resource"
 	quest.42713A47E59267FB.quest_subtitle: "Pump it, press it, make power with it"
 	quest.42713A47E59267FB.quest_desc: [
@@ -5644,7 +5442,7 @@
 		"With the full suit on, fire and lava do not hurt you."
 		"&cMost powers need steam.&r Always carry a spare canister."
 	]
-	chapter.3AAED5F441322A19.title: " &7T3-6&r &bCrafted Beginning"
+	chapter.3AAED5F441322A19.title: " &7T3-6&r &6Create Addons: Mid and Late"
 	quest.590BEA63A109055A.title: "&dDigital Storage"
 	quest.590BEA63A109055A.quest_subtitle: "Every item you own on one screen"
 	quest.590BEA63A109055A.quest_desc: [
@@ -5956,7 +5754,6 @@
 		"Put one in front of a fan in place of the water, the fire or the lava. There is one for each kind of fan work."
 		"You carry no loose water, fire or lava, so they are handy on ships. They also work as windmill sails."
 	]
-	chapter.5B2B78D221516A86.title: " &7T1-4&r &bMore Ship and Train Parts"
 	quest.3D47712009E910D3.title: "&dWizard in Training"
 	quest.3D47712009E910D3.quest_subtitle: "Your first spell in four steps"
 	quest.3D47712009E910D3.quest_desc: [
@@ -6245,7 +6042,7 @@
 		"Made at the ritual site on the Origin Island."
 		"Right-click it to choose who comes back, then place it on a Familiar Bed to hatch."
 	]
-	chapter.1DDC1ED9FD684C23.title: " &7T1-6&r &dIron's Spells and Familiars"
+	chapter.1DDC1ED9FD684C23.title: " &7T2-6&r &dWizardry and Spells"
 	quest.10D0A856DE397055.title: "&dMachines That Use Magic"
 	quest.10D0A856DE397055.quest_subtitle: "Mana in pipes, spells from a burner"
 	quest.10D0A856DE397055.quest_desc: [
@@ -6423,7 +6220,7 @@
 	quest.518D3A41191EFA6D.title: "&6Arcane Anvil by Machine"
 	quest.518D3A41191EFA6D.quest_subtitle: "An assembly line for the anvil"
 	quest.518D3A41191EFA6D.quest_desc: [
-		"Start with 1 steel, or with a tier 3 find like steeleaf. Deployers add the rest, and one of them adds 1 deorum."
+		"Start with 1 steel, or with a tier 3 find like skyjade. Deployers add the rest, and one of them adds 1 deorum."
 		"Press &eR&r for every step."
 		"You can also craft it by hand. See the Iron's Spells chapter."
 	]
@@ -6436,7 +6233,6 @@
 		""
 		"Old spells work too. Telekinesis carries a ship, Gust pushes it, and fire spells heat a balloon. &cBe careful near your own ship."
 	]
-	chapter.11EFA013BF242DCE.title: " &7T2-3&r &dCreate: Wizardry"
 	quest.12EA6ABE05FAB303.title: "&dCrystals, Souls and a Forge"
 	quest.12EA6ABE05FAB303.quest_subtitle: "Build a ritual forge and make it stronger"
 	quest.12EA6ABE05FAB303.quest_desc: [
@@ -6750,7 +6546,7 @@
 		"&e8 Sturdy Sheets:&r 2 tier 3 finds, 8 obsidian."
 		"&e4 Arcane Ingots:&r 4 tier 2 finds, 8 Arcane Essence. By hand that takes 32 essence."
 		""
-		"Tier 2 finds: Timeworn Fabric, Ironwood, Zanite or Cloggrum. Tier 3: Steeleaf, Froststeel or a Luminous Crystal Shard."
+		"Tier 2 finds: Timeworn Fabric. Tier 3: Zanite, Skyjade, Enchanted Gravitite, Ancient Metal or a Luminous Crystal Shard."
 	]
 	quest.67F4E35866108D30.title: "&6Steel by the Batch"
 	quest.67F4E35866108D30.quest_subtitle: "8 iron ingots and 8 coal, no charcoal"
@@ -7115,7 +6911,7 @@
 	quest.4593A5ADFC674017.title: "&cHemomancer"
 	quest.4593A5ADFC674017.quest_subtitle: "The knight of blood"
 	quest.4593A5ADFC674017.quest_desc: [
-		"&eEldritch Pentagram&r (Runic Forge): the Cultist Armor in the middle, the Blood Rune and one &eHemalite Shard&r, plus 750 blood."
+		"&eEldritch Pentagram&r: the Cultist Armor in the middle, the Blood Rune and one &eHemalite Shard&r, plus 750 blood."
 		"The helmet, leggings and boots work the same way."
 		"&eIts weapon:&r Sanguine Edge, a scythe that casts Blood Slash. Also made in the Pentagram: Weapon Parts, 2 Hemalite Shards and 2 bones."
 	]
@@ -7179,7 +6975,7 @@
 		"Right-click to change the school. That costs 50 mana."
 		"&cIt only stays on while you wear the full Prismatic suit.&r"
 	]
-	chapter.73987852DE1A47AF.title: " &7T6&r &dCrystal Chronicles"
+	chapter.73987852DE1A47AF.title: " &7T6&r &dElemental Knights"
 	quest.7DF43C3B7EC4DCEB.title: "&aYour Field Guide"
 	quest.7DF43C3B7EC4DCEB.quest_subtitle: "A notebook for every living thing in this world"
 	quest.7DF43C3B7EC4DCEB.quest_desc: [
@@ -7447,7 +7243,7 @@
 		""
 		"Invite your friends and give them a tour."
 	]
-	chapter.54CFFEFFD996C521.title: " &7T1+&r &aNaturalist's Notebook"
+	chapter.54CFFEFFD996C521.title: " &7T1-3&r &aCollections"
 	quest.4BAB110F1924AD1D.title: "&9Gone Fishing"
 	quest.4BAB110F1924AD1D.quest_subtitle: "Fish live in water, in lava and even in the void"
 	quest.4BAB110F1924AD1D.quest_desc: [
@@ -7719,12 +7515,6 @@
 		"Put meat, fish or dough on it and cut with the knife."
 		"One piece of meat becomes several, so cut before you cook."
 	]
-	quest.7A493B065246622F.title: "&eStraw Hat"
-	quest.7A493B065246622F.quest_subtitle: "Wear it and break short grass"
-	quest.7A493B065246622F.quest_desc: [
-		"With the hat on, grass can drop tomato, chili, rice, lettuce and tea seeds."
-		"It also finds onion, sweet potato and canola seeds for the grill."
-	]
 	quest.71635EA284D73781.title: "&aRice Paddy"
 	quest.71635EA284D73781.quest_subtitle: "Rice grows in shallow water"
 	quest.71635EA284D73781.quest_desc: [
@@ -7801,12 +7591,6 @@
 		"A wrapping bag packs a whole dish you have not eaten from. Then you place its parts on a plate where you like."
 		"Two small plates make a medium one, four make a large one."
 	]
-	quest.2EAA7CABE2311500.title: "&dLunch Bag"
-	quest.2EAA7CABE2311500.quest_subtitle: "Six leather and an amethyst shard"
-	quest.2EAA7CABE2311500.quest_desc: [
-		"Fill it with food and potions. Right-click to eat from it until you are full, without picking a dish."
-		"There is also a &bLunch Box&r for parts of your own dishes. It needs a bundle, which you may find in chests."
-	]
 	quest.3B9B1431AEDEA5D7.title: "&cThe Grill"
 	quest.3B9B1431AEDEA5D7.quest_subtitle: "One coal, and the fire never runs out"
 	quest.3B9B1431AEDEA5D7.quest_desc: [
@@ -7828,12 +7612,6 @@
 		"Pick it up and shake it for 4 seconds. Pepper trees grow in forests."
 		"More things can go in: redstone for speed, gunpowder for strength."
 	]
-	quest.37C7FF125F9E07A2.title: "&eCanola Oil"
-	quest.37C7FF125F9E07A2.quest_subtitle: "Keeps a skewer hot for longer"
-	quest.37C7FF125F9E07A2.quest_desc: [
-		"Grind canola seeds. 8 powder around one wheat make an oil cake. Put 4 cakes in the Oil Press with a Big Vat next to it."
-		"Hit the press with an anvil. Later you can add chili for even better oil."
-	]
 	quest.533E13E4FA1B1D78.title: "&aPickle Jar"
 	quest.533E13E4FA1B1D78.quest_subtitle: "Salt, time and a closed lid"
 	quest.533E13E4FA1B1D78.quest_desc: [
@@ -7847,17 +7625,11 @@
 		"Blazes, ghasts, hoglins, striders and wither skeletons drop special parts when a kitchen knife kills them."
 		"Crimson food gives more damage in the Nether. With warped food, ghasts, piglins and hoglins leave you alone."
 	]
-	quest.280DB5C10B3A4443.title: "&eStar Stew"
-	quest.280DB5C10B3A4443.quest_subtitle: "&3Tier 4&r: a Nether Star ground into four portions"
-	quest.280DB5C10B3A4443.quest_desc: [
-		"The millstone turns one star into 4 Star Dust. Cook one dust with tomato, lettuce and hot spice."
-		"It clears bad effects and halves the damage you take. Save it for a boss."
-	]
-	quest.2265152C6AACB4F3.title: "&6Fiery Wok"
-	quest.2265152C6AACB4F3.quest_subtitle: "Seven Fiery Ingots. The Hydra has to fall first"
+	quest.2265152C6AACB4F3.title: "&3Deepslate Stove"
+	quest.2265152C6AACB4F3.quest_subtitle: "Deepslate around a soul campfire"
 	quest.2265152C6AACB4F3.quest_desc: [
-		"It needs no stove, and the food is done the moment you finish stirring."
-		"Other Twilight bosses drop meat for the kitchen too. The Naga is the easiest."
+		"Craft it from 8 deepslate around a soul campfire. It burns with a blue soul fire."
+		"Woks and stockpots cook on it, just like on the plain stove."
 	]
 	quest.2561E32CD913AD24.title: "&dTastes of the End"
 	quest.2561E32CD913AD24.quest_subtitle: "&dTier 4&r: take a brush and look at the ground"
@@ -7865,12 +7637,6 @@
 		"Brush suspicious end stone to find a void conch."
 		"Ender mint grows on end stone. Mint food keeps endermen calm when you look at them."
 		"The dragon gives meat for the biggest steaks. A kitchen knife as the last hit gives more."
-	]
-	quest.375F8801ADAF24E1.title: "&3Deep Dark Menu"
-	quest.375F8801ADAF24E1.quest_subtitle: "&3Tier 4&r: cut sculk with a kitchen knife"
-	quest.375F8801ADAF24E1.quest_desc: [
-		"Go to the Deep Dark and right-click sculk with the knife. Sometimes you get a fungus for soup and stew."
-		"&cThis is the home of the Warden.&r Its tendrils can be cooked too."
 	]
 	quest.69DAC94A136688A6.title: "&6The Great Spread"
 	quest.69DAC94A136688A6.quest_subtitle: "Sit down to a table full of different dishes"
@@ -7880,12 +7646,12 @@
 		"Serve dishes soon after cooking. Soups and cold plates count as old here and can spoil the score."
 		"You get better at cooking each time you cook."
 	]
-	chapter.3445EBA03BDDEAC7.title: " &7T1-4&r &6Kaleidoscope Kitchen"
+	chapter.3445EBA03BDDEAC7.title: " &7T1-4&r &aFood and Drink"
 	quest.5F5C3890021C01B8.title: "&dThe Tavern"
 	quest.5F5C3890021C01B8.quest_subtitle: "Grow grapes, press them, and let time do the rest"
 	quest.5F5C3890021C01B8.quest_desc: [
 		"The stem in the middle takes you from a wild vine to a good wine. You can start on the first day."
-		"Above it: strong drinks, and wines from the Nether, the Twilight Forest and the End. Below it: cocktails, bar furniture and Create machines."
+		"Above it: strong drinks, and wines from the Nether, the Aether and the End. Below it: cocktails, bar furniture and Create machines."
 		"At the root: the Doll Machine, just for fun."
 		"An old drink gives a long buff. A young one makes you sick."
 	]
@@ -7901,13 +7667,6 @@
 		"Put a trellis one block above dirt or grass and plant a vine on it. It climbs to a trellis above, then spreads sideways."
 		"Grapes hang under those higher trellises, so leave the space below them empty."
 		"Shears give one more grape per harvest than your hand."
-	]
-	quest.79EDC85C447F6908.title: "&bOther Grapes"
-	quest.79EDC85C447F6908.quest_subtitle: "The ground under the trellis decides"
-	quest.79EDC85C447F6908.quest_desc: [
-		"Ice or snow: &bice grapes&r. Netherrack or magma: &6gold grapes&r."
-		"Green grapes turn up by chance when you harvest."
-		"Each kind has its own juice and its own wines."
 	]
 	quest.1122C18E94EC708D.title: "&bFreezer"
 	quest.1122C18E94EC708D.quest_subtitle: "Ice for the ice grapes, anywhere"
@@ -7973,30 +7732,12 @@
 		"You also need fungal sap. It sometimes drops when you mine nylium."
 		"Crimson Crescendo guards against fire, Ethereal Noble makes you invisible."
 	]
-	quest.774E1097E3405F17.title: "&2Twilight Wine"
-	quest.774E1097E3405F17.quest_subtitle: "&6Tier 3&r: be small, be big, or freeze things"
+	quest.774E1097E3405F17.title: "&bAether Wine"
+	quest.774E1097E3405F17.quest_subtitle: "&6Tier 3&r: jump high, heal, or fly"
 	quest.774E1097E3405F17.quest_desc: [
-		"Press torchberries for Goblin's Stash (you shrink) and Giant's Hymn (you grow)."
-		"Frostheart fruit grows in the Snowy Forest, which opens after the Lich. Perennial Frost makes your hits freeze enemies."
-	]
-	quest.3F67D0DAE7599C28.title: "&dDreamfruit"
-	quest.3F67D0DAE7599C28.quest_subtitle: "&dTier 4&r: hangs under the End islands"
-	quest.3F67D0DAE7599C28.quest_desc: [
-		"Right-click ripe fruit. You can only plant it under end stone or purpur."
-		"Its juice is the base for most End wines. Chorus Cognac is a good first one: a long speed buff."
-	]
-	quest.41E35FC7A56E7D5B.title: "&cDragon Blood"
-	quest.41E35FC7A56E7D5B.quest_subtitle: "Left near the place where the dragon dies"
-	quest.41E35FC7A56E7D5B.quest_desc: [
-		"Bring a bucket to the fight. Every dead Ender Dragon leaves some."
-		"Four buckets fill a barrel for Draconic Blood Wine: your hits heal you."
-	]
-	quest.57D67DD5CF72F90B.title: "&cBlood Wine"
-	quest.57D67DD5CF72F90B.quest_subtitle: "Press raw meat instead of grapes"
-	quest.57D67DD5CF72F90B.quest_desc: [
-		"Beef, pork, chicken, mutton or rabbit all work."
-		"One barrel eats about &e80 raw meat&r, so build an animal farm first."
-		"Potatoes or wheat in the blood give strong Strength drinks."
+		"Press enchanted berries from the Aether. Every Aether wine starts with that juice."
+		"Gravitite Drunk (enchanted gravitite and cold aercloud) lets you jump high and fall slowly. Swet Fizz (swet balls) heals you."
+		"Unbound Skyborn needs an angel feather. You run faster and can fly with an elytra."
 	]
 	quest.77A41A4F0F5F20CC.title: "&bShaker and Glass"
 	quest.77A41A4F0F5F20CC.quest_subtitle: "For mixing three drinks into one"
@@ -8023,12 +7764,6 @@
 	quest.7124B6F6624888F5.quest_desc: [
 		"Cabinets are woven from grapevines and hold your bottles. The &eCellar Cabinet&r and racks do the same."
 		"The counter is planks with a row of gold nuggets on top."
-	]
-	quest.68A6D06AAB8714A5.title: "&dMake It Cosy"
-	quest.68A6D06AAB8714A5.quest_subtitle: "Sofas, stools, lamps, a menu board"
-	quest.68A6D06AAB8714A5.quest_desc: [
-		"One piece is enough for this quest. You can write your menu on the chalkboard and sit on every stool and sofa."
-		"Incense bottles fill the room with falling petals, leaves or fireflies."
 	]
 	quest.1FEE0FF49A961204.title: "&6Grape Robot"
 	quest.1FEE0FF49A961204.quest_subtitle: "A Mechanical Arm picks ripe grapes"
@@ -8064,24 +7799,6 @@
 	quest.15868B3FD760A9AF.quest_desc: [
 		"Right-click it with a token. Iron pays for Overworld dolls, gold for Nether dolls, a diamond for End dolls."
 	]
-	quest.65AF1726915FADCF.title: "&dGift Box"
-	quest.65AF1726915FADCF.quest_subtitle: "Place it and break it to see what you got"
-	quest.65AF1726915FADCF.quest_desc: [
-		"Green is Overworld, yellow is Nether, purple is the End."
-		"Dolls can stand anywhere, and you can wear them on your head."
-	]
-	quest.1DEB335B1BEAE59B.title: "&bA Doll of Yourself"
-	quest.1DEB335B1BEAE59B.quest_subtitle: "Craft the Workshop Computer"
-	quest.1DEB335B1BEAE59B.quest_desc: [
-		"Put wool in it and type a player name. Out comes a doll that looks like that player."
-		"The other computer has a list of ready-made player dolls."
-	]
-	quest.623579299A37C8D1.title: "&6Little Collectors"
-	quest.623579299A37C8D1.quest_subtitle: "One of every mob doll"
-	quest.623579299A37C8D1.quest_desc: [
-		"This takes a lot of iron, some gold and a few diamonds. Trade doubles with your friends."
-	]
-	chapter.683CC7517EACFC87.title: " &7T1-4&r &dThe Tavern"
 	quest.6428A94CAD009D46.title: "&cGear That Matters"
 	quest.6428A94CAD009D46.quest_subtitle: "Read the middle column from bottom to top"
 	quest.6428A94CAD009D46.quest_desc: [
@@ -8298,7 +8015,6 @@
 	quest.208F676A71EDD922.quest_desc: [
 		"The last shelf. A table surrounded by these can give enchantments far above the normal limit."
 	]
-	chapter.3C4D8B0944683631.title: " &7T1-6&r &cApotheosis: Gear and World Tiers"
 	quest.5BDDFBCFC6F02BCA.title: "&5Oathbound Relics"
 	quest.5BDDFBCFC6F02BCA.quest_subtitle: "Cursed relics, the Brand and five sin weapons"
 	quest.5BDDFBCFC6F02BCA.quest_desc: [
@@ -8389,7 +8105,6 @@
 	quest.7B00AA7EFADA07BD.quest_desc: [
 		"Every sin weapon at once. Nothing else needs this."
 	]
-	chapter.6E800D6C665B0CAB.title: " &7T2-6&r &5Oathbound Relics"
 	quest.66B81C131C2424FE.title: "&6Tarnished Legacy"
 	quest.66B81C131C2424FE.quest_subtitle: "Ten armor sets, each from a relic you find"
 	quest.66B81C131C2424FE.quest_desc: [
@@ -8406,17 +8121,17 @@
 		"&eTier 5 and 6:&r End cities, bastion treasure and ancient city ice boxes (Radahn, Maliketh)."
 	]
 	quest.611138D5FE7F2329.title: "&8Night Rider"
-	quest.611138D5FE7F2329.quest_subtitle: "Tier 2, Aether zanite"
+	quest.611138D5FE7F2329.quest_subtitle: "Tier 2, phantom membrane"
 	quest.611138D5FE7F2329.quest_desc: [
 		"20% faster movement. At night you also see in the dark."
 	]
 	quest.6CB6F9C73A4C8C99.title: "&7Ronin"
-	quest.6CB6F9C73A4C8C99.quest_subtitle: "Tier 2, Aether ambrosium"
+	quest.6CB6F9C73A4C8C99.quest_subtitle: "Tier 2, bamboo"
 	quest.6CB6F9C73A4C8C99.quest_desc: [
 		"Blocking a hit with a shield gives Strength for 4 seconds."
 	]
 	quest.79F498BA7377C2B7.title: "&6Tree Sentinel"
-	quest.79F498BA7377C2B7.quest_subtitle: "Tier 3, Twilight steeleaf"
+	quest.79F498BA7377C2B7.quest_subtitle: "Tier 3, Deep Aether skyjade"
 	quest.79F498BA7377C2B7.quest_desc: [
 		"Absorption that comes back every 10 seconds. The halberd and the shield need the same crest."
 	]
@@ -8432,12 +8147,12 @@
 		"The tree-marked one (tier 3, froststeel) gives Fire Resistance. The plain one (tier 4, forgotten metal) gives Resistance."
 	]
 	quest.3EBE02B5BBC3E9FB.title: "&bBlaidd"
-	quest.3EBE02B5BBC3E9FB.quest_subtitle: "Tier 4, Twilight knightmetal"
+	quest.3EBE02B5BBC3E9FB.quest_subtitle: "Tier 4, Undergarden froststeel"
 	quest.3EBE02B5BBC3E9FB.quest_desc: [
 		"+3 attack damage. His greatsword can slow targets hard."
 	]
 	quest.227A1CE36922603B.title: "&cMalenia"
-	quest.227A1CE36922603B.quest_subtitle: "Tier 4, Twilight fiery ingot"
+	quest.227A1CE36922603B.quest_subtitle: "Tier 4, Undergarden utherium"
 	quest.227A1CE36922603B.quest_desc: [
 		"10% faster attacks. Hits right after you get hurt heal you."
 	]
@@ -8463,7 +8178,6 @@
 		"The strongest set: +6 attack damage. The Black Blade withers what it hits."
 		"Its fragment hides in End cities and the ice boxes of ancient cities."
 	]
-	chapter.24D1A55C2EA7DDAD.title: " &7T2-6&r &6Tarnished Legacy"
 	quest.4024D62A6C096BE5.title: "&cL_Ender's Cataclysm"
 	quest.4024D62A6C096BE5.quest_subtitle: "Eight bosses in eight big structures"
 	quest.4024D62A6C096BE5.quest_desc: [
@@ -8945,220 +8659,7 @@
 		"Build a harbour your whole team can land at, with light, storage and fuel."
 		"Show it off. You have seen every world in the pack."
 	]
-	chapter.74314F2EB040DF92.title: " &7T2-4&r &bOther Worlds"
-	quest.777A5BB48193E044.title: "&2The Portal"
-	quest.777A5BB48193E044.quest_subtitle: "A pool, some flowers and one diamond"
-	quest.777A5BB48193E044.quest_desc: [
-		"&eThis fits tiers 3 and 4.&r Bring iron or better armor, a shield and a bow."
-		""
-		"1. Dig a 2 by 2 hole, one block deep, in grass."
-		"2. Fill it with water."
-		"3. Put flowers or other small plants on all 12 blocks around the edge."
-		"4. Throw one &bdiamond&r into the water and step back. Lightning opens the portal."
-		""
-		"The forest has an order. Areas you are not ready for will hurt you until you beat the boss before them."
-	]
-	quest.7F32641879D9BAC5.title: "&2Enter the Forest"
-	quest.7F32641879D9BAC5.quest_subtitle: "It is always evening here"
-	quest.7F32641879D9BAC5.quest_desc: [
-		"Mark the portal on your map (&eM&r) right away. You need it to get home."
-	]
-	quest.7C43D2203FCFE394.title: "&7Raven Feather"
-	quest.7C43D2203FCFE394.quest_subtitle: "Ravens live all over the forest"
-	quest.7C43D2203FCFE394.quest_desc: [
-		"You need one for the map."
-	]
-	quest.635A337BF8955A54.title: "&6Magic Map"
-	quest.635A337BF8955A54.quest_subtitle: "Shows every boss and landmark"
-	quest.635A337BF8955A54.quest_desc: [
-		"1. &6Magic Map Focus&r: raven feather, torchberries and glowstone dust together."
-		"2. Put 8 paper around the focus."
-		"3. Right-click to open the map."
-		"&eTorchberries&r hang from the ceilings of caves and hollow hills."
-		"Each icon on the map is a place to visit. Make one for every player."
-	]
-	quest.7FC73DC2C956A382.title: "&aNaga Courtyard"
-	quest.7FC73DC2C956A382.quest_subtitle: "Broken stone walls in a wide open square"
-	quest.7FC73DC2C956A382.quest_desc: [
-		"Find it with your Magic Map."
-		"Make a safe spot outside first: a door, a bed for shelter and a chest."
-	]
-	quest.4ACBB7EF2EEBE3B4.title: "&aThe Naga"
-	quest.4ACBB7EF2EEBE3B4.quest_subtitle: "Boss 1: a giant snake"
-	quest.4ACBB7EF2EEBE3B4.quest_desc: [
-		"It charges at you in a straight line. Step aside, or &elet it hit your shield&r. A blocked charge stuns it."
-		"Hit it while it is dazed. It gets shorter as it loses health."
-	]
-	quest.26097F7AAB93F32A.title: "&aNaga Scales"
-	quest.26097F7AAB93F32A.quest_subtitle: "For strong armor with enchantments built in"
-	quest.26097F7AAB93F32A.quest_desc: [
-		"Crafting table: 8 scales in a chestplate shape, 7 for leggings."
-		"They count as a tier 3 find. 6 scales also turn a Gold Backpack into a Diamond Backpack."
-		"You need to have beaten the Naga before you can enter the Lich Tower."
-	]
-	quest.60CA0FF5D65BF277.title: "&6Ironwood"
-	quest.60CA0FF5D65BF277.quest_subtitle: "Iron, gold and a magic root"
-	quest.60CA0FF5D65BF277.quest_desc: [
-		"Liveroots grow under the roots of big trees."
-		"Craft liveroot, raw iron and a gold nugget together, then smelt it."
-		"&eFor your factory:&r right-click a stripped log with an ingot and it becomes a &6Brass Casing&r. So you can build brass machines before you make brass."
-	]
-	quest.7E66680E1CC37D71.title: "&7Hollow Hills"
-	quest.7E66680E1CC37D71.quest_subtitle: "Treasure under round hills"
-	quest.7E66680E1CC37D71.quest_desc: [
-		"Three sizes. Small ones are easy, big ones are very dangerous."
-		"Good place for ore, torchberries and charms."
-	]
-	quest.1C56378299AB0A22.title: "&dThe Questing Ram"
-	quest.1C56378299AB0A22.quest_subtitle: "A friendly giant who wants wool"
-	quest.1C56378299AB0A22.quest_desc: [
-		"Look for the grove on your Magic Map, in the enchanted forest."
-		"Give it one block of every colour of wool. It pays you with rare blocks and a trophy."
-	]
-	quest.501162FD2EEC4EB2.title: "&bSmall Forest Birds"
-	quest.501162FD2EEC4EB2.quest_subtitle: "For the naturalist"
-	quest.501162FD2EEC4EB2.quest_desc: [
-		"Tiny birds, ravens, deer, squirrels and dwarf rabbits all live here."
-		"Scan them for your Field Guide."
-	]
-	quest.3A2ECD733EA6DED9.title: "&2Hedge Maze"
-	quest.3A2ECD733EA6DED9.quest_subtitle: "Loot between sharp walls"
-	quest.3A2ECD733EA6DED9.quest_desc: [
-		"The hedge hurts when you touch it or cut it. Follow the paths and watch for spiders."
-	]
-	quest.6D3EB2AD02A6315F.title: "&6Lich Tower"
-	quest.6D3EB2AD02A6315F.quest_subtitle: "A very tall tower"
-	quest.6D3EB2AD02A6315F.quest_desc: [
-		"Climb to the top. Break the spawners and light the rooms as you go."
-	]
-	quest.50DE1D2BF2831FC2.title: "&6The Lich"
-	quest.50DE1D2BF2831FC2.quest_subtitle: "Boss 2: three phases"
-	quest.50DE1D2BF2831FC2.quest_desc: [
-		"&e1. Shields:&r swords do nothing. Hit his glowing shots back at him with your weapon to break the shields."
-		"&e2. Minions:&r he calls zombies. Clear them."
-		"&e3. Sword:&r he runs at you. Fight normally."
-		"Only the real Lich throws exploding bolts. The others are copies."
-	]
-	quest.68849E29C8690537.title: "&dA Lich Scepter"
-	quest.68849E29C8690537.quest_subtitle: "One scepter opens three new lands"
-	quest.68849E29C8690537.quest_desc: [
-		"The Lich drops one of four. &eEveryone on the team needs one&r, so you may fight him more than once."
-		"&aZombie Scepter&r calls a zombie to fight for you. Great for summoners."
-		"His &dExanimate Essence&r turns 2 rare ink into 2 epic ink."
-		"Now you can enter the &2Swamp&r, the &8Dark Forest&r and the &fSnowy Forest&r. Do them in any order."
-	]
-	quest.46E8222616403D04.title: "&cCharm of Life"
-	quest.46E8222616403D04.quest_subtitle: "Saves you once when you would die"
-	quest.46E8222616403D04.quest_desc: [
-		"Found in chests all over the forest. Just keep it in your inventory."
-		"&eCharm of Keeping&r saves your items instead."
-	]
-	quest.118F08CC67ABD8C0.title: "&2Branch 1: The Swamp"
-	quest.118F08CC67ABD8C0.quest_subtitle: "Find the Labyrinth"
-	quest.118F08CC67ABD8C0.quest_desc: [
-		"The entrance is a small hill in the swamp. The maze is under it."
-	]
-	quest.13D231C628DB5D61.title: "&6Mazebreaker"
-	quest.13D231C628DB5D61.quest_subtitle: "The only good tool for maze walls"
-	quest.13D231C628DB5D61.quest_desc: [
-		"Hidden in a secret vault in the Labyrinth."
-	]
-	quest.5AD37A5ADF6957BE.title: "&6Maze Map"
-	quest.5AD37A5ADF6957BE.quest_subtitle: "Draws the maze while you walk"
-	quest.5AD37A5ADF6957BE.quest_desc: [
-		"Find a &6Maze Map Focus&r in the maze and put 8 paper around it."
-	]
-	quest.46A3222A20037428.title: "&cThe Minoshroom"
-	quest.46A3222A20037428.quest_subtitle: "Boss 3: half bull, half mushroom"
-	quest.46A3222A20037428.quest_desc: [
-		"He charges and slams the ground. Keep moving around the room."
-	]
-	quest.482C422A51A66CC7.title: "&6Meef Stroganoff"
-	quest.482C422A51A66CC7.quest_subtitle: "Eat it to enter the Fire Swamp"
-	quest.482C422A51A66CC7.quest_desc: [
-		"The Minoshroom drops it."
-		"Every player has to eat one."
-	]
-	quest.2F43A80F1F876329.title: "&cThe Hydra"
-	quest.2F43A80F1F876329.quest_subtitle: "Boss 4: many heads, lots of fire"
-	quest.2F43A80F1F876329.quest_desc: [
-		"Bring fire resistance, and a bow with many arrows."
-		"Shoot into an &eopen mouth&r for real damage. Two heads grow back for each one you destroy."
-	]
-	quest.58F10B62E8CD2050.title: "&6Fiery Metal"
-	quest.58F10B62E8CD2050.quest_subtitle: "Tools that smelt what they mine"
-	quest.58F10B62E8CD2050.quest_desc: [
-		"Craft fiery blood and an iron ingot together."
-		"It counts as a tier 4 find."
-	]
-	quest.2651025FE2D90453.title: "&7Branch 2: The Dark Forest"
-	quest.2651025FE2D90453.quest_subtitle: "Find the Goblin Knight Stronghold"
-	quest.2651025FE2D90453.quest_desc: [
-		"It is so dark that you need night vision or many torches."
-		"Put a &eboss trophy on the pedestal&r at the door to open it."
-	]
-	quest.2DBEC7BE799FA12D.title: "&fThe Knight Phantoms"
-	quest.2DBEC7BE799FA12D.quest_subtitle: "A group of ghost knights"
-	quest.2DBEC7BE799FA12D.quest_desc: [
-		"They fly and attack together. Stand with your back to a wall."
-		"The more you beat, the harder the last ones fight."
-		"They drop &fPhantom Armor&r, which stays with you when you die."
-	]
-	quest.32400CB97971D794.title: "&cDark Tower"
-	quest.32400CB97971D794.quest_subtitle: "A wooden tower full of red machines"
-	quest.32400CB97971D794.quest_desc: [
-		"Carminite comes from the monsters and chests here. Use it to open doors and build tower devices."
-	]
-	quest.4B990D6E362BBC57.title: "&cThe Ur-Ghast"
-	quest.4B990D6E362BBC57.quest_subtitle: "On the roof of the Dark Tower"
-	quest.4B990D6E362BBC57.quest_desc: [
-		"Power up the &cghast traps&r by killing small ghasts close to them."
-		"Switch a trap on when the boss is above it. It gets pulled down so you can hit it."
-	]
-	quest.5F2E4442918B0F8A.title: "&fBranch 3: The Snowy Forest"
-	quest.5F2E4442918B0F8A.quest_subtitle: "Find the Yeti Cave"
-	quest.5F2E4442918B0F8A.quest_desc: [
-		"Winter wolves and yetis live here. Yetis pick you up and throw you, so stay away from edges."
-		"Arctic fur makes warm armor."
-	]
-	quest.22CF54C40006AC13.title: "&fThe Alpha Yeti"
-	quest.22CF54C40006AC13.quest_subtitle: "A huge yeti in a cave of ice"
-	quest.22CF54C40006AC13.quest_desc: [
-		"He throws you and drops icicles from the ceiling. When he is tired he sits down. That is your chance."
-	]
-	quest.15C55671D60CC522.title: "&fAlpha Yeti Fur"
-	quest.15C55671D60CC522.quest_subtitle: "Lets you walk on the Glacier"
-	quest.15C55671D60CC522.quest_desc: [
-		"Beating the Alpha Yeti opens the Glacier. The armor keeps you warm and cannot freeze."
-	]
-	quest.2EAFD4725DA6E3D8.title: "&bThe Snow Queen"
-	quest.2EAFD4725DA6E3D8.quest_subtitle: "At the top of the Aurora Palace"
-	quest.2EAFD4725DA6E3D8.quest_desc: [
-		"She hides behind ice. Break it, hit her, and jump away when she drops."
-	]
-	quest.3EC5107D95D52BFB.title: "&6The Highlands"
-	quest.3EC5107D95D52BFB.quest_subtitle: "All three branches are done"
-	quest.3EC5107D95D52BFB.quest_desc: [
-		"Hydra, Ur-Ghast and Snow Queen are beaten. The acid rain over the Highlands will not hurt you now."
-	]
-	quest.60F92E1D8BCCBCBD.title: "&6Lamp of Cinders"
-	quest.60F92E1D8BCCBCBD.quest_subtitle: "Hidden in the troll caves"
-	quest.60F92E1D8BCCBCBD.quest_desc: [
-		"Trolls throw stones from far away."
-		"Look for a vault in the troll caves and the clouds with giants above."
-	]
-	quest.3A41242A05E668C2.title: "&2Burn the Thorns"
-	quest.3A41242A05E668C2.quest_subtitle: "Use the lamp on them"
-	quest.3A41242A05E668C2.quest_desc: [
-		"Right-click the thorns with the lamp and stand back."
-	]
-	quest.276E9935915FEF25.title: "&dThe Final Castle"
-	quest.276E9935915FEF25.quest_subtitle: "The end of the road for now"
-	quest.276E9935915FEF25.quest_desc: [
-		"The mod is not finished past this point. The castle is there to look at, but has no boss yet."
-		"Well done. You have seen the whole forest."
-	]
-	chapter.604395D58B6B771A.title: " &7T3-4&r &aTwilight Forest"
+	chapter.74314F2EB040DF92.title: " &7T2-3&r &bThe Aether"
 	quest.1CB25F685C1633AF.title: "&3Deeper and Darker"
 	quest.1CB25F685C1633AF.quest_subtitle: "Below the Ancient City is another world"
 	quest.1CB25F685C1633AF.quest_desc: [
@@ -9636,7 +9137,6 @@
 	quest.7588EB544EF0536F.quest_desc: [
 		"Choose a place in the Tempad and open the door. Friends and animals can walk through too, so count heads before it closes."
 	]
-	chapter.5A1D86D389D363AE.title: " &3Travel"
 	quest.596C7E0902D9CEA2.title: "&aMake It Look Good"
 	quest.596C7E0902D9CEA2.quest_subtitle: "What the pack has for builders"
 	quest.596C7E0902D9CEA2.quest_desc: [
@@ -10014,7 +9514,7 @@
 	quest.13859FBCDC7F5F99.quest_desc: [
 		"Crafting table column: framed glass, brass casing, Precision Mechanism."
 	]
-	chapter.4986DCB0058A519B.title: " &7T1+&r &6Coins and Shops"
+	chapter.4986DCB0058A519B.title: " &7T1+&r &6Trade and Shops"
 	quest.6CC0211214F4D086.title: "&6Finished: Four paths"
 	quest.6CC0211214F4D086.quest_subtitle: "The reward for this whole box"
 	quest.6CC0211214F4D086.quest_desc: [
@@ -10065,13 +9565,13 @@
 	quest.6CA704AF166D0D93.title: "&6Finished: Tier 3, Heat and steel"
 	quest.6CA704AF166D0D93.quest_subtitle: "The reward for this whole box"
 	quest.6CA704AF166D0D93.quest_desc: [
-		"&eFinish 9 of these 11 quests.&r Leave out the ones you do not like."
+		"&eFinish 9 of these 11 quests.&r You need at least one adventure task. Start with the Silver Dungeon in the Aether."
 		"Fights marked as optional do not count."
 	]
 	quest.6CCF33F87E3DC32E.title: "&6Finished: Tier 4, Oil and alchemy"
 	quest.6CCF33F87E3DC32E.quest_subtitle: "The reward for this whole box"
 	quest.6CCF33F87E3DC32E.quest_desc: [
-		"&eFinish 9 of these 11 quests.&r Leave out the ones you do not like."
+		"&eFinish 9 of these 11 quests.&r You need at least one adventure task. Start with 4 Echo Shards."
 		"Fights marked as optional do not count."
 	]
 	quest.6C478EF6C1363BBF.title: "&6Finished: Tier 5, Networks"
@@ -10083,7 +9583,7 @@
 	quest.6C5F353CF0B3527D.title: "&6Finished: Tier 6, Mastery"
 	quest.6C5F353CF0B3527D.quest_subtitle: "The reward for this whole box"
 	quest.6C5F353CF0B3527D.quest_desc: [
-		"&eFinish 9 of these 11 quests.&r Leave out the ones you do not like."
+		"&eFinish 9 of these 11 quests.&r Finish the Field Guide or defeat every Cataclysm boss. To skip both combat quests, finish the guide and the other eight tasks."
 		"Fights marked as optional do not count."
 	]
 	reward_table.6C5387099AD51054.title: "Pick one"
@@ -10218,13 +9718,6 @@
 		"&dPick one of three special items. Everyone in your team can pick their own."
 	]
 	reward_table.6CCC38B83109FB5B.title: "Pick one"
-	quest.6CFD0CC6B57BAD59.title: "&6Chapter Complete"
-	quest.6CFD0CC6B57BAD59.quest_subtitle: "Nearly every quest of this chapter"
-	quest.6CFD0CC6B57BAD59.quest_desc: [
-		"&eFinish 16 of these 17 quests.&r Leave out the ones you do not like."
-		""
-		"&dPick one of three special items. Everyone in your team can pick their own."
-	]
 	quest.6CBFD26F8E541ADA.title: "&6Finished: Light"
 	quest.6CBFD26F8E541ADA.quest_subtitle: "The reward for this whole box"
 	quest.6CBFD26F8E541ADA.quest_desc: [
@@ -10704,16 +10197,6 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 	]
-	quest.6CB38ABD529C0D3C.title: "&6One Third Done"
-	quest.6CB38ABD529C0D3C.quest_subtitle: "Any 11 quests of this chapter"
-	quest.6CB38ABD529C0D3C.quest_desc: [
-		"&eFinish 11 of these 32 quests.&r Leave out the ones you do not like."
-	]
-	quest.6C038ABF78EC5D8A.title: "&6Two Thirds Done"
-	quest.6C038ABF78EC5D8A.quest_subtitle: "Any 21 quests of this chapter"
-	quest.6C038ABF78EC5D8A.quest_desc: [
-		"&eFinish 21 of these 32 quests.&r Leave out the ones you do not like."
-	]
 	reward_table.6C46CEB01B4B0F6A.title: "Pick one"
 	quest.6CF9C4119727B0B4.title: "&6Chapter Complete"
 	quest.6CF9C4119727B0B4.quest_subtitle: "Nearly every quest of this chapter"
@@ -10721,16 +10204,6 @@
 		"&eFinish 29 of these 32 quests.&r Leave out the ones you do not like."
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
-	]
-	quest.6C89FD2D121707F4.title: "&6One Third Done"
-	quest.6C89FD2D121707F4.quest_subtitle: "Any 11 quests of this chapter"
-	quest.6C89FD2D121707F4.quest_desc: [
-		"&eFinish 11 of these 32 quests.&r Leave out the ones you do not like."
-	]
-	quest.6C44C1DE9B180253.title: "&6Two Thirds Done"
-	quest.6C44C1DE9B180253.quest_subtitle: "Any 21 quests of this chapter"
-	quest.6C44C1DE9B180253.quest_desc: [
-		"&eFinish 21 of these 32 quests.&r Leave out the ones you do not like."
 	]
 	reward_table.6C7467C59546818B.title: "Pick one"
 	quest.6CEA55424491861E.title: "&6Chapter Complete"
@@ -10774,11 +10247,6 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 	]
-	quest.6C2F5EA168059FA1.title: "&6Halfway"
-	quest.6C2F5EA168059FA1.quest_subtitle: "Any 11 quests of this chapter"
-	quest.6C2F5EA168059FA1.quest_desc: [
-		"&eFinish 11 of these 22 quests.&r Leave out the ones you do not like."
-	]
 	reward_table.6C0CF68D9AF36C9C.title: "Pick one"
 	quest.6C4CAA61D903013B.title: "&6Chapter Complete"
 	quest.6C4CAA61D903013B.quest_subtitle: "Nearly every quest of this chapter"
@@ -10786,11 +10254,6 @@
 		"&eFinish 20 of these 22 quests.&r Leave out the ones you do not like."
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
-	]
-	quest.6CDB4DEA8878A58E.title: "&6Halfway"
-	quest.6CDB4DEA8878A58E.quest_subtitle: "Any 14 quests of this chapter"
-	quest.6CDB4DEA8878A58E.quest_desc: [
-		"&eFinish 14 of these 27 quests.&r Leave out the ones you do not like."
 	]
 	reward_table.6CF1A05A1F40EE6B.title: "Pick one"
 	quest.6CD886FF5BD83668.title: "&6Chapter Complete"
@@ -10940,52 +10403,6 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 	]
-	quest.6C2DA1D149CC8BB3.title: "&6Finished: Highlands"
-	quest.6C2DA1D149CC8BB3.quest_subtitle: "The reward for this whole box"
-	quest.6C2DA1D149CC8BB3.quest_desc: [
-		"&eFinish all 4&r, then tick the box and take your reward."
-		""
-		"&7- The Highlands   - Lamp of Cinders   - Burn the Thorns"
-		"&7- The Final Castle"
-	]
-	quest.6C7785430456BEF0.title: "&6Finished: Swamp"
-	quest.6C7785430456BEF0.quest_subtitle: "The reward for this whole box"
-	quest.6C7785430456BEF0.quest_desc: [
-		"&eFinish all 7&r, then tick the box and take your reward."
-		""
-		"&7- Branch 1: The Swamp   - Mazebreaker   - Maze Map"
-		"&7- The Minoshroom   - Meef Stroganoff   - The Hydra"
-		"&7- Fiery Metal"
-	]
-	quest.6C3CDCAD8A88DE59.title: "&6Finished: Dark"
-	quest.6C3CDCAD8A88DE59.quest_subtitle: "The reward for this whole box"
-	quest.6C3CDCAD8A88DE59.quest_desc: [
-		"&eFinish all 4&r, then tick the box and take your reward."
-		""
-		"&7- Branch 2: The Dark Forest   - The Knight Phantoms   - Dark Tower"
-		"&7- The Ur-Ghast"
-	]
-	quest.6C0D2D2031302584.title: "&6Finished: Snow"
-	quest.6C0D2D2031302584.quest_subtitle: "The reward for this whole box"
-	quest.6C0D2D2031302584.quest_desc: [
-		"&eFinish all 4&r, then tick the box and take your reward."
-		""
-		"&7- Branch 3: The Snowy Forest   - The Alpha Yeti   - Alpha Yeti Fur"
-		"&7- The Snow Queen"
-	]
-	quest.6CE194BC9482FD00.title: "&6Finished: First steps"
-	quest.6CE194BC9482FD00.quest_subtitle: "The reward for this whole box"
-	quest.6CE194BC9482FD00.quest_desc: [
-		"&eFinish 13 of these 15 quests.&r Leave out the ones you do not like."
-	]
-	reward_table.6C26278D2ED6E47B.title: "Pick one"
-	quest.6C0347D272FB7C78.title: "&6Chapter Complete"
-	quest.6C0347D272FB7C78.quest_subtitle: "Nearly every quest of this chapter"
-	quest.6C0347D272FB7C78.quest_desc: [
-		"&eFinish 32 of these 35 quests.&r Leave out the ones you do not like."
-		""
-		"&dPick one of three special items. Everyone in your team can pick their own."
-	]
 	quest.6CFE0EE2F8B80ECD.title: "&6Halfway"
 	quest.6CFE0EE2F8B80ECD.quest_subtitle: "Any 15 quests of this chapter"
 	quest.6CFE0EE2F8B80ECD.quest_desc: [
@@ -11117,5 +10534,275 @@
 		"&eFinish 13 of these 14 quests.&r Leave out the ones you do not like."
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
+	]
+	quest.3915BD8B2F30B993.title: "&6Contact with Orrin"
+	quest.3915BD8B2F30B993.quest_subtitle: "Any one tier 6 route, and one visit to the Starlight"
+	quest.3915BD8B2F30B993.quest_desc: [
+		"Finish one tier 6 route in The Six Tiers: &6Tech&r, &dMagic&r or &aExploring&r. Then go to the Starlight once (it counts if you were there before)."
+		"Orrin: &oYou're close. I can hear you now, not just the static.&r"
+		"&oThere's a way to pull me out. Maelis knows it. She won't like it.&r"
+	]
+	quest.13F2A922E6DA0A38.title: "&eThe Choice"
+	quest.13F2A922E6DA0A38.quest_subtitle: "Only one ending can be finished"
+	quest.13F2A922E6DA0A38.quest_desc: [
+		"Tick &eThe Choice&r here first. Then open the ending you want and tick its box. &cYou can finish only one.&r"
+		"&cTrick Maelis&r: Orrin comes home, Maelis leaves for good, and the lock stays half made."
+		"&aWin Her Over&r: Maelis stays to help bring Orrin home."
+		"&7Leave Orrin&r where he is. He keeps talking on the radio."
+		"Maelis: &oWithout me, the lock stays half made. Choose.&r"
+	]
+	quest.699E7101B59F5FE8.title: "&cTrick Maelis"
+	quest.699E7101B59F5FE8.quest_subtitle: "You lose her for good"
+	quest.699E7101B59F5FE8.quest_desc: [
+		"Meet Maelis and choose this ending. Claim both command rewards to finish the ritual and send her away."
+		"&cAfter this she is gone for everyone in this world.&r"
+	]
+	quest.4B25117FD7886CA5.title: "&aWin Her Over"
+	quest.4B25117FD7886CA5.quest_subtitle: "Maelis stays"
+	quest.4B25117FD7886CA5.quest_desc: [
+		"Hear Corvane out and sit with Maelis. Tick the checkmark here to accept her help."
+		"Maelis: &oFine. We do it properly, or not at all.&r"
+	]
+	quest.32BC5F7E065376C8.title: "&7Leave Him There"
+	quest.32BC5F7E065376C8.quest_subtitle: "Decline the rescue"
+	quest.32BC5F7E065376C8.quest_desc: [
+		"You turn the radio down. The world stays as it is."
+		"Orrin: &oFair. I'd have said the same. Keep the lights on for me.&r"
+	]
+	quest.1F0CC82E408C6E1B.title: "&6Orrin Comes Home"
+	quest.1F0CC82E408C6E1B.quest_subtitle: "The end of the story"
+	quest.1F0CC82E408C6E1B.quest_desc: [
+		"Open the gateway and pull him through."
+		"Orrin: &oWell. It's smaller than I remembered. Who moved my workshop?&r"
+	]
+	quest.695A2FF15AA71E50.title: "&bThe Briefing at the Ring"
+	quest.695A2FF15AA71E50.quest_subtitle: "Any one tier 5 result, then visit a Portal Ruin"
+	quest.695A2FF15AA71E50.quest_desc: [
+		"Finish &eany one&r tier 5 quest in The Six Tiers. Then find a &bPortal Ruin&r: a ring of dark stone on the Overworld surface, in plains, forests, jungles, deserts or cold land."
+		"Wren: &oStone rings. I map them, I don't go in. You're ready now, so listen.&r"
+		"&oWake it with an Orb of Prophecy. Maelis is past it. Go.&r"
+		"Claiming this opens the rings for &eeveryone&r in this world."
+	]
+	quest.7DA4180E1CB23C41.title: "&bOrb of Prophecy"
+	quest.7DA4180E1CB23C41.quest_subtitle: "It wakes the ring and is not used up"
+	quest.7DA4180E1CB23C41.quest_desc: [
+		"The Gatekeeper at the ruin trades it, and drops one the first time you beat him. Press &eR&r on the Orb to see other ways."
+		"Use it on the ring's stone. One Orb wakes any number of rings."
+	]
+	quest.6C2976FEA8E5599D.title: "&cThe Gatekeeper"
+	quest.6C2976FEA8E5599D.quest_subtitle: "Fight: 175 health, at the ruin"
+	quest.6C2976FEA8E5599D.quest_desc: [
+		"He guards the ring and yields when he loses. You never need to fight him: he also trades."
+	]
+	quest.1E9A82EC578E243A.title: "&bThrough the Ring"
+	quest.1E9A82EC578E243A.quest_subtitle: "Enter the Starlight"
+	quest.1E9A82EC578E243A.quest_desc: [
+		"Corvane: &oShe said \"touch nothing interesting\". I think that meant me too.&r"
+		"This visit counts for &eContact with Orrin&r."
+	]
+	quest.11F686528E90AB21.title: "&bDeepsilver"
+	quest.11F686528E90AB21.quest_subtitle: "The everyday metal of the Starlight"
+	quest.11F686528E90AB21.quest_desc: [
+		"Mine deepsilver ore in the Starlight and smelt it."
+	]
+	quest.354F28D7F8C93B01.title: "&5Maelis"
+	quest.354F28D7F8C93B01.quest_subtitle: "Climb her tower and meet her"
+	quest.354F28D7F8C93B01.quest_desc: [
+		"Claim the &eTier 5 trophy&r. Ask Corvane &eWhere is she?&r for the tower coordinates. If he says to ask later, the tower still needs to be placed."
+		"Maelis is on the top floor. Bring scaffolding, armor and a Potion of Slow Falling. Seekers can knock you off."
+		"Maelis: &oYou climbed. Corvane talks too much. Sit.&r"
+	]
+	chapter.69377A7E2741029D.title: " &7T5&r &bThe Starlight"
+	chapter.6CFBB87ED662277F.title: " &ePlaystyles and Classes"
+	chapter.2F0E0EA36055F538.title: " &6Tech Overview"
+	chapter.5215BB93D925F3FA.title: " &dArcane Overview"
+	chapter.35D8F896AF6583C7.title: " &7T2-6&r &dSpell Schools"
+	chapter.50CE8E96837056E2.title: " &7T1-6&r &3Summoning"
+	chapter.313654BF12C656FE.title: " &7T2&r &fSkyreach"
+	chapter.6F48D8F074EB8F16.title: " &7T2&r &cThe Nether"
+	chapter.3039D96945883C2F.title: " &7T4&r &2The Undergarden"
+	chapter.3018828FFE182A48.title: " &7T4-5&r &5The End"
+	chapter.776B67C2BC2A1C4E.title: " &7T6&r &dThe Crystal Realm"
+	quest.63F7D4E3EB8F57DC.title: "&dSummoner"
+	quest.63F7D4E3EB8F57DC.quest_subtitle: "Fight with a crowd, not a sword"
+	quest.63F7D4E3EB8F57DC.quest_desc: [
+		"A staff calls a minion that follows you and attacks. Each minion uses one &eminion slot&r. You start with one."
+		""
+		"&eTop:&r minion staffs. &eBottom:&r sentries and whips. &eRight:&r armor and curios that give more slots."
+		""
+		"From tier 2 on, each staff needs a material of its tier, like other strong gear."
+	]
+	quest.5A8587C3AE8435E5.title: "&eCovenant Codex"
+	quest.5A8587C3AE8435E5.quest_subtitle: "The summoner guide book"
+	quest.5A8587C3AE8435E5.quest_desc: [
+		"A book, a bone and a string. It explains every staff, whip and set, with its cost."
+	]
+	quest.2E1E7B7E3AA78820.title: "&eChoose the Target"
+	quest.2E1E7B7E3AA78820.quest_subtitle: "Sneak and right-click a mob"
+	quest.2E1E7B7E3AA78820.quest_desc: [
+		"Your minions attack the mob you marked first. Then the mob you last whipped, then the mob that hurt you, then the nearest monster."
+		"Sneak and right-click the air to clear the mark. Do it again to send that staff's minions away."
+	]
+	quest.687868A6896D4C9A.title: "&eFull Slots"
+	quest.687868A6896D4C9A.quest_subtitle: "The oldest minion leaves"
+	quest.687868A6896D4C9A.quest_desc: [
+		"Casting with full slots sends your oldest minion away. Take armor off and extra minions leave too."
+		"Minions never hit you, villagers or pets. They follow you to other worlds."
+	]
+	quest.37D0FEB022700743.title: "&aA First Minion"
+	quest.37D0FEB022700743.quest_subtitle: "Tier 1"
+	quest.37D0FEB022700743.quest_desc: [
+		"&fWren Staff:&r feathers, gold nuggets and a stick. &fStoat Staff:&r rabbit hide, gold and a snowball."
+		"&fGrave Lily:&r a lily of the valley, bone meal and soul sand."
+		"Slimes and swamp frogs drop the other two."
+	]
+	quest.5CE9AAD2FBC05CFB.title: "&aHive Staff"
+	quest.5CE9AAD2FBC05CFB.quest_subtitle: "Tier 2: a hornet that shoots"
+	quest.5CE9AAD2FBC05CFB.quest_desc: [
+		"Honeycomb, a stick and a tier 2 material (brass or an arcane ingot)."
+	]
+	quest.2A0E3CA2276B51F0.title: "&aMiddle Minions"
+	quest.2A0E3CA2276B51F0.quest_subtitle: "Tier 3"
+	quest.2A0E3CA2276B51F0.quest_desc: [
+		"&fSpiderling Staff&r and &fGemini Lens&r are crafted with a tier 3 material."
+		"The others are found: evokers, jungle temples, desert pyramids, ancient cities and witches."
+		"&fSandstalker&r grows with each cast instead of making copies."
+	]
+	quest.60336ACEF30237AF.title: "&6Nether Minions"
+	quest.60336ACEF30237AF.quest_subtitle: "Tier 4"
+	quest.60336ACEF30237AF.quest_desc: [
+		"Crafted with a tier 4 material. The Clockwork Orb charges very fast."
+	]
+	quest.65978C789A301A64.title: "&dStar Wyrm"
+	quest.65978C789A301A64.quest_subtitle: "Tier 6: one serpent that grows"
+	quest.65978C789A301A64.quest_desc: [
+		"Each cast adds to the one serpent. It flies through walls."
+		"Tier 5 brings the Maelstrom (elder guardians), the Endwatcher (end cities), the Hollow Echo (the Warden) and the Clinging Seed (crafted)."
+	]
+	quest.63698D3A24842360.title: "&6Sentries"
+	quest.63698D3A24842360.quest_subtitle: "A guard that stays put"
+	quest.63698D3A24842360.quest_desc: [
+		"Right-click: the sentry lands on the ground where you look, up to 20 blocks away. It shoots at what your minions attack. You have one &esentry slot&r."
+		"Sentries stay when you leave and come back."
+	]
+	quest.50F3B4FB10041505.title: "&6Better Sentries"
+	quest.50F3B4FB10041505.quest_subtitle: "Tier 3"
+	quest.50F3B4FB10041505.quest_desc: [
+		"The Brood Sac throws poison eggs. The Rime Hydra fires three frost bolts."
+	]
+	quest.25908913E6A48170.title: "&6Boss Sentries"
+	quest.25908913E6A48170.quest_subtitle: "From the Wither and the Warden"
+	quest.25908913E6A48170.quest_desc: [
+		"The Wither drops the Rift Eye. The Warden drops the Prism Crystal, which hits everything in range."
+	]
+	quest.30A84019B218773F.title: "&cWhips"
+	quest.30A84019B218773F.quest_subtitle: "Right-click to lash"
+	quest.30A84019B218773F.quest_desc: [
+		"A whip hits every mob in a line and &etags&r them for a few seconds. Your minions and sentries hit tagged mobs harder and switch to the mob you whipped."
+		"Hit, then let the crowd do the work."
+	]
+	quest.42215C0A793C52E3.title: "&cWhips With Effects"
+	quest.42215C0A793C52E3.quest_subtitle: "Tiers 3 and 4"
+	quest.42215C0A793C52E3.quest_desc: [
+		"Frost slows, embers burn. One mob holds one tag; a &fLash Band&r gives a second."
+	]
+	quest.2562C05F6F7EA78B.title: "&dStar Whips"
+	quest.2562C05F6F7EA78B.quest_subtitle: "Tier 6"
+	quest.2562C05F6F7EA78B.quest_desc: [
+		"The Starlash is crafted. The Ender Dragon drops the Prismlash."
+	]
+	quest.4486CC3CAF35889E.title: "&9Waxweave"
+	quest.4486CC3CAF35889E.quest_subtitle: "Tier 1: +2 minion slots"
+	quest.4486CC3CAF35889E.quest_desc: [
+		"Honeycomb and leather. A full set lets you keep three minions."
+	]
+	quest.6104494A63F6761E.title: "&9Silkspinner"
+	quest.6104494A63F6761E.quest_subtitle: "Tier 2: +3 minion slots"
+	quest.6104494A63F6761E.quest_desc: [
+		"Each piece needs a tier 2 material."
+	]
+	quest.47FA800AF93978AA.title: "&9Bastion"
+	quest.47FA800AF93978AA.quest_subtitle: "Tier 3: +2 sentry slots"
+	quest.47FA800AF93978AA.quest_desc: [
+		"For sentry builds. Each piece needs a tier 3 material. The hood trades armor for a minion slot."
+	]
+	quest.6094D63678DB91E7.title: "&dStarweave"
+	quest.6094D63678DB91E7.quest_subtitle: "Tier 5: +5 minions, +1 sentry"
+	quest.6094D63678DB91E7.quest_desc: [
+		"The last armor. Each piece needs a tier 5 material."
+	]
+	quest.45B1ABABC060C040.title: "&eCurios"
+	quest.45B1ABABC060C040.quest_subtitle: "Small slots, big help"
+	quest.45B1ABABC060C040.quest_desc: [
+		"The &fBone Charm&r gives one more minion slot. Wandering traders sell it and jungle temples hide it. Curios go in the slots next to your inventory."
+		"The Potion of Binding (amethyst in an awkward potion) gives one more slot for 8 minutes."
+	]
+	quest.5736DADC76552E5C.title: "&eStronger Curios"
+	quest.5736DADC76552E5C.quest_subtitle: "Tiers 3 and 4"
+	quest.5736DADC76552E5C.quest_desc: [
+		"Witches drop the Binding Scroll. The Beetle Carapace is crafted from turtle scutes. Pillager captains drop the Watchkeeper's Scarf, the Wither the Summoner's Seal."
+	]
+	quest.4BC9FDD113E5D021.title: "&eScarab Sigil"
+	quest.4BC9FDD113E5D021.quest_subtitle: "Tier 5"
+	quest.4BC9FDD113E5D021.quest_desc: [
+		"A Binding Scroll, a Beetle Carapace and a tier 5 material in one charm."
+	]
+	quest.6CA4D00CBCB0FCF2.title: "&6Finished: How It Works"
+	quest.6CA4D00CBCB0FCF2.quest_subtitle: "The reward for this whole box"
+	quest.6CA4D00CBCB0FCF2.quest_desc: [
+		"&eFinish all 4&r, then tick the box and take your reward."
+		""
+		"&7- Summoner   - Covenant Codex   - Choose the Target"
+		"&7- Full Slots"
+	]
+	quest.6CCCA27F5A0AFE98.title: "&6Finished: Minions"
+	quest.6CCCA27F5A0AFE98.quest_subtitle: "The reward for this whole box"
+	quest.6CCCA27F5A0AFE98.quest_desc: [
+		"&eFinish all 5&r, then tick the box and take your reward."
+		""
+		"&7- A First Minion   - Hive Staff   - Middle Minions"
+		"&7- Nether Minions   - Star Wyrm"
+	]
+	quest.6CEF46A85408EC86.title: "&6Finished: Sentries"
+	quest.6CEF46A85408EC86.quest_subtitle: "The reward for this whole box"
+	quest.6CEF46A85408EC86.quest_desc: [
+		"&eFinish all 3&r, then tick the box and take your reward."
+		""
+		"&7- Sentries   - Better Sentries   - Boss Sentries"
+	]
+	quest.6C4E46D61C153B4F.title: "&6Finished: Whips"
+	quest.6C4E46D61C153B4F.quest_subtitle: "The reward for this whole box"
+	quest.6C4E46D61C153B4F.quest_desc: [
+		"&eFinish all 3&r, then tick the box and take your reward."
+		""
+		"&7- Whips   - Whips With Effects   - Star Whips"
+	]
+	quest.6CF36935E699C918.title: "&6Finished: Armor"
+	quest.6CF36935E699C918.quest_subtitle: "The reward for this whole box"
+	quest.6CF36935E699C918.quest_desc: [
+		"&eFinish all 4&r, then tick the box and take your reward."
+		""
+		"&7- Waxweave   - Silkspinner   - Bastion"
+		"&7- Starweave"
+	]
+	quest.6C89B3D072CCD016.title: "&6Finished: Curios"
+	quest.6C89B3D072CCD016.quest_subtitle: "The reward for this whole box"
+	quest.6C89B3D072CCD016.quest_desc: [
+		"&eFinish all 3&r, then tick the box and take your reward."
+		""
+		"&7- Curios   - Stronger Curios   - Scarab Sigil"
+	]
+	quest.6C309A5666ABE04A.title: "&6Chapter Complete"
+	quest.6C309A5666ABE04A.quest_subtitle: "Nearly every quest of this chapter"
+	quest.6C309A5666ABE04A.quest_desc: [
+		"&eFinish 20 of these 22 quests.&r Leave out the ones you do not like."
+		""
+		"&dPick one of three special items. Everyone in your team can pick their own."
+	]
+	reward_table.6C6774DA821209A6.title: "Pick one"
+	quest.56A2EE5A0539361E.title: "&dLift Crystal"
+	quest.56A2EE5A0539361E.quest_subtitle: "Tier 3: mana makes your ship lighter"
+	quest.56A2EE5A0539361E.quest_desc: [
+		"Save a full bucket of &bLevitite Blend&r for this recipe. Feed the crystal liquid mana. Power the top to climb or the bottom to descend."
 	]
 }

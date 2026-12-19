@@ -30,14 +30,17 @@
   AOC.recipes('eternal_starlight', ['eternal_starlight'], e => {
     // No 8-for-8 swaps between its gems and vanilla gold and diamonds. (Its cheap netherite is in rule_breakers.js.)
     AOC.remove(e, ['gold_from_malarite', 'malarite_from_gold', 'diamond_from_starlit_diamond', 'starlit_diamond_from_diamond'].map(i => 'eternal_starlight:alloy/' + i))
-    // The Orb of Prophecy opens the portal. Its own recipe stays; this T3 one is for players who never find Portal Ruins.
-    AOC.add(e, 'kubejs:together/eternal_starlight/orb_of_prophecy', AOC.shaped('eternal_starlight:orb_of_prophecy', 1, ['G+G', 'GEG', 'G*G'],
-      { G: { item: 'minecraft:glass' }, E: { item: 'minecraft:ender_eye' }, '+': t(3, 'magic'), '*': t(3, 'not_magic') }))
-    AOC.expect('T3', 2, ['eternal_starlight:orb_of_prophecy'])
+    // Iron and deepsilver swapped 8 for 8 too, so Starlight metal came from home.
+    AOC.remove(e, ['deepsilver_from_iron', 'iron_from_deepsilver'].map(i => 'eternal_starlight:alloy/' + i))
+    // No extra Orb of Prophecy recipe: Starlight is the T5-T6 world. The Gatekeeper at a Portal Ruin drops or trades the first Orb,
+    // and the travel lock in Arcane Creation decides who may enter.
   })
   AOC.recipes('dimensional dungeons', ['dimdungeons', 'create_riftborne'], e => {
-    // The "Rift Key" of the quests: Rift material instead of a blaze rod. The key stacks to 1, so 1 key. The blaze rod recipe stays.
+    // The "Rift Key" of the quests: Rift material instead of a blaze rod. The key stacks to 1, so 1 key.
+    // Kole, Dec 18: the mod's own name tag + blaze rod key skipped this, so it goes. Dungeon loot keys stay.
     AOC.add(e, 'kubejs:rift_key', AOC.shapeless('dimdungeons:item_portal_key', 1, [{ item: 'create_riftborne:primordium' }, { item: 'minecraft:name_tag' }, t(3, 'any')]))
+    AOC.remove(e, ['dimdungeons:recipe_item_blank_key'])
+    AOC.expect('T3', 1, ['dimdungeons:item_portal_key'])
     // The teleporter key had no recipe, only dungeon loot. Now T4, next to the Build Key.
     AOC.add(e, 'kubejs:teleporter_key', AOC.shapeless('dimdungeons:item_blank_teleporter_key', 1,
       [{ item: 'dimdungeons:item_homeward_pearl' }, { item: 'minecraft:echo_shard' }, { item: 'minecraft:ender_pearl' }, t(4, 'any')]))
@@ -52,5 +55,13 @@
     AOC.add(e, 'kubejs:zenalite_mixing', { type: 'create:mixing', heat_requirement: 'superheated', results: [{ id: 'hazennstuff:starkissed_zenalite', count: 2 }],
       ingredients: [{ item: 'hazennstuff:raw_zenalite' }, { item: 'hazennstuff:raw_zenalite' }, t(4, 'any')] })
     AOC.expect('T4', null, ['hazennstuff:divine_mold', 'hazennstuff:starkissed_zenalite'])
+  })
+  AOC.recipes('lift crystal', ['arcanecreation', 'aeronautics', 'sable', 'create_wizardry'], e => {
+    // Kole, Dec 19: the Lift Crystal had no recipe. T3, after the first Levitite ship (docs/lift/DECISIONS.md): one bucket of Levitite Blend (the solid uses minecraft:empty),
+    // a brass casing because it is a Create machine, arcane sheets for the mana it burns, and two T3 materials.
+    if (!Item.exists('arcanecreation:lift_crystal')) return // registers only with Sable and Simulated
+    AOC.add(e, 'kubejs:lift_crystal', AOC.shaped('arcanecreation:lift_crystal', 1, [' L ', '#C#', 'S S'],
+      { L: { item: 'aeronautics:levitite_blend_bucket' }, C: { item: 'create:brass_casing' }, S: { item: 'create_wizardry:arcane_sheet' }, '#': t(3, 'any') }))
+    AOC.expect('T3', 1, ['arcanecreation:lift_crystal'])
   })
 })()

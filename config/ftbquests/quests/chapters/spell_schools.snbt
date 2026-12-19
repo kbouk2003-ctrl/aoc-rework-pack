@@ -1,0 +1,367 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "spell_schools"
+	group: "3007F5F02BA780CD"
+	icon: {
+		id: "irons_spellbooks:gold_spell_book"
+	}
+	id: "35D8F896AF6583C7"
+	images: [
+		{
+			height: 6.90d
+			id: "4E16EA2253BDD3D8"
+			image: "kubejs:textures/quest/irons_spells_0.png"
+			order: -1
+			rotation: 0.0d
+			width: 8.68d
+			x: -1.50d
+			y: -2.63d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"7AE3D1911B38FFBE"
+			]
+			id: "5AF735C1F85283BC"
+			rewards: [
+				{
+					id: "662DC53CBFD68282"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "79D2C7073BA3409E"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "63D7FF9508B8E8D2"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "16D748C5EC61A33A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:scroll_forge"
+					}
+					type: "item"
+				}
+			]
+			x: -1.50d
+			y: -1.75d
+		}
+		{
+			dependencies: [
+				"5AF735C1F85283BC"
+			]
+			id: "6B26E696A65AEB5A"
+			rewards: [
+				{
+					id: "765FC42F828FC42E"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "11CE2B34270A0947"
+					item: {
+						count: 1
+						id: "irons_spellbooks:fire_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -3.00d
+			y: -4.45d
+		}
+		{
+			dependencies: [
+				"5AF735C1F85283BC"
+			]
+			id: "3559AA2E39B0C9A8"
+			rewards: [
+				{
+					id: "3F2F475012FCF795"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2D4ADFB8A23F5F34"
+					item: {
+						count: 1
+						id: "irons_spellbooks:ice_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -1.50d
+			y: -4.45d
+		}
+		{
+			dependencies: [
+				"5AF735C1F85283BC"
+			]
+			id: "1E3A263CCB94A3EB"
+			rewards: [
+				{
+					id: "4D1B8DFD7919DA27"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "505577512D1AEE19"
+					item: {
+						count: 1
+						id: "irons_spellbooks:lightning_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: -4.45d
+		}
+		{
+			dependencies: [
+				"5AF735C1F85283BC"
+			]
+			id: "2E1D453F6E83FA05"
+			rewards: [
+				{
+					id: "4076D840A7C7ECE7"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1E8A86D9F1A32044"
+					item: {
+						count: 1
+						id: "irons_spellbooks:holy_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 1.50d
+			y: -3.10d
+		}
+		{
+			dependencies: [
+				"5AF735C1F85283BC"
+			]
+			id: "4AB11D3CE6BD38F7"
+			rewards: [
+				{
+					id: "1FA8AAF6BFF8160F"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5E8C734A0ED5D153"
+					item: {
+						count: 1
+						id: "irons_spellbooks:ender_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 1.50d
+			y: -1.75d
+		}
+		{
+			dependencies: [
+				"5AF735C1F85283BC"
+			]
+			id: "30AF4B5F8C2290B7"
+			rewards: [
+				{
+					id: "1539851FB268AC09"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3E706BA56B90E9DB"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blood_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -4.50d
+			y: -3.10d
+		}
+		{
+			dependencies: [
+				"5AF735C1F85283BC"
+			]
+			id: "7B41A03D006C3296"
+			rewards: [
+				{
+					id: "27FE2C062F37E645"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "46796AC659AB9A3E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:evocation_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -4.50d
+			y: -1.75d
+		}
+		{
+			dependencies: [
+				"5AF735C1F85283BC"
+			]
+			id: "76994EF65BDB1663"
+			rewards: [
+				{
+					id: "40248A9895DD0BB0"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2C756A4FC3ED00B0"
+					item: {
+						count: 1
+						id: "irons_spellbooks:nature_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -3.00d
+			y: -0.40d
+		}
+		{
+			dependencies: [
+				"5AF735C1F85283BC"
+			]
+			id: "7EC269C89892B52F"
+			rewards: [
+				{
+					id: "1EFC8C61E444F56A"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "45B985C5343EE36B"
+					table_id: 7755382165031054329L
+					type: "random"
+				}
+				{
+					id: "6BA701EE13164F3A"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1AF56A369F456EC9"
+					item: {
+						count: 1
+						id: "irons_spellbooks:eldritch_manuscript"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: -0.40d
+		}
+		{
+			dependencies: [
+				"5AF735C1F85283BC"
+				"6B26E696A65AEB5A"
+				"3559AA2E39B0C9A8"
+				"1E3A263CCB94A3EB"
+				"2E1D453F6E83FA05"
+				"4AB11D3CE6BD38F7"
+				"30AF4B5F8C2290B7"
+				"7B41A03D006C3296"
+				"76994EF65BDB1663"
+				"7EC269C89892B52F"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6C50DCD1B688D311"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C7F970253CAD848"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "6C8FD8493A35E423"
+					item: {
+						count: 3
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C29D5C869FDD4C8"
+					item: {
+						count: 4
+						id: "forbidden_arcanus:deorum_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6C8AFB79F054E17F"
+					item: {
+						count: 2
+						id: "irons_spellbooks:rare_ink"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6CF127E34D0E7A6C"
+					type: "checkmark"
+				}
+			]
+			x: 1.42d
+			y: -0.47d
+		}
+	]
+}

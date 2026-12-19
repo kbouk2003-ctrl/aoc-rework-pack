@@ -1,108 +1,43 @@
 {
  "apprentice": {
   "x": 0,
-  "y": 24,
+  "y": 128,
   "definition": "apprentice",
   "root": true
  },
  "deep_well": {
-  "x": 44,
-  "y": -25,
+  "x": -90,
+  "y": 84,
   "definition": "deep_well"
  },
  "quick_tongue": {
-  "x": 71,
-  "y": 43,
+  "x": -150,
+  "y": 28,
   "definition": "quick_tongue"
  },
+ "warded": {
+  "x": -100,
+  "y": -34,
+  "definition": "warded"
+ },
  "flowing_mana": {
-  "x": 0,
+  "x": 90,
   "y": 84,
   "definition": "flowing_mana"
  },
- "warded": {
-  "x": -71,
-  "y": 43,
-  "definition": "warded"
- },
  "quick_mind": {
-  "x": -44,
-  "y": -25,
+  "x": 150,
+  "y": 28,
   "definition": "quick_mind"
  },
- "frost": {
-  "x": -22,
-  "y": -64,
-  "definition": "frost"
- },
- "ember": {
-  "x": 22,
-  "y": -64,
-  "definition": "ember"
- },
- "storm": {
-  "x": 98,
-  "y": -20,
-  "definition": "storm"
- },
- "void": {
-  "x": 112,
-  "y": 14,
-  "definition": "void"
- },
- "wild": {
-  "x": 82,
-  "y": 86,
-  "definition": "wild"
- },
- "old_arts": {
-  "x": 47,
-  "y": 106,
-  "definition": "old_arts"
- },
- "blood": {
-  "x": -47,
-  "y": 106,
-  "definition": "blood"
- },
- "light": {
-  "x": -82,
-  "y": 86,
-  "definition": "light"
- },
- "whispers": {
-  "x": -112,
-  "y": 14,
-  "definition": "whispers"
- },
- "circuits": {
-  "x": -98,
-  "y": -20,
-  "definition": "circuits"
- },
- "glass_mage": {
-  "x": 0,
-  "y": -104,
-  "definition": "glass_mage"
- },
- "battlemage": {
-  "x": 152,
-  "y": -16,
-  "definition": "battlemage"
- },
- "summoner": {
-  "x": 94,
-  "y": 128,
-  "definition": "summoner"
- },
- "arcane_ward": {
-  "x": -94,
-  "y": 128,
-  "definition": "arcane_ward"
+ "focus": {
+  "x": 100,
+  "y": -34,
+  "definition": "focus"
  },
  "soul_siphon": {
-  "x": -152,
-  "y": -16,
+  "x": 0,
+  "y": -86,
   "definition": "soul_siphon"
  }
 }

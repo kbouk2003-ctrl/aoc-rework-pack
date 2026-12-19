@@ -1,0 +1,30 @@
+{
+  "structures": [
+    {
+      "structure": "cataclysm:desert_temple",
+      "weight": 1
+    },
+    {
+      "structure": "cataclysm:desert_site",
+      "weight": 1
+    },
+    {
+      "structure": "cataclysm:desert_occupied_village",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "salt": 31547671,
+    "distance": 120,
+    "spread": 200,
+    "count": 200,
+    "preferred_biomes": "#cataclysm:has_structure/cursed_pyramid_biomes"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ]
+}

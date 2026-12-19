@@ -1,0 +1,20 @@
+{
+ "title": "Tech",
+ "description": "Earn points from Tech quests: one for each tier proof, one for a project with another path, one for the last test. You can spend 28 points over all twelve trees together. Hold Shift on a skill for exact numbers.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "create:wrench"
+  }
+ },
+ "background": "create:textures/block/smooth_dark_log_top.png",
+ "spent_points_limit": 8,
+ "colors": {
+  "connections": {
+   "locked": "#8a8a8a",
+   "unlocked": "#DB5239",
+   "excluded": "#ff4040"
+  },
+  "points": "#DB5239"
+ }
+}

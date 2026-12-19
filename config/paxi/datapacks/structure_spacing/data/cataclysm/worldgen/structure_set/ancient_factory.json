@@ -1,20 +1,22 @@
 {
- "neoforge:conditions": [
-  {
-   "type": "neoforge:mod_loaded",
-   "modid": "cataclysm"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "structures": [
+    {
+      "structure": "cataclysm:ancient_factory",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "salt": 319514301,
+    "distance": 120,
+    "spread": 8,
+    "count": 16,
+    "preferred_biomes": "#cataclysm:has_structure/ancient_factory_biomes"
   }
- ],
- "structures": [
-  {
-   "structure": "cataclysm:ancient_factory",
-   "weight": 1
-  }
- ],
- "placement": {
-  "type": "cataclysm:cataclysm_random_spread",
-  "salt": 319514301,
-  "spacing": 45,
-  "separation": 28
- }
 }

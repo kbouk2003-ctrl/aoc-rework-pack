@@ -1,0 +1,43 @@
+{
+ "hands_on": {
+  "x": 0,
+  "y": 128,
+  "definition": "hands_on",
+  "root": true
+ },
+ "long_arm": {
+  "x": -90,
+  "y": 84,
+  "definition": "long_arm"
+ },
+ "sure_step": {
+  "x": -150,
+  "y": 28,
+  "definition": "sure_step"
+ },
+ "steady_feet": {
+  "x": -100,
+  "y": -34,
+  "definition": "steady_feet"
+ },
+ "quick_pick": {
+  "x": 90,
+  "y": 84,
+  "definition": "quick_pick"
+ },
+ "blast_shield": {
+  "x": 150,
+  "y": 28,
+  "definition": "blast_shield"
+ },
+ "sharp_bits": {
+  "x": 100,
+  "y": -34,
+  "definition": "sharp_bits"
+ },
+ "momentum": {
+  "x": 0,
+  "y": -86,
+  "definition": "momentum"
+ }
+}

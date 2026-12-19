@@ -1,0 +1,108 @@
+{
+ "mechanic": {
+  "x": 0,
+  "y": 70,
+  "definition": "mechanic",
+  "root": true
+ },
+ "tool_belt": {
+  "x": 0,
+  "y": 18,
+  "definition": "tool_belt"
+ },
+ "shop_floor": {
+  "x": -85,
+  "y": 18,
+  "definition": "shop_floor"
+ },
+ "hard_hat": {
+  "x": -170,
+  "y": 18,
+  "definition": "hard_hat"
+ },
+ "deck_legs": {
+  "x": 85,
+  "y": 18,
+  "definition": "deck_legs"
+ },
+ "heat_gloves": {
+  "x": 170,
+  "y": 18,
+  "definition": "heat_gloves"
+ },
+ "oiled_gears": {
+  "x": -170,
+  "y": -24,
+  "definition": "oiled_gears"
+ },
+ "clean_line": {
+  "x": -170,
+  "y": -64,
+  "definition": "clean_line"
+ },
+ "master_mechanic": {
+  "x": -170,
+  "y": -104,
+  "definition": "master_mechanic"
+ },
+ "insulated": {
+  "x": -85,
+  "y": -24,
+  "definition": "insulated"
+ },
+ "braced_frame": {
+  "x": -85,
+  "y": -64,
+  "definition": "braced_frame"
+ },
+ "surge_proof": {
+  "x": -85,
+  "y": -104,
+  "definition": "surge_proof"
+ },
+ "sorted": {
+  "x": 0,
+  "y": -24,
+  "definition": "sorted"
+ },
+ "light_load": {
+  "x": 0,
+  "y": -64,
+  "definition": "light_load"
+ },
+ "stock_keeper": {
+  "x": 0,
+  "y": -104,
+  "definition": "stock_keeper"
+ },
+ "brakeman": {
+  "x": 85,
+  "y": -24,
+  "definition": "brakeman"
+ },
+ "platform_jump": {
+  "x": 85,
+  "y": -64,
+  "definition": "platform_jump"
+ },
+ "conductor": {
+  "x": 85,
+  "y": -104,
+  "definition": "conductor"
+ },
+ "sea_legs": {
+  "x": 170,
+  "y": -24,
+  "definition": "sea_legs"
+ },
+ "rigger": {
+  "x": 170,
+  "y": -64,
+  "definition": "rigger"
+ },
+ "deck_boss": {
+  "x": 170,
+  "y": -104,
+  "definition": "deck_boss"
+ }
+}

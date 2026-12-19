@@ -1,0 +1,87 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_end"
+	group: "5C1D3E7A90B24F68"
+	icon: {
+		id: "naturescompass:naturescompass"
+	}
+	id: "3018828FFE182A48"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"22E2E4CAE2E08266"
+			]
+			id: "1CCE02BE6C4CEE3A"
+			rewards: [
+				{
+					id: "67F3DAAF7D8160BF"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "11E225DFFB49B497"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "48140ABA9A575979"
+					item: {
+						count: 16
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "6BA7ABEE4F87088E"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					biome: "nullscape:void_barrens"
+					id: "145B3FB65397E2EE"
+					type: "biome"
+				}
+				{
+					biome: "nullscape:crystal_peaks"
+					id: "3F4A47AB6991A857"
+					type: "biome"
+				}
+			]
+			x: 3.51d
+			y: -3.4d
+		}
+		{
+			dependencies: [
+				"1CCE02BE6C4CEE3A"
+			]
+			id: "2DD63C984B4FE0AF"
+			rewards: [
+				{
+					id: "7D414617BDF82C3C"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "27A82240909B5DE1"
+					structure: "nullscape:dragon_skeleton"
+					type: "structure"
+				}
+			]
+			x: 4.86d
+			y: -3.4d
+		}
+	]
+}

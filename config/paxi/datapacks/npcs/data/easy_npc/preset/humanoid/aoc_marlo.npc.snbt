@@ -1,0 +1,21 @@
+{
+  PresetMetadata:{author:"Arcane Creation",category:"Arcane Creation",created:1797600000000L,description:"Cook. Food stall by the square.",entityTypeId:"easy_npc:humanoid",modified:1797600000000L,name:"Marlo Pike",variantType:"FARMER_01",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Cmd:"/execute as @e[type=easy_npc:humanoid,limit=1,sort=nearest,distance=..2] run function aoc:npc/restock",Type:"COMMAND"},{Type:"OPEN_DEFAULT_DIALOG"}],ON_DISTANCE_CLOSE:[{Msg:{T:4b,Texts:["Eat first. Explore after. My rule."]},Type:"MESSAGE"}]}},
+    ArmorItems:[{},{},{},{}],
+    CustomName:"{\"color\": \"#E8B04B\", \"text\": \"Marlo Pike\"}",
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Type:"OPEN_TRADING_SCREEN"}],Label:"trade",Name:"Trade"}],Label:"main",Name:"Marlo",Priority:0,Conditions:[{Type:"FALLBACK"}],Texts:[{Text:"Eat first. Explore after. My rule."}]}],Type:"CUSTOM"},
+    CustomNameVisible:1b,
+    EasyNPCVersion:3,
+    EntityAttribute:{CanBeHitByProjectile:0b,CanBeLeashed:0b,CanUseNetherPortal:0b,IsAttackableByMonsters:0b,IsAttackableByPlayers:0b,IsInvulnerable:1b,IsPushable:0b,PushEntities:0b},
+    HandItems:[{},{}],
+    Invulnerable:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    PersistenceRequired:1b,
+    SkinData:{Name:"FARMER_01"},
+    VariantType:"FARMER_01",
+    id:"easy_npc:humanoid",
+    Offers:{Inventory:{},Recipes:{Recipes:[{buy:{Count:1b,id:"numismatics:bevel"},buyB:{},demand:0,maxUses:4,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:4b,id:"minecraft:bread"},specialPrice:0,uses:0,xp:0},{buy:{Count:1b,id:"numismatics:bevel"},buyB:{},demand:0,maxUses:4,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:4b,id:"minecraft:baked_potato"},specialPrice:0,uses:0,xp:0},{buy:{Count:1b,id:"numismatics:bevel"},buyB:{},demand:0,maxUses:4,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:4b,id:"minecraft:apple"},specialPrice:0,uses:0,xp:0},{buy:{Count:1b,id:"numismatics:bevel"},buyB:{},demand:0,maxUses:4,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:8b,id:"minecraft:cookie"},specialPrice:0,uses:0,xp:0},{buy:{Count:1b,id:"numismatics:bevel"},buyB:{},demand:0,maxUses:4,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:4b,id:"minecraft:wheat_seeds"},specialPrice:0,uses:0,xp:0},{buy:{Count:1b,id:"numismatics:bevel"},buyB:{},demand:0,maxUses:4,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:2b,id:"minecraft:carrot"},specialPrice:0,uses:0,xp:0},{buy:{Count:1b,id:"numismatics:bevel"},buyB:{},demand:0,maxUses:4,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:2b,id:"minecraft:potato"},specialPrice:0,uses:0,xp:0},{buy:{Count:2b,id:"numismatics:bevel"},buyB:{},demand:0,maxUses:4,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:4b,id:"minecraft:cooked_beef"},specialPrice:0,uses:0,xp:0},{buy:{Count:2b,id:"numismatics:bevel"},buyB:{},demand:0,maxUses:4,priceMultiplier:0.0f,rewardExp:0b,sell:{Count:4b,id:"minecraft:cooked_porkchop"},specialPrice:0,uses:0,xp:0}]}},
+    TradingData:{TradingDataSet:{LastReset:0L,MaxUses:4,ResetsEveryMin:0,RewardedXP:0,Type:"BASIC"}}
+  }
+}

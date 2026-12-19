@@ -1,20 +1,20 @@
 {
  "title": "Adventurer",
- "description": "Earn points by killing mobs with weapons. Bosses give much more. You can spend 28 points over all four trees together. Hold Shift on a skill for exact numbers.",
+ "description": "Earn points from Adventurer quests: one for each tier proof, one for a project with another path, one for the last test. You can spend 28 points over all twelve trees together. Hold Shift on a skill for exact numbers.",
  "icon": {
   "type": "item",
   "data": {
-   "item": "minecraft:iron_sword"
+   "item": "minecraft:compass"
   }
  },
  "background": "minecraft:textures/block/nether_bricks.png",
- "spent_points_limit": 21,
+ "spent_points_limit": 8,
  "colors": {
   "connections": {
    "locked": "#8a8a8a",
-   "unlocked": "#ea5a48",
+   "unlocked": "#35B96A",
    "excluded": "#ff4040"
   },
-  "points": "#ea5a48"
+  "points": "#35B96A"
  }
 }

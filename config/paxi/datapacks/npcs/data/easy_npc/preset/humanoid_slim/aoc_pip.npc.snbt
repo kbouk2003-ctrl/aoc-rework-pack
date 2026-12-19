@@ -1,0 +1,19 @@
+{
+  PresetMetadata:{author:"Arcane Creation",category:"Arcane Creation",created:1797600000000L,description:"Runner. By the Goddess Statue.",entityTypeId:"easy_npc:humanoid_slim",modified:1797600000000L,name:"Pip",variantType:"SUNNY",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}],ON_DISTANCE_CLOSE:[{Msg:{T:4b,Texts:["Can't stop, Wren needs— later!"]},Type:"MESSAGE"}]}},
+    ArmorItems:[{},{},{},{}],
+    CustomName:"{\"color\": \"#E8B04B\", \"text\": \"Pip\"}",
+    DialogData:{DialogDataSet:[{Label:"main",Name:"Pip",Priority:0,Conditions:[{Type:"FALLBACK"}],Texts:[{Text:"Glider: jump first, then open. That order! Shiny orbs in old ruins. Four buy more breath, or more heart. Can't stay. Late. Always late!"}]}],Type:"CUSTOM"},
+    CustomNameVisible:1b,
+    EasyNPCVersion:3,
+    EntityAttribute:{CanBeHitByProjectile:0b,CanBeLeashed:0b,CanUseNetherPortal:0b,IsAttackableByMonsters:0b,IsAttackableByPlayers:0b,IsInvulnerable:1b,IsPushable:0b,PushEntities:0b},
+    HandItems:[{},{}],
+    Invulnerable:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    PersistenceRequired:1b,
+    SkinData:{Name:"SUNNY"},
+    VariantType:"SUNNY",
+    id:"easy_npc:humanoid_slim"
+  }
+}

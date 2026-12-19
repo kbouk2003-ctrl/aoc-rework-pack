@@ -3,31 +3,22 @@
   "type": "values",
   "data": {
    "values": [
-    500,
-    780,
-    1060,
-    1340,
-    1620,
-    1900,
-    2180,
-    2460,
-    2740,
-    3020,
-    3300,
-    3580,
-    3860,
-    4140,
-    4420,
-    4700,
-    4980,
-    5260,
-    5540,
-    5820,
-    6100
+    600,
+    600,
+    600,
+    600,
+    900,
+    900,
+    900,
+    900,
+    1200,
+    1200,
+    1200,
+    1200
    ]
   }
  },
- "level_limit": 21,
+ "level_limit": 12,
  "sources": [
   {
    "type": "puffish_skills:mine_block",
@@ -80,25 +71,9 @@
    }
   },
   {
-   "type": "puffish_skills:criterion",
-   "data": {
-    "experience": "40",
-    "criterion": {
-     "trigger": "minecraft:tame_animal",
-     "conditions": {}
-    }
-   }
-  },
-  {
    "type": "puffish_skills:fish_item",
    "data": {
     "experience": "20"
-   }
-  },
-  {
-   "type": "puffish_skills:eat_food",
-   "data": {
-    "experience": "2"
    }
   },
   {

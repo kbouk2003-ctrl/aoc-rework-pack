@@ -7,55 +7,11 @@
    ],
    [
     "deep_roots",
-    "swimmer"
-   ],
-   [
-    "swimmer",
-    "lucky_hook"
-   ],
-   [
-    "lucky_hook",
-    "master_angler"
-   ],
-   [
-    "swimmer",
-    "pearl_diver"
-   ],
-   [
-    "deep_roots",
-    "herb_lore"
-   ],
-   [
-    "herb_lore",
-    "long_scythe"
-   ],
-   [
-    "long_scythe",
-    "green_fingers"
-   ],
-   [
-    "herb_lore",
-    "keen_eye"
-   ],
-   [
-    "deep_roots",
     "calm_hands"
    ],
    [
     "calm_hands",
-    "thick_gloves"
-   ],
-   [
-    "thick_gloves",
-    "hive_heart"
-   ],
-   [
-    "pollen",
-    "thick_gloves"
-   ],
-   [
-    "thick_gloves",
-    "bee_line"
+    "pollen"
    ],
    [
     "deep_roots",
@@ -63,40 +19,59 @@
    ],
    [
     "good_rider",
+    "lucky_hook"
+   ],
+   [
+    "pollen",
+    "bee_line"
+   ],
+   [
+    "bee_line",
+    "thick_gloves"
+   ],
+   [
+    "thick_gloves",
+    "hive_heart"
+   ],
+   [
+    "calm_hands",
     "good_shepherd"
    ],
    [
     "good_shepherd",
-    "pack_leader"
-   ],
-   [
-    "good_rider",
     "better_rider"
    ],
    [
-    "deep_roots",
-    "big_bites"
+    "better_rider",
+    "trail_boss"
    ],
    [
-    "big_bites",
-    "hearty_meals"
+    "good_rider",
+    "long_scythe"
    ],
    [
-    "hearty_meals",
-    "shared_table"
+    "long_scythe",
+    "herb_lore"
    ],
    [
-    "big_bites",
-    "thirsty"
+    "herb_lore",
+    "green_fingers"
+   ],
+   [
+    "lucky_hook",
+    "tonic"
+   ],
+   [
+    "tonic",
+    "antidote"
+   ],
+   [
+    "antidote",
+    "apothecary"
    ]
   ]
  },
  "exclusive": {
-  "bidirectional": [
-   [
-    "hive_heart",
-    "pack_leader"
-   ]
-  ]
+  "bidirectional": []
  }
 }

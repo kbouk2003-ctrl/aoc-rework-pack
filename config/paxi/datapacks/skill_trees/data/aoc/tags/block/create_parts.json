@@ -233,10 +233,6 @@
    "required": false
   },
   {
-   "id": "create:copper_backtank",
-   "required": false
-  },
-  {
    "id": "createaddition:portable_energy_interface",
    "required": false
   },

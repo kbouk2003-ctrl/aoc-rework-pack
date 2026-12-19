@@ -1,0 +1,20 @@
+{
+ "title": "Engineer",
+ "description": "Earn points by crafting and placing Create machines. You can spend 28 points over all twelve trees together. Hold Shift on a skill for exact numbers.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "create:mechanical_press"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_tiles.png",
+ "spent_points_limit": 12,
+ "colors": {
+  "connections": {
+   "locked": "#8a8a8a",
+   "unlocked": "#E8703A",
+   "excluded": "#ff4040"
+  },
+  "points": "#E8703A"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  PresetMetadata:{author:"Arcane Creation",category:"Arcane Creation",created:1797600000000L,description:"Skyreach Exchange. Paid buttons run functions (NPC-04: has-item conditions fail).",entityTypeId:"easy_npc:humanoid",modified:1797600000000L,name:"The Quartermaster",variantType:"SECURITY_01",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    ArmorItems:[{},{},{},{}],
+    CustomName:"{\"color\": \"#7FD1C7\", \"text\": \"The Quartermaster\"}",
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Cmd:"/execute as @initiator run function aoc:npc/rescue_bundle",Type:"COMMAND"}],Label:"bundle",Name:"Rescue bundle (1 a day, 2 cogs)"},{Actions:[{Cmd:"/execute as @initiator run function aoc:npc/stabilizer",Type:"COMMAND"}],Conditions:[{Name:"aoc:tier/t3",Type:"ADVANCEMENT"}],Label:"stabilizer",Name:"Chunk Stabilizer (3 crowns)"},{Actions:[{Cmd:"/advancement grant @initiator only aoc:npc/met_quartermaster",Type:"COMMAND"},{Type:"CLOSE_DIALOG"}],Label:"noted",Name:"Noted"}],Label:"main",Name:"The Quartermaster",Priority:0,Conditions:[{Type:"FALLBACK"}],Texts:[{Text:"Everything here is counted. Nothing is discounted. Coins in hand. Not the bank. I count what I see."}]}],Type:"CUSTOM"},
+    CustomNameVisible:1b,
+    EasyNPCVersion:3,
+    EntityAttribute:{CanBeHitByProjectile:0b,CanBeLeashed:0b,CanUseNetherPortal:0b,IsAttackableByMonsters:0b,IsAttackableByPlayers:0b,IsInvulnerable:1b,IsPushable:0b,PushEntities:0b},
+    HandItems:[{},{}],
+    Invulnerable:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    PersistenceRequired:1b,
+    SkinData:{Name:"SECURITY_01"},
+    VariantType:"SECURITY_01",
+    id:"easy_npc:humanoid"
+  }
+}

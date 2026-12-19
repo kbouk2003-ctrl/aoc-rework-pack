@@ -1,0 +1,1103 @@
+{
+ "adept": {
+  "title": "Adept",
+  "description": "Get 5% more max mana",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:gold_spell_book"
+   }
+  },
+  "frame": "goal",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_adept"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"adept\"}"
+    }
+   }
+  ]
+ },
+ "clear_mind": {
+  "title": "Clear Mind",
+  "description": "Spell cooldowns are 4% shorter",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:cooldown_ring"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_clear_mind"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cooldown_reduction",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"clear_mind\"}"
+    }
+   }
+  ]
+ },
+ "quick_words": {
+  "title": "Quick Words",
+  "description": "Cast spells 4% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:inscription_table"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_quick_words"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cast_time_reduction",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"quick_words\"}"
+    }
+   }
+  ]
+ },
+ "steady_flow": {
+  "title": "Steady Flow",
+  "description": "Mana comes back 8% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:upgrade_orb"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_steady_flow"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:mana_regen",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"steady_flow\"}"
+    }
+   }
+  ]
+ },
+ "spell_shield": {
+  "title": "Spell Shield",
+  "description": "Get 5% spell resistance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:graybeard_staff"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_spell_shield"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_resist",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"spell_shield\"}"
+    }
+   }
+  ]
+ },
+ "wide_reading": {
+  "title": "Wide Reading",
+  "description": "All spells are 3% stronger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_wide_reading"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_power",
+     "value": 0.03,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"wide_reading\"}"
+    }
+   }
+  ]
+ },
+ "ember": {
+  "title": "Ember",
+  "description": "Fire spells are 8% stronger",
+  "extra_description": "Elementalist. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:fire_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_ember"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:fire_spell_power",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"ember\"}"
+    }
+   }
+  ]
+ },
+ "frost": {
+  "title": "Frost",
+  "description": "Ice spells are 8% stronger",
+  "extra_description": "Elementalist.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:ice_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_frost"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ice_spell_power",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"frost\"}"
+    }
+   }
+  ]
+ },
+ "storm": {
+  "title": {
+   "text": "Storm",
+   "color": "#3F6FE0"
+  },
+  "description": "Lightning spells are 10% stronger, fire and ice 4%",
+  "extra_description": "Elementalist.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:lightning_rune"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_storm"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:lightning_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:fire_spell_power",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ice_spell_power",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"storm\"}"
+    }
+   }
+  ]
+ },
+ "light": {
+  "title": "Light",
+  "description": "Holy spells are 8% stronger",
+  "extra_description": "Cleric. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_carrot"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_light"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:holy_spell_power",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"light\"}"
+    }
+   }
+  ]
+ },
+ "mending": {
+  "title": "Mending",
+  "description": "All healing is 10% stronger",
+  "extra_description": "Cleric.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_apple"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_mending"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"mending\"}"
+    }
+   }
+  ]
+ },
+ "arcane_ward": {
+  "title": {
+   "text": "Arcane Ward",
+   "color": "#3F6FE0"
+  },
+  "description": "A shield catches you when your health gets low",
+  "extra_description": "Cleric. A hit that leaves you at 5 hearts or less gives 4 extra hearts for 10 seconds. Again after 3 minutes. It does not stop a hit that kills.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:concentration_amulet"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_arcane_ward"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"arcane_ward\"}"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "title": "Lore",
+  "description": "Get 5% more experience",
+  "extra_description": "Enchanter. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:enchanted_book"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_lore"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"lore\"}"
+    }
+   }
+  ]
+ },
+ "quiet_study": {
+  "title": "Quiet Study",
+  "description": "Get 5% more max mana",
+  "extra_description": "Enchanter.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bookshelf"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_quiet_study"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"quiet_study\"}"
+    }
+   }
+  ]
+ },
+ "enchanter": {
+  "title": {
+   "text": "Enchanter",
+   "color": "#3F6FE0"
+  },
+  "description": "Get 12% more experience",
+  "extra_description": "Enchanter.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:enchanting_table"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_enchanter"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.12,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"enchanter\"}"
+    }
+   }
+  ]
+ },
+ "blood": {
+  "title": "Blood",
+  "description": "Blood spells are 10% stronger",
+  "extra_description": "Hemomancer. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:blood_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_blood"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:blood_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"blood\"}"
+    }
+   }
+  ]
+ },
+ "blood_price": {
+  "title": "Blood Price",
+  "description": "Spells hit you 5% less",
+  "extra_description": "Hemomancer.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:redstone"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_blood_price"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_resist",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"blood_price\"}"
+    }
+   }
+  ]
+ },
+ "glass_mage": {
+  "title": {
+   "text": "Glass Mage",
+   "color": "#3F6FE0"
+  },
+  "description": "All spells are 10% stronger, but you have 2 hearts less",
+  "extra_description": "Hemomancer.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nether_wart"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_glass_mage"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": -4,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"glass_mage\"}"
+    }
+   }
+  ]
+ },
+ "whispers": {
+  "title": "Whispers",
+  "description": "Eldritch spells are 10% stronger",
+  "extra_description": "Eldritch Seer. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "discerning_the_eldritch:eldritch_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_whispers"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:eldritch_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"whispers\"}"
+    }
+   }
+  ]
+ },
+ "void": {
+  "title": "Void",
+  "description": "Ender spells are 10% stronger",
+  "extra_description": "Eldritch Seer.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:ender_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_void"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ender_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"void\"}"
+    }
+   }
+  ]
+ },
+ "seer": {
+  "title": {
+   "text": "Seer",
+   "color": "#3F6FE0"
+  },
+  "description": "Eldritch and Ender spells 5% stronger, 8% spell resistance",
+  "extra_description": "Eldritch Seer.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_eye"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_seer"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:eldritch_spell_power",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:ender_spell_power",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_resist",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"seer\"}"
+    }
+   }
+  ]
+ },
+ "hex": {
+  "title": "Hex",
+  "description": "Nature spells are 5% stronger",
+  "extra_description": "Witch. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "hexerei:mixing_cauldron"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_hex"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:nature_spell_power",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"hex\"}"
+    }
+   }
+  ]
+ },
+ "brew_hand": {
+  "title": "Brew Hand",
+  "description": "Drink 25% faster",
+  "extra_description": "Witch.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:potion"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_brew_hand"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "artifacts:generic.drinking_speed",
+     "value": 0.25,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"brew_hand\"}"
+    }
+   }
+  ]
+ },
+ "coven": {
+  "title": {
+   "text": "Coven",
+   "color": "#3F6FE0"
+  },
+  "description": "Nature spells are 8% stronger and bad effects end 10% sooner",
+  "extra_description": "Witch.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "hexerei:herb_drying_rack"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_coven"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:nature_spell_power",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "sinew:negative_effect_duration",
+     "value": -0.1,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"coven\"}"
+    }
+   }
+  ]
+ },
+ "wild": {
+  "title": "Wild",
+  "description": "Nature spells are 10% stronger",
+  "extra_description": "Druid. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:nature_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_wild"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:nature_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"wild\"}"
+    }
+   }
+  ]
+ },
+ "grove": {
+  "title": "Grove",
+  "description": "Mana comes back 8% faster",
+  "extra_description": "Druid.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:moss_block"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_grove"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:mana_regen",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"grove\"}"
+    }
+   }
+  ]
+ },
+ "druid": {
+  "title": {
+   "text": "Druid",
+   "color": "#3F6FE0"
+  },
+  "description": "Nature spells are 10% stronger and healing is 5% stronger",
+  "extra_description": "Druid.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:flowering_azalea"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_mage_druid"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:nature_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:mage\",s:\"druid\"}"
+    }
+   }
+  ]
+ }
+}

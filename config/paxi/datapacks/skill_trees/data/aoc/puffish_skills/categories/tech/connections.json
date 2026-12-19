@@ -1,0 +1,41 @@
+{
+ "normal": {
+  "bidirectional": [
+   [
+    "hands_on",
+    "long_arm"
+   ],
+   [
+    "long_arm",
+    "sure_step"
+   ],
+   [
+    "sure_step",
+    "steady_feet"
+   ],
+   [
+    "steady_feet",
+    "momentum"
+   ],
+   [
+    "hands_on",
+    "quick_pick"
+   ],
+   [
+    "quick_pick",
+    "blast_shield"
+   ],
+   [
+    "blast_shield",
+    "sharp_bits"
+   ],
+   [
+    "sharp_bits",
+    "momentum"
+   ]
+  ]
+ },
+ "exclusive": {
+  "bidirectional": []
+ }
+}

@@ -1,0 +1,30 @@
+{
+  "structures": [
+    {
+      "structure": "cataclysm:abandoned_spire",
+      "weight": 1
+    },
+    {
+      "structure": "cataclysm:abandoned_temple",
+      "weight": 1
+    },
+    {
+      "structure": "cataclysm:abandoned_village",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "salt": 514659267,
+    "distance": 120,
+    "spread": 16,
+    "count": 40,
+    "preferred_biomes": "#cataclysm:has_structure/frosted_prison_biomes"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ]
+}

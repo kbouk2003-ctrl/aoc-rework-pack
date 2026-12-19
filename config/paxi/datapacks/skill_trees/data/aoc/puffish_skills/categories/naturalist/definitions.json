@@ -72,310 +72,9 @@
    }
   ]
  },
- "swimmer": {
-  "title": "Swimmer",
-  "description": "Swim 15% faster",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "artifacts:flippers"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_naturalist_swimmer"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "neoforge:swim_speed",
-     "value": 0.15,
-     "operation": "add_multiplied_base"
-    }
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"swimmer\"}"
-    }
-   }
-  ]
- },
- "lucky_hook": {
-  "title": "Lucky Hook",
-  "description": "Fishing counts as one more level of Luck of the Sea",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:fishing_rod"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_naturalist_lucky_hook"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "sinew:fishing_luck",
-     "value": 1,
-     "operation": "add_value"
-    },
-    "required": false
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"lucky_hook\"}"
-    }
-   }
-  ]
- },
- "pearl_diver": {
-  "title": "Pearl Diver",
-  "description": "Your air lasts half as long again under water",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "artifacts:snorkel"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_naturalist_pearl_diver"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:generic.oxygen_bonus",
-     "value": 0.5,
-     "operation": "add_value"
-    }
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"pearl_diver\"}"
-    }
-   }
-  ]
- },
- "master_angler": {
-  "title": {
-   "text": "Master Angler",
-   "color": "#7fcf4f"
-  },
-  "description": "Fish bite 3 seconds sooner, and one more level of Luck of the Sea",
-  "extra_description": "Adds to the enchantments on your rod.",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "artifacts:anglers_hat"
-   }
-  },
-  "frame": "challenge",
-  "size": 1.4,
-  "cost": 3,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_naturalist_master_angler"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "sinew:fishing_lure",
-     "value": 3,
-     "operation": "add_value"
-    },
-    "required": false
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "sinew:fishing_luck",
-     "value": 1,
-     "operation": "add_value"
-    },
-    "required": false
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"master_angler\"}"
-    }
-   }
-  ]
- },
- "herb_lore": {
-  "title": "Herb Lore",
-  "description": "All healing is 10% stronger",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:glistering_melon_slice"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_naturalist_herb_lore"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "apothic_attributes:healing_received",
-     "value": 0.1,
-     "operation": "add_multiplied_base"
-    },
-    "required": false
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"herb_lore\"}"
-    }
-   }
-  ]
- },
- "long_scythe": {
-  "title": "Long Scythe",
-  "description": "Reach blocks 0.25 further",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:iron_hoe"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_naturalist_long_scythe"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "minecraft:player.block_interaction_range",
-     "value": 0.25,
-     "operation": "add_value"
-    }
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"long_scythe\"}"
-    }
-   }
-  ]
- },
- "keen_eye": {
-  "title": "Keen Eye",
-  "description": "Get 10% more experience",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:experience_bottle"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_naturalist_keen_eye"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "apothic_attributes:experience_gained",
-     "value": 0.1,
-     "operation": "add_multiplied_base"
-    },
-    "required": false
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"keen_eye\"}"
-    }
-   }
-  ]
- },
- "green_fingers": {
-  "title": {
-   "text": "Green Fingers",
-   "color": "#7fcf4f"
-  },
-  "description": "Harvest a ripe crop and two crops next to it grow a step",
-  "extra_description": "Any crop you break yourself. Machines do not count.",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "farmersdelight:rice_panicle"
-   }
-  },
-  "frame": "challenge",
-  "size": 1.4,
-  "cost": 3,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_naturalist_green_fingers"
-    }
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"green_fingers\"}"
-    }
-   }
-  ]
- },
  "calm_hands": {
   "title": "Calm Hands",
-  "description": "Sneak 20% faster",
+  "description": "Sneak 15% faster",
   "icon": {
    "type": "item",
    "data": {
@@ -397,7 +96,7 @@
     "type": "puffish_skills:attribute",
     "data": {
      "attribute": "minecraft:player.sneaking_speed",
-     "value": 0.2,
+     "value": 0.15,
      "operation": "add_multiplied_base"
     }
    },
@@ -405,43 +104,6 @@
     "type": "puffish_skills:command",
     "data": {
      "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"calm_hands\"}"
-    }
-   }
-  ]
- },
- "thick_gloves": {
-  "title": "Thick Gloves",
-  "description": "Poison and other bad effects end 20% sooner",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "artifacts:antidote_vessel"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_naturalist_thick_gloves"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "sinew:negative_effect_duration",
-     "value": -0.2,
-     "operation": "add_value"
-    },
-    "required": false
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"thick_gloves\"}"
     }
    }
   ]
@@ -483,9 +145,84 @@
    }
   ]
  },
+ "good_rider": {
+  "title": "Good Rider",
+  "description": "Your mount is 10% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:saddle"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_naturalist_good_rider"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "artifacts:generic.mount_speed",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"good_rider\"}"
+    }
+   }
+  ]
+ },
+ "lucky_hook": {
+  "title": "Lucky Hook",
+  "description": "Fishing counts as one more level of Luck of the Sea",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fishing_rod"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_naturalist_lucky_hook"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "sinew:fishing_luck",
+     "value": 1,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"lucky_hook\"}"
+    }
+   }
+  ]
+ },
  "bee_line": {
   "title": "Bee Line",
   "description": "Move 3% faster",
+  "extra_description": "Apiarist. Opens after 4 points in this tree.",
   "icon": {
    "type": "item",
    "data": {
@@ -496,6 +233,7 @@
   "size": 1.0,
   "cost": 1,
   "required_skills": 1,
+  "required_spent_points": 4,
   "rewards": [
    {
     "type": "puffish_skills:tag",
@@ -519,21 +257,51 @@
    }
   ]
  },
+ "thick_gloves": {
+  "title": "Thick Gloves",
+  "description": "Poison and other bad effects end 10% sooner",
+  "extra_description": "Apiarist.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_helmet"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_naturalist_thick_gloves"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "sinew:negative_effect_duration",
+     "value": -0.1,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"thick_gloves\"}"
+    }
+   }
+  ]
+ },
  "hive_heart": {
   "title": {
    "text": "Hive Heart",
-   "color": "#7fcf4f"
+   "color": "#28BCAE"
   },
-  "description": {
-   "text": "Bees never attack you, and honey heals you",
-   "extra": [
-    {
-     "text": "\nYou cannot also take Pack Leader.",
-     "color": "red"
-    }
-   ]
-  },
-  "extra_description": "A Honey Bottle gives Regeneration II for 6 seconds, about 2 hearts. Again after 30 seconds. All kinds of bees know you.",
+  "description": "Bees never attack you, and honey heals you",
+  "extra_description": "Apiarist. A Honey Bottle gives Regeneration II for 6 seconds, about 2 hearts. Again after 30 seconds. All kinds of bees know you.",
   "icon": {
    "type": "item",
    "data": {
@@ -542,7 +310,7 @@
   },
   "frame": "challenge",
   "size": 1.4,
-  "cost": 3,
+  "cost": 1,
   "required_skills": 1,
   "rewards": [
    {
@@ -559,56 +327,21 @@
    }
   ]
  },
- "good_rider": {
-  "title": "Good Rider",
-  "description": "Your mount is 15% faster",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "minecraft:saddle"
-   }
-  },
-  "frame": "task",
-  "size": 1.0,
-  "cost": 1,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_naturalist_good_rider"
-    }
-   },
-   {
-    "type": "puffish_skills:attribute",
-    "data": {
-     "attribute": "artifacts:generic.mount_speed",
-     "value": 0.15,
-     "operation": "add_multiplied_base"
-    },
-    "required": false
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"good_rider\"}"
-    }
-   }
-  ]
- },
  "good_shepherd": {
   "title": "Good Shepherd",
   "description": "Breeding animals gives 5 extra experience",
+  "extra_description": "Rancher. Opens after 4 points in this tree.",
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:lead"
+    "item": "minecraft:carrot_on_a_stick"
    }
   },
   "frame": "task",
   "size": 1.0,
   "cost": 1,
   "required_skills": 1,
+  "required_spent_points": 4,
   "rewards": [
    {
     "type": "puffish_skills:tag",
@@ -626,7 +359,8 @@
  },
  "better_rider": {
   "title": "Better Rider",
-  "description": "Your mount is 15% faster",
+  "description": "Your mount is 10% faster",
+  "extra_description": "Rancher.",
   "icon": {
    "type": "item",
    "data": {
@@ -648,7 +382,7 @@
     "type": "puffish_skills:attribute",
     "data": {
      "attribute": "artifacts:generic.mount_speed",
-     "value": 0.15,
+     "value": 0.1,
      "operation": "add_multiplied_base"
     },
     "required": false
@@ -661,53 +395,102 @@
    }
   ]
  },
- "pack_leader": {
+ "trail_boss": {
   "title": {
-   "text": "Pack Leader",
-   "color": "#7fcf4f"
+   "text": "Trail Boss",
+   "color": "#28BCAE"
   },
-  "description": {
-   "text": "Hit something and your own animals near you fight harder",
-   "extra": [
-    {
-     "text": "\nYou cannot also take Hive Heart.",
-     "color": "red"
-    }
-   ]
-  },
-  "extra_description": "Your 6 nearest tamed animals within 16 blocks get Strength I and Speed I for 6 seconds.",
+  "description": "Your mount is 15% faster and you catch fish 3 seconds sooner",
+  "extra_description": "Rancher.",
   "icon": {
    "type": "item",
    "data": {
-    "item": "minecraft:bone"
+    "item": "minecraft:diamond_horse_armor"
    }
   },
   "frame": "challenge",
   "size": 1.4,
-  "cost": 3,
+  "cost": 1,
   "required_skills": 1,
   "rewards": [
    {
     "type": "puffish_skills:tag",
     "data": {
-     "tag": "aoc_sk_naturalist_pack_leader"
+     "tag": "aoc_sk_naturalist_trail_boss"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "artifacts:generic.mount_speed",
+     "value": 0.15,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "sinew:fishing_lure",
+     "value": 3,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"trail_boss\"}"
+    }
+   }
+  ]
+ },
+ "long_scythe": {
+  "title": "Long Scythe",
+  "description": "Reach blocks 0.25 further",
+  "extra_description": "Herbalist. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_hoe"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_naturalist_long_scythe"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.25,
+     "operation": "add_value"
     }
    },
    {
     "type": "puffish_skills:command",
     "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"pack_leader\"}"
+     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"long_scythe\"}"
     }
    }
   ]
  },
- "big_bites": {
-  "title": "Big Bites",
-  "description": "Eat 25% faster",
+ "herb_lore": {
+  "title": "Herb Lore",
+  "description": "All healing is 10% stronger",
+  "extra_description": "Herbalist.",
   "icon": {
    "type": "item",
    "data": {
-    "item": "farmersdelight:hamburger"
+    "item": "minecraft:glistering_melon_slice"
    }
   },
   "frame": "task",
@@ -718,13 +501,84 @@
    {
     "type": "puffish_skills:tag",
     "data": {
-     "tag": "aoc_sk_naturalist_big_bites"
+     "tag": "aoc_sk_naturalist_herb_lore"
     }
    },
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "artifacts:generic.eating_speed",
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"herb_lore\"}"
+    }
+   }
+  ]
+ },
+ "green_fingers": {
+  "title": {
+   "text": "Green Fingers",
+   "color": "#28BCAE"
+  },
+  "description": "Harvest a ripe crop and two crops next to it grow a step",
+  "extra_description": "Herbalist. Any crop you break yourself. Machines do not count.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "farmersdelight:rice_panicle"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_naturalist_green_fingers"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"green_fingers\"}"
+    }
+   }
+  ]
+ },
+ "tonic": {
+  "title": "Tonic",
+  "description": "Drink 25% faster",
+  "extra_description": "Apothecary. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:glass_bottle"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_naturalist_tonic"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "artifacts:generic.drinking_speed",
      "value": 0.25,
      "operation": "add_multiplied_base"
     },
@@ -733,18 +587,19 @@
    {
     "type": "puffish_skills:command",
     "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"big_bites\"}"
+     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"tonic\"}"
     }
    }
   ]
  },
- "hearty_meals": {
-  "title": "Hearty Meals",
-  "description": "Get 1 more heart",
+ "antidote": {
+  "title": "Antidote",
+  "description": "Bad effects end 10% sooner",
+  "extra_description": "Apothecary.",
   "icon": {
    "type": "item",
    "data": {
-    "item": "farmersdelight:roast_chicken"
+    "item": "artifacts:antidote_vessel"
    }
   },
   "frame": "task",
@@ -755,51 +610,64 @@
    {
     "type": "puffish_skills:tag",
     "data": {
-     "tag": "aoc_sk_naturalist_hearty_meals"
+     "tag": "aoc_sk_naturalist_antidote"
     }
    },
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "minecraft:generic.max_health",
-     "value": 2,
+     "attribute": "sinew:negative_effect_duration",
+     "value": -0.1,
      "operation": "add_value"
-    }
+    },
+    "required": false
    },
    {
     "type": "puffish_skills:command",
     "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"hearty_meals\"}"
+     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"antidote\"}"
     }
    }
   ]
  },
- "thirsty": {
-  "title": "Thirsty",
-  "description": "Drink 50% faster",
-  "extra_description": "Potions too.",
+ "apothecary": {
+  "title": {
+   "text": "Apothecary",
+   "color": "#28BCAE"
+  },
+  "description": "Bad effects end 15% sooner and healing is 10% stronger",
+  "extra_description": "Apothecary.",
   "icon": {
    "type": "item",
    "data": {
-    "item": "farmersdelight:apple_cider"
+    "item": "minecraft:brewing_stand"
    }
   },
-  "frame": "task",
-  "size": 1.0,
+  "frame": "challenge",
+  "size": 1.4,
   "cost": 1,
   "required_skills": 1,
   "rewards": [
    {
     "type": "puffish_skills:tag",
     "data": {
-     "tag": "aoc_sk_naturalist_thirsty"
+     "tag": "aoc_sk_naturalist_apothecary"
     }
    },
    {
     "type": "puffish_skills:attribute",
     "data": {
-     "attribute": "artifacts:generic.drinking_speed",
-     "value": 0.5,
+     "attribute": "sinew:negative_effect_duration",
+     "value": -0.15,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.1,
      "operation": "add_multiplied_base"
     },
     "required": false
@@ -807,39 +675,7 @@
    {
     "type": "puffish_skills:command",
     "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"thirsty\"}"
-    }
-   }
-  ]
- },
- "shared_table": {
-  "title": {
-   "text": "Shared Table",
-   "color": "#7fcf4f"
-  },
-  "description": "When you eat, you and the players near you heal",
-  "extra_description": "Regeneration II for 5 seconds, 2 hearts, for everyone within 8 blocks. Again after 30 seconds.",
-  "icon": {
-   "type": "item",
-   "data": {
-    "item": "farmersdelight:cooking_pot"
-   }
-  },
-  "frame": "challenge",
-  "size": 1.4,
-  "cost": 3,
-  "required_skills": 1,
-  "rewards": [
-   {
-    "type": "puffish_skills:tag",
-    "data": {
-     "tag": "aoc_sk_naturalist_shared_table"
-    }
-   },
-   {
-    "type": "puffish_skills:command",
-    "data": {
-     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"shared_table\"}"
+     "command": "function aoc:skills/cap {c:\"aoc:naturalist\",s:\"apothecary\"}"
     }
    }
   ]

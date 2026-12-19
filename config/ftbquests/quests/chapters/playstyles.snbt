@@ -1,0 +1,72 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "playstyles"
+	group: "24D8C97C99F7384D"
+	icon: {
+		id: "create:goggles"
+	}
+	id: "6CFBB87ED662277F"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"690432595BA4EA4C"
+			]
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "7AA742F8751DD8FB"
+			rewards: [
+				{
+					id: "312B92394AE27A41"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "771BA2D042E8ABDC"
+					type: "checkmark"
+				}
+			]
+			x: 4.50d
+			y: -0.00d
+			progression_mode: "linear"
+		}
+		{
+			dependencies: [
+				"6331383D407D9072"
+			]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "7A2B533C6FB786D6"
+			rewards: [
+				{
+					id: "253AD36A59B83CF3"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5A059B993EF44CAB"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "1769379255F7A732"
+					type: "checkmark"
+				}
+			]
+			x: 0.00d
+			y: -2.20d
+			progression_mode: "linear"
+		}
+	]
+}

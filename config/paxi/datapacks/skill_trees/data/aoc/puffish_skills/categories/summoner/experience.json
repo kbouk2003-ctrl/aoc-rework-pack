@@ -1,0 +1,82 @@
+{
+ "experience_per_level": {
+  "type": "values",
+  "data": {
+   "values": [
+    600,
+    600,
+    600,
+    600,
+    900,
+    900,
+    900,
+    900,
+    1200,
+    1200,
+    1200,
+    1200
+   ]
+  }
+ },
+ "level_limit": 12,
+ "sources": [
+  {
+   "type": "puffish_skills:kill_entity",
+   "data": {
+    "variables": {
+     "drop": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_dropped_experience"
+       }
+      ]
+     },
+     "pet": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_damage_source"
+       },
+       {
+        "type": "minecraft:get_attacker"
+       },
+       {
+        "type": "minecraft:get_type"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "entity_type": "#aoc:summons"
+        }
+       }
+      ]
+     },
+     "hp": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_killed_living_entity"
+       },
+       {
+        "type": "minecraft:get_max_health"
+       }
+      ]
+     }
+    },
+    "experience": "pet * (drop >= 4) * min(hp * 0.5, 100)",
+    "anti_farming_per_chunk": {
+     "limit_per_chunk": 40,
+     "reset_after_seconds": 600
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "40",
+    "criterion": {
+     "trigger": "minecraft:tame_animal",
+     "conditions": {}
+    }
+   }
+  }
+ ]
+}

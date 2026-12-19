@@ -1,0 +1,630 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "arcane_overview"
+	group: "24D8C97C99F7384D"
+	icon: {
+		id: "minecraft:ladder"
+	}
+	id: "5215BB93D925F3FA"
+	images: [
+		{
+			height: 6.20d
+			id: "5B93F55B3671DC71"
+			image: "kubejs:textures/quest/tier_spine_3.png"
+			order: -1
+			rotation: 0.0d
+			width: 8.45d
+			x: 4.35d
+			y: -0.21d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"5F88A279B93F729A"
+			]
+			icon: {
+				id: "irons_spellbooks:iron_spell_book"
+			}
+			id: "497849D1FBD1D5A8"
+			rewards: [
+				{
+					id: "5546629C59E52947"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2F4DD34245102734"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(irons_spellbooks:copper_spell_book)item(irons_spellbooks:iron_spell_book))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -5.80d
+			y: -6.78d
+		}
+		{
+			dependencies: [
+				"497849D1FBD1D5A8"
+			]
+			id: "7320CE570860DD1A"
+			rewards: [
+				{
+					id: "1FA1462F4FF006FB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6B0296317D5B0CF6"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+				{
+					command: "/function aoc:rewards/point {tree:arcane}"
+					elevate_perms: true
+					id: "7478F68F31841F63"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "6BBCF695D03FE6AF"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "7B2E91A27EBDA25A"
+					item: {
+						count: 1
+						id: "hexerei:mixing_cauldron"
+					}
+					type: "item"
+				}
+			]
+			x: -4.35d
+			y: -6.78d
+		}
+		{
+			dependencies: [
+				"2D807798021167E1"
+			]
+			id: "640C85E104FE2567"
+			rewards: [
+				{
+					id: "61F1A4657BE69350"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1BA49B81D6DA4A31"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 2.90d
+			y: -6.78d
+		}
+		{
+			dependencies: [
+				"640C85E104FE2567"
+			]
+			id: "79244AAE5D79F04D"
+			rewards: [
+				{
+					id: "766430D29D0A3911"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7A8A0BEB535C64D9"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blank_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: -6.78d
+		}
+		{
+			dependencies: [
+				"79244AAE5D79F04D"
+			]
+			id: "11B8F5011B08EC26"
+			rewards: [
+				{
+					id: "57C02A9088A62CEE"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "35116364C205875F"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+				{
+					command: "/function aoc:rewards/point {tree:arcane}"
+					elevate_perms: true
+					id: "5A655BE2438F65AD"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "6B2A429D2E829FE5"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					count: 4L
+					id: "47355BE556B8A759"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:arcane_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 5.80d
+			y: -6.78d
+		}
+		{
+			dependencies: [
+				"37F26FBD5919A349"
+			]
+			id: "5D68D4365CC32F0E"
+			rewards: [
+				{
+					id: "5881D8550F93E75E"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "78C3A46B0B795123"
+					item: {
+						count: 1
+						id: "create_wizardry:mana_siphon"
+					}
+					type: "item"
+				}
+			]
+			x: -5.80d
+			y: -0.58d
+		}
+		{
+			dependencies: [
+				"5D68D4365CC32F0E"
+			]
+			id: "73574EDE571E0432"
+			rewards: [
+				{
+					id: "5A64A173643B5157"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "597660E65A645C1F"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:deorum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -4.35d
+			y: -0.58d
+		}
+		{
+			dependencies: [
+				"73574EDE571E0432"
+			]
+			icon: {
+				id: "irons_spellbooks:diamond_spell_book"
+			}
+			id: "620555297EDFC2D8"
+			rewards: [
+				{
+					id: "6782A838A9F19839"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5A242EECBAFF6428"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+				{
+					command: "/function aoc:rewards/point {tree:arcane}"
+					elevate_perms: true
+					id: "6DF5592C7F4E9A5E"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "6B3C06E5DE8D2F21"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "560E95FF96302903"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(irons_spellbooks:diamond_spell_book)item(irons_spellbooks:scroll_forge))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -2.90d
+			y: -0.58d
+		}
+		{
+			dependencies: [
+				"24AECFF51C593718"
+			]
+			id: "4755057A3BADED31"
+			rewards: [
+				{
+					id: "2A82D0FEC23605AE"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "45A27F7EE3E85FE2"
+					item: {
+						count: 1
+						id: "irons_spellbooks:mithril_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 2.90d
+			y: -0.58d
+		}
+		{
+			dependencies: [
+				"4755057A3BADED31"
+			]
+			id: "5D5319A32EBA94AE"
+			rewards: [
+				{
+					id: "25AF8425B8B2AB44"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2EC63EEA6478392A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: -0.58d
+		}
+		{
+			dependencies: [
+				"5D5319A32EBA94AE"
+			]
+			id: "4913F9AD44C3255F"
+			rewards: [
+				{
+					id: "7200D4BC6CE2636D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "51CF49AA77AD452D"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+				{
+					command: "/function aoc:rewards/point {tree:arcane}"
+					elevate_perms: true
+					id: "206F5D0D5666ADCA"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "6BE951A760F718AC"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1D0D53F76753E296"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:obsidiansteel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 5.80d
+			y: -0.58d
+		}
+		{
+			dependencies: [
+				"7AF9EC379333512B"
+			]
+			id: "69C01CF3C6007B78"
+			rewards: [
+				{
+					id: "63D2409D3475536D"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6C038C89B269442A"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:stellarite_piece"
+					}
+					type: "item"
+				}
+			]
+			x: -5.80d
+			y: 5.63d
+		}
+		{
+			dependencies: [
+				"69C01CF3C6007B78"
+			]
+			icon: {
+				id: "irons_spellbooks:portal_frame"
+			}
+			id: "791ACA4D8FAA5153"
+			rewards: [
+				{
+					id: "7192A11AAC2AD5B5"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "584C53727E42FF84"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(irons_spellbooks:portal_frame)item(tempad:timedoor_projector))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -4.35d
+			y: 5.63d
+		}
+		{
+			dependencies: [
+				"791ACA4D8FAA5153"
+			]
+			icon: {
+				id: "irons_spellbooks:eldritch_manuscript"
+			}
+			id: "76CE91D8A7E4A74F"
+			rewards: [
+				{
+					id: "7798865D3E761D8F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "427366835824EE39"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+				{
+					command: "/function aoc:rewards/point {tree:arcane}"
+					elevate_perms: true
+					id: "3A73984D0D3993C3"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "6B9879E2240C8A9A"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1A7B1F6593D28794"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(irons_spellbooks:eldritch_manuscript)item(irons_spellbooks:netherite_spell_book)item(irons_spellbooks:dragonskin_spell_book))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -2.90d
+			y: 5.63d
+		}
+		{
+			dependencies: [
+				"7487E676262D45ED"
+			]
+			id: "152FC3EBE03AEA8E"
+			rewards: [
+				{
+					id: "4606C9B4AD6E64F9"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+				{
+					command: "/function aoc:rewards/point {tree:arcane}"
+					elevate_perms: true
+					id: "39D70F64069B2A2B"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "67A02E832B2DAC7C"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:eternal_stella"
+					}
+					type: "item"
+				}
+			]
+			x: 2.90d
+			y: 5.63d
+		}
+		{
+			dependencies: [
+				"152FC3EBE03AEA8E"
+			]
+			id: "5FB75D567ACFA7F1"
+			rewards: [
+				{
+					id: "54977B4F8AD70D44"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "41188E1EAA8F9673"
+					item: {
+						count: 1
+						id: "irons_spellbooks:legendary_ink"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 5.63d
+		}
+		{
+			dependencies: [
+				"5FB75D567ACFA7F1"
+			]
+			icon: {
+				id: "tempad:tempad"
+			}
+			id: "7EF25553EDC1E2F4"
+			rewards: [
+				{
+					id: "24D4E3E6F9958FAD"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "32A37F51EB13AD1A"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+				{
+					command: "/function aoc:rewards/point {tree:arcane}"
+					elevate_perms: true
+					id: "33BA93A000FFE064"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "6B3E66BCED8055F0"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "3936809FBA2BE213"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tempad:tempad)item(crystal_chronicles:prismatic_knight_chestplate)item(cataclysm_spellbooks:excelsius_power_chestplate)item(cataclysm_spellbooks:excelsius_resist_chestplate)item(cataclysm_spellbooks:excelsius_speed_chestplate))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 5.80d
+			y: 5.63d
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "salt": 14325760,
+    "distance": 120,
+    "spread": 16,
+    "count": 40,
+    "preferred_biomes": "minecraft:lush_caves"
+  },
+  "structures": [
+    {
+      "structure": "cataclysm:amethyst_nest",
+      "weight": 1
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ]
+}

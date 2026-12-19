@@ -1,0 +1,138 @@
+{
+ "brawler": {
+  "x": 0,
+  "y": 70,
+  "definition": "brawler",
+  "root": true
+ },
+ "tough_hide": {
+  "x": 0,
+  "y": 18,
+  "definition": "tough_hide"
+ },
+ "quick_hand": {
+  "x": -85,
+  "y": 18,
+  "definition": "quick_hand"
+ },
+ "keen_edge": {
+  "x": -170,
+  "y": 18,
+  "definition": "keen_edge"
+ },
+ "steady_draw": {
+  "x": 85,
+  "y": 18,
+  "definition": "steady_draw"
+ },
+ "sidestep": {
+  "x": 170,
+  "y": 18,
+  "definition": "sidestep"
+ },
+ "shield_wall": {
+  "x": -170,
+  "y": -24,
+  "definition": "shield_wall"
+ },
+ "bulwark": {
+  "x": -170,
+  "y": -64,
+  "definition": "bulwark"
+ },
+ "last_stand": {
+  "x": -170,
+  "y": -104,
+  "definition": "last_stand"
+ },
+ "riposte": {
+  "x": -85,
+  "y": -24,
+  "definition": "riposte"
+ },
+ "footwork": {
+  "x": -85,
+  "y": -64,
+  "definition": "footwork"
+ },
+ "duelist": {
+  "x": -85,
+  "y": -104,
+  "definition": "duelist"
+ },
+ "heavy_hand": {
+  "x": 0,
+  "y": -24,
+  "definition": "heavy_hand"
+ },
+ "weak_spot": {
+  "x": 0,
+  "y": -64,
+  "definition": "weak_spot"
+ },
+ "giant_slayer": {
+  "x": 0,
+  "y": -104,
+  "definition": "giant_slayer"
+ },
+ "sharp_arrows": {
+  "x": 85,
+  "y": -24,
+  "definition": "sharp_arrows"
+ },
+ "fletcher": {
+  "x": 85,
+  "y": -64,
+  "definition": "fletcher"
+ },
+ "eagle_eye": {
+  "x": 85,
+  "y": -104,
+  "definition": "eagle_eye"
+ },
+ "soft_soles": {
+  "x": 170,
+  "y": -24,
+  "definition": "soft_soles"
+ },
+ "slip_away": {
+  "x": 170,
+  "y": -64,
+  "definition": "slip_away"
+ },
+ "shadow": {
+  "x": 170,
+  "y": -104,
+  "definition": "shadow"
+ },
+ "arcane_edge": {
+  "x": -170,
+  "y": 58,
+  "definition": "arcane_edge"
+ },
+ "blade_focus": {
+  "x": -170,
+  "y": 98,
+  "definition": "blade_focus"
+ },
+ "battlemage": {
+  "x": -170,
+  "y": 138,
+  "definition": "battlemage"
+ },
+ "devotion": {
+  "x": 170,
+  "y": 58,
+  "definition": "devotion"
+ },
+ "steadfast": {
+  "x": 170,
+  "y": 98,
+  "definition": "steadfast"
+ },
+ "paladin": {
+  "x": 170,
+  "y": 138,
+  "definition": "paladin"
+ }
+}

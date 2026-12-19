@@ -1,25 +1,22 @@
 {
- "neoforge:conditions": [
-  {
-   "type": "neoforge:mod_loaded",
-   "modid": "cataclysm"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "structures": [
+    {
+      "structure": "cataclysm:sunken_city",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "salt": 1673928450,
+    "distance": 120,
+    "spread": 8,
+    "count": 16,
+    "preferred_biomes": "#cataclysm:has_structure/sunken_city_biomes"
   }
- ],
- "structures": [
-  {
-   "structure": "cataclysm:sunken_city",
-   "weight": 1
-  }
- ],
- "placement": {
-  "type": "cataclysm:cataclysm_random_spread",
-  "salt": 1673928450,
-  "spacing": 30,
-  "separation": 20,
-  "spread_type": "triangular",
-  "super_exclusion_zone": {
-   "chunk_count": 10,
-   "other_set": "#cataclysm:sunken_city_avoid"
-  }
- }
 }

@@ -1,0 +1,63 @@
+{
+ "binder": {
+  "x": 0,
+  "y": 70,
+  "definition": "binder",
+  "root": true
+ },
+ "old_arts": {
+  "x": 0,
+  "y": 18,
+  "definition": "old_arts"
+ },
+ "patient_call": {
+  "x": -85,
+  "y": 18,
+  "definition": "patient_call"
+ },
+ "deep_reserve": {
+  "x": -170,
+  "y": 18,
+  "definition": "deep_reserve"
+ },
+ "thick_hide": {
+  "x": 85,
+  "y": 18,
+  "definition": "thick_hide"
+ },
+ "kinship": {
+  "x": 170,
+  "y": 18,
+  "definition": "kinship"
+ },
+ "grave_call": {
+  "x": -85,
+  "y": -24,
+  "definition": "grave_call"
+ },
+ "second_servant": {
+  "x": -85,
+  "y": -64,
+  "definition": "second_servant"
+ },
+ "necromancer": {
+  "x": -85,
+  "y": -104,
+  "definition": "necromancer"
+ },
+ "watch_post": {
+  "x": 85,
+  "y": -24,
+  "definition": "watch_post"
+ },
+ "bond": {
+  "x": 85,
+  "y": -64,
+  "definition": "bond"
+ },
+ "pack_leader": {
+  "x": 85,
+  "y": -104,
+  "definition": "pack_leader"
+ }
+}

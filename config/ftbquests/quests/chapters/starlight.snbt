@@ -1,0 +1,250 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "starlight"
+	group: "5C1D3E7A90B24F68"
+	icon: {
+		id: "eternal_starlight:orb_of_prophecy"
+	}
+	id: "69377A7E2741029D"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"34CEF63D195FC33C"
+				"451877F47A7454F5"
+				"70194725A7663B28"
+				"159A0127EFBDA9D8"
+				"69C01CF3C6007B78"
+				"791ACA4D8FAA5153"
+				"76CE91D8A7E4A74F"
+				"79CCA1C81A2E4F44"
+				"1CF35CDCCEE3A179"
+				"2C47A036AF85B9DC"
+				"535D873834CB41E9"
+			]
+			icon: {
+				id: "eternal_starlight:chiseled_voidstone"
+			}
+			id: "695A2FF15AA71E50"
+			min_required_dependencies: 1
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "4415086E204C1FA5"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "4A79F7718D665752"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "284EAD4464C4BFE8"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					command: "/advancement grant @a only arcanecreation:starlight_access"
+					elevate_perms: true
+					id: "7293059997205543"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6CD2457DC7CB5235"
+					structure: "#eternal_starlight:portal_ruins"
+					type: "structure"
+				}
+			]
+			x: -2.40d
+			y: -0.70d
+		}
+		{
+			dependencies: [
+				"695A2FF15AA71E50"
+			]
+			id: "7DA4180E1CB23C41"
+			rewards: [
+				{
+					id: "3E3C0A829AD14958"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3B6C95E04A121E70"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B6F1D107200A6B3"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					id: "4BCE9D0CA8F2DC78"
+					item: {
+						count: 1
+						id: "eternal_starlight:orb_of_prophecy"
+					}
+					type: "item"
+				}
+			]
+			x: -0.80d
+			y: -0.70d
+		}
+		{
+			dependencies: [
+				"695A2FF15AA71E50"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "eternal_starlight:book"
+			}
+			id: "6C2976FEA8E5599D"
+			optional: true
+			rewards: [
+				{
+					id: "27852CA0D23067AA"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "eternal_starlight:challenge_gatekeeper"
+					criterion: ""
+					id: "4D68E200CCCD3FCC"
+					type: "advancement"
+				}
+			]
+			x: -0.80d
+			y: 0.70d
+		}
+		{
+			dependencies: [
+				"7DA4180E1CB23C41"
+			]
+			icon: {
+				id: "eternal_starlight:chiseled_voidstone"
+			}
+			id: "1E9A82EC578E243A"
+			rewards: [
+				{
+					id: "354939A200E149B6"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3BDB54143BF0C3F2"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6BC00DCE5CD4DA28"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					advancement: "eternal_starlight:enter_starlight"
+					criterion: ""
+					id: "10E920105647653A"
+					type: "advancement"
+				}
+			]
+			x: 0.80d
+			y: -0.70d
+		}
+		{
+			dependencies: [
+				"1E9A82EC578E243A"
+			]
+			id: "11F686528E90AB21"
+			rewards: [
+				{
+					id: "2B518EBA0B586E2D"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "53D3AF41937B8FD2"
+					item: {
+						count: 1
+						id: "eternal_starlight:deepsilver_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.80d
+			y: 0.70d
+		}
+		{
+			dependencies: [
+				"1E9A82EC578E243A"
+			]
+			icon: {
+				id: "irons_spellbooks:eldritch_manuscript"
+			}
+			id: "354F28D7F8C93B01"
+			rewards: [
+				{
+					id: "3379491F3A9821CB"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3ACD58441710763C"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "227343FA42B0B0E7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					advancement: "aoc:npc/met_maelis"
+					criterion: ""
+					id: "2E8F8F98F9627B26"
+					type: "advancement"
+				}
+			]
+			x: 2.40d
+			y: -0.70d
+		}
+	]
+}

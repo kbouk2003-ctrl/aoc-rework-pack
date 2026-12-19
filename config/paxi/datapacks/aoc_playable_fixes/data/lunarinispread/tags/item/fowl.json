@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "kaleidoscope_cookery:yakitori",
+      "required": false
+    },
+    "kaleidoscope_cookery:spicy_chicken"
+  ]
+}

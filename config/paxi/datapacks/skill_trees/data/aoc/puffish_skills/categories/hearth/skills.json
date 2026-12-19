@@ -1,0 +1,44 @@
+{
+ "big_bites": {
+  "x": -80,
+  "y": 120,
+  "definition": "big_bites",
+  "root": true
+ },
+ "thirsty": {
+  "x": -80,
+  "y": 72,
+  "definition": "thirsty"
+ },
+ "hearty_meals": {
+  "x": -80,
+  "y": 24,
+  "definition": "hearty_meals"
+ },
+ "shared_table": {
+  "x": -80,
+  "y": -28,
+  "definition": "shared_table"
+ },
+ "steady_hands": {
+  "x": 80,
+  "y": 120,
+  "definition": "steady_hands",
+  "root": true
+ },
+ "long_reach": {
+  "x": 80,
+  "y": 72,
+  "definition": "long_reach"
+ },
+ "good_deal": {
+  "x": 80,
+  "y": 24,
+  "definition": "good_deal"
+ },
+ "master_builder": {
+  "x": 80,
+  "y": -28,
+  "definition": "master_builder"
+ }
+}

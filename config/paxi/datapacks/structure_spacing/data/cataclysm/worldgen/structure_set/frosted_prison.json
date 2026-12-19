@@ -1,24 +1,22 @@
 {
- "neoforge:conditions": [
-  {
-   "type": "neoforge:mod_loaded",
-   "modid": "cataclysm"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "structures": [
+    {
+      "structure": "cataclysm:frosted_prison",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "salt": 1577172143,
+    "distance": 120,
+    "spread": 8,
+    "count": 16,
+    "preferred_biomes": "#cataclysm:has_structure/frosted_prison_biomes"
   }
- ],
- "structures": [
-  {
-   "structure": "cataclysm:frosted_prison",
-   "weight": 1
-  }
- ],
- "placement": {
-  "type": "cataclysm:cataclysm_random_spread",
-  "salt": 5872139439,
-  "spacing": 16,
-  "separation": 10,
-  "super_exclusion_zone": {
-   "chunk_count": 10,
-   "other_set": "#cataclysm:frosted_prison_avoid"
-  }
- }
 }

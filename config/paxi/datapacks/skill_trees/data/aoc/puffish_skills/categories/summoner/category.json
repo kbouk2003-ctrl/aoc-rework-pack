@@ -1,0 +1,20 @@
+{
+ "title": "Summoner",
+ "description": "Earn points when your summons and minions kill mobs, and by taming animals. You can spend 28 points over all twelve trees together. Hold Shift on a skill for exact numbers.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:vex_armor_trim_smithing_template"
+  }
+ },
+ "background": "minecraft:textures/block/prismarine_bricks.png",
+ "spent_points_limit": 12,
+ "colors": {
+  "connections": {
+   "locked": "#8a8a8a",
+   "unlocked": "#3FA0D8",
+   "excluded": "#ff4040"
+  },
+  "points": "#3FA0D8"
+ }
+}

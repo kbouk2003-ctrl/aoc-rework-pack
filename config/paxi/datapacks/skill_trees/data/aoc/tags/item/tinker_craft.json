@@ -1,0 +1,68 @@
+{
+ "values": [
+  {
+   "id": "create:copper_backtank",
+   "required": false
+  },
+  {
+   "id": "create_sa:copper_jetpack_chestplate",
+   "required": false
+  },
+  {
+   "id": "create_sa:portable_drill",
+   "required": false
+  },
+  {
+   "id": "create_aeronautics_toolgun:magnetic_gun",
+   "required": false
+  },
+  {
+   "id": "create_flight_control:flight_control_tool_gun",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:blank_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:fire_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:ice_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:lightning_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:ender_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:holy_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:blood_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:evocation_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:nature_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cooldown_rune",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:protection_rune",
+   "required": false
+  }
+ ]
+}

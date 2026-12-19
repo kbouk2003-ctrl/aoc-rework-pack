@@ -1,0 +1,76 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nether"
+	group: "5C1D3E7A90B24F68"
+	icon: {
+		id: "naturescompass:naturescompass"
+	}
+	id: "6F48D8F074EB8F16"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"22E2E4CAE2E08266"
+			]
+			hide_dependency_lines: true
+			id: "2D658F9FFFC81681"
+			rewards: [
+				{
+					id: "1097BF0B6431B304"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "6C2597DABD0AC697"
+					item: {
+						count: 1
+						id: "netherexp:soul_slate"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "45318B7E36CDEDC7"
+					item: {
+						count: 1
+						id: "netherexp:fossil_fuel"
+					}
+					type: "item"
+				}
+			]
+			x: 6.40d
+			y: -3.40d
+		}
+		{
+			dependencies: [
+				"2D658F9FFFC81681"
+			]
+			icon: {
+				id: "netherexp:black_ice"
+			}
+			id: "34252ADBC8AECA04"
+			rewards: [
+				{
+					id: "1BD4FD89E1840239"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					biome: "netherexp:black_ice_glaciers"
+					id: "2F0AAF2ABC609F89"
+					type: "biome"
+				}
+			]
+			x: 7.70d
+			y: -3.40d
+		}
+	]
+}

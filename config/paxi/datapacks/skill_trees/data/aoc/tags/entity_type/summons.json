@@ -1,0 +1,156 @@
+{
+ "values": [
+  {
+   "id": "summoner:brood_sac",
+   "required": false
+  },
+  {
+   "id": "summoner:cinder_sprite",
+   "required": false
+  },
+  {
+   "id": "summoner:clockwork_orb",
+   "required": false
+  },
+  {
+   "id": "summoner:corvid",
+   "required": false
+  },
+  {
+   "id": "summoner:dusk_bat",
+   "required": false
+  },
+  {
+   "id": "summoner:echo_wisp",
+   "required": false
+  },
+  {
+   "id": "summoner:endwatcher",
+   "required": false
+  },
+  {
+   "id": "summoner:flinx",
+   "required": false
+  },
+  {
+   "id": "summoner:floating_blade",
+   "required": false
+  },
+  {
+   "id": "summoner:frog",
+   "required": false
+  },
+  {
+   "id": "summoner:gemini_beam",
+   "required": false
+  },
+  {
+   "id": "summoner:gemini_charger",
+   "required": false
+  },
+  {
+   "id": "summoner:grave_wisp",
+   "required": false
+  },
+  {
+   "id": "summoner:honeybee",
+   "required": false
+  },
+  {
+   "id": "summoner:hornet",
+   "required": false
+  },
+  {
+   "id": "summoner:maelstrom",
+   "required": false
+  },
+  {
+   "id": "summoner:prism_blade",
+   "required": false
+  },
+  {
+   "id": "summoner:prism_crystal",
+   "required": false
+  },
+  {
+   "id": "summoner:rift_eye",
+   "required": false
+  },
+  {
+   "id": "summoner:rime_hydra",
+   "required": false
+  },
+  {
+   "id": "summoner:sandstalker",
+   "required": false
+  },
+  {
+   "id": "summoner:slimeling",
+   "required": false
+  },
+  {
+   "id": "summoner:spark_totem",
+   "required": false
+  },
+  {
+   "id": "summoner:spearman",
+   "required": false
+  },
+  {
+   "id": "summoner:spiderling",
+   "required": false
+  },
+  {
+   "id": "summoner:star_seed",
+   "required": false
+  },
+  {
+   "id": "summoner:star_wyrm",
+   "required": false
+  },
+  {
+   "id": "summoner:stoat",
+   "required": false
+  },
+  {
+   "id": "summoner:toad",
+   "required": false
+  },
+  {
+   "id": "summoner:turret",
+   "required": false
+  },
+  {
+   "id": "summoner:wren",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:summoned_claymore",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:summoned_polar_bear",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:summoned_rapier",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:summoned_skeleton",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:summoned_sword",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:summoned_vex",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:summoned_zombie",
+   "required": false
+  }
+ ]
+}

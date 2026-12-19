@@ -22,7 +22,7 @@
     let p = event.player, block = event.block
     if (!p) return
     // Momentum: Haste II for 5 seconds
-    if (has(p, 'aoc_sk_engineering_momentum') && block.hasTag('c:ores')) p.potionEffects.add('minecraft:haste', 100, 1, false, false)
+    if (has(p, 'aoc_sk_tech_momentum') && block.hasTag('c:ores')) p.potionEffects.add('minecraft:haste', 100, 1, false, false)
     if (has(p, 'aoc_sk_naturalist_green_fingers') && ripe(block.blockState)) grow(event.level, block.pos)
   })
   // Hive Heart: no bee picks you as a target

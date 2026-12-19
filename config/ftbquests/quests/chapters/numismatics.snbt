@@ -15,8 +15,8 @@
 			order: -1
 			rotation: 0.0d
 			width: 12.88d
-			x: 0.00d
-			y: -3.96d
+			x: -0.72d
+			y: 0.93d
 		}
 		{
 			height: 3.92d
@@ -25,8 +25,8 @@
 			order: -1
 			rotation: 0.0d
 			width: 3.55d
-			x: -4.00d
-			y: -0.21d
+			x: -4.72d
+			y: 4.68d
 		}
 		{
 			height: 7.42d
@@ -35,8 +35,8 @@
 			order: -1
 			rotation: 0.0d
 			width: 3.55d
-			x: -0.80d
-			y: 1.29d
+			x: -1.52d
+			y: 6.18d
 		}
 		{
 			height: 7.42d
@@ -45,8 +45,8 @@
 			order: -1
 			rotation: 0.0d
 			width: 3.55d
-			x: 4.00d
-			y: 1.29d
+			x: 3.28d
+			y: 6.18d
 		}
 		{
 			height: 2.92d
@@ -55,11 +55,11 @@
 			order: -1
 			rotation: 0.0d
 			width: 3.97d
-			x: 0.74d
-			y: 5.82d
+			x: 0.02d
+			y: 10.71d
 		}
 	]
-	order_index: 2
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
@@ -87,8 +87,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.80d
-			y: -3.75d
+			x: -5.52d
+			y: 1.14d
 			progression_mode: "linear"
 		}
 		{
@@ -113,8 +113,8 @@
 					type: "item"
 				}
 			]
-			x: -3.20d
-			y: -3.75d
+			x: -3.92d
+			y: 1.14d
 		}
 		{
 			dependencies: [
@@ -138,8 +138,8 @@
 					type: "item"
 				}
 			]
-			x: -1.60d
-			y: -3.75d
+			x: -2.32d
+			y: 1.14d
 		}
 		{
 			dependencies: [
@@ -163,8 +163,8 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: -3.75d
+			x: -0.72d
+			y: 1.14d
 		}
 		{
 			dependencies: [
@@ -188,8 +188,8 @@
 					type: "item"
 				}
 			]
-			x: 1.60d
-			y: -3.75d
+			x: 0.88d
+			y: 1.14d
 		}
 		{
 			dependencies: [
@@ -213,8 +213,8 @@
 					type: "item"
 				}
 			]
-			x: 3.20d
-			y: -3.75d
+			x: 2.48d
+			y: 1.14d
 		}
 		{
 			dependencies: [
@@ -238,8 +238,8 @@
 					type: "item"
 				}
 			]
-			x: 4.80d
-			y: -3.75d
+			x: 4.08d
+			y: 1.14d
 		}
 		{
 			dependencies: [
@@ -262,8 +262,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -3.20d
-			y: -0.75d
+			x: -3.92d
+			y: 4.14d
 			progression_mode: "linear"
 		}
 		{
@@ -287,8 +287,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.80d
-			y: -0.75d
+			x: -5.52d
+			y: 4.14d
 			progression_mode: "linear"
 		}
 		{
@@ -312,8 +312,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -4.80d
-			y: 0.75d
+			x: -5.52d
+			y: 5.64d
 			progression_mode: "linear"
 		}
 		{
@@ -344,8 +344,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.00d
-			y: -0.75d
+			x: -0.72d
+			y: 4.14d
 			progression_mode: "linear"
 		}
 		{
@@ -385,8 +385,8 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 0.75d
+			x: -0.72d
+			y: 5.64d
 		}
 		{
 			dependencies: [
@@ -410,8 +410,8 @@
 					type: "item"
 				}
 			]
-			x: -1.60d
-			y: 0.75d
+			x: -2.32d
+			y: 5.64d
 		}
 		{
 			dependencies: [
@@ -435,8 +435,8 @@
 					type: "item"
 				}
 			]
-			x: -1.60d
-			y: 2.25d
+			x: -2.32d
+			y: 7.14d
 		}
 		{
 			dependencies: [
@@ -459,8 +459,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.00d
-			y: 2.25d
+			x: -0.72d
+			y: 7.14d
 			progression_mode: "linear"
 		}
 		{
@@ -485,8 +485,8 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 3.75d
+			x: -0.72d
+			y: 8.64d
 		}
 		{
 			dependencies: [
@@ -526,8 +526,8 @@
 					type: "item"
 				}
 			]
-			x: 3.20d
-			y: -0.75d
+			x: 2.48d
+			y: 4.14d
 		}
 		{
 			dependencies: [
@@ -550,8 +550,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.80d
-			y: -0.75d
+			x: 4.08d
+			y: 4.14d
 			progression_mode: "linear"
 		}
 		{
@@ -575,8 +575,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.80d
-			y: 0.75d
+			x: 4.08d
+			y: 5.64d
 			progression_mode: "linear"
 		}
 		{
@@ -600,8 +600,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 3.20d
-			y: 0.75d
+			x: 2.48d
+			y: 5.64d
 			progression_mode: "linear"
 		}
 		{
@@ -632,8 +632,8 @@
 					type: "item"
 				}
 			]
-			x: 4.80d
-			y: 2.25d
+			x: 4.08d
+			y: 7.14d
 		}
 		{
 			dependencies: [
@@ -657,8 +657,8 @@
 					type: "item"
 				}
 			]
-			x: 3.20d
-			y: 2.25d
+			x: 2.48d
+			y: 7.14d
 		}
 		{
 			dependencies: [
@@ -697,8 +697,8 @@
 					type: "item"
 				}
 			]
-			x: 3.20d
-			y: 3.75d
+			x: 2.48d
+			y: 8.64d
 		}
 		{
 			dependencies: [
@@ -755,8 +755,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 6.27d
-			y: -3.96d
+			x: 5.55d
+			y: 0.93d
 		}
 		{
 			dependencies: [
@@ -809,8 +809,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -3.28d
-			y: 0.67d
+			x: -4.00d
+			y: 5.56d
 		}
 		{
 			dependencies: [
@@ -866,8 +866,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -1.28d
-			y: 3.67d
+			x: -2.00d
+			y: 8.56d
 		}
 		{
 			dependencies: [
@@ -924,8 +924,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.72d
-			y: 3.67d
+			x: 4.00d
+			y: 8.56d
 		}
 		{
 			dependencies: [
@@ -1005,8 +1005,70 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.74d
-			y: 5.97d
+			x: 0.02d
+			y: 10.86d
+		}
+		{
+			dependencies: [
+				"220D03EF87821AB8"
+			]
+			id: "2C770179FF6B1F73"
+			rewards: [
+				{
+					id: "3CA4E126998F92EC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "4F66B5AC2BDD1582"
+					item: {
+						count: 1
+						id: "trading_floor:trading_depot"
+					}
+					type: "item"
+				}
+			]
+			x: -0.75d
+			y: 14.16d
+		}
+		{
+			dependencies: [
+				"326BB81BA22F0E4E"
+			]
+			icon: {
+				id: "create:electron_tube"
+			}
+			id: "220D03EF87821AB8"
+			tasks: [
+				{
+					id: "25D4923AEC30798D"
+					item: {
+						count: 1
+						id: "create:depot"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5903862DF6D39AC8"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+			]
+			x: 0.75d
+			y: 15.66d
+			rewards: [
+				{
+					id: "6B08B3306248D340"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 		}
 	]
 }

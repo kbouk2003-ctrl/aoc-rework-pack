@@ -1,0 +1,19 @@
+{
+  PresetMetadata:{author:"Arcane Creation",category:"Arcane Creation",created:1797600000000L,description:"Fighter. By the archer post.",entityTypeId:"easy_npc:humanoid",modified:1797600000000L,name:"Brauman",variantType:"KNIGHT_01",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}],ON_DISTANCE_CLOSE:[{Msg:{T:4b,Texts:["Guarding. That's the job. Guarding what? ...Yes."]},Type:"MESSAGE"}]}},
+    ArmorItems:[{},{},{},{}],
+    CustomName:"{\"color\": \"#E8B04B\", \"text\": \"Brauman\"}",
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Cmd:"vaults",Type:"OPEN_NAMED_DIALOG"}],Conditions:[{Name:"aoc:tier/t2",Type:"ADVANCEMENT"}],Label:"vaults",Name:"Rift Vaults?"}],Label:"main",Name:"Brauman",Priority:0,Conditions:[{Type:"FALLBACK"}],Texts:[{Text:"Guarding. That's the job. Guarding what? ...Yes."}]},{Label:"vaults",Name:"Rift Vaults",Priority:-1,Texts:[{Text:"Rift Vaults. Key goes in, door opens. Why? Unknown. Inside: monsters, chests. I hit the monsters. Salvage board pays in keys. Pell went in one. Wren won't talk about it."}]}],Type:"CUSTOM"},
+    CustomNameVisible:1b,
+    EasyNPCVersion:3,
+    EntityAttribute:{CanBeHitByProjectile:0b,CanBeLeashed:0b,CanUseNetherPortal:0b,IsAttackableByMonsters:0b,IsAttackableByPlayers:0b,IsInvulnerable:1b,IsPushable:0b,PushEntities:0b},
+    HandItems:[{},{}],
+    Invulnerable:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    PersistenceRequired:1b,
+    SkinData:{Name:"KNIGHT_01"},
+    VariantType:"KNIGHT_01",
+    id:"easy_npc:humanoid"
+  }
+}

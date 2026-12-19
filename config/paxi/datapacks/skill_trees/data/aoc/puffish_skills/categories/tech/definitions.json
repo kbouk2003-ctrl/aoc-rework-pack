@@ -1,0 +1,286 @@
+{
+ "hands_on": {
+  "title": "Hands On",
+  "description": "Break blocks 4% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:cogwheel"
+   }
+  },
+  "frame": "goal",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tech_hands_on"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tech\",s:\"hands_on\"}"
+    }
+   }
+  ]
+ },
+ "long_arm": {
+  "title": "Long Arm",
+  "description": "Reach blocks 0.5 further",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:brass_hand"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tech_long_arm"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.5,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tech\",s:\"long_arm\"}"
+    }
+   }
+  ]
+ },
+ "sure_step": {
+  "title": "Sure Step",
+  "description": "Walk up full blocks without jumping",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:andesite_casing"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tech_sure_step"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.step_height",
+     "value": 0.4,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tech\",s:\"sure_step\"}"
+    }
+   }
+  ]
+ },
+ "steady_feet": {
+  "title": "Steady Feet",
+  "description": "Sneak 20% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:scaffolding"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tech_steady_feet"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "value": 0.2,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tech\",s:\"steady_feet\"}"
+    }
+   }
+  ]
+ },
+ "quick_pick": {
+  "title": "Quick Pick",
+  "description": "Break blocks 6% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_pickaxe"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tech_quick_pick"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.06,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tech\",s:\"quick_pick\"}"
+    }
+   }
+  ]
+ },
+ "blast_shield": {
+  "title": "Blast Shield",
+  "description": "Explosions push you 30% less",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:tnt"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tech_blast_shield"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.explosion_knockback_resistance",
+     "value": 0.3,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tech\",s:\"blast_shield\"}"
+    }
+   }
+  ]
+ },
+ "sharp_bits": {
+  "title": "Sharp Bits",
+  "description": "Break blocks 6% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:mechanical_drill"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tech_sharp_bits"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.06,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tech\",s:\"sharp_bits\"}"
+    }
+   }
+  ]
+ },
+ "momentum": {
+  "title": {
+   "text": "Momentum",
+   "color": "#DB5239"
+  },
+  "description": "Every ore you mine makes you mine faster for a moment",
+  "extra_description": "Haste II for 5 seconds: 40% faster digging. Each ore starts the 5 seconds again.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:precision_mechanism"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tech_momentum"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tech\",s:\"momentum\"}"
+    }
+   }
+  ]
+ }
+}

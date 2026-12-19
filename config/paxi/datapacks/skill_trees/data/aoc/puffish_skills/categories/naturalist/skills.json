@@ -1,118 +1,93 @@
 {
  "green_thumb": {
   "x": 0,
-  "y": 139,
+  "y": 70,
   "definition": "green_thumb",
   "root": true
  },
  "deep_roots": {
   "x": 0,
-  "y": 92,
+  "y": 18,
   "definition": "deep_roots"
  },
- "swimmer": {
-  "x": -74,
-  "y": 76,
-  "definition": "swimmer"
- },
- "lucky_hook": {
-  "x": -148,
-  "y": 58,
-  "definition": "lucky_hook"
- },
- "pearl_diver": {
-  "x": -120,
-  "y": 112,
-  "definition": "pearl_diver"
- },
- "master_angler": {
-  "x": -222,
-  "y": 36,
-  "definition": "master_angler"
- },
- "herb_lore": {
-  "x": -50,
-  "y": 30,
-  "definition": "herb_lore"
- },
- "long_scythe": {
-  "x": -100,
-  "y": -18,
-  "definition": "long_scythe"
- },
- "keen_eye": {
-  "x": -126,
-  "y": 18,
-  "definition": "keen_eye"
- },
- "green_fingers": {
-  "x": -158,
-  "y": -66,
-  "definition": "green_fingers"
- },
  "calm_hands": {
-  "x": 0,
-  "y": 32,
+  "x": -85,
+  "y": 18,
   "definition": "calm_hands"
  },
- "thick_gloves": {
-  "x": 0,
-  "y": -32,
-  "definition": "thick_gloves"
- },
  "pollen": {
-  "x": -52,
-  "y": -62,
+  "x": -170,
+  "y": 18,
   "definition": "pollen"
  },
- "bee_line": {
-  "x": 52,
-  "y": -62,
-  "definition": "bee_line"
- },
- "hive_heart": {
-  "x": 0,
-  "y": -100,
-  "definition": "hive_heart"
- },
  "good_rider": {
-  "x": 50,
-  "y": 30,
+  "x": 85,
+  "y": 18,
   "definition": "good_rider"
  },
+ "lucky_hook": {
+  "x": 170,
+  "y": 18,
+  "definition": "lucky_hook"
+ },
+ "bee_line": {
+  "x": -170,
+  "y": -24,
+  "definition": "bee_line"
+ },
+ "thick_gloves": {
+  "x": -170,
+  "y": -64,
+  "definition": "thick_gloves"
+ },
+ "hive_heart": {
+  "x": -170,
+  "y": -104,
+  "definition": "hive_heart"
+ },
  "good_shepherd": {
-  "x": 100,
-  "y": -18,
+  "x": -85,
+  "y": -24,
   "definition": "good_shepherd"
  },
  "better_rider": {
-  "x": 126,
-  "y": 18,
+  "x": -85,
+  "y": -64,
   "definition": "better_rider"
  },
- "pack_leader": {
-  "x": 158,
-  "y": -66,
-  "definition": "pack_leader"
+ "trail_boss": {
+  "x": -85,
+  "y": -104,
+  "definition": "trail_boss"
  },
- "big_bites": {
-  "x": 74,
-  "y": 76,
-  "definition": "big_bites"
+ "long_scythe": {
+  "x": 85,
+  "y": -24,
+  "definition": "long_scythe"
  },
- "hearty_meals": {
-  "x": 148,
-  "y": 58,
-  "definition": "hearty_meals"
+ "herb_lore": {
+  "x": 85,
+  "y": -64,
+  "definition": "herb_lore"
  },
- "thirsty": {
-  "x": 120,
-  "y": 112,
-  "definition": "thirsty"
+ "green_fingers": {
+  "x": 85,
+  "y": -104,
+  "definition": "green_fingers"
  },
- "shared_table": {
-  "x": 222,
-  "y": 36,
-  "definition": "shared_table"
+ "tonic": {
+  "x": 170,
+  "y": -24,
+  "definition": "tonic"
+ },
+ "antidote": {
+  "x": 170,
+  "y": -64,
+  "definition": "antidote"
+ },
+ "apothecary": {
+  "x": 170,
+  "y": -104,
+  "definition": "apothecary"
  }
 }

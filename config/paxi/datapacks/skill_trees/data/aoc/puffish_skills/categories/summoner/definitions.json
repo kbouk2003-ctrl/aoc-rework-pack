@@ -1,0 +1,450 @@
+{
+ "binder": {
+  "title": "Binder",
+  "description": "Everything you summon hits 5% harder",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:evocation_rune"
+   }
+  },
+  "frame": "goal",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_summoner_binder"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:summon_damage",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:summoner\",s:\"binder\"}"
+    }
+   }
+  ]
+ },
+ "old_arts": {
+  "title": "Old Arts",
+  "description": "Evocation spells are 8% stronger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:emerald"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_summoner_old_arts"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:evocation_spell_power",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:summoner\",s:\"old_arts\"}"
+    }
+   }
+  ]
+ },
+ "patient_call": {
+  "title": "Patient Call",
+  "description": "Spell cooldowns are 4% shorter",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:clock"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_summoner_patient_call"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cooldown_reduction",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:summoner\",s:\"patient_call\"}"
+    }
+   }
+  ]
+ },
+ "deep_reserve": {
+  "title": "Deep Reserve",
+  "description": "Get 5% more max mana",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lapis_lazuli"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_summoner_deep_reserve"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:summoner\",s:\"deep_reserve\"}"
+    }
+   }
+  ]
+ },
+ "thick_hide": {
+  "title": "Thick Hide",
+  "description": "Get 1 armor",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:turtle_helmet"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_summoner_thick_hide"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:summoner\",s:\"thick_hide\"}"
+    }
+   }
+  ]
+ },
+ "kinship": {
+  "title": "Kinship",
+  "description": "Get 5% more experience",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bone"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_summoner_kinship"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:summoner\",s:\"kinship\"}"
+    }
+   }
+  ]
+ },
+ "grave_call": {
+  "title": "Grave Call",
+  "description": "Everything you summon hits 5% harder",
+  "extra_description": "Necromancer. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:skeleton_skull"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_summoner_grave_call"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:summon_damage",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:summoner\",s:\"grave_call\"}"
+    }
+   }
+  ]
+ },
+ "second_servant": {
+  "title": "Second Servant",
+  "description": "You can keep one more minion",
+  "extra_description": "Necromancer.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:zombie_head"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_summoner_second_servant"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "summoner:minion_slots",
+     "value": 1,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:summoner\",s:\"second_servant\"}"
+    }
+   }
+  ]
+ },
+ "necromancer": {
+  "title": {
+   "text": "Necromancer",
+   "color": "#3FA0D8"
+  },
+  "description": "Everything you summon hits 25% harder",
+  "extra_description": "Necromancer. Iron's summon damage. It works for all summon spells, and for Summoner's Covenant minions and sentries.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wither_skeleton_skull"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_summoner_necromancer"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:summon_damage",
+     "value": 0.25,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:summoner\",s:\"necromancer\"}"
+    }
+   }
+  ]
+ },
+ "watch_post": {
+  "title": "Watch Post",
+  "description": "You can keep one more sentry",
+  "extra_description": "Familiar Keeper. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:target"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_summoner_watch_post"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "summoner:sentry_slots",
+     "value": 1,
+     "operation": "add_value"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:summoner\",s:\"watch_post\"}"
+    }
+   }
+  ]
+ },
+ "bond": {
+  "title": "Bond",
+  "description": "Healing is 5% stronger",
+  "extra_description": "Familiar Keeper.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cookie"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_summoner_bond"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:summoner\",s:\"bond\"}"
+    }
+   }
+  ]
+ },
+ "pack_leader": {
+  "title": {
+   "text": "Pack Leader",
+   "color": "#3FA0D8"
+  },
+  "description": "Hit something and your own animals near you fight harder",
+  "extra_description": "Familiar Keeper. Your 6 nearest tamed animals and minions within 16 blocks get Strength I and Speed I for 6 seconds.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wolf_armor"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_summoner_pack_leader"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:summoner\",s:\"pack_leader\"}"
+    }
+   }
+  ]
+ }
+}

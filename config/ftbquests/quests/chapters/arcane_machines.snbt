@@ -4,7 +4,7 @@
 	filename: "arcane_machines"
 	group: "3007F5F02BA780CD"
 	icon: {
-		id: "runicforge:forge_core"
+		id: "arcanecreation:forge_core"
 	}
 	id: "4290E6CDBECA259C"
 	images: [
@@ -79,12 +79,12 @@
 			y: 10.37d
 		}
 	]
-	order_index: 4
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
 			icon: {
-				id: "runicforge:forge_core"
+				id: "arcanecreation:forge_core"
 			}
 			id: "7DC1277C297B0706"
 			progression_mode: "flexible"
@@ -169,7 +169,7 @@
 					id: "1736190C0AF27E5A"
 					item: {
 						count: 1
-						id: "runicforge:crucible_core"
+						id: "arcanecreation:crucible_core"
 					}
 					type: "item"
 				}
@@ -182,7 +182,7 @@
 				"29D743FE8EE6FBA4"
 			]
 			icon: {
-				id: "runicforge:crucible_core"
+				id: "arcanecreation:crucible_core"
 			}
 			id: "1A7A2C1AE7276701"
 			progression_mode: "flexible"
@@ -329,7 +329,7 @@
 					id: "2319BB5C780E0BB4"
 					item: {
 						count: 1
-						id: "runicforge:spire_core"
+						id: "arcanecreation:spire_core"
 					}
 					type: "item"
 				}
@@ -342,7 +342,7 @@
 				"2E5CDD213998963D"
 			]
 			icon: {
-				id: "runicforge:spire_core"
+				id: "arcanecreation:spire_core"
 			}
 			id: "26FB7DF0F23FC8E7"
 			progression_mode: "flexible"
@@ -526,7 +526,7 @@
 					id: "273AFB07B0F67043"
 					item: {
 						count: 1
-						id: "runicforge:reactor_core"
+						id: "arcanecreation:reactor_core"
 					}
 					type: "item"
 				}
@@ -539,7 +539,7 @@
 				"1FDBDC3EF3D848FF"
 			]
 			icon: {
-				id: "runicforge:reactor_core"
+				id: "arcanecreation:reactor_core"
 			}
 			id: "6E5CE76A488E8B72"
 			progression_mode: "flexible"
@@ -656,7 +656,7 @@
 					id: "39824657AF772C2D"
 					item: {
 						count: 1
-						id: "runicforge:accelerator_core"
+						id: "arcanecreation:accelerator_core"
 					}
 					type: "item"
 				}
@@ -669,7 +669,7 @@
 				"2FE65EE457EA2340"
 			]
 			icon: {
-				id: "runicforge:accelerator_core"
+				id: "arcanecreation:accelerator_core"
 			}
 			id: "5488510F689156B3"
 			progression_mode: "flexible"
@@ -857,7 +857,7 @@
 					id: "5AE2B97D793233FE"
 					item: {
 						count: 1
-						id: "runicforge:forge_core"
+						id: "arcanecreation:forge_core"
 					}
 					type: "item"
 				}
@@ -870,7 +870,7 @@
 				"3DB3A526C7E2C12B"
 			]
 			icon: {
-				id: "runicforge:forge_core"
+				id: "arcanecreation:forge_core"
 			}
 			id: "2DF30E517EB5D54B"
 			progression_mode: "flexible"
@@ -1087,7 +1087,7 @@
 					id: "21FA50D1A4137BB8"
 					item: {
 						count: 1
-						id: "runicforge:pentagram_core"
+						id: "arcanecreation:pentagram_core"
 					}
 					type: "item"
 				}
@@ -1100,7 +1100,7 @@
 				"24FE44E00EE37C9C"
 			]
 			icon: {
-				id: "runicforge:pentagram_core"
+				id: "arcanecreation:pentagram_core"
 			}
 			id: "5C9D07D720B1D93B"
 			progression_mode: "flexible"

@@ -11,19 +11,20 @@
   let TIERS = {
     2: { tech: ['create:brass_ingot', 'justdirethings:ferricore_ingot', 'createpropulsion:platinum_ingot'],
       magic: ['irons_spellbooks:arcane_ingot', 'forbidden_arcanus:arcane_crystal'],
-      found: ['apotheosis:timeworn_fabric', 'twilightforest:ironwood_ingot', 'aether:zanite_gemstone', 'undergarden:cloggrum_ingot'] },
+      found: ['apotheosis:timeworn_fabric'] },
     3: { tech: ['petrochem:steel_ingot', 'justdirethings:blazegold_ingot', 'createcraftedbeginning:airtight_sheet_block'],
       magic: ['forbidden_arcanus:deorum_ingot', 'tempad:time_steel'],
-      found: ['apotheosis:luminous_crystal_shard', 'twilightforest:steeleaf_ingot', 'undergarden:froststeel_ingot', 'twilightforest:naga_scale', 'cataclysm:ancient_metal_ingot'] },
+      found: ['apotheosis:luminous_crystal_shard', 'cataclysm:ancient_metal_ingot', 'aether:zanite_gemstone', 'deep_aether:skyjade', 'aether:enchanted_gravitite'] },
     4: { tech: ['petrochem:plastic_bucket', 'createcraftedbeginning:end_alloy_block', 'createcasing:chorium_ingot'],
       magic: ['irons_spellbooks:mithril_ingot', 'forbidden_arcanus:obsidiansteel_ingot'],
-      found: ['apotheosis:arcane_sands', 'minecraft:echo_shard', 'twilightforest:knightmetal_ingot', 'undergarden:forgotten_ingot', 'twilightforest:fiery_ingot', 'cataclysm:cursium_ingot', 'cataclysm:essence_of_the_storm', 'eternal_starlight:deepsilver_ingot', 'eternal_starlight:aethersent_ingot', 'eternal_starlight:thermal_springstone_ingot', 'eternal_starlight:glacite_shard', 'eternal_starlight:amaramber_ingot', 'eternal_starlight:thioquartz_shard', 'hazennstuff:chlorophyte_ingot', 'hazennstuff:dreadstone', 'hazennstuff:solar_core'] },
+      found: ['apotheosis:arcane_sands', 'minecraft:echo_shard', 'undergarden:forgotten_ingot', 'cataclysm:cursium_ingot', 'cataclysm:essence_of_the_storm', 'hazennstuff:chlorophyte_ingot', 'hazennstuff:dreadstone', 'hazennstuff:solar_core', 'undergarden:cloggrum_ingot', 'undergarden:froststeel_ingot', 'undergarden:utherium_crystal'] },
     5: { tech: ['justdirethings:celestigem_block', 'create_riftborne:noctite_ingot'],
       magic: ['forbidden_arcanus:stellarite_piece'],
-      found: ['apotheosis:godforged_pearl', 'cataclysm:witherite_block', 'deeperdarker:soul_crystal', 'cataclysm:abyssal_egg', 'eternal_starlight:golem_steel_ingot', 'eternal_starlight:unrealium_ingot'] },
+      found: ['apotheosis:godforged_pearl', 'cataclysm:witherite_block', 'deeperdarker:soul_crystal', 'cataclysm:abyssal_egg', 'deeperdarker:resonarium', 'deeperdarker:warden_carapace'] },
     6: { tech: ['justdirethings:eclipsealloy_block', 'create:shadow_steel', 'create:refined_radiance'],
       magic: ['forbidden_arcanus:eternal_stella'],
-      found: ['irons_spellbooks:pyrium_ingot', 'discerning_the_eldritch:starmetal_ingot', 'cataclysm:ignitium_ingot', 'cataclysm:monstrous_horn', 'cataclysm:sandstorm_in_a_bottle'] }
+      found: ['irons_spellbooks:pyrium_ingot', 'discerning_the_eldritch:starmetal_ingot', 'cataclysm:ignitium_ingot', 'cataclysm:monstrous_horn', 'cataclysm:sandstorm_in_a_bottle',
+        'eternal_starlight:deepsilver_ingot', 'eternal_starlight:aethersent_ingot', 'eternal_starlight:thermal_springstone_ingot', 'eternal_starlight:glacite_shard', 'eternal_starlight:amaramber_ingot', 'eternal_starlight:thioquartz_shard', 'eternal_starlight:golem_steel_ingot', 'eternal_starlight:unrealium_ingot'] }
   }
   let GROUPS = { tech: ['tech'], magic: ['magic'], found: ['found'], any: ['tech', 'magic'], not_tech: ['magic', 'found'], not_magic: ['tech', 'found'] }
   AOC.tiers = TIERS
@@ -56,7 +57,7 @@
   }
   // Our own mod makes the Dark Nether Star in its forge. Without the mod nothing below that uses the star changes.
   let STAR = 'forbidden_arcanus:dark_nether_star'
-  let hasStar = ['runicforge', 'create', 'forbidden_arcanus', 'justdirethings'].every(m => Platform.isLoaded(m))
+  let hasStar = ['arcanecreation', 'create', 'forbidden_arcanus', 'justdirethings'].every(m => Platform.isLoaded(m))
   let T = (name, mods, fn) => AOC.recipes('tiers: ' + name, mods, fn)
 
   // Tier 3
@@ -154,10 +155,9 @@
   T('soulscraft sets', ['soulscraft_tarnished_legacy'], e => {
     let S = 'soulscraft_tarnished_legacy:'
     // set, tier, dimension material, the letter of the plain ingredient it replaces in helmet/legs/boots
-    let SETS = [['night_rider', 2, 'aether:zanite_gemstone', 'S'], ['ronin', 2, 'aether:ambrosium_shard', 'S'],
-      ['tree_sentinel', 3, 'twilightforest:steeleaf_ingot', 'S'], ['crucible_knight_variant', 3, 'undergarden:froststeel_ingot', 'S'],
-      ['crucible_knight', 4, 'undergarden:forgotten_ingot', 'S'], ['blaidd', 4, 'twilightforest:knightmetal_ingot', 'S'],
-      ['malenia', 4, 'twilightforest:fiery_ingot', 'S'], ['black_knife', 4, 'minecraft:echo_shard', 'S'],
+    let SETS = [['night_rider', 2, 'minecraft:phantom_membrane', 'S'], ['ronin', 2, 'minecraft:bamboo', 'S'],
+      ['tree_sentinel', 3, 'deep_aether:skyjade', 'S'], ['blaidd', 4, 'undergarden:froststeel_ingot', 'S'],
+      ['malenia', 4, 'undergarden:utherium_crystal', 'S'], ['black_knife', 4, 'minecraft:echo_shard', 'S'],
       ['radahn', 5, 'minecraft:shulker_shell', 'I'], ['maliketh', 6, 'deeperdarker:soul_crystal', 'S']]
     SETS.forEach(s => {
       let set = s[0], tier = s[1], X = { item: s[2] }, k = s[3]
@@ -169,20 +169,34 @@
       ;['helmet', 'leggings', 'boots'].forEach(p => AOC.gate(e, S + set + '_' + p, j => { j.key[k] = X }))
       AOC.expect('T' + tier, 2, [S + set + '_chestplate'])
     })
+    // Steamwright Bulwark and Strider (Kole, Dec 18): the two Crucible Knight sets are Runesmith sets now, tech T4, made and not found.
+    // No relic: 1 Undergarden Forgotten Ingot takes its place. Bulwark is mostly steel, Strider mostly brass.
+    let STEEL = { tag: 'c:ingots/steel' }, BRASS = { item: 'create:brass_ingot' }, FORGOTTEN = { item: 'undergarden:forgotten_ingot' }
+    ;[['crucible_knight', STEEL, BRASS], ['crucible_knight_variant', BRASS, STEEL]].forEach(s => {
+      let key = () => ({ M: s[1], R: FORGOTTEN, S: s[2] }) // the mod's letters: M plain metal, R relic, S the odd one
+      loose(e, S + s[0] + '_chestplate', 4, 'tech', ['# #', 'MRM', '#S#'], ['+ *', 'MRM', 'MSM'], j => { j.key = key() })
+      ;['helmet', 'leggings', 'boots'].forEach(p => AOC.gate(e, S + s[0] + '_' + p, j => { j.key = key() }))
+      AOC.expect('T4', 2, [S + s[0] + '_chestplate'])
+    })
     // weapon, tier, dimension material, alone, together (letters: the mod's own; X = dimension material, Q = Soul in a Bottle)
-    let W = [['night_rider_glaive', 2, 'aether:zanite_gemstone', ['#IX', '#RI', 'B##'], ['+IX', '*RI', 'B  ']],
-      ['tree_sentinel_halberd', 3, 'twilightforest:steeleaf_ingot', ['#GX', '#RG', 'B##'], ['+GX', '*RG', 'B  ']],
-      ['tree_sentinel_shield', 3, 'twilightforest:steeleaf_ingot', ['#X#', 'GRG', '#G#'], ['+X*', 'GRG', ' G ']],
+    let W = [['night_rider_glaive', 2, 'minecraft:phantom_membrane', ['#IX', '#RI', 'B##'], ['+IX', '*RI', 'B  ']],
+      ['tree_sentinel_halberd', 3, 'deep_aether:skyjade', ['#GX', '#RG', 'B##'], ['+GX', '*RG', 'B  ']],
+      ['tree_sentinel_shield', 3, 'deep_aether:skyjade', ['#X#', 'GRG', '#G#'], ['+X*', 'GRG', ' G ']],
       ['crucible_greatsword', 4, 'undergarden:forgotten_ingot', ['#N#', 'RNX', 'B##'], ['+NG', 'RNX', 'BG*']],
       ['crucible_shield', 4, 'undergarden:forgotten_ingot', ['#N#', 'GRX', '#G#'], ['+N*', 'GRX', ' G ']],
-      ['blaidd_royal_greatsword', 4, 'twilightforest:knightmetal_ingot', ['#D#', '#RD', 'BX#'], ['+DD', 'IRD', 'BX*']],
-      ['nagakiba', 4, 'twilightforest:knightmetal_ingot', ['#QD', '#I#', 'B#X'], ['+QD', '*I ', 'B X']],
+      ['blaidd_royal_greatsword', 4, 'undergarden:froststeel_ingot', ['#D#', '#RD', 'BX#'], ['+DD', 'IRD', 'BX*']],
+      ['nagakiba', 4, 'undergarden:forgotten_ingot', ['#QD', '#I#', 'B#X'], ['+QD', '*I ', 'B X']],
       ['beasthunter_saif', 4, 'minecraft:echo_shard', ['IN#', 'XQ#', '#B#'], ['IN+', 'XQ*', ' B ']],
       ['hand_of_malenia', 5, 'minecraft:shulker_shell', ['#GX', 'RG#', 'B##'], ['+GX', 'RG*', 'B  ']],
       ['black_knife', 5, 'minecraft:shulker_shell', ['#XP', 'RN#', 'B##'], ['+XP', 'RN*', 'B  ']],
       ['starscourge_greatsword', 5, 'minecraft:shulker_shell', ['#A#', 'XRN', 'B##'], ['+AN', 'XRN', 'B *']],
       ['maliketh_black_blade', 6, 'deeperdarker:soul_crystal', ['#E#', 'RXN', 'B##'], ['+EN', 'RXN', 'B *']]]
-    W.forEach(w => loose(e, S + w[0], w[1], 'found', w[3], w[4], j => { j.key.X = { item: w[2] }; j.key.Q = { item: S + 'soul_in_a_bottle' } }))
+    // The Crucible greatsword and shield go with the Steamwright sets: tech, and steel where the relic was.
+    let TECH = ['crucible_greatsword', 'crucible_shield']
+    W.forEach(w => loose(e, S + w[0], w[1], TECH.indexOf(w[0]) < 0 ? 'found' : 'tech', w[3], w[4], j => {
+      j.key.X = { item: w[2] }; j.key.Q = { item: S + 'soul_in_a_bottle' }
+      if (TECH.indexOf(w[0]) >= 0) j.key.R = STEEL
+    }))
     W.forEach(w => AOC.expect('T' + w[1], 2, [S + w[0]]))
   })
   T('tempad door', ['tempad'], e => { // a two-way door, also between dimensions, for copper and iron

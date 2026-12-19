@@ -1,0 +1,33 @@
+{
+ "normal": {
+  "bidirectional": [
+   [
+    "big_bites",
+    "thirsty"
+   ],
+   [
+    "thirsty",
+    "hearty_meals"
+   ],
+   [
+    "hearty_meals",
+    "shared_table"
+   ],
+   [
+    "steady_hands",
+    "long_reach"
+   ],
+   [
+    "long_reach",
+    "good_deal"
+   ],
+   [
+    "good_deal",
+    "master_builder"
+   ]
+  ]
+ },
+ "exclusive": {
+  "bidirectional": []
+ }
+}

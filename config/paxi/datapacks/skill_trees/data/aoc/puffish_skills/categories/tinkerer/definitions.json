@@ -1,0 +1,845 @@
+{
+ "tinker": {
+  "title": "Tinker",
+  "description": "Attack 3% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:extendo_grip"
+   }
+  },
+  "frame": "goal",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_tinker"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.03,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"tinker\"}"
+    }
+   }
+  ]
+ },
+ "gadget_grip": {
+  "title": "Gadget Grip",
+  "description": "Reach blocks 0.25 further",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:wand_of_symmetry"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_gadget_grip"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.25,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"gadget_grip\"}"
+    }
+   }
+  ]
+ },
+ "spring_soles": {
+  "title": "Spring Soles",
+  "description": "Jump 5% higher",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:slime_ball"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_spring_soles"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.jump_strength",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"spring_soles\"}"
+    }
+   }
+  ]
+ },
+ "shock_pads": {
+  "title": "Shock Pads",
+  "description": "Fall 2 more blocks without damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:white_wool"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_shock_pads"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"shock_pads\"}"
+    }
+   }
+  ]
+ },
+ "pocket_tools": {
+  "title": "Pocket Tools",
+  "description": "Break blocks 3% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create:sand_paper"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_pocket_tools"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.03,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"pocket_tools\"}"
+    }
+   }
+  ]
+ },
+ "test_bench": {
+  "title": "Test Bench",
+  "description": "Explosions push you 15% less",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:crafting_table"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_test_bench"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.explosion_knockback_resistance",
+     "value": 0.15,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"test_bench\"}"
+    }
+   }
+  ]
+ },
+ "charged_soles": {
+  "title": "Charged Soles",
+  "description": "Jump 5% higher",
+  "extra_description": "Gadgeteer. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create_sa:copper_jetpack_chestplate"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_charged_soles"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.jump_strength",
+     "value": 0.05,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"charged_soles\"}"
+    }
+   }
+  ]
+ },
+ "quick_fix": {
+  "title": "Quick Fix",
+  "description": "Break blocks 4% faster",
+  "extra_description": "Gadgeteer.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create_sa:portable_drill"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_quick_fix"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"quick_fix\"}"
+    }
+   }
+  ]
+ },
+ "exosuit": {
+  "title": {
+   "text": "Exosuit",
+   "color": "#AC73DE"
+  },
+  "description": "Jump 8% higher and fall 2 more blocks safely",
+  "extra_description": "Gadgeteer.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create_sa:brass_jetpack_chestplate"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_exosuit"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.jump_strength",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"exosuit\"}"
+    }
+   }
+  ]
+ },
+ "quick_draw": {
+  "title": "Quick Draw",
+  "description": "Draw bows and crossbows 10% faster",
+  "extra_description": "Gunslinger. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:crossbow"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_quick_draw"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:draw_speed",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"quick_draw\"}"
+    }
+   }
+  ]
+ },
+ "trick_shot": {
+  "title": "Trick Shot",
+  "description": "Shots fly 10% faster",
+  "extra_description": "Gunslinger.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fire_charge"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_trick_shot"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:arrow_velocity",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"trick_shot\"}"
+    }
+   }
+  ]
+ },
+ "gunslinger": {
+  "title": {
+   "text": "Gunslinger",
+   "color": "#AC73DE"
+  },
+  "description": "Shots deal 8% more damage and fly 10% faster",
+  "extra_description": "Gunslinger.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create_sa:flamethrower"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_gunslinger"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:projectile_damage",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:arrow_velocity",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"gunslinger\"}"
+    }
+   }
+  ]
+ },
+ "braced": {
+  "title": "Braced",
+  "description": "Get 5% knockback resistance",
+  "extra_description": "Artillerist. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:heavy_core"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_braced"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "value": 0.05,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"braced\"}"
+    }
+   }
+  ]
+ },
+ "loader": {
+  "title": "Loader",
+  "description": "Attack 4% faster",
+  "extra_description": "Artillerist.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:gunpowder"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_loader"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"loader\"}"
+    }
+   }
+  ]
+ },
+ "artillerist": {
+  "title": {
+   "text": "Artillerist",
+   "color": "#AC73DE"
+  },
+  "description": "Explosions push you 20% less and knockback 10% less",
+  "extra_description": "Artillerist.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:dispenser"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_artillerist"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.explosion_knockback_resistance",
+     "value": 0.2,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "value": 0.1,
+     "operation": "add_value"
+    }
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"artillerist\"}"
+    }
+   }
+  ]
+ },
+ "circuits": {
+  "title": "Circuits",
+  "description": "Technomancy spells are 8% stronger",
+  "extra_description": "Technomancer. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "cataclysm_spellbooks:arcane_cog"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_circuits"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "aces_spell_utils:technomancy_spell_power",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"circuits\"}"
+    }
+   }
+  ]
+ },
+ "mana_coil": {
+  "title": "Mana Coil",
+  "description": "Mana comes back 8% faster",
+  "extra_description": "Technomancer.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create_wizardry:arcane_casing"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_mana_coil"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:mana_regen",
+     "value": 0.08,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"mana_coil\"}"
+    }
+   }
+  ]
+ },
+ "technomancer": {
+  "title": {
+   "text": "Technomancer",
+   "color": "#AC73DE"
+  },
+  "description": "Technomancy spells are 10% stronger and you get 6% more mana",
+  "extra_description": "Technomancer.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "create_wizardry:smart_arcane_pipe"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_technomancer"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "aces_spell_utils:technomancy_spell_power",
+     "value": 0.1,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "value": 0.06,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"technomancer\"}"
+    }
+   }
+  ]
+ },
+ "rune_carver": {
+  "title": "Rune Carver",
+  "description": "Spell cooldowns are 4% shorter",
+  "extra_description": "Runesmith. Opens after 4 points in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:blank_rune"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "required_spent_points": 4,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_rune_carver"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cooldown_reduction",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"rune_carver\"}"
+    }
+   }
+  ]
+ },
+ "steady_chisel": {
+  "title": "Steady Chisel",
+  "description": "Cast spells 4% faster",
+  "extra_description": "Runesmith.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:scroll_forge"
+   }
+  },
+  "frame": "task",
+  "size": 1.0,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_steady_chisel"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cast_time_reduction",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"steady_chisel\"}"
+    }
+   }
+  ]
+ },
+ "runesmith": {
+  "title": {
+   "text": "Runesmith",
+   "color": "#AC73DE"
+  },
+  "description": "Spell cooldowns are 6% shorter and you cast 4% faster",
+  "extra_description": "Runesmith.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "irons_spellbooks:arcane_anvil"
+   }
+  },
+  "frame": "challenge",
+  "size": 1.4,
+  "cost": 1,
+  "required_skills": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "aoc_sk_tinkerer_runesmith"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cooldown_reduction",
+     "value": 0.06,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cast_time_reduction",
+     "value": 0.04,
+     "operation": "add_multiplied_base"
+    },
+    "required": false
+   },
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "command": "function aoc:skills/cap {c:\"aoc:tinkerer\",s:\"runesmith\"}"
+    }
+   }
+  ]
+ }
+}

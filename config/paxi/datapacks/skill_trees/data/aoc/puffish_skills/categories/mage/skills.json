@@ -1,0 +1,138 @@
+{
+ "adept": {
+  "x": 0,
+  "y": 70,
+  "definition": "adept",
+  "root": true
+ },
+ "clear_mind": {
+  "x": 0,
+  "y": 18,
+  "definition": "clear_mind"
+ },
+ "quick_words": {
+  "x": -85,
+  "y": 18,
+  "definition": "quick_words"
+ },
+ "steady_flow": {
+  "x": -170,
+  "y": 18,
+  "definition": "steady_flow"
+ },
+ "spell_shield": {
+  "x": 85,
+  "y": 18,
+  "definition": "spell_shield"
+ },
+ "wide_reading": {
+  "x": 170,
+  "y": 18,
+  "definition": "wide_reading"
+ },
+ "ember": {
+  "x": -170,
+  "y": -24,
+  "definition": "ember"
+ },
+ "frost": {
+  "x": -170,
+  "y": -64,
+  "definition": "frost"
+ },
+ "storm": {
+  "x": -170,
+  "y": -104,
+  "definition": "storm"
+ },
+ "light": {
+  "x": -85,
+  "y": -24,
+  "definition": "light"
+ },
+ "mending": {
+  "x": -85,
+  "y": -64,
+  "definition": "mending"
+ },
+ "arcane_ward": {
+  "x": -85,
+  "y": -104,
+  "definition": "arcane_ward"
+ },
+ "lore": {
+  "x": 0,
+  "y": -24,
+  "definition": "lore"
+ },
+ "quiet_study": {
+  "x": 0,
+  "y": -64,
+  "definition": "quiet_study"
+ },
+ "enchanter": {
+  "x": 0,
+  "y": -104,
+  "definition": "enchanter"
+ },
+ "blood": {
+  "x": 85,
+  "y": -24,
+  "definition": "blood"
+ },
+ "blood_price": {
+  "x": 85,
+  "y": -64,
+  "definition": "blood_price"
+ },
+ "glass_mage": {
+  "x": 85,
+  "y": -104,
+  "definition": "glass_mage"
+ },
+ "whispers": {
+  "x": 170,
+  "y": -24,
+  "definition": "whispers"
+ },
+ "void": {
+  "x": 170,
+  "y": -64,
+  "definition": "void"
+ },
+ "seer": {
+  "x": 170,
+  "y": -104,
+  "definition": "seer"
+ },
+ "hex": {
+  "x": -170,
+  "y": 58,
+  "definition": "hex"
+ },
+ "brew_hand": {
+  "x": -170,
+  "y": 98,
+  "definition": "brew_hand"
+ },
+ "coven": {
+  "x": -170,
+  "y": 138,
+  "definition": "coven"
+ },
+ "wild": {
+  "x": 170,
+  "y": 58,
+  "definition": "wild"
+ },
+ "grove": {
+  "x": 170,
+  "y": 98,
+  "definition": "grove"
+ },
+ "druid": {
+  "x": 170,
+  "y": 138,
+  "definition": "druid"
+ }
+}

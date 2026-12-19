@@ -1,0 +1,19 @@
+{
+  PresetMetadata:{author:"Arcane Creation",category:"Arcane Creation",created:1797600000000L,description:"Maelis's apprentice. Village keep, library.",entityTypeId:"easy_npc:humanoid",modified:1797600000000L,name:"Corvane",variantType:"KAI",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}],ON_DISTANCE_CLOSE:[{Msg:{T:4b,Texts:["She's busy. Always busy."]},Type:"MESSAGE"}]}},
+    ArmorItems:[{Count:1b,id:"hazennstuff:arbitrium_robes_boots"},{Count:1b,id:"hazennstuff:arbitrium_robes_leggings"},{Count:1b,id:"hazennstuff:arbitrium_robes_chestplate"},{Count:1b,id:"hazennstuff:arbitrium_robes_helmet"}],
+    CustomName:"{\"color\": \"#B897FF\", \"text\": \"Corvane\"}",
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Cmd:"teacher",Type:"OPEN_NAMED_DIALOG"}],Label:"who",Name:"Who is she?"},{Actions:[{Cmd:"/advancement grant @initiator only aoc:npc/met_corvane",Type:"COMMAND"},{Type:"CLOSE_DIALOG"}],Label:"listen",Name:"I'm listening"},{Actions:[{Cmd:"/execute as @initiator run function aoc:npc/tower_coords",Type:"COMMAND"},{Type:"CLOSE_DIALOG"}],Conditions:[{Name:"aoc:tier/t5",Type:"ADVANCEMENT"}],Label:"where",Name:"Where is she?"}],Label:"main",Name:"Corvane",Priority:0,Conditions:[{Type:"FALLBACK"}],Texts:[{Text:"She's busy. Always busy. I can help. I'm almost as good. Less. But close."}]},{Label:"teacher",Name:"Maelis",Priority:-1,Texts:[{Text:"Maelis. My teacher. Past the stone rings. She studies what fell through. Maybe you. She says you may continue. In fewer words."}]}],Type:"CUSTOM"},
+    CustomNameVisible:1b,
+    EasyNPCVersion:3,
+    EntityAttribute:{CanBeHitByProjectile:0b,CanBeLeashed:0b,CanUseNetherPortal:0b,IsAttackableByMonsters:0b,IsAttackableByPlayers:0b,IsInvulnerable:1b,IsPushable:0b,PushEntities:0b},
+    HandItems:[{},{}],
+    Invulnerable:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    PersistenceRequired:1b,
+    SkinData:{Name:"KAI"},
+    VariantType:"KAI",
+    id:"easy_npc:humanoid"
+  }
+}

@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "storage_qol"
-	group: "78A51F76210E9975"
+	group: "0ED9F00893D42C69"
 	icon: {
 		id: "sophisticatedbackpacks:backpack"
 	}
@@ -19,7 +19,7 @@
 			y: 7.35d
 		}
 	]
-	order_index: 6
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

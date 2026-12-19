@@ -1,0 +1,20 @@
+{
+ "title": "Tinkerer",
+ "description": "Earn points by crafting tools, gadgets, jetpacks and runes. You can spend 28 points over all twelve trees together. Hold Shift on a skill for exact numbers.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "create:potato_cannon"
+  }
+ },
+ "background": "minecraft:textures/block/tuff_bricks.png",
+ "spent_points_limit": 12,
+ "colors": {
+  "connections": {
+   "locked": "#8a8a8a",
+   "unlocked": "#AC73DE",
+   "excluded": "#ff4040"
+  },
+  "points": "#AC73DE"
+ }
+}

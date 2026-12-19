@@ -1,0 +1,520 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "undergarden"
+	group: "5C1D3E7A90B24F68"
+	icon: {
+		id: "aether:blue_aercloud"
+	}
+	id: "3039D96945883C2F"
+	images: [
+		{
+			height: 5.32d
+			id: "6B574DFE4D70B602"
+			image: "kubejs:textures/quest/other_worlds_1.png"
+			order: -1
+			rotation: 0.0d
+			width: 11.83d
+			x: 5.08d
+			y: 2.22d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "53E1408CDBB02B14"
+			rewards: [
+				{
+					id: "242D09550FBE442E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "34026325546B7ACC"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "452AA4C3FD1AE8E6"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "48D45BD102FC8FFC"
+					item: {
+						count: 1
+						id: "undergarden:catalyst"
+					}
+					type: "item"
+				}
+			]
+			x: 0.72d
+			y: 2.43d
+		}
+		{
+			dependencies: [
+				"53E1408CDBB02B14"
+			]
+			icon: {
+				id: "undergarden:deepturf_block"
+			}
+			id: "69B162815BFB4A16"
+			rewards: [
+				{
+					id: "53B318A95FF743E5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6B2FFE963D0D2BEB"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "6B57DC6B39DEE6C2"
+					item: {
+						count: 3
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.1d
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/enter_undergarden"
+					criterion: ""
+					id: "3D4CBE70B793DDA1"
+					type: "advancement"
+				}
+			]
+			x: 2.17d
+			y: 2.43d
+		}
+		{
+			dependencies: [
+				"69B162815BFB4A16"
+			]
+			id: "4C35094390D80757"
+			rewards: [
+				{
+					id: "7F5F32B974DD9513"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "6B1CF3CEA132132C"
+					item: {
+						count: 1
+						id: "undergarden:shard_torch"
+					}
+					type: "item"
+				}
+			]
+			x: 3.63d
+			y: 2.43d
+		}
+		{
+			dependencies: [
+				"69B162815BFB4A16"
+			]
+			id: "719C5A2A803268A1"
+			rewards: [
+				{
+					id: "3BA18564A243F184"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7E76EFAD0BA518D5"
+					item: {
+						count: 1
+						id: "undergarden:gwibling_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 2.17d
+			y: 1.08d
+		}
+		{
+			dependencies: [
+				"69B162815BFB4A16"
+			]
+			icon: {
+				id: "undergarden:regalium_crystal"
+			}
+			id: "31072FBC8ABA6FF9"
+			rewards: [
+				{
+					id: "3CCE3DB43FAA53B6"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/stoneborn_trade"
+					criterion: ""
+					id: "27B091AF170AA6E9"
+					type: "advancement"
+				}
+			]
+			x: 2.17d
+			y: 3.78d
+		}
+		{
+			dependencies: [
+				"4C35094390D80757"
+			]
+			icon: {
+				id: "undergarden:gloomgourd"
+			}
+			id: "30C17AE05234E0F4"
+			rewards: [
+				{
+					id: "1ED32A262EF94AA1"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/plant_gloomgourd"
+					criterion: ""
+					id: "23B61B66C5588E96"
+					type: "advancement"
+				}
+			]
+			x: 3.63d
+			y: 1.08d
+		}
+		{
+			dependencies: [
+				"4C35094390D80757"
+			]
+			icon: {
+				id: "undergarden:utheric_shard"
+			}
+			id: "7292C6577734F9E6"
+			rewards: [
+				{
+					id: "5F4F8B3ED14767B6"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6DC43CE49725C08B"
+					type: "checkmark"
+				}
+			]
+			x: 3.63d
+			y: 3.78d
+			progression_mode: "linear"
+		}
+		{
+			dependencies: [
+				"7292C6577734F9E6"
+			]
+			icon: {
+				id: "undergarden:rogdorium"
+			}
+			id: "7FF2445C345FABDC"
+			rewards: [
+				{
+					id: "16DFA6DE3DFEB1E1"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/cure_utheric_infection"
+					criterion: ""
+					id: "1D43E5D9E17BC5F6"
+					type: "advancement"
+				}
+			]
+			x: 5.08d
+			y: 3.78d
+		}
+		{
+			dependencies: [
+				"4C35094390D80757"
+			]
+			id: "4BE2EAB190668A4E"
+			rewards: [
+				{
+					id: "504D00FF3C9B6A0D"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "179B8B3785C73BC5"
+					item: {
+						count: 1
+						id: "undergarden:cloggrum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 5.08d
+			y: 2.43d
+		}
+		{
+			dependencies: [
+				"4BE2EAB190668A4E"
+			]
+			id: "5058463CFC5D8B27"
+			rewards: [
+				{
+					id: "3F3CA50DBEB4E3A3"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "32D3FE751C25C33A"
+					item: {
+						count: 1
+						id: "undergarden:slingshot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.52d
+			y: 1.08d
+		}
+		{
+			dependencies: [
+				"4BE2EAB190668A4E"
+			]
+			id: "55F9B651337BDEFB"
+			rewards: [
+				{
+					id: "2D557F2716828B6A"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "182293DFA8CD04DE"
+					item: {
+						count: 1
+						id: "undergarden:froststeel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.52d
+			y: 2.43d
+		}
+		{
+			dependencies: [
+				"55F9B651337BDEFB"
+			]
+			id: "26841872A294F297"
+			rewards: [
+				{
+					id: "392F01A1B6821040"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "53575E86C82990DD"
+					item: {
+						count: 1
+						id: "undergarden:infuser"
+					}
+					type: "item"
+				}
+			]
+			x: 7.97d
+			y: 2.43d
+		}
+		{
+			dependencies: [
+				"26841872A294F297"
+			]
+			id: "1387AC2071D563E2"
+			rewards: [
+				{
+					id: "1C9793DC65EC8326"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "59CD05D2F68FEEB4"
+					item: {
+						count: 1
+						id: "undergarden:regalium_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 9.42d
+			y: 1.08d
+		}
+		{
+			dependencies: [
+				"26841872A294F297"
+			]
+			icon: {
+				id: "undergarden:forgotten_ingot"
+			}
+			id: "5C9C3612713A4B91"
+			rewards: [
+				{
+					id: "44D40C10263BBA8D"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3BFA9D5C6502B0B6"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "2F823AA06ADF47D1"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/kill_forgotten_guardian"
+					criterion: ""
+					id: "74AC79D0BCBE040A"
+					type: "advancement"
+				}
+			]
+			x: 9.42d
+			y: 2.43d
+		}
+		{
+			dependencies: [
+				"26841872A294F297"
+			]
+			icon: {
+				id: "undergarden:depthrock_bricks"
+			}
+			id: "131F4757B7349D2F"
+			rewards: [
+				{
+					id: "6395E014A4772D2F"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/catacombs"
+					criterion: ""
+					id: "6EE4863B2FBA031F"
+					type: "advancement"
+				}
+			]
+			x: 9.42d
+			y: 3.78d
+		}
+		{
+			dependencies: [
+				"53E1408CDBB02B14"
+				"69B162815BFB4A16"
+				"4C35094390D80757"
+				"719C5A2A803268A1"
+				"31072FBC8ABA6FF9"
+				"30C17AE05234E0F4"
+				"7292C6577734F9E6"
+				"7FF2445C345FABDC"
+				"4BE2EAB190668A4E"
+				"5058463CFC5D8B27"
+				"55F9B651337BDEFB"
+				"26841872A294F297"
+				"1387AC2071D563E2"
+				"5C9C3612713A4B91"
+				"131F4757B7349D2F"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6C73421CF7540014"
+			min_required_dependencies: 13
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6CCDBC66DA7AE025"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					id: "6C1E08112F6D1DD3"
+					item: {
+						count: 3
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6CE9101221319675"
+					item: {
+						count: 3
+						id: "apotheosis:luminous_crystal_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "6CB01FAFDE508DDE"
+					item: {
+						count: 4
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6CE41CCB609BD917"
+					type: "checkmark"
+				}
+			]
+			x: 8.15d
+			y: 3.70d
+		}
+	]
+}

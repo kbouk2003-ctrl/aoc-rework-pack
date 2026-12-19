@@ -1,0 +1,105 @@
+{
+ "experience_per_level": {
+  "type": "values",
+  "data": {
+   "values": [
+    600,
+    600,
+    600,
+    600,
+    900,
+    900,
+    900,
+    900,
+    1200,
+    1200,
+    1200,
+    1200
+   ]
+  }
+ },
+ "level_limit": 12,
+ "sources": [
+  {
+   "type": "puffish_skills:craft_item",
+   "data": {
+    "variables": {
+     "small": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_crafted_item_stack"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "item": "#aoc:create_small"
+        }
+       }
+      ]
+     },
+     "cheap": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_crafted_item_stack"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "item": "#aoc:create_cheap"
+        }
+       }
+      ]
+     },
+     "machine": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_crafted_item_stack"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "item": "#aoc:create_machine"
+        }
+       }
+      ]
+     },
+     "advanced": {
+      "operations": [
+       {
+        "type": "puffish_skills:get_crafted_item_stack"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "item": "#aoc:create_advanced"
+        }
+       }
+      ]
+     }
+    },
+    "experience": "small * 0.25 + cheap * 2 + machine * 20 + advanced * 40"
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "1",
+    "criterion": {
+     "trigger": "minecraft:placed_block",
+     "conditions": {
+      "location": [
+       {
+        "condition": "minecraft:location_check",
+        "predicate": {
+         "block": {
+          "blocks": "#aoc:create_parts"
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

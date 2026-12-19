@@ -1,0 +1,108 @@
+{
+ "tinker": {
+  "x": 0,
+  "y": 70,
+  "definition": "tinker",
+  "root": true
+ },
+ "gadget_grip": {
+  "x": 0,
+  "y": 18,
+  "definition": "gadget_grip"
+ },
+ "spring_soles": {
+  "x": -85,
+  "y": 18,
+  "definition": "spring_soles"
+ },
+ "shock_pads": {
+  "x": -170,
+  "y": 18,
+  "definition": "shock_pads"
+ },
+ "pocket_tools": {
+  "x": 85,
+  "y": 18,
+  "definition": "pocket_tools"
+ },
+ "test_bench": {
+  "x": 170,
+  "y": 18,
+  "definition": "test_bench"
+ },
+ "charged_soles": {
+  "x": -170,
+  "y": -24,
+  "definition": "charged_soles"
+ },
+ "quick_fix": {
+  "x": -170,
+  "y": -64,
+  "definition": "quick_fix"
+ },
+ "exosuit": {
+  "x": -170,
+  "y": -104,
+  "definition": "exosuit"
+ },
+ "quick_draw": {
+  "x": -85,
+  "y": -24,
+  "definition": "quick_draw"
+ },
+ "trick_shot": {
+  "x": -85,
+  "y": -64,
+  "definition": "trick_shot"
+ },
+ "gunslinger": {
+  "x": -85,
+  "y": -104,
+  "definition": "gunslinger"
+ },
+ "braced": {
+  "x": 0,
+  "y": -24,
+  "definition": "braced"
+ },
+ "loader": {
+  "x": 0,
+  "y": -64,
+  "definition": "loader"
+ },
+ "artillerist": {
+  "x": 0,
+  "y": -104,
+  "definition": "artillerist"
+ },
+ "circuits": {
+  "x": 85,
+  "y": -24,
+  "definition": "circuits"
+ },
+ "mana_coil": {
+  "x": 85,
+  "y": -64,
+  "definition": "mana_coil"
+ },
+ "technomancer": {
+  "x": 85,
+  "y": -104,
+  "definition": "technomancer"
+ },
+ "rune_carver": {
+  "x": 170,
+  "y": -24,
+  "definition": "rune_carver"
+ },
+ "steady_chisel": {
+  "x": 170,
+  "y": -64,
+  "definition": "steady_chisel"
+ },
+ "runesmith": {
+  "x": 170,
+  "y": -104,
+  "definition": "runesmith"
+ }
+}

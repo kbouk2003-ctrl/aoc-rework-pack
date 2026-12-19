@@ -1,0 +1,5984 @@
+{
+ "experience_per_level": {
+  "type": "values",
+  "data": {
+   "values": [
+    600,
+    600,
+    600,
+    600,
+    900,
+    900,
+    900,
+    900,
+    1200,
+    1200,
+    1200,
+    1200
+   ]
+  }
+ },
+ "level_limit": 12,
+ "sources": [
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/abandoned_mineshaft"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/ancient_city"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/ancient_city_ice_box"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/bastion_bridge"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/bastion_hoglin_stable"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/bastion_other"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/bastion_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/buried_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/desert_pyramid"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/end_city_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/igloo_chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/jungle_temple"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/nether_bridge"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/pillager_outpost"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/ruined_portal"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/shipwreck_map"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/shipwreck_supply"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/shipwreck_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/simple_dungeon"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/stronghold_corridor"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/stronghold_crossing"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/stronghold_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/trial_chambers/corridor"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/trial_chambers/entrance"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/trial_chambers/intersection"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/trial_chambers/intersection_barrel"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/trial_chambers/supply"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/underwater_ruin_big"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/underwater_ruin_small"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "minecraft:chests/woodland_mansion"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/bronze/bronze_dungeon"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/bronze/bronze_dungeon_disc"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/bronze/bronze_dungeon_gummies"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/bronze/bronze_dungeon_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/bronze/bronze_dungeon_neptune"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/bronze/bronze_dungeon_reward"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/bronze/bronze_dungeon_trash"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/bronze/bronze_dungeon_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/gold/gold_dungeon_reward"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/gold/gold_dungeon_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/silver/silver_dungeon"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/silver/silver_dungeon_cape_config"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/silver/silver_dungeon_disc"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/silver/silver_dungeon_gravitite"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/silver/silver_dungeon_gummies"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/silver/silver_dungeon_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/silver/silver_dungeon_reward"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/silver/silver_dungeon_trash"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/silver/silver_dungeon_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/dungeon/silver/silver_dungeon_valkyrie"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:chests/ruined_portal"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aether:entities/mimic"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/end_laboratory/treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/graveyard/grave"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/graveyard/treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/hunter_campsite/generic"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/hunter_campsite/supplies"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/brewing"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/cartography"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/produce/fruit"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/produce/honey"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/produce/kelp"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/produce/meat"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/produce/random"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/produce/sugarcane"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/research"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/workshop/potions"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/workshop/random"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/workshop/rings"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/workshop/scrolls"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/workshop/stone"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/origin_island/workshop/wood"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "alshanex_familiars:chests/summoner_lab/treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "ancient_remnants:random_research_scrap"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "apotheosis:chests/chest_valuable"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "apotheosis:chests/spawner_brutal"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "apotheosis:chests/spawner_swarm"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "apotheosis:chests/tome_tower"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aquamirae:chests/camp_barrel"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aquamirae:chests/frozen_chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aquamirae:chests/maze_camp_chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aquamirae:chests/ship_1"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "aquamirae:chests/ship_2"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "artifacts:chests/campsite_barrel"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "artifacts:chests/campsite_barrel/cobblestone"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "artifacts:chests/campsite_barrel/cobwebs"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "artifacts:chests/campsite_barrel/crops"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "artifacts:chests/campsite_barrel/food"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "artifacts:chests/campsite_barrel/gems"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "artifacts:chests/campsite_barrel/ingots"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "artifacts:chests/campsite_barrel/minecarts"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "artifacts:chests/campsite_barrel/ores"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "artifacts:chests/campsite_barrel/rails"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "artifacts:chests/campsite_barrel/tnt"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "artifacts:chests/campsite_chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "beachparty:chests/buried_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "beachparty:chests/desert_pyramid"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "beachparty:chests/shipwreck_supply"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "beachparty:chests/shipwreck_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "beachparty:chests/simple_dungeon"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "beachparty:chests/underwater_ruin_big"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "beachparty:chests/underwater_ruin_small"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "beachparty:chests/woodland_mansion"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "cataclysm:chests/abandoned"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "cataclysm:chests/abandoned_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "cataclysm:chests/acropolis_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "cataclysm:chests/amethyst_nest_chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "cataclysm:chests/desert_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "cataclysm:chests/frosted_prison_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deep_aether:chests/dungeon/altar_camp"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deep_aether:chests/dungeon/brass/brass_dungeon"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deep_aether:chests/dungeon/brass/brass_dungeon_combinder_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deep_aether:chests/dungeon/brass/brass_dungeon_disc"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deep_aether:chests/dungeon/brass/brass_dungeon_fodder"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deep_aether:chests/dungeon/brass/brass_dungeon_gummies"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deep_aether:chests/dungeon/brass/brass_dungeon_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deep_aether:chests/dungeon/brass/brass_dungeon_reward"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deep_aether:chests/dungeon/brass/brass_dungeon_stormforged"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deep_aether:chests/dungeon/brass/brass_dungeon_trash"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deep_aether:chests/dungeon/brass/brass_dungeon_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deeperdarker:chests/ancient_temple_apex"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deeperdarker:chests/ancient_temple_basement"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deeperdarker:chests/ancient_temple_fountain"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deeperdarker:chests/ancient_temple_secret"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deeperdarker:chests/ancient_temple_storage"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "deeperdarker:chests/crystallized_amber"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/blood_cultist_hut/bloody_chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/blood_cultist_hut/generic_blood_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/city_items"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/cultist_base/ascended_vault"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/cultist_base/catacomb_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/cultist_base/cultist_vault"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/cultist_base/garden_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/cultist_base/hallway_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/cultist_base/kitchen_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/cultist_base/lab_barrel"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/cultist_base/lab_chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/cultist_base/library_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/cultist_base/quality_treasure_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/cultist_base/treasure_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/electromancer_tower/electromancer_chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/rift_ripper_emblem"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:chests/trial_chambers/ironbound_feather"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "discerning_the_eldritch:entities/shards_of_malice"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/common_01"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/common_02"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/common_03"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/common_04"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/ice_common_01"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/ice_common_02"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/ice_legendary_01"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/ice_rare_01"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/legendary_01"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/legendary_02"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/legendary_03"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/rare_01"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/rare_02"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/rare_03"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "dungeon_echo:chests/rare_04"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "eternal_starlight:chests/accessories"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "eternal_starlight:chests/cursed_garden"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "eternal_starlight:chests/dusk_lockbox"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "eternal_starlight:chests/golem_forge"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "eternal_starlight:chests/music_discs"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "farmersdelight:chests/fd_abandoned_mineshaft"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "farmersdelight:chests/fd_bastion_hoglin_stable"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "farmersdelight:chests/fd_bastion_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "farmersdelight:chests/fd_end_city_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "farmersdelight:chests/fd_pillager_outpost"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "farmersdelight:chests/fd_ruined_portal"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "farmersdelight:chests/fd_shipwreck_supply"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "farmersdelight:chests/fd_simple_dungeon"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/arcane_affinity"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/blood"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/cosmic"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/eldritch"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/ender"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/evocation"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/fire"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/holy"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/hydro"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/ice"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/lightning"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/nature"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/occult"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/radiance"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/shadow"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hazennstuff:chests/attunement_enchantments/technomancy"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hexerei:chests/dark_coven_basic"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hexerei:chests/dark_coven_coffer"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hexerei:chests/nature_coven_coffer"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hexerei:chests/nature_coven_crow"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "hexerei:chests/nature_coven_herbs"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/abandonedhouse/abandonedhouse"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/abandonedhouse/abandonedhouse_create"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/abandonedhouse/abandonedhouse_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ancient_mines/minesbasic"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ancient_mines/minescreate"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ancient_mines/mineshall"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ancient_portal/ancient_portal_nether"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ancient_portal/ancient_portal_overworld"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ancient_statue/ancient_statue_jungle"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ancient_statue/ancient_statue_treasure_desert"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ancient_statue/ancient_statue_treasure_jungle"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ancient_statue/ancient_statue_treasure_plains"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/apothecary_abode/apothecary_abode"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/apothecary_abode/apothecary_abode_books"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/archmages_tower/archmages_tower"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/archmages_tower/archmages_tower_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/archmages_tower/archmages_tower_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/bazaar/bazaar"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/bazaar/bazaar_food"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/bazaar/bazaar_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/bearclaw_inn/bearclaw_inn_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/bearclaw_inn/bearclaw_inn_food"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/beekeepers_house/beekeepers_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/beekeepers_house/beekeepers_food"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/beekeepers_house/beekeepers_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/botanist/botanist"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/botanist/botanist_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/botanist/botanist_food"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/brickhouse/brickhouse"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/brickhouse/brickhouse_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/brickhouse/brickhouse_windmill"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/castle/castle"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/castle/castle_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/castle/castle_food"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/castle/castle_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/castle/castle_throne"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/collectors_museum/museum_basic"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/collectors_museum/museum_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/collectors_museum/museum_farm"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/collectors_museum/museum_food"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/collectors_museum/museum_jail"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/collectors_museum/museum_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/collectors_museum/museum_space"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/collectors_museum/museum_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/cottage/cottage"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/desert_pyramid/desert_pyramid"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/desert_pyramid/desert_pyramid_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/desert_pyramid/desert_pyramid_surface"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/desert_pyramid/desert_pyramid_tomb"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/desert_pyramid/desert_pyramid_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/desert_pyramid/desert_pyramid_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/dig_site/dig_site"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/dig_site/dig_site_desert"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/dig_site/dig_site_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/dig_site/dig_site_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/dread_citadel/dread_citadel"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/dread_citadel/dread_citadel_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/dread_citadel/dread_citadel_throne"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/enchantingtower/enchantingtower_basic"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/enchantingtower/enchantingtower_basic_ars"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/enchantingtower/enchantingtower_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/enchantingtower/enchantingtower_top"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/enchantingtower/enchantingtower_top_ars"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/farmhouse/farmhouse"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/farmhouse/farmhouse_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/farmhouse/farmhouse_food"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/farmhouse/farmhouse_mill"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/fishermans_lodge/fishermans_lodge"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/fishermans_lodge/fishermans_lodge_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/frozen_crypt/frozen_crypt"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/haunted_manor/haunted_manor"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/haunted_manor/haunted_manor_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/haunted_manor/haunted_manor_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/haunted_manor/haunted_manor_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/haunted_manor/if_haunted_manor"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/hermits_hollow/hollow_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/hermits_hollow/hollow_food"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/hunters_cabin/hunters_cabin"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/hunters_cabin/hunters_cabin_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/hunters_cabin/hunters_cabin_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/labyrinth/if_labyrinth_tomb"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/labyrinth/labyrinth"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/labyrinth/labyrinth_croc"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/labyrinth/labyrinth_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/labyrinth/labyrinth_tomb"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/labyrinth/labyrinth_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/mason_house/mason_house"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/mason_house/mason_house_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/mason_house/mason_house_food"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/necromancers_spire/necromancers_spire"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/nexus/nexus"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/pillager_camp/pillager_camp"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/pillager_fortress/pillager_basic"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/pillager_fortress/pillager_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/pillager_fortress/pillager_jail"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/pillager_fortress/pillager_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/pumpkin_cafe/pumpkin_cafe"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/pumpkin_cafe/pumpkin_cafe_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/pumpkin_cafe/pumpkin_cafe_kitchen"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/pumpkin_cafe/pumpkin_cafe_storage"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/pumpkin_cafe/pumpkin_cafe_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/redhorn_guild/redhorn_guild"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/redhorn_guild/redhorn_guild_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/redhorn_guild/redhorn_guild_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ruined_church/ruined_church"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ruined_fort/ruined_fort"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ruins_of_the_deep/ruins_basic"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ruins_of_the_deep/ruins_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ruins_of_the_deep/ruins_create"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ruins_of_the_deep/ruins_food"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ruins_of_the_deep/ruins_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ruins_of_the_deep/ruins_ocean"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ruins_of_the_deep/ruins_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/ruins_of_the_deep/ruins_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/sirens_cove/sirens_cove"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/sunken_ship/sunken_ship_supply"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/sunken_ship/sunken_ship_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/the_log/the_log"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/the_log/the_log_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tinkers_citadel/tinkers_citadel"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tinkers_citadel/tinkers_citadel_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tinkers_citadel/tinkers_citadel_create"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tinkers_citadel/tinkers_citadel_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tinkers_citadel/tinkers_citadel_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tinkers_citadel/tinkers_citadel_vault"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tinkers_workshop/tinkers_workshop"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tinkers_workshop/tinkers_workshop_basic"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tinkers_workshop/tinkers_workshop_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tinkers_workshop/tinkers_workshop_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tinkers_workshop/tinkers_workshop_vault"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/train_ruins/train_ruins"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/train_ruins/train_ruins_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/train_ruins/train_ruins_create"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tree_of_wisdom/tree_of_wisdom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/treetop_tavern/treetop_tavern"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/treetop_tavern/treetop_tavern_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/treetop_tavern/treetop_tavern_food"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/treetop_tavern/treetop_tavern_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tudor_pub/tudor_pub_barrel"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tudor_pub/tudor_pub_bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tudor_pub/tudor_pub_kitchen"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tudor_pub/tudor_pub_storage"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/tudor_pub/tudor_pub_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wacky_wares/wacky_wares_animals"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wacky_wares/wacky_wares_create_machines"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wacky_wares/wacky_wares_crystals"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wacky_wares/wacky_wares_farming"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wacky_wares/wacky_wares_furniture"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wacky_wares/wacky_wares_gardening"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wacky_wares/wacky_wares_kitchen"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wacky_wares/wacky_wares_mining"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wacky_wares/wacky_wares_misc"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wacky_wares/wacky_wares_storage"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wacky_wares/wacky_wares_store"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/windswept_shrine/windswept_shrine"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/winter_wagon/winter_wagon"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/winter_wagon/winter_wagon_tools"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/witches_treestump/witches_treestump"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wizardtower/wizardtower_basic"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wizardtower/wizardtower_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "idas:chests/wizardtower/wizardtower_top"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "immersive_gateways:chests/default"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/armory"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/bedroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/brewing"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/crypt"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/dining_hall"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/enchanting"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/farm"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/grand_library"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/intersection"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/maze"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/mine"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/nether_portal"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/prison"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/sanctorum"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/secret_lab"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/storage"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/stronghold"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/torture_chamber"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_stronghold:chests/treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_villages:chests/airship_village/airship_village_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_villages:chests/mediterranean_village/mediterranean_village_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_villages:chests/minka_village/minka_village_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_villages:chests/mossy_mounds/mossy_mounds_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_villages:chests/pirate_village/pirate_village_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "integrated_villages:chests/tavern_village/tavern_village_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/battleground/burial_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/battleground/piglin_camp"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/catacombs/armory_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/catacombs/coffin_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/catacombs/dead_king_vault"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/catacombs/hidden_trough_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/catacombs/wall_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/citadel/citadel_tomes"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/citadel/citadel_vault"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/citadel/rampart_chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/citadel/rampart_supplies"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/citadel/spawner_reward"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/component_storage"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/evoker_fort"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/evoker_fort/guard_tower"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/filler_storage_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/generic_magic_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/ice_spider_den/basement"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/ice_spider_den/cask"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/ice_spider_den/dungeon"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/ice_spider_den/spawner_reward"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/ice_spider_den/tower"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/impaled_icebreaker/captain_quarters"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/impaled_icebreaker/food_barrel"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/mangrove_hut"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/mangrove_hut/hidden_potion_storage"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/mangrove_hut/potion_ingredient_storage"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/mountain_tower/ice_barrel"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/mountain_tower/mountain_tower"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/priest_house"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/pyromancer_tower/burnt_chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/pyromancer_tower/fire_ale_cask"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/pyromancer_tower/fire_ale_trove"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/pyromancer_tower/old_cask"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/pyromancer_tower/pyromancer_basic_storage"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/pyromancer_tower/pyromancer_supplies"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/sewer_loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "irons_spellbooks:chests/wheat"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "kaleidoscope_nether:chests/bastion_hoglin_stable"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "kaleidoscope_nether:chests/bastion_treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "lootintegrations:chests/easy"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "lootintegrations:chests/hard"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "lootintegrations:chests/medium"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "lootintegrations:chests/nether"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "lootintegrations:chests/water"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "lootr:blocks/lootr_chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "lootr:blocks/lootr_inventory"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "lootr:chests/elytra"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "lootr:reward/trophy"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:abandoned"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:arena"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:arena_amethyst_cove"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:arena_dungeon_chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:arena_mossy_hallway_chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:castle_tower_top"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:crystal"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:general"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:houses_common"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:houses_rare"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:houses_uncommon"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:junk"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:rare"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:sparse"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "mss:stash"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "netherexp:chests/chapel"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "netherexp:chests/sanctum_food"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "netherexp:chests/sanctum_supply"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:extra/copper"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:harvest/graveyard"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:harvest/graveyard2"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:harvest/manor2/loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:harvest/manor2/treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:library/high"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:library/junk"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:library/low"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:mood/badlands"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:mood/cave"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:mood/desert"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:mood/farmer"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:mood/fisherman"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:mood/grassy"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:mood/jungle"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:mood/miner"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:mood/mushroom"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:mood/ocean"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:mood/snowy"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:outcast/bandit/desert"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:outcast/bandit/desert_copper"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:outcast/boat/loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:outcast/farm_ruin"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:outcast/generic/bandit"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:outcast/generic/miner"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:outcast/low"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:outcast/mine/loot"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:outcast/ruin/ruin"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:outcast/settlement"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "structory:ruin/ruin"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "supplementaries:loot/galleon/chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "terralith:desert_outpost"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "terralith:ruin/glacial/junk"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "terralith:ruin/glacial/main_cs"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "terralith:spire/common"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "terralith:spire/junk"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "terralith:spire/rare"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "terralith:spire/treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "terralith:underground/chest"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "terralith:village/desert/treasure"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "terralith:village/treasure/diamond"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "terralith:village/treasure/emerald"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "terralith:village/treasure/golem"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "undergarden:chests/catacombs"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "undergarden:chests/denizen_camp"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "undergarden:chests/depleted_mine/mound"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "undergarden:chests/depleted_mine/normal"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "30",
+    "criterion": {
+     "trigger": "minecraft:player_generates_container_loot",
+     "conditions": {
+      "loot_table": "unusual_prehistory:chests/abandoned_lab"
+     }
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "10",
+    "criterion": {
+     "trigger": "minecraft:used_ender_eye",
+     "conditions": {}
+    }
+   }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "15",
+    "criterion": {
+     "trigger": "minecraft:changed_dimension",
+     "conditions": {}
+    }
+   }
+  }
+ ]
+}

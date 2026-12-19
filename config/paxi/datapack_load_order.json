@@ -8,6 +8,8 @@
                       "balance_fixes",
                       "skill_trees",
                       "apotheosis_balance",
-                      "structure_spacing"
+                      "structure_spacing",
+                      "npcs",
+                      "aoc_playable_fixes"
                   ]
 }
