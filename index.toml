@@ -946,7 +946,7 @@ hash = "c813af302d70b213cbf4f48b269c4c108bec81200202fea1fd15966b645dc139"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/adventurer_overview.snbt"
-hash = "4baa87e6802d52e2b7dd452f0956866129788c645556857889fd0b2f9aedbf52"
+hash = "478cb7a5b937819a94ab5e9ace6c280762b76467797409a20711e49068572cae"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2.snbt"
@@ -966,7 +966,7 @@ hash = "06e04b91d1ac606d35f284ef44a21b0c3cd98363059725e58314e42187c16248"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arcane_overview.snbt"
-hash = "7479a94cbd380b3bd27ad7e874f5d0a10333158d4667b6fa54eaa3b575baec73"
+hash = "9f6538cc765fee0af0961cc725b3bd32f70ab0f6f2fcc47500451f3c755b45ea"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bees.snbt"
@@ -1034,7 +1034,7 @@ hash = "415af76388eec60dcab0107c65ca8fc896d549a0abfce056a9c77c82037d7fa9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/main_progression.snbt"
-hash = "dab79a0e44d2c65c2802237390ea11f13784a8077362242a202fd8de12258c85"
+hash = "84818f77189522a6cdd265e95c1263ad331fb951e8b15bba28038df70f759c33"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether.snbt"
@@ -1078,7 +1078,7 @@ hash = "90c80f5fed6e83f9be8b2562f9424500c90674fd3f6fe2c0c1e7919c18a8acec"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tech_overview.snbt"
-hash = "c2dd71360baa5f2f025d5a72955b98bf2b4c4279f550ab16c107c5341a85cb9e"
+hash = "6395eaba88addf79e542bfbc2eff9fea7ca80e45cd04a3b7431f07842edea89e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_beyond.snbt"

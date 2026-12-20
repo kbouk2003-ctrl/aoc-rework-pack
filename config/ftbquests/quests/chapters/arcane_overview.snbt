@@ -15,278 +15,282 @@
 		id: "irons_spellbooks:iron_spell_book"
 	}
 	id: "5215BB93D925F3FA"
-	images: [{
-		height: 15.023693d
-		id: "58AC460B0000002B"
-		image: "kubejs:textures/quest/core_arcane.png"
-		order: -1
-		rotation: 0.0d
-		width: 27.997498d
-		x: 0.0d
-		y: 0.0d
-	}]
+	images: [
+		{
+			height: 20.833d
+			id: "58AC460B0000002B"
+			image: "kubejs:textures/quest/core_arcane.png"
+			order: -1
+			rotation: 0.0d
+			width: 29.93d
+			x: 0.0d
+			y: 0.0d
+		}
+	]
 	order_index: 3
 	quest_links: [
 		{
 			id: "58AC460B0000002C"
 			linked_quest: "5F88A279B93F729A"
 			shape: "hexagon"
-			size: 0.81897d
-			x: -5.746562d
-			y: -2.891078d
+			size: 1.07d
+			x: -11.71d
+			y: -3.985d
 		}
 		{
 			id: "58AC460B0000002D"
 			linked_quest: "10E054ED6297A270"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 4.685987d
-			y: -2.891078d
+			size: 1.02d
+			x: 2.67d
+			y: -3.985d
 		}
 		{
 			id: "58AC460B0000002E"
 			linked_quest: "7D51FFACA714CA0C"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 6.550497d
-			y: -2.891078d
+			size: 1.02d
+			x: 5.24d
+			y: -3.985d
 		}
 		{
 			id: "58AC460B0000002F"
 			linked_quest: "5220B1E293FD36D1"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 8.415006d
-			y: -2.891078d
+			size: 1.02d
+			x: 7.81d
+			y: -3.985d
 		}
 		{
 			id: "58AC460B00000030"
 			linked_quest: "27B0D6FCE1673AFB"
 			shape: "hexagon"
-			size: 0.81897d
-			x: 10.736575d
-			y: -2.891078d
+			size: 1.07d
+			x: 11.01d
+			y: -3.985d
 		}
 		{
 			id: "58AC460B00000031"
 			linked_quest: "2D807798021167E1"
 			shape: "hexagon"
-			size: 0.81897d
-			x: -5.746562d
-			y: -1.411078d
+			size: 1.07d
+			x: -11.71d
+			y: -1.945d
 		}
 		{
 			id: "58AC460B00000032"
 			linked_quest: "6B26E696A65AEB5A"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 4.685987d
-			y: -1.411078d
+			size: 1.02d
+			x: 2.67d
+			y: -1.945d
 		}
 		{
 			id: "58AC460B00000033"
 			linked_quest: "3559AA2E39B0C9A8"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 6.550497d
-			y: -1.411078d
+			size: 1.02d
+			x: 5.24d
+			y: -1.945d
 		}
 		{
 			id: "58AC460B00000034"
 			linked_quest: "1E3A263CCB94A3EB"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 8.415006d
-			y: -1.411078d
+			size: 1.02d
+			x: 7.81d
+			y: -1.945d
 		}
 		{
 			id: "58AC460B00000035"
 			linked_quest: "2BC0FFE65F848FE7"
 			shape: "hexagon"
-			size: 0.81897d
-			x: 10.736575d
-			y: -1.411078d
+			size: 1.07d
+			x: 11.01d
+			y: -1.945d
 		}
 		{
 			id: "58AC460B00000036"
 			linked_quest: "37F26FBD5919A349"
 			shape: "hexagon"
-			size: 0.81897d
-			x: -5.746562d
-			y: 0.068921d
+			size: 1.07d
+			x: -11.71d
+			y: 0.095d
 		}
 		{
 			id: "58AC460B00000037"
 			linked_quest: "76994EF65BDB1663"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 4.685987d
-			y: 0.068921d
+			size: 1.02d
+			x: 2.67d
+			y: 0.095d
 		}
 		{
 			id: "58AC460B00000038"
 			linked_quest: "2E1D453F6E83FA05"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 6.550497d
-			y: 0.068921d
+			size: 1.02d
+			x: 5.24d
+			y: 0.095d
 		}
 		{
 			id: "58AC460B00000039"
 			linked_quest: "4AB11D3CE6BD38F7"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 8.415006d
-			y: 0.068921d
+			size: 1.02d
+			x: 7.81d
+			y: 0.095d
 		}
 		{
 			id: "58AC460B0000003A"
 			linked_quest: "3422590F32B086DE"
 			shape: "hexagon"
-			size: 0.81897d
-			x: 10.736575d
-			y: 0.068921d
+			size: 1.07d
+			x: 11.01d
+			y: 0.095d
 		}
 		{
 			id: "58AC460B0000003B"
 			linked_quest: "24AECFF51C593718"
 			shape: "hexagon"
-			size: 0.81897d
-			x: -5.746562d
-			y: 1.548922d
+			size: 1.07d
+			x: -11.71d
+			y: 2.135d
 		}
 		{
 			id: "58AC460B0000003C"
 			linked_quest: "2374B31268243CB8"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 4.685987d
-			y: 1.548922d
+			size: 1.02d
+			x: 2.67d
+			y: 2.135d
 		}
 		{
 			id: "58AC460B0000003D"
 			linked_quest: "7319393FB687804B"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 6.550497d
-			y: 1.548922d
+			size: 1.02d
+			x: 5.24d
+			y: 2.135d
 		}
 		{
 			id: "58AC460B0000003E"
 			linked_quest: "6246B3F422626829"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 8.415006d
-			y: 1.548922d
+			size: 1.02d
+			x: 7.81d
+			y: 2.135d
 		}
 		{
 			id: "58AC460B0000003F"
 			linked_quest: "6DED9A447D88A401"
 			shape: "hexagon"
-			size: 0.81897d
-			x: 10.736575d
-			y: 1.548922d
+			size: 1.07d
+			x: 11.01d
+			y: 2.135d
 		}
 		{
 			id: "58AC460B00000040"
 			linked_quest: "7AF9EC379333512B"
 			shape: "hexagon"
-			size: 0.81897d
-			x: -5.746562d
-			y: 3.028922d
+			size: 1.07d
+			x: -11.71d
+			y: 4.175d
 		}
 		{
 			id: "58AC460B00000041"
 			linked_quest: "30AF4B5F8C2290B7"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 4.685987d
-			y: 3.028922d
+			size: 1.02d
+			x: 2.67d
+			y: 4.175d
 		}
 		{
 			id: "58AC460B00000042"
 			linked_quest: "7EC269C89892B52F"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 6.550497d
-			y: 3.028922d
+			size: 1.02d
+			x: 5.24d
+			y: 4.175d
 		}
 		{
 			id: "58AC460B00000043"
 			linked_quest: "5C9D07D720B1D93B"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 8.415006d
-			y: 3.028922d
+			size: 1.02d
+			x: 7.81d
+			y: 4.175d
 		}
 		{
 			id: "58AC460B00000044"
 			linked_quest: "535D873834CB41E9"
 			shape: "hexagon"
-			size: 0.81897d
-			x: 10.736575d
-			y: 3.028922d
+			size: 1.07d
+			x: 11.01d
+			y: 4.175d
 		}
 		{
 			id: "58AC460B00000045"
 			linked_quest: "7487E676262D45ED"
 			shape: "hexagon"
-			size: 0.81897d
-			x: -5.746562d
-			y: 4.508921d
+			size: 1.07d
+			x: -11.71d
+			y: 6.215d
 		}
 		{
 			id: "58AC460B00000046"
 			linked_quest: "6E5CE76A488E8B72"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 4.685987d
-			y: 4.508921d
+			size: 1.02d
+			x: 2.67d
+			y: 6.215d
 		}
 		{
 			id: "58AC460B00000047"
 			linked_quest: "2DF30E517EB5D54B"
 			shape: "rsquare"
-			size: 0.688853d
-			x: 7.392065d
-			y: 5.858333d
+			size: 1.02d
+			x: 5.24d
+			y: 6.215d
 		}
 		{
 			id: "58AC460B00000048"
 			linked_quest: "354F28D7F8C93B01"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 8.415006d
-			y: 4.508921d
+			size: 1.02d
+			x: 7.81d
+			y: 6.215d
 		}
 		{
 			id: "58AC460B00000049"
 			linked_quest: "35064538AD0BC051"
 			shape: "hexagon"
-			size: 0.81897d
-			x: 10.736575d
-			y: 4.508921d
+			size: 1.07d
+			x: 11.01d
+			y: 6.215d
 		}
 		{
 			id: "58AC460B0000004A"
 			linked_quest: "1E9A82EC578E243A"
 			shape: "rsquare"
-			size: 0.7807d
-			x: 6.550497d
-			y: 4.508921d
+			size: 0.9d
+			x: 6.4d
+			y: 8.075d
 		}
 		{
 			id: "58AC460B0000004B"
 			linked_quest: "3915BD8B2F30B993"
 			shape: "rsquare"
-			size: 0.688853d
-			x: 9.880496d
-			y: 5.858333d
+			size: 0.9d
+			x: 9.83d
+			y: 8.075d
 		}
 	]
 	quests: [
 		{
-			dependencies: ["5F88A279B93F729A"]
+			dependencies: [
+				"5F88A279B93F729A"
+			]
 			hide_dependency_lines: true
 			icon: {
 				components: {
@@ -300,23 +304,35 @@
 				id: "irons_spellbooks:iron_spell_book"
 			}
 			id: "497849D1FBD1D5A8"
-			rewards: [{
-				id: "5546629C59E52947"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "5546629C59E52947"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "circle"
-			size: 0.81897d
-			tasks: [{
-				id: "2F4DD34245102734"
-				item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:copper_spell_book)item(irons_spellbooks:iron_spell_book))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -1.596758d
-			y: -2.891078d
+			size: 1.07d
+			tasks: [
+				{
+					id: "2F4DD34245102734"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(irons_spellbooks:copper_spell_book)item(irons_spellbooks:iron_spell_book))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -5.99d
+			y: -3.985d
 		}
 		{
-			dependencies: ["497849D1FBD1D5A8"]
+			dependencies: [
+				"497849D1FBD1D5A8"
+			]
 			hide_dependency_lines: true
 			id: "7320CE570860DD1A"
 			rewards: [
@@ -349,56 +365,81 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.933778d
-			tasks: [{
-				id: "7B2E91A27EBDA25A"
-				item: { count: 1, id: "hexerei:mixing_cauldron" }
-				type: "item"
-			}]
-			x: 2.603829d
-			y: -2.891078d
+			size: 1.22d
+			tasks: [
+				{
+					id: "7B2E91A27EBDA25A"
+					item: {
+						count: 1
+						id: "hexerei:mixing_cauldron"
+					}
+					type: "item"
+				}
+			]
+			x: -0.2d
+			y: -3.985d
 		}
 		{
-			dependencies: ["2D807798021167E1"]
+			dependencies: [
+				"2D807798021167E1"
+			]
 			hide_dependency_lines: true
 			id: "640C85E104FE2567"
-			rewards: [{
-				id: "61F1A4657BE69350"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "61F1A4657BE69350"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "circle"
-			size: 0.81897d
-			tasks: [{
-				count: 4L
-				id: "1BA49B81D6DA4A31"
-				item: { count: 1, id: "irons_spellbooks:arcane_ingot" }
-				type: "item"
-			}]
-			x: -2.438327d
-			y: -1.411078d
+			size: 1.07d
+			tasks: [
+				{
+					count: 4L
+					id: "1BA49B81D6DA4A31"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -7.15d
+			y: -1.945d
 		}
 		{
-			dependencies: ["640C85E104FE2567"]
+			dependencies: [
+				"640C85E104FE2567"
+			]
 			hide_dependency_lines: true
 			id: "79244AAE5D79F04D"
-			rewards: [{
-				id: "766430D29D0A3911"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "766430D29D0A3911"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "circle"
-			size: 0.81897d
-			tasks: [{
-				id: "7A8A0BEB535C64D9"
-				item: { count: 1, id: "irons_spellbooks:blank_rune" }
-				type: "item"
-			}]
-			x: 0.082751d
-			y: -1.411078d
+			size: 1.07d
+			tasks: [
+				{
+					id: "7A8A0BEB535C64D9"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blank_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -3.675d
+			y: -1.945d
 		}
 		{
-			dependencies: ["79244AAE5D79F04D"]
+			dependencies: [
+				"79244AAE5D79F04D"
+			]
 			hide_dependency_lines: true
 			id: "11B8F5011B08EC26"
 			rewards: [
@@ -431,57 +472,82 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.933778d
-			tasks: [{
-				count: 4L
-				id: "47355BE556B8A759"
-				item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }
-				type: "item"
-			}]
-			x: 2.603829d
-			y: -1.411078d
+			size: 1.22d
+			tasks: [
+				{
+					count: 4L
+					id: "47355BE556B8A759"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:arcane_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: -0.2d
+			y: -1.945d
 		}
 		{
-			dependencies: ["37F26FBD5919A349"]
+			dependencies: [
+				"37F26FBD5919A349"
+			]
 			hide_dependency_lines: true
 			id: "5D68D4365CC32F0E"
-			rewards: [{
-				id: "5881D8550F93E75E"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "5881D8550F93E75E"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "circle"
-			size: 0.81897d
-			tasks: [{
-				id: "78C3A46B0B795123"
-				item: { count: 1, id: "create_wizardry:mana_siphon" }
-				type: "item"
-			}]
-			x: -2.438327d
-			y: 0.068921d
+			size: 1.07d
+			tasks: [
+				{
+					id: "78C3A46B0B795123"
+					item: {
+						count: 1
+						id: "create_wizardry:mana_siphon"
+					}
+					type: "item"
+				}
+			]
+			x: -7.15d
+			y: 0.095d
 		}
 		{
-			dependencies: ["5D68D4365CC32F0E"]
+			dependencies: [
+				"5D68D4365CC32F0E"
+			]
 			hide_dependency_lines: true
 			id: "73574EDE571E0432"
-			rewards: [{
-				id: "5A64A173643B5157"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "5A64A173643B5157"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "circle"
-			size: 0.81897d
-			tasks: [{
-				count: 4L
-				id: "597660E65A645C1F"
-				item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }
-				type: "item"
-			}]
-			x: 0.082751d
-			y: 0.068921d
+			size: 1.07d
+			tasks: [
+				{
+					count: 4L
+					id: "597660E65A645C1F"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:deorum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -3.675d
+			y: 0.095d
 		}
 		{
-			dependencies: ["73574EDE571E0432"]
+			dependencies: [
+				"73574EDE571E0432"
+			]
 			hide_dependency_lines: true
 			icon: {
 				components: {
@@ -525,55 +591,83 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.933778d
-			tasks: [{
-				id: "560E95FF96302903"
-				item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:diamond_spell_book)item(irons_spellbooks:scroll_forge))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 2.603829d
-			y: 0.068921d
+			size: 1.22d
+			tasks: [
+				{
+					id: "560E95FF96302903"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(irons_spellbooks:diamond_spell_book)item(irons_spellbooks:scroll_forge))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -0.2d
+			y: 0.095d
 		}
 		{
-			dependencies: ["24AECFF51C593718"]
+			dependencies: [
+				"24AECFF51C593718"
+			]
 			hide_dependency_lines: true
 			id: "4755057A3BADED31"
-			rewards: [{
-				id: "2A82D0FEC23605AE"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "2A82D0FEC23605AE"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "circle"
-			size: 0.81897d
-			tasks: [{
-				id: "45A27F7EE3E85FE2"
-				item: { count: 1, id: "irons_spellbooks:mithril_ingot" }
-				type: "item"
-			}]
-			x: -2.438327d
-			y: 1.548922d
+			size: 1.07d
+			tasks: [
+				{
+					id: "45A27F7EE3E85FE2"
+					item: {
+						count: 1
+						id: "irons_spellbooks:mithril_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -7.15d
+			y: 2.135d
 		}
 		{
-			dependencies: ["4755057A3BADED31"]
+			dependencies: [
+				"4755057A3BADED31"
+			]
 			hide_dependency_lines: true
 			id: "5D5319A32EBA94AE"
-			rewards: [{
-				id: "25AF8425B8B2AB44"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "25AF8425B8B2AB44"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "circle"
-			size: 0.81897d
-			tasks: [{
-				id: "2EC63EEA6478392A"
-				item: { count: 1, id: "irons_spellbooks:upgrade_orb" }
-				type: "item"
-			}]
-			x: 0.082751d
-			y: 1.548922d
+			size: 1.07d
+			tasks: [
+				{
+					id: "2EC63EEA6478392A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: -3.675d
+			y: 2.135d
 		}
 		{
-			dependencies: ["5D5319A32EBA94AE"]
+			dependencies: [
+				"5D5319A32EBA94AE"
+			]
 			hide_dependency_lines: true
 			id: "4913F9AD44C3255F"
 			rewards: [
@@ -606,58 +700,86 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.933778d
-			tasks: [{
-				id: "1D0D53F76753E296"
-				item: { count: 1, id: "forbidden_arcanus:obsidiansteel_ingot" }
-				type: "item"
-			}]
-			x: 2.603829d
-			y: 1.548922d
+			size: 1.22d
+			tasks: [
+				{
+					id: "1D0D53F76753E296"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:obsidiansteel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -0.2d
+			y: 2.135d
 		}
 		{
-			dependencies: ["7AF9EC379333512B"]
+			dependencies: [
+				"7AF9EC379333512B"
+			]
 			hide_dependency_lines: true
 			id: "69C01CF3C6007B78"
-			rewards: [{
-				id: "63D2409D3475536D"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "63D2409D3475536D"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "circle"
-			size: 0.81897d
-			tasks: [{
-				id: "6C038C89B269442A"
-				item: { count: 1, id: "forbidden_arcanus:stellarite_piece" }
-				type: "item"
-			}]
-			x: -2.438327d
-			y: 3.028922d
+			size: 1.07d
+			tasks: [
+				{
+					id: "6C038C89B269442A"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:stellarite_piece"
+					}
+					type: "item"
+				}
+			]
+			x: -7.15d
+			y: 4.175d
 		}
 		{
-			dependencies: ["69C01CF3C6007B78"]
+			dependencies: [
+				"69C01CF3C6007B78"
+			]
 			hide_dependency_lines: true
 			icon: {
 				id: "irons_spellbooks:portal_frame"
 			}
 			id: "791ACA4D8FAA5153"
-			rewards: [{
-				id: "7192A11AAC2AD5B5"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "7192A11AAC2AD5B5"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "circle"
-			size: 0.81897d
-			tasks: [{
-				id: "584C53727E42FF84"
-				item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:portal_frame)item(tempad:timedoor_projector))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 0.082751d
-			y: 3.028922d
+			size: 1.07d
+			tasks: [
+				{
+					id: "584C53727E42FF84"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(irons_spellbooks:portal_frame)item(tempad:timedoor_projector))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -3.675d
+			y: 4.175d
 		}
 		{
-			dependencies: ["791ACA4D8FAA5153"]
+			dependencies: [
+				"791ACA4D8FAA5153"
+			]
 			hide_dependency_lines: true
 			icon: {
 				id: "irons_spellbooks:eldritch_manuscript"
@@ -693,17 +815,27 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.933778d
-			tasks: [{
-				id: "1A7B1F6593D28794"
-				item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:eldritch_manuscript)item(irons_spellbooks:netherite_spell_book)item(irons_spellbooks:dragonskin_spell_book))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 2.603829d
-			y: 3.028922d
+			size: 1.22d
+			tasks: [
+				{
+					id: "1A7B1F6593D28794"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(irons_spellbooks:eldritch_manuscript)item(irons_spellbooks:netherite_spell_book)item(irons_spellbooks:dragonskin_spell_book))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -0.2d
+			y: 4.175d
 		}
 		{
-			dependencies: ["7487E676262D45ED"]
+			dependencies: [
+				"7487E676262D45ED"
+			]
 			hide_dependency_lines: true
 			id: "152FC3EBE03AEA8E"
 			rewards: [
@@ -722,36 +854,52 @@
 				}
 			]
 			shape: "circle"
-			size: 0.81897d
-			tasks: [{
-				id: "67A02E832B2DAC7C"
-				item: { count: 1, id: "forbidden_arcanus:eternal_stella" }
-				type: "item"
-			}]
-			x: -2.438327d
-			y: 4.508921d
+			size: 1.07d
+			tasks: [
+				{
+					id: "67A02E832B2DAC7C"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:eternal_stella"
+					}
+					type: "item"
+				}
+			]
+			x: -7.15d
+			y: 6.215d
 		}
 		{
-			dependencies: ["152FC3EBE03AEA8E"]
+			dependencies: [
+				"152FC3EBE03AEA8E"
+			]
 			hide_dependency_lines: true
 			id: "5FB75D567ACFA7F1"
-			rewards: [{
-				id: "54977B4F8AD70D44"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "54977B4F8AD70D44"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "circle"
-			size: 0.81897d
-			tasks: [{
-				id: "41188E1EAA8F9673"
-				item: { count: 1, id: "irons_spellbooks:legendary_ink" }
-				type: "item"
-			}]
-			x: 0.082751d
-			y: 4.508921d
+			size: 1.07d
+			tasks: [
+				{
+					id: "41188E1EAA8F9673"
+					item: {
+						count: 1
+						id: "irons_spellbooks:legendary_ink"
+					}
+					type: "item"
+				}
+			]
+			x: -3.675d
+			y: 6.215d
 		}
 		{
-			dependencies: ["5FB75D567ACFA7F1"]
+			dependencies: [
+				"5FB75D567ACFA7F1"
+			]
 			hide_dependency_lines: true
 			icon: {
 				id: "tempad:tempad"
@@ -787,14 +935,22 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.933778d
-			tasks: [{
-				id: "3936809FBA2BE213"
-				item: { components: { "ftbfiltersystem:filter": "or(item(tempad:tempad)item(crystal_chronicles:prismatic_knight_chestplate)item(cataclysm_spellbooks:excelsius_power_chestplate)item(cataclysm_spellbooks:excelsius_resist_chestplate)item(cataclysm_spellbooks:excelsius_speed_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 2.603829d
-			y: 4.508921d
+			size: 1.22d
+			tasks: [
+				{
+					id: "3936809FBA2BE213"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(tempad:tempad)item(crystal_chronicles:prismatic_knight_chestplate)item(cataclysm_spellbooks:excelsius_power_chestplate)item(cataclysm_spellbooks:excelsius_resist_chestplate)item(cataclysm_spellbooks:excelsius_speed_chestplate))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -0.2d
+			y: 6.215d
 		}
 		{
 			dependencies: [
@@ -821,20 +977,24 @@
 				id: "minecraft:beacon"
 			}
 			id: "2B4B104E95958373"
-			rewards: [{
-				id: "66D59F4719062B95"
-				team_reward: false
-				type: "xp_levels"
-				xp_levels: 10
-			}]
+			rewards: [
+				{
+					id: "66D59F4719062B95"
+					team_reward: false
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
 			shape: "octagon"
-			size: 1.117473d
-			tasks: [{
-				id: "193A44E8730F683E"
-				type: "checkmark"
-			}]
-			x: 10.801869d
-			y: -5.488334d
+			size: 1.46d
+			tasks: [
+				{
+					id: "193A44E8730F683E"
+					type: "checkmark"
+				}
+			]
+			x: 11.1d
+			y: -7.565d
 		}
 	]
 }
