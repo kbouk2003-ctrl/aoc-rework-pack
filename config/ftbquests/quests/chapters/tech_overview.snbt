@@ -7,231 +7,235 @@
 		id: "create:mechanical_press"
 	}
 	id: "2F0E0EA36055F538"
-	images: [{
-		click_action: "none:"
-		height: 16.302305d
-		id: "58AC460B00000001"
-		image: "kubejs:textures/quest/core_tech.png"
-		order: -1
-		rotation: 0.0d
-		width: 27.998061d
-		x: 0.0d
-		y: 0.0d
-	}]
+	images: [
+		{
+			click_action: "none:"
+			height: 17.75d
+			id: "58AC460B00000001"
+			image: "kubejs:textures/quest/core_tech.png"
+			order: -1
+			rotation: 0.0d
+			width: 23.5d
+			x: 0.0d
+			y: 0.0d
+		}
+	]
 	order_index: 2
 	quest_links: [
 		{
 			id: "58AC460B00000002"
 			linked_quest: "5F88A279B93F729A"
 			shape: "hexagon"
-			size: 0.888669d
-			x: -5.682107d
-			y: -3.137128d
+			size: 1.07d
+			x: -10.71d
+			y: -3.985d
 		}
 		{
 			id: "58AC460B00000003"
 			linked_quest: "0013FD56165BCB86"
 			shape: "rsquare"
-			size: 0.847143d
-			x: 5.638318d
-			y: -3.137128d
+			size: 1.02d
+			x: 3.67d
+			y: -3.985d
 		}
 		{
 			id: "58AC460B00000004"
 			linked_quest: "778CCF75E93579B4"
 			shape: "rsquare"
-			size: 0.847143d
-			x: 8.110233d
-			y: -3.137128d
+			size: 1.02d
+			x: 6.81d
+			y: -3.985d
 		}
 		{
 			id: "58AC460B00000005"
 			linked_quest: "27B0D6FCE1673AFB"
 			shape: "hexagon"
-			size: 0.888669d
-			x: 10.629381d
-			y: -3.137128d
+			size: 1.07d
+			x: 10.01d
+			y: -3.985d
 		}
 		{
 			id: "58AC460B00000006"
 			linked_quest: "2D807798021167E1"
 			shape: "hexagon"
-			size: 0.888669d
-			x: -5.682107d
-			y: -1.53117d
+			size: 1.07d
+			x: -10.71d
+			y: -1.945d
 		}
 		{
 			id: "58AC460B00000007"
 			linked_quest: "5C57943A4AA32FB1"
 			shape: "rsquare"
-			size: 0.847143d
-			x: 5.638318d
-			y: -1.53117d
+			size: 1.02d
+			x: 3.67d
+			y: -1.945d
 		}
 		{
 			id: "58AC460B00000008"
 			linked_quest: "575367011C0AA475"
 			shape: "rsquare"
-			size: 0.847143d
-			x: 8.110233d
-			y: -1.53117d
+			size: 1.02d
+			x: 6.81d
+			y: -1.945d
 		}
 		{
 			id: "58AC460B00000009"
 			linked_quest: "2BC0FFE65F848FE7"
 			shape: "hexagon"
-			size: 0.888669d
-			x: 10.629381d
-			y: -1.53117d
+			size: 1.07d
+			x: 10.01d
+			y: -1.945d
 		}
 		{
 			id: "58AC460B0000000A"
 			linked_quest: "37F26FBD5919A349"
 			shape: "hexagon"
-			size: 0.888669d
-			x: -5.682107d
-			y: 0.074787d
+			size: 1.07d
+			x: -10.71d
+			y: 0.095d
 		}
 		{
 			id: "58AC460B0000000B"
 			linked_quest: "5A82E1993C9467B3"
 			shape: "rsquare"
-			size: 0.847143d
-			x: 5.638318d
-			y: 0.074787d
+			size: 1.02d
+			x: 3.67d
+			y: 0.095d
 		}
 		{
 			id: "58AC460B0000000C"
 			linked_quest: "1A7A2C1AE7276701"
 			shape: "rsquare"
-			size: 0.847143d
-			x: 8.110233d
-			y: 0.074787d
+			size: 1.02d
+			x: 6.81d
+			y: 0.095d
 		}
 		{
 			id: "58AC460B0000000D"
 			linked_quest: "3422590F32B086DE"
 			shape: "hexagon"
-			size: 0.888669d
-			x: 10.629381d
-			y: 0.074787d
+			size: 1.07d
+			x: 10.01d
+			y: 0.095d
 		}
 		{
 			id: "58AC460B0000000E"
 			linked_quest: "24AECFF51C593718"
 			shape: "hexagon"
-			size: 0.888669d
-			x: -5.682107d
-			y: 1.680745d
+			size: 1.07d
+			x: -10.71d
+			y: 2.135d
 		}
 		{
 			id: "58AC460B0000000F"
 			linked_quest: "5031AEBD25BCED8C"
 			shape: "rsquare"
-			size: 0.847143d
-			x: 5.638318d
-			y: 1.680745d
+			size: 1.02d
+			x: 3.67d
+			y: 2.135d
 		}
 		{
 			id: "58AC460B00000010"
 			linked_quest: "20E754851FA2B5AF"
 			shape: "rsquare"
-			size: 0.847143d
-			x: 8.110233d
-			y: 1.680745d
+			size: 1.02d
+			x: 6.81d
+			y: 2.135d
 		}
 		{
 			id: "58AC460B00000011"
 			linked_quest: "6DED9A447D88A401"
 			shape: "hexagon"
-			size: 0.888669d
-			x: 10.629381d
-			y: 1.680745d
+			size: 1.07d
+			x: 10.01d
+			y: 2.135d
 		}
 		{
 			id: "58AC460B00000012"
 			linked_quest: "7AF9EC379333512B"
 			shape: "hexagon"
-			size: 0.888669d
-			x: -5.682107d
-			y: 3.286702d
+			size: 1.07d
+			x: -10.71d
+			y: 4.175d
 		}
 		{
 			id: "58AC460B00000013"
 			linked_quest: "57FF1CFAEA5CC9A4"
 			shape: "rsquare"
-			size: 0.847143d
-			x: 5.638318d
-			y: 3.286702d
+			size: 1.02d
+			x: 3.67d
+			y: 4.175d
 		}
 		{
 			id: "58AC460B00000014"
 			linked_quest: "4E148D954DE3AF01"
 			shape: "rsquare"
-			size: 0.847143d
-			x: 8.110233d
-			y: 3.286702d
+			size: 1.02d
+			x: 6.81d
+			y: 4.175d
 		}
 		{
 			id: "58AC460B00000015"
 			linked_quest: "535D873834CB41E9"
 			shape: "hexagon"
-			size: 0.888669d
-			x: 10.629381d
-			y: 3.286702d
+			size: 1.07d
+			x: 10.01d
+			y: 4.175d
 		}
 		{
 			id: "58AC460B00000016"
 			linked_quest: "7487E676262D45ED"
 			shape: "hexagon"
-			size: 0.888669d
-			x: -5.682107d
-			y: 4.892659d
+			size: 1.07d
+			x: -10.71d
+			y: 6.215d
 		}
 		{
 			id: "58AC460B00000017"
 			linked_quest: "5488510F689156B3"
 			shape: "rsquare"
-			size: 0.847143d
-			x: 5.638318d
-			y: 4.892659d
+			size: 1.02d
+			x: 3.67d
+			y: 6.215d
 		}
 		{
 			id: "58AC460B00000018"
 			linked_quest: "2DF30E517EB5D54B"
 			shape: "rsquare"
-			size: 0.847143d
-			x: 8.110233d
-			y: 4.892659d
+			size: 1.02d
+			x: 6.81d
+			y: 6.215d
 		}
 		{
 			id: "58AC460B00000019"
 			linked_quest: "35064538AD0BC051"
 			shape: "hexagon"
-			size: 0.888669d
-			x: 10.629381d
-			y: 4.892659d
+			size: 1.07d
+			x: 10.01d
+			y: 6.215d
 		}
 		{
 			id: "58AC460B0000001A"
 			linked_quest: "1E9A82EC578E243A"
 			shape: "rsquare"
-			size: 0.747479d
-			x: 7.000233d
-			y: 6.356915d
+			size: 0.9d
+			x: 5.4d
+			y: 8.075d
 		}
 		{
 			id: "58AC460B0000001B"
 			linked_quest: "3915BD8B2F30B993"
 			shape: "rsquare"
-			size: 0.747479d
-			x: 9.700446d
-			y: 6.356915d
+			size: 0.9d
+			x: 8.83d
+			y: 8.075d
 		}
 	]
 	quests: [
 		{
-			dependencies: ["5F88A279B93F729A"]
+			dependencies: [
+				"5F88A279B93F729A"
+			]
 			hide_dependency_lines: true
 			id: "2BAC95EB07212F30"
 			rewards: [
@@ -256,24 +260,32 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.888669d
+			size: 1.07d
 			tasks: [
 				{
 					id: "13BAD33D8D17EF54"
-					item: { count: 1, id: "create:mechanical_press" }
+					item: {
+						count: 1
+						id: "create:mechanical_press"
+					}
 					type: "item"
 				}
 				{
 					id: "16414FE7B4CB7766"
-					item: { count: 1, id: "create:depot" }
+					item: {
+						count: 1
+						id: "create:depot"
+					}
 					type: "item"
 				}
 			]
-			x: -1.179129d
-			y: -3.137128d
+			x: -4.99d
+			y: -3.985d
 		}
 		{
-			dependencies: ["2BAC95EB07212F30"]
+			dependencies: [
+				"2BAC95EB07212F30"
+			]
 			hide_dependency_lines: true
 			id: "39E57572AB26F683"
 			rewards: [
@@ -306,70 +318,99 @@
 				}
 			]
 			shape: "gear"
-			size: 1.013249d
-			tasks: [{
-				count: 4L
-				id: "77FBB080A98608DF"
-				item: { count: 1, id: "rubberworks:rubber_sheet" }
-				type: "item"
-			}]
-			x: 3.378956d
-			y: -3.137128d
+			size: 1.22d
+			tasks: [
+				{
+					count: 4L
+					id: "77FBB080A98608DF"
+					item: {
+						count: 1
+						id: "rubberworks:rubber_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 0.8d
+			y: -3.985d
 		}
 		{
-			dependencies: ["2D807798021167E1"]
+			dependencies: [
+				"2D807798021167E1"
+			]
 			hide_dependency_lines: true
 			id: "413AC217E9D8CC9F"
-			rewards: [{
-				id: "54FF7BB03D9EB95F"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "54FF7BB03D9EB95F"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "rsquare"
-			size: 0.888669d
-			tasks: [{
-				count: 8L
-				id: "5D7F06777FC4092D"
-				item: { count: 1, id: "create:brass_ingot" }
-				type: "item"
-			}]
-			x: -2.092321d
-			y: -1.53117d
+			size: 1.07d
+			tasks: [
+				{
+					count: 8L
+					id: "5D7F06777FC4092D"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -6.15d
+			y: -1.945d
 		}
 		{
-			dependencies: ["413AC217E9D8CC9F"]
+			dependencies: [
+				"413AC217E9D8CC9F"
+			]
 			hide_dependency_lines: true
 			id: "26294A82F573D3BB"
-			rewards: [{
-				id: "3C6E7C764A6C7433"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "3C6E7C764A6C7433"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "rsquare"
-			size: 0.888669d
+			size: 1.07d
 			tasks: [
 				{
 					id: "552FE1CDECD98F69"
-					item: { count: 1, id: "simulated:physics_assembler" }
+					item: {
+						count: 1
+						id: "simulated:physics_assembler"
+					}
 					type: "item"
 				}
 				{
 					id: "4364586E14352ED9"
-					item: { count: 1, id: "aeronautics:adjustable_burner" }
+					item: {
+						count: 1
+						id: "aeronautics:adjustable_burner"
+					}
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "30DDED3A221E71AA"
-					item: { count: 1, id: "aeronautics:white_envelope" }
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
 					type: "item"
 				}
 			]
-			x: -0.268562d
-			y: -1.53117d
+			x: -3.8333d
+			y: -1.945d
 		}
 		{
-			dependencies: ["26294A82F573D3BB"]
+			dependencies: [
+				"26294A82F573D3BB"
+			]
 			hide_dependency_lines: true
 			id: "6F998488A01310D2"
 			rewards: [
@@ -394,18 +435,25 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.888669d
-			tasks: [{
-				count: 2L
-				id: "2FF347CFEFB9EC38"
-				item: { count: 1, id: "create:item_vault" }
-				type: "item"
-			}]
-			x: 1.555198d
-			y: -1.53117d
+			size: 1.07d
+			tasks: [
+				{
+					count: 2L
+					id: "2FF347CFEFB9EC38"
+					item: {
+						count: 1
+						id: "create:item_vault"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5167d
+			y: -1.945d
 		}
 		{
-			dependencies: ["6F998488A01310D2"]
+			dependencies: [
+				"6F998488A01310D2"
+			]
 			hide_dependency_lines: true
 			id: "4DD1796DD6F4B09A"
 			rewards: [
@@ -424,76 +472,106 @@
 				}
 			]
 			shape: "gear"
-			size: 1.013249d
+			size: 1.22d
 			tasks: [
 				{
 					id: "4801B62F55E56096"
-					item: { count: 1, id: "create:packager" }
+					item: {
+						count: 1
+						id: "create:packager"
+					}
 					type: "item"
 				}
 				{
 					id: "7583780BA3FB8E61"
-					item: { count: 1, id: "create:stock_link" }
+					item: {
+						count: 1
+						id: "create:stock_link"
+					}
 					type: "item"
 				}
 				{
 					id: "788066A91DDE81E3"
-					item: { count: 1, id: "create:stock_ticker" }
+					item: {
+						count: 1
+						id: "create:stock_ticker"
+					}
 					type: "item"
 				}
 			]
-			x: 3.378956d
-			y: -1.53117d
+			x: 0.8d
+			y: -1.945d
 		}
 		{
-			dependencies: ["37F26FBD5919A349"]
+			dependencies: [
+				"37F26FBD5919A349"
+			]
 			hide_dependency_lines: true
 			id: "1974E4CCD0D03A73"
-			rewards: [{
-				id: "30E4C6C1BAD3A051"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "30E4C6C1BAD3A051"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "rsquare"
-			size: 0.888669d
-			tasks: [{
-				count: 8L
-				id: "390DA0A7987C45AC"
-				item: { count: 1, id: "petrochem:steel_ingot" }
-				type: "item"
-			}]
-			x: -1.659342d
-			y: 0.074787d
+			size: 1.07d
+			tasks: [
+				{
+					count: 8L
+					id: "390DA0A7987C45AC"
+					item: {
+						count: 1
+						id: "petrochem:steel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -5.6d
+			y: 0.095d
 		}
 		{
-			dependencies: ["1974E4CCD0D03A73"]
+			dependencies: [
+				"1974E4CCD0D03A73"
+			]
 			hide_dependency_lines: true
 			id: "17C32604AFC2CC84"
-			rewards: [{
-				id: "5B9E3649126318A2"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "5B9E3649126318A2"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "rsquare"
-			size: 0.888669d
+			size: 1.07d
 			tasks: [
 				{
 					id: "1B7D69BAA74836C6"
-					item: { count: 1, id: "create:track_station" }
+					item: {
+						count: 1
+						id: "create:track_station"
+					}
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "4801FF4227E0D5B1"
-					item: { count: 1, id: "create:track" }
+					item: {
+						count: 1
+						id: "create:track"
+					}
 					type: "item"
 				}
 			]
-			x: 0.859807d
-			y: 0.074787d
+			x: -2.4d
+			y: 0.095d
 		}
 		{
-			dependencies: ["17C32604AFC2CC84"]
+			dependencies: [
+				"17C32604AFC2CC84"
+			]
 			hide_dependency_lines: true
 			id: "49FC84DDD4A32CA0"
 			rewards: [
@@ -526,58 +604,86 @@
 				}
 			]
 			shape: "gear"
-			size: 1.013249d
-			tasks: [{
-				id: "4FA5C02E23C900E7"
-				item: { count: 1, id: "create:mechanical_arm" }
-				type: "item"
-			}]
-			x: 3.378956d
-			y: 0.074787d
+			size: 1.22d
+			tasks: [
+				{
+					id: "4FA5C02E23C900E7"
+					item: {
+						count: 1
+						id: "create:mechanical_arm"
+					}
+					type: "item"
+				}
+			]
+			x: 0.8d
+			y: 0.095d
 		}
 		{
-			dependencies: ["24AECFF51C593718"]
+			dependencies: [
+				"24AECFF51C593718"
+			]
 			hide_dependency_lines: true
 			id: "7B81AB3B3D834D49"
-			rewards: [{
-				id: "298D13A998B24281"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "298D13A998B24281"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "rsquare"
-			size: 0.888669d
-			tasks: [{
-				id: "15CD55679BAA5123"
-				item: { count: 1, id: "petrochem:distillation_controller" }
-				type: "item"
-			}]
-			x: -1.659342d
-			y: 1.680745d
+			size: 1.07d
+			tasks: [
+				{
+					id: "15CD55679BAA5123"
+					item: {
+						count: 1
+						id: "petrochem:distillation_controller"
+					}
+					type: "item"
+				}
+			]
+			x: -5.6d
+			y: 2.135d
 		}
 		{
-			dependencies: ["7B81AB3B3D834D49"]
+			dependencies: [
+				"7B81AB3B3D834D49"
+			]
 			hide_dependency_lines: true
 			icon: {
 				id: "petrochem:plastic_bucket"
 			}
 			id: "577EE7A7FDD696E1"
-			rewards: [{
-				id: "7E0EF58A87524961"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "7E0EF58A87524961"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "rsquare"
-			size: 0.888669d
-			tasks: [{
-				id: "666BB1D604285FD6"
-				item: { components: { "ftbfiltersystem:filter": "or(item(petrochem:plastic_bucket)item(createcraftedbeginning:end_alloy_block)item(createcasing:chorium_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 0.859807d
-			y: 1.680745d
+			size: 1.07d
+			tasks: [
+				{
+					id: "666BB1D604285FD6"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(petrochem:plastic_bucket)item(createcraftedbeginning:end_alloy_block)item(createcasing:chorium_ingot))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -2.4d
+			y: 2.135d
 		}
 		{
-			dependencies: ["577EE7A7FDD696E1"]
+			dependencies: [
+				"577EE7A7FDD696E1"
+			]
 			hide_dependency_lines: true
 			icon: {
 				id: "createpropulsion:thruster"
@@ -613,84 +719,125 @@
 				}
 			]
 			shape: "gear"
-			size: 1.013249d
-			tasks: [{
-				id: "1A728BD00056ECE3"
-				item: { components: { "ftbfiltersystem:filter": "or(item(createpropulsion:thruster)item(petrochem:small_engine)item(petrochem:medium_engine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 3.378956d
-			y: 1.680745d
+			size: 1.22d
+			tasks: [
+				{
+					id: "1A728BD00056ECE3"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(createpropulsion:thruster)item(petrochem:small_engine)item(petrochem:medium_engine))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.8d
+			y: 2.135d
 		}
 		{
-			dependencies: ["7AF9EC379333512B"]
+			dependencies: [
+				"7AF9EC379333512B"
+			]
 			hide_dependency_lines: true
 			id: "34CEF63D195FC33C"
-			rewards: [{
-				id: "63B302A80F86C372"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "63B302A80F86C372"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "rsquare"
-			size: 0.888669d
-			tasks: [{
-				id: "7FD23DF60799216B"
-				item: { count: 1, id: "ae2:inscriber" }
-				type: "item"
-			}]
-			x: -2.092321d
-			y: 3.286702d
+			size: 1.07d
+			tasks: [
+				{
+					id: "7FD23DF60799216B"
+					item: {
+						count: 1
+						id: "ae2:inscriber"
+					}
+					type: "item"
+				}
+			]
+			x: -6.15d
+			y: 4.175d
 		}
 		{
-			dependencies: ["451877F47A7454F5"]
+			dependencies: [
+				"451877F47A7454F5"
+			]
 			hide_dependency_lines: true
 			icon: {
 				id: "justdirethings:celestigem_block"
 			}
 			id: "70194725A7663B28"
-			rewards: [{
-				id: "28A041E4B682D987"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "28A041E4B682D987"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "rsquare"
-			size: 0.888669d
-			tasks: [{
-				id: "5E98B565E51D2A26"
-				item: { components: { "ftbfiltersystem:filter": "or(item(justdirethings:celestigem_block)item(create_riftborne:noctite_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 1.555198d
-			y: 3.286702d
+			size: 1.07d
+			tasks: [
+				{
+					id: "5E98B565E51D2A26"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(justdirethings:celestigem_block)item(create_riftborne:noctite_ingot))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5167d
+			y: 4.175d
 		}
 		{
-			dependencies: ["34CEF63D195FC33C"]
+			dependencies: [
+				"34CEF63D195FC33C"
+			]
 			hide_dependency_lines: true
 			id: "451877F47A7454F5"
-			rewards: [{
-				id: "2F523D1CE9B4498A"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "2F523D1CE9B4498A"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "rsquare"
-			size: 0.888669d
+			size: 1.07d
 			tasks: [
 				{
 					id: "3B72F71F20530DA9"
-					item: { count: 1, id: "ae2:drive" }
+					item: {
+						count: 1
+						id: "ae2:drive"
+					}
 					type: "item"
 				}
 				{
 					id: "3FC0206352125E2D"
-					item: { count: 1, id: "ae2:controller" }
+					item: {
+						count: 1
+						id: "ae2:controller"
+					}
 					type: "item"
 				}
 			]
-			x: -0.268562d
-			y: 3.286702d
+			x: -3.8333d
+			y: 4.175d
 		}
 		{
-			dependencies: ["70194725A7663B28"]
+			dependencies: [
+				"70194725A7663B28"
+			]
 			hide_dependency_lines: true
 			icon: {
 				id: "createnuclear:reactor_controller"
@@ -726,17 +873,27 @@
 				}
 			]
 			shape: "gear"
-			size: 1.013249d
-			tasks: [{
-				id: "26C13728E47BA63E"
-				item: { components: { "ftbfiltersystem:filter": "or(item(createnuclear:reactor_controller)item(justdirethings:portalgun)item(justdirethings:upgrade_flight))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 3.378956d
-			y: 3.286702d
+			size: 1.22d
+			tasks: [
+				{
+					id: "26C13728E47BA63E"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(createnuclear:reactor_controller)item(justdirethings:portalgun)item(justdirethings:upgrade_flight))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.8d
+			y: 4.175d
 		}
 		{
-			dependencies: ["7487E676262D45ED"]
+			dependencies: [
+				"7487E676262D45ED"
+			]
 			hide_dependency_lines: true
 			icon: {
 				id: "justdirethings:eclipsealloy_block"
@@ -758,37 +915,56 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.888669d
-			tasks: [{
-				id: "421DB1C6573D61A7"
-				item: { components: { "ftbfiltersystem:filter": "or(item(justdirethings:eclipsealloy_block)item(create:shadow_steel)item(create:refined_radiance))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -1.659342d
-			y: 4.892659d
+			size: 1.07d
+			tasks: [
+				{
+					id: "421DB1C6573D61A7"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(justdirethings:eclipsealloy_block)item(create:shadow_steel)item(create:refined_radiance))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -5.6d
+			y: 6.215d
 		}
 		{
-			dependencies: ["5E1C63DC0725F28B"]
+			dependencies: [
+				"5E1C63DC0725F28B"
+			]
 			hide_dependency_lines: true
 			id: "3D51A11289D0A2F6"
-			rewards: [{
-				id: "1C43B211F354BFCC"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "1C43B211F354BFCC"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			shape: "rsquare"
-			size: 0.888669d
-			tasks: [{
-				count: 2L
-				id: "64F2796AEF6A01E0"
-				item: { count: 1, id: "extendedae:assembler_matrix_frame" }
-				type: "item"
-			}]
-			x: 0.859807d
-			y: 4.892659d
+			size: 1.07d
+			tasks: [
+				{
+					count: 2L
+					id: "64F2796AEF6A01E0"
+					item: {
+						count: 1
+						id: "extendedae:assembler_matrix_frame"
+					}
+					type: "item"
+				}
+			]
+			x: -2.4d
+			y: 6.215d
 		}
 		{
-			dependencies: ["3D51A11289D0A2F6"]
+			dependencies: [
+				"3D51A11289D0A2F6"
+			]
 			hide_dependency_lines: true
 			icon: {
 				id: "createcraftedbeginning:airtight_chestplate"
@@ -824,14 +1000,22 @@
 				}
 			]
 			shape: "gear"
-			size: 1.013249d
-			tasks: [{
-				id: "6415415E3193226B"
-				item: { components: { "ftbfiltersystem:filter": "or(item(justdirethings:upgrade_invulnerability)item(justdirethings:upgrade_deathprotection)item(createcraftedbeginning:airtight_chestplate)item(sophisticatedbackpacks:stack_upgrade_omega_tier))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 3.378956d
-			y: 4.892659d
+			size: 1.22d
+			tasks: [
+				{
+					id: "6415415E3193226B"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(justdirethings:upgrade_invulnerability)item(justdirethings:upgrade_deathprotection)item(createcraftedbeginning:airtight_chestplate)item(sophisticatedbackpacks:stack_upgrade_omega_tier))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.8d
+			y: 6.215d
 		}
 		{
 			dependencies: [
@@ -860,20 +1044,24 @@
 				id: "minecraft:beacon"
 			}
 			id: "667E3B2BD8C633B4"
-			rewards: [{
-				id: "7A199E9CCF0EFBF3"
-				team_reward: false
-				type: "xp_levels"
-				xp_levels: 10
-			}]
+			rewards: [
+				{
+					id: "7A199E9CCF0EFBF3"
+					team_reward: false
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
 			shape: "octagon"
-			size: 1.212576d
-			tasks: [{
-				id: "16AA40D997003D25"
-				type: "checkmark"
-			}]
-			x: 10.700233d
-			y: -5.955425d
+			size: 1.46d
+			tasks: [
+				{
+					id: "16AA40D997003D25"
+					type: "checkmark"
+				}
+			]
+			x: 10.1d
+			y: -7.565d
 		}
 	]
 }
