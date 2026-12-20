@@ -1,0 +1,721 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "oathbound"
+	group: "2E7DE7DF3538D0B0"
+	icon: {
+		id: "oathboundrelics:oathbound_relic"
+	}
+	id: "6FEA250600000051"
+	images: [
+		{
+			click_action: "none:"
+			height: 36.0d
+			id: "6FEA250600000052"
+			image: "kubejs:block/rv_oathbound"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 64.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 3.35d
+			id: "6FEA250600000053"
+			image: "kubejs:textures/quest/ref_oathbound.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 25.5115d
+			x: 0.0d
+			y: -14.5d
+		}
+		{
+			click_action: "none:"
+			height: 2.57d
+			id: "71DB94631A508014"
+			image: "#123C39"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.57d
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.25d
+			id: "71DB94631A508015"
+			image: "#63FFCA"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.25d
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.94d
+			id: "71DB94631A508016"
+			image: "#125C50"
+			order: -5
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.94d
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.84d
+			id: "71DB94631A508017"
+			image: "#4D2918"
+			order: -8
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.84d
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.6d
+			id: "71DB94631A508018"
+			image: "#FFCB51"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.6d
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.39d
+			id: "71DB94631A508019"
+			image: "#30201C"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.39d
+			x: 0.0d
+			y: 14.0d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "oathboundrelics:oathbound_relic"
+			}
+			id: "5BDDFBCFC6F02BCA"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "348FE6853500C318"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5EB9986843EBF83A"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "3A0D5B7E91C4F268"
+					item: {
+						count: 1
+						id: "oathboundrelics:oathbound_relic"
+					}
+					team_reward: false
+					type: "item"
+				}
+				{
+					id: "3A0D5B7E91C4F269"
+					item: {
+						components: {
+							"patchouli:book": "oathboundrelics:oathbound_codex"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					team_reward: false
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.94d
+			tasks: [
+				{
+					id: "71E79ADA7C4AA9E2"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					count: 2L
+				}
+			]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"5BDDFBCFC6F02BCA"
+			]
+			icon: {
+				id: "oathboundrelics:hollow_eye"
+			}
+			id: "333D7491DB987599"
+			rewards: [
+				{
+					id: "53790B0A5EFC7B2C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "457FC54244CC68D3"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "6B807074354EF90A"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [
+				{
+					id: "7A9F589EEE9D9B54"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(oathboundrelics:hollow_eye)item(oathboundrelics:pilgrims_thorn)item(oathboundrelics:vulture_charm)item(oathboundrelics:ashen_nail)item(oathboundrelics:censer_of_ash)item(oathboundrelics:gravebell_locket)item(oathboundrelics:mourners_thread)item(oathboundrelics:executioners_coin)item(oathboundrelics:hunters_sigil)item(oathboundrelics:thornbound_carapace)item(oathboundrelics:voidstep_band)item(oathboundrelics:shroud_of_the_forsaken)item(oathboundrelics:torch_of_gravesong)item(oathboundrelics:relic_of_the_last_breath))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"5BDDFBCFC6F02BCA"
+			]
+			id: "5C4DFF1CE94090AF"
+			rewards: [
+				{
+					id: "37C1389CB8F52C68"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [
+				{
+					id: "2426BEC69F9318C2"
+					item: {
+						count: 1
+						id: "oathboundrelics:gold_ring"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"5BDDFBCFC6F02BCA"
+			]
+			id: "16902179EB468EC6"
+			rewards: [
+				{
+					id: "7AA6254651EAB33C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "52EF969AB568AA50"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "6B4FABA53EF2F20D"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.62d
+			tasks: [
+				{
+					id: "6187F376540A041C"
+					item: {
+						count: 1
+						id: "oathboundrelics:oblivion_stone"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"5C4DFF1CE94090AF"
+				"16902179EB468EC6"
+			]
+			id: "355F908D43360930"
+			rewards: [
+				{
+					id: "79ECD04508F9375C"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [
+				{
+					id: "469B8DC5A75134D4"
+					item: {
+						count: 1
+						id: "oathboundrelics:cyan_ring"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"355F908D43360930"
+			]
+			id: "7AB8B0A529347A17"
+			rewards: [
+				{
+					id: "447912F72CAC3B04"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5B38468974B4BB31"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "6B7AE59CA263538B"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [
+				{
+					id: "1E2EFE1A699B463E"
+					item: {
+						count: 1
+						id: "oathboundrelics:nebula_ring"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5BDDFBCFC6F02BCA"
+			]
+			icon: {
+				id: "oathboundrelics:oathbound_relic"
+			}
+			id: "4464A470F14E93AA"
+			rewards: [
+				{
+					id: "686A081E4A87F665"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "43E595629B0D9F02"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "4A66A41113E5CEAB"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.62d
+			tasks: [
+				{
+					advancement: "oathboundrelics:bear_the_oath"
+					criterion: ""
+					id: "255708FC270A4D01"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"4464A470F14E93AA"
+			]
+			id: "3D8265A78F1204BB"
+			rewards: [
+				{
+					id: "23C9A8E25DE5EAEE"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [
+				{
+					id: "72747B124819619A"
+					item: {
+						count: 1
+						id: "oathboundrelics:rite_of_severance"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"4464A470F14E93AA"
+			]
+			id: "33833DDBFB28BF6C"
+			rewards: [
+				{
+					id: "24A916CA0C55279C"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [
+				{
+					id: "6CF7733F10210F7D"
+					item: {
+						count: 1
+						id: "oathboundrelics:rite_of_repose"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"16902179EB468EC6"
+			]
+			icon: {
+				id: "oathboundrelics:colossus_heart"
+			}
+			id: "11847F3A20B41DC2"
+			rewards: [
+				{
+					id: "5479A9AAF4196550"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [
+				{
+					id: "450D04E030B2A9FD"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(oathboundrelics:colossus_heart)item(oathboundrelics:ember_seed)item(oathboundrelics:tide_pearl)item(oathboundrelics:skybrand_feather)item(oathboundrelics:nebula_lens)item(oathboundrelics:void_pearl))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"16902179EB468EC6"
+			]
+			icon: {
+				id: "oathboundrelics:mirrorsteel_idol"
+			}
+			id: "154C703E8381EF9A"
+			rewards: [
+				{
+					id: "5B11FE95A593AD3D"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [
+				{
+					id: "3EDAF5A5B70B2AA5"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(oathboundrelics:burdened_flail_idol)item(oathboundrelics:mirrorsteel_idol)item(oathboundrelics:hollow_fang_idol)item(oathboundrelics:grudgebound_idol)item(oathboundrelics:sanguine_idol))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"16902179EB468EC6"
+			]
+			icon: {
+				id: "oathboundrelics:aredrite_chestplate"
+			}
+			id: "180CAF1CBF2A5E91"
+			rewards: [
+				{
+					id: "5369203FAF786098"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3CAE6DA669558185"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "6BB9DD938E56ECE6"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [
+				{
+					id: "5EED24E7F4637A3B"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(oathboundrelics:aredrite_chestplate)item(oathboundrelics:aredrite_leggings))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7AB8B0A529347A17"
+				"154C703E8381EF9A"
+				"4464A470F14E93AA"
+			]
+			icon: {
+				id: "oathboundrelics:ruinwake"
+			}
+			id: "303827E41D43C783"
+			rewards: [
+				{
+					id: "20647E4ECAB892F7"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "494755F0F28E7B8C"
+					table_id: 7711731715021256556L
+					type: "random"
+				}
+				{
+					id: "5A7B5EC54C34205F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [
+				{
+					id: "16A23AA6B68AFC5D"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(oathboundrelics:lethargic_greatsword)item(oathboundrelics:vanitys_edge)item(oathboundrelics:covetfang)item(oathboundrelics:ruinwake)item(oathboundrelics:heartseeker))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"303827E41D43C783"
+			]
+			icon: {
+				id: "oathboundrelics:heartseeker"
+			}
+			id: "7B00AA7EFADA07BD"
+			optional: true
+			rewards: [
+				{
+					id: "61E5D31E8F2BF399"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [
+				{
+					advancement: "oathboundrelics:all_five_sins"
+					criterion: ""
+					id: "32700F6974006397"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"5BDDFBCFC6F02BCA"
+				"333D7491DB987599"
+				"5C4DFF1CE94090AF"
+				"16902179EB468EC6"
+				"355F908D43360930"
+				"7AB8B0A529347A17"
+				"4464A470F14E93AA"
+				"3D8265A78F1204BB"
+				"33833DDBFB28BF6C"
+				"11847F3A20B41DC2"
+				"154C703E8381EF9A"
+				"180CAF1CBF2A5E91"
+				"303827E41D43C783"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "6C5E377F12809CFE"
+			min_required_dependencies: 12
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6C4AB40C41F205A9"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					count: 12
+					id: "6CB23C7BDD738B43"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6CDAEBABCE68E2F0"
+					item: {
+						count: 1
+						id: "irons_spellbooks:pyrium_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6C2B9C2D95527AF5"
+					item: {
+						count: 1
+						id: "apotheosis:godforged_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "6CA88DCA5D4866B2"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "6C231B6D1C4B9FD3"
+					table_id: 7838104911018327924L
+					team_reward: false
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			size: 1.52d
+			tasks: [
+				{
+					id: "6C39FA01955394EB"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gold_block"
+					}
+				}
+			]
+			x: 0.0d
+			y: 14.0d
+		}
+	]
+}

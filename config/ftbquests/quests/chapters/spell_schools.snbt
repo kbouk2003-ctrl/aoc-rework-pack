@@ -17,24 +17,244 @@
 	id: "35D8F896AF6583C7"
 	images: [
 		{
-			height: 6.9d
-			id: "4E16EA2253BDD3D8"
-			image: "kubejs:textures/quest/irons_spells_0.png"
-			order: -1
+			click_action: "none:"
+			height: 36.0d
+			id: "61A75FAA41001000"
+			image: "kubejs:block/ac_spell_schools"
+			order: -20
+			position_locked: 1b
 			rotation: 0.0d
-			width: 8.68d
-			x: -1.5d
-			y: -2.63d
+			width: 64.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			height: 6.46d
-			id: "140042A2217F4444"
-			image: "kubejs:textures/quest/img_spellbooks_title.png"
-			order: -1
+			click_action: "none:"
+			height: 3.4d
+			id: "61A75FAA41001001"
+			image: "kubejs:textures/quest/ac_sorcery_spell_schools.png"
+			order: -2
+			position_locked: 1b
 			rotation: 0.0d
-			width: 16d
-			x: -1.5d
-			y: -9.61d
+			width: 21.184615384615384d
+			x: -1.6d
+			y: -11.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.66d
+			id: "61A75FAA41001002"
+			image: "#123C39"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.66d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.33d
+			id: "61A75FAA41001003"
+			image: "#63FFCA"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.33d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.0d
+			id: "61A75FAA41001004"
+			image: "#125C50"
+			order: -5
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.4d
+			id: "61A75FAA41001005"
+			image: "kubejs:textures/quest/ac_sorcery_fire.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.9076923076923076d
+			x: 0.0d
+			y: -8.04d
+		}
+		{
+			click_action: "none:"
+			height: 1.4d
+			id: "61A75FAA41001006"
+			image: "kubejs:textures/quest/ac_sorcery_ice.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.2615384615384615d
+			x: 8.79d
+			y: -6.16d
+		}
+		{
+			click_action: "none:"
+			height: 1.4d
+			id: "61A75FAA41001007"
+			image: "kubejs:textures/quest/ac_sorcery_lightning.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.138461538461538d
+			x: 13.47d
+			y: -1.4d
+		}
+		{
+			click_action: "none:"
+			height: 1.4d
+			id: "61A75FAA41001008"
+			image: "kubejs:textures/quest/ac_sorcery_holy.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.9076923076923076d
+			x: 11.85d
+			y: 4.02d
+		}
+		{
+			click_action: "none:"
+			height: 1.4d
+			id: "61A75FAA41001009"
+			image: "kubejs:textures/quest/ac_sorcery_ender.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.5538461538461537d
+			x: 4.68d
+			y: 7.56d
+		}
+		{
+			click_action: "none:"
+			height: 1.4d
+			id: "61A75FAA41001010"
+			image: "kubejs:textures/quest/ac_sorcery_blood.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.5538461538461537d
+			x: -4.68d
+			y: 7.56d
+		}
+		{
+			click_action: "none:"
+			height: 1.4d
+			id: "61A75FAA41001011"
+			image: "kubejs:textures/quest/ac_sorcery_evocation.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.138461538461538d
+			x: -11.85d
+			y: 4.02d
+		}
+		{
+			click_action: "none:"
+			height: 1.4d
+			id: "61A75FAA41001012"
+			image: "kubejs:textures/quest/ac_sorcery_nature.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.199999999999999d
+			x: -13.47d
+			y: -1.4d
+		}
+		{
+			click_action: "none:"
+			height: 1.4d
+			id: "61A75FAA41001013"
+			image: "kubejs:textures/quest/ac_sorcery_eldritch.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.4923076923076914d
+			x: -8.79d
+			y: -6.16d
+		}
+		{
+			click_action: "none:"
+			height: 2.67d
+			id: "61A75FAA41001014"
+			image: "#432818"
+			order: -8
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.67d
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.3366666666666664d
+			id: "61A75FAA41001015"
+			image: "#FFCB51"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.3366666666666664d
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.0033333333333334d
+			id: "61A75FAA41001016"
+			image: "#30201C"
+			order: -6
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.0033333333333334d
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000101"
+			image: "#4D2918"
+			height: 2.24d
+			width: 2.24d
+			x: 11.8423d
+			y: -11d
+			rotation: 45d
+			position_locked: 1b
+			order: -9
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000102"
+			image: "#FFCB51"
+			height: 2.02d
+			width: 2.02d
+			x: 11.8423d
+			y: -11d
+			rotation: 45d
+			position_locked: 1b
+			order: -8
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000103"
+			image: "#30201C"
+			height: 1.79d
+			width: 1.79d
+			x: 11.8423d
+			y: -11d
+			rotation: 45d
+			position_locked: 1b
+			order: -7
 		}
 	]
 	order_index: 1
@@ -66,7 +286,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.3d
+			size: 2.0d
 			tasks: [
 				{
 					id: "16D748C5EC61A33A"
@@ -77,8 +297,8 @@
 					type: "item"
 				}
 			]
-			x: -1.5d
-			y: -1.75d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -92,6 +312,8 @@
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.6666666666666667d
 			tasks: [
 				{
 					id: "11CE2B34270A0947"
@@ -102,8 +324,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: -4.45d
+			x: 0.0d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -117,6 +339,8 @@
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.6666666666666667d
 			tasks: [
 				{
 					id: "2D4ADFB8A23F5F34"
@@ -127,8 +351,8 @@
 					type: "item"
 				}
 			]
-			x: -1.5d
-			y: -4.45d
+			x: 5.785d
+			y: -4.596d
 		}
 		{
 			dependencies: [
@@ -142,6 +366,8 @@
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.6666666666666667d
 			tasks: [
 				{
 					id: "505577512D1AEE19"
@@ -152,8 +378,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -4.45d
+			x: 8.863d
+			y: -1.042d
 		}
 		{
 			dependencies: [
@@ -167,6 +393,8 @@
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.6666666666666667d
 			tasks: [
 				{
 					id: "1E8A86D9F1A32044"
@@ -177,8 +405,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: -3.1d
+			x: 7.794d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -192,6 +420,8 @@
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.6666666666666667d
 			tasks: [
 				{
 					id: "5E8C734A0ED5D153"
@@ -202,8 +432,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: -1.75d
+			x: 3.078d
+			y: 5.638d
 		}
 		{
 			dependencies: [
@@ -217,6 +447,8 @@
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.6666666666666667d
 			tasks: [
 				{
 					id: "3E706BA56B90E9DB"
@@ -227,8 +459,8 @@
 					type: "item"
 				}
 			]
-			x: -4.5d
-			y: -3.1d
+			x: -3.078d
+			y: 5.638d
 		}
 		{
 			dependencies: [
@@ -242,6 +474,8 @@
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.6666666666666667d
 			tasks: [
 				{
 					id: "46796AC659AB9A3E"
@@ -252,8 +486,8 @@
 					type: "item"
 				}
 			]
-			x: -4.5d
-			y: -1.75d
+			x: -7.794d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -267,6 +501,8 @@
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.6666666666666667d
 			tasks: [
 				{
 					id: "2C756A4FC3ED00B0"
@@ -277,8 +513,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: -0.4d
+			x: -8.863d
+			y: -1.042d
 		}
 		{
 			dependencies: [
@@ -306,8 +542,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.1d
+			shape: "hexagon"
+			size: 1.6666666666666667d
 			tasks: [
 				{
 					id: "1AF56A369F456EC9"
@@ -318,8 +554,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -0.4d
+			x: -5.785d
+			y: -4.596d
 		}
 		{
 			dependencies: [
@@ -336,7 +572,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:diamond_block"
+				id: "minecraft:gold_block"
 			}
 			id: "6C50DCD1B688D311"
 			progression_mode: "linear"
@@ -374,16 +610,21 @@
 					type: "item"
 				}
 			]
-			shape: "octagon"
-			size: 1.3d
+			shape: "diamond"
+			size: 1.3333333333333333d
 			tasks: [
 				{
 					id: "6CF127E34D0E7A6C"
-					type: "checkmark"
+					type: "item"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					count: 8L
 				}
 			]
-			x: 1.42d
-			y: -0.47d
+			x: 0.0d
+			y: 10.0d
 		}
 		{
 			dependencies: [
@@ -402,15 +643,20 @@
 				}
 			]
 			shape: "octagon"
-			size: 2.0d
+			size: 1.65d
 			tasks: [
 				{
 					id: "4EF00A1D2B45EC63"
-					type: "checkmark"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:book"
+					}
+					count: 9L
 				}
 			]
-			x: -1.4014285714285677d
-			y: 2.0389285714285776d
+			x: 11.8423d
+			y: -11d
 		}
 	]
 }

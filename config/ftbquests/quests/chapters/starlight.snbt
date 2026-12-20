@@ -7,8 +7,105 @@
 		id: "eternal_starlight:orb_of_prophecy"
 	}
 	id: "69377A7E2741029D"
-	images: [ ]
-	order_index: 8
+	images: [
+		{
+			click_action: "none:"
+			height: 36.0d
+			id: "71DB94631A516000"
+			image: "kubejs:block/ac_starlight"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 64.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 3.9d
+			id: "71DB94631A516001"
+			image: "kubejs:textures/quest/pathlogo_starlight.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.9757d
+			x: -1.6d
+			y: -10.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.57d
+			id: "71DB94631A516002"
+			image: "#123C39"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.57d
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.25d
+			id: "71DB94631A516003"
+			image: "#63FFCA"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.25d
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.94d
+			id: "71DB94631A516004"
+			image: "#125C50"
+			order: -5
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.94d
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000104"
+			image: "#4D2918"
+			height: 2.24d
+			width: 2.24d
+			x: 6.7378d
+			y: -10d
+			rotation: 45d
+			position_locked: 1b
+			order: -9
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000105"
+			image: "#FFCB51"
+			height: 2.02d
+			width: 2.02d
+			x: 6.7378d
+			y: -10d
+			rotation: 45d
+			position_locked: 1b
+			order: -8
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000106"
+			image: "#30201C"
+			height: 1.79d
+			width: 1.79d
+			x: 6.7378d
+			y: -10d
+			rotation: 45d
+			position_locked: 1b
+			order: -7
+		}
+	]
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
@@ -25,7 +122,6 @@
 				"2C47A036AF85B9DC"
 				"535D873834CB41E9"
 			]
-			hide_dependency_lines: true
 			icon: {
 				id: "eternal_starlight:chiseled_voidstone"
 			}
@@ -61,17 +157,21 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.3d
-			tasks: [{
-				id: "6CD2457DC7CB5235"
-				structure: "#eternal_starlight:portal_ruins"
-				type: "structure"
-			}]
-			x: -2.4d
-			y: -0.7d
+			size: 1.94d
+			tasks: [
+				{
+					id: "6CD2457DC7CB5235"
+					structure: "#eternal_starlight:portal_ruins"
+					type: "structure"
+				}
+			]
+			x: -10.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["695A2FF15AA71E50"]
+			dependencies: [
+				"695A2FF15AA71E50"
+			]
 			id: "7DA4180E1CB23C41"
 			rewards: [
 				{
@@ -94,40 +194,55 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.1d
-			tasks: [{
-				id: "4BCE9D0CA8F2DC78"
-				item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }
-				type: "item"
-			}]
-			x: -0.8d
-			y: -0.7d
+			shape: "circle"
+			size: 1.22d
+			tasks: [
+				{
+					id: "4BCE9D0CA8F2DC78"
+					item: {
+						count: 1
+						id: "eternal_starlight:orb_of_prophecy"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["695A2FF15AA71E50"]
+			dependencies: [
+				"695A2FF15AA71E50"
+			]
 			hide_dependency_lines: true
 			icon: {
 				id: "eternal_starlight:book"
 			}
 			id: "6C2976FEA8E5599D"
 			optional: true
-			rewards: [{
-				id: "27852CA0D23067AA"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				advancement: "eternal_starlight:challenge_gatekeeper"
-				criterion: ""
-				id: "4D68E200CCCD3FCC"
-				type: "advancement"
-			}]
-			x: -0.8d
-			y: 0.7d
+			rewards: [
+				{
+					id: "27852CA0D23067AA"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			tasks: [
+				{
+					advancement: "eternal_starlight:challenge_gatekeeper"
+					criterion: ""
+					id: "4D68E200CCCD3FCC"
+					type: "advancement"
+				}
+			]
+			x: -6.0d
+			y: 5.0d
 		}
 		{
-			dependencies: ["7DA4180E1CB23C41"]
+			dependencies: [
+				"7DA4180E1CB23C41"
+			]
 			icon: {
 				id: "eternal_starlight:chiseled_voidstone"
 			}
@@ -153,35 +268,50 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.1d
-			tasks: [{
-				advancement: "eternal_starlight:enter_starlight"
-				criterion: ""
-				id: "10E920105647653A"
-				type: "advancement"
-			}]
-			x: 0.8d
-			y: -0.7d
+			shape: "hexagon"
+			size: 1.9d
+			tasks: [
+				{
+					advancement: "eternal_starlight:enter_starlight"
+					criterion: ""
+					id: "10E920105647653A"
+					type: "advancement"
+				}
+			]
+			x: -1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["1E9A82EC578E243A"]
+			dependencies: [
+				"1E9A82EC578E243A"
+			]
 			id: "11F686528E90AB21"
-			rewards: [{
-				id: "2B518EBA0B586E2D"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "53D3AF41937B8FD2"
-				item: { count: 1, id: "eternal_starlight:deepsilver_ingot" }
-				type: "item"
-			}]
-			x: 0.8d
-			y: 0.7d
+			rewards: [
+				{
+					id: "2B518EBA0B586E2D"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [
+				{
+					id: "53D3AF41937B8FD2"
+					item: {
+						count: 1
+						id: "eternal_starlight:deepsilver_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["1E9A82EC578E243A"]
+			dependencies: [
+				"1E9A82EC578E243A"
+			]
 			icon: {
 				id: "irons_spellbooks:eldritch_manuscript"
 			}
@@ -207,15 +337,17 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.3d
-			tasks: [{
-				advancement: "aoc:npc/met_maelis"
-				criterion: ""
-				id: "2E8F8F98F9627B26"
-				type: "advancement"
-			}]
-			x: 2.4d
-			y: -0.7d
+			size: 1.75d
+			tasks: [
+				{
+					advancement: "aoc:npc/met_maelis"
+					criterion: ""
+					id: "2E8F8F98F9627B26"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -231,19 +363,28 @@
 				id: "minecraft:beacon"
 			}
 			id: "400E26950E1DBD95"
-			rewards: [{
-				id: "737AA4B4F03B8333"
-				type: "xp_levels"
-				xp_levels: 10
-			}]
+			rewards: [
+				{
+					id: "737AA4B4F03B8333"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
 			shape: "octagon"
-			size: 2.0d
-			tasks: [{
-				id: "28D854AE7A9AFC47"
-				type: "checkmark"
-			}]
-			x: -5.4d
-			y: -0.7d
+			size: 1.65d
+			tasks: [
+				{
+					id: "28D854AE7A9AFC47"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					count: 16L
+				}
+			]
+			x: 6.7378d
+			y: -10d
 		}
 	]
 }

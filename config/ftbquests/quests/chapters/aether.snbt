@@ -9,34 +9,172 @@
 	id: "74314F2EB040DF92"
 	images: [
 		{
-			height: 10.98d
-			id: "26AAFC603B0C97B2"
-			image: "kubejs:textures/quest/other_worlds_0.png"
-			order: -1
+			click_action: "none:"
+			height: 36.0d
+			id: "71DB94631A500000"
+			image: "kubejs:block/ac_aether"
+			order: -20
+			position_locked: 1b
 			rotation: 0.0d
-			width: 10.14d
-			x: -5.8d
-			y: -0.21d
-		}
-		{
-			height: 2.92d
-			id: "6B71E81AC028E449"
-			image: "kubejs:textures/quest/other_worlds_end.png"
-			order: -1
-			rotation: 0.0d
-			width: 3.97d
+			width: 64.0d
 			x: 0.0d
-			y: 5.85d
+			y: 0.0d
 		}
 		{
-			height: 6.76d
-			id: "4E0A264C4CB2EE00"
-			image: "kubejs:textures/quest/img_aether_banner.png"
-			order: -1
+			click_action: "none:"
+			height: 3.95d
+			id: "71DB94631A500001"
+			image: "kubejs:textures/quest/pathlogo_aether.png"
+			order: -2
+			position_locked: 1b
 			rotation: 0.0d
-			width: 24d
-			x: -6.21d
-			y: -9.36d
+			width: 19.75d
+			x: -1.6d
+			y: -14.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.57d
+			id: "71DB94631A500002"
+			image: "#123C39"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.57d
+			x: -15.0d
+			y: 1.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.25d
+			id: "71DB94631A500003"
+			image: "#63FFCA"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.25d
+			x: -15.0d
+			y: 1.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.94d
+			id: "71DB94631A500004"
+			image: "#125C50"
+			order: -5
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.94d
+			x: -15.0d
+			y: 1.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.84d
+			id: "71DB94631A500005"
+			image: "#4D2918"
+			order: -8
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.84d
+			x: 13.0d
+			y: -4.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.6d
+			id: "71DB94631A500006"
+			image: "#FFCB51"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.6d
+			x: 13.0d
+			y: -4.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.39d
+			id: "71DB94631A500007"
+			image: "#30201C"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.39d
+			x: 13.0d
+			y: -4.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.84d
+			id: "71DB94631A500008"
+			image: "#4D2918"
+			order: -8
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.84d
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.6d
+			id: "71DB94631A500009"
+			image: "#FFCB51"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.6d
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.39d
+			id: "71DB94631A500010"
+			image: "#30201C"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.39d
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000022"
+			image: "#4D2918"
+			height: 2.24d
+			width: 2.24d
+			x: 11.125d
+			y: -14d
+			rotation: 45d
+			position_locked: 1b
+			order: -9
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000023"
+			image: "#FFCB51"
+			height: 2.02d
+			width: 2.02d
+			x: 11.125d
+			y: -14d
+			rotation: 45d
+			position_locked: 1b
+			order: -8
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000024"
+			image: "#30201C"
+			height: 1.79d
+			width: 1.79d
+			x: 11.125d
+			y: -14d
+			rotation: 45d
+			position_locked: 1b
+			order: -7
 		}
 	]
 	order_index: 1
@@ -61,15 +199,19 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.3d
+			size: 1.94d
 			tasks: [
 				{
 					id: "627BADEE02C7FBA0"
-					type: "checkmark"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:glowstone"
+					}
 				}
 			]
-			x: -9.42d
-			y: -1.08d
+			x: -15.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -101,7 +243,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.1d
+			size: 1.62d
 			tasks: [
 				{
 					advancement: "aether:enter_aether"
@@ -110,8 +252,8 @@
 					type: "advancement"
 				}
 			]
-			x: -7.97d
-			y: -1.08d
+			x: -11.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -125,6 +267,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					id: "4E5EF7D9385E33A4"
@@ -135,8 +279,8 @@
 					type: "item"
 				}
 			]
-			x: -6.52d
-			y: 1.08d
+			x: -14.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -153,6 +297,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					id: "574510935FC4C57C"
@@ -163,8 +309,8 @@
 					type: "observation"
 				}
 			]
-			x: -9.42d
-			y: 1.08d
+			x: -10.0d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -178,6 +324,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					count: 2L
@@ -189,8 +337,8 @@
 					type: "item"
 				}
 			]
-			x: -7.97d
-			y: 1.08d
+			x: -11.0d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -204,6 +352,8 @@
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.45d
 			tasks: [
 				{
 					count: 8L
@@ -215,8 +365,8 @@
 					type: "item"
 				}
 			]
-			x: -6.52d
-			y: -1.08d
+			x: -6.0d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -230,6 +380,8 @@
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.45d
 			tasks: [
 				{
 					count: 4L
@@ -241,8 +393,8 @@
 					type: "item"
 				}
 			]
-			x: -5.08d
-			y: -1.08d
+			x: -3.0d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -270,8 +422,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.1d
+			shape: "hexagon"
+			size: 1.45d
 			tasks: [
 				{
 					id: "7E905D92F96DD8D6"
@@ -282,8 +434,8 @@
 					type: "item"
 				}
 			]
-			x: -6.52d
-			y: -2.43d
+			x: -3.0d
+			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -312,8 +464,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.1d
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					id: "4C85F10C47030D79"
@@ -324,8 +476,8 @@
 					type: "item"
 				}
 			]
-			x: -5.08d
-			y: -2.43d
+			x: 0.0d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -339,6 +491,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					id: "6F124D8AB1E217D6"
@@ -349,8 +503,8 @@
 					type: "item"
 				}
 			]
-			x: -7.97d
-			y: -2.43d
+			x: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -367,6 +521,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					id: "5DD1E4722367410C"
@@ -380,8 +536,8 @@
 					type: "item"
 				}
 			]
-			x: -9.42d
-			y: -2.43d
+			x: 3.0d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -412,8 +568,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.1d
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					advancement: "aether:incubate_moa"
@@ -422,8 +578,8 @@
 					type: "advancement"
 				}
 			]
-			x: -7.97d
-			y: -3.78d
+			x: 7.0d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -437,6 +593,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					id: "257221774BBE290F"
@@ -447,8 +605,8 @@
 					type: "item"
 				}
 			]
-			x: -6.52d
-			y: -3.78d
+			x: 10.0d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -479,8 +637,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.1d
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					advancement: "aether:bronze_dungeon"
@@ -489,8 +647,8 @@
 					type: "advancement"
 				}
 			]
-			x: -3.63d
-			y: -1.08d
+			x: 1.0d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -522,8 +680,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.1d
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					advancement: "aether:silver_dungeon"
@@ -532,8 +690,8 @@
 					type: "advancement"
 				}
 			]
-			x: -2.17d
-			y: -2.43d
+			x: 5.0d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -564,7 +722,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.3d
+			size: 1.7d
 			tasks: [
 				{
 					advancement: "aether:gold_dungeon"
@@ -573,8 +731,8 @@
 					type: "advancement"
 				}
 			]
-			x: -3.63d
-			y: -3.78d
+			x: 9.0d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -605,8 +763,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.1d
+			shape: "hexagon"
+			size: 1.45d
 			tasks: [
 				{
 					advancement: "deep_aether:explore_aether"
@@ -615,8 +773,8 @@
 					type: "advancement"
 				}
 			]
-			x: -5.08d
-			y: 1.08d
+			x: -7.0d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -630,6 +788,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					count: 4L
@@ -641,8 +801,8 @@
 					type: "item"
 				}
 			]
-			x: -6.52d
-			y: 2.43d
+			x: -5.0d
+			y: 9.0d
 		}
 		{
 			dependencies: [
@@ -656,6 +816,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					id: "6E7C895392BF331B"
@@ -666,8 +828,8 @@
 					type: "item"
 				}
 			]
-			x: -5.08d
-			y: 2.43d
+			x: -2.0d
+			y: 10.0d
 		}
 		{
 			dependencies: [
@@ -684,6 +846,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					id: "1721F88FA610DBCB"
@@ -694,8 +858,8 @@
 					type: "observation"
 				}
 			]
-			x: -3.63d
-			y: 2.43d
+			x: -8.0d
+			y: 10.0d
 		}
 		{
 			dependencies: [
@@ -726,8 +890,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.1d
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					advancement: "deep_aether:brass_dungeon"
@@ -736,8 +900,8 @@
 					type: "advancement"
 				}
 			]
-			x: -5.08d
-			y: 3.78d
+			x: 2.0d
+			y: 10.0d
 		}
 		{
 			dependencies: [
@@ -765,7 +929,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:diamond_block"
+				id: "minecraft:gold_block"
 			}
 			id: "6CDB43151A7F7957"
 			min_required_dependencies: 18
@@ -804,16 +968,18 @@
 					type: "item"
 				}
 			]
-			shape: "octagon"
-			size: 1.3d
+			shape: "diamond"
+			size: 1.52d
 			tasks: [
 				{
 					id: "6C689E42D9311F58"
-					type: "checkmark"
+					type: "advancement"
+					advancement: "aether:enter_aether"
+					criterion: ""
 				}
 			]
-			x: -2.25d
-			y: 3.7d
+			x: 13.0d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -862,7 +1028,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:diamond_block"
+				id: "minecraft:nether_star"
 			}
 			id: "6CDCA5C414E5B2F8"
 			min_required_dependencies: 38
@@ -907,16 +1073,21 @@
 					type: "choice"
 				}
 			]
-			shape: "octagon"
-			size: 1.6d
+			shape: "diamond"
+			size: 1.52d
 			tasks: [
 				{
 					id: "6C9C602DB67A0332"
-					type: "checkmark"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:glowstone"
+					}
+					count: 8L
 				}
 			]
-			x: 0.0d
-			y: 6.0d
+			x: 14.0d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -936,15 +1107,20 @@
 				}
 			]
 			shape: "octagon"
-			size: 2.0d
+			size: 1.65d
 			tasks: [
 				{
 					id: "25EF62735FD73AEE"
-					type: "checkmark"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:glowstone"
+					}
+					count: 12L
 				}
 			]
-			x: -12.42d
-			y: -3.78d
+			x: 11.125d
+			y: -14d
 		}
 	]
 }

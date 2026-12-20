@@ -9,34 +9,136 @@
 	id: "3039D96945883C2F"
 	images: [
 		{
-			height: 5.32d
-			id: "6B574DFE4D70B602"
-			image: "kubejs:textures/quest/other_worlds_1.png"
-			order: -1
+			click_action: "none:"
+			height: 36.0d
+			id: "71DB94631A521000"
+			image: "kubejs:block/ac_undergarden"
+			order: -20
+			position_locked: 1b
 			rotation: 0.0d
-			width: 11.83d
-			x: 5.08d
-			y: 2.22d
+			width: 64.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			height: 5.82d
-			id: "5C4597E4833D02AB"
-			image: "kubejs:textures/quest/img_undergarden_shot.png"
-			order: -1
+			click_action: "none:"
+			height: 3.9d
+			id: "71DB94631A521001"
+			image: "kubejs:textures/quest/pathlogo_undergarden.png"
+			order: -2
+			position_locked: 1b
 			rotation: 0.0d
-			width: 11d
-			x: 3.57d
-			y: -4.03d
+			width: 16.5566d
+			x: -1.6d
+			y: -12.0d
 		}
 		{
-			height: 3.78d
-			id: "1BE71EC23890D6EE"
-			image: "kubejs:textures/quest/img_undergarden_title.png"
-			order: -1
-			rotation: 0.0d
-			width: 16d
-			x: 3.57d
-			y: -9.84d
+			click_action: "none:"
+			height: 2.57d
+			id: "71DB94631A521002"
+			image: "#123C39"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.57d
+			x: -14.0d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.25d
+			id: "71DB94631A521003"
+			image: "#63FFCA"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.25d
+			x: -14.0d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.94d
+			id: "71DB94631A521004"
+			image: "#125C50"
+			order: -5
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.94d
+			x: -14.0d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.84d
+			id: "71DB94631A521005"
+			image: "#4D2918"
+			order: -8
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.84d
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.6d
+			id: "71DB94631A521006"
+			image: "#FFCB51"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.6d
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.39d
+			id: "71DB94631A521007"
+			image: "#30201C"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.39d
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000129"
+			image: "#4D2918"
+			height: 2.24d
+			width: 2.24d
+			x: 9.5283d
+			y: -12d
+			rotation: 45d
+			position_locked: 1b
+			order: -9
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000130"
+			image: "#FFCB51"
+			height: 2.02d
+			width: 2.02d
+			x: 9.5283d
+			y: -12d
+			rotation: 45d
+			position_locked: 1b
+			order: -8
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000131"
+			image: "#30201C"
+			height: 1.79d
+			width: 1.79d
+			x: 9.5283d
+			y: -12d
+			rotation: 45d
+			position_locked: 1b
+			order: -7
 		}
 	]
 	order_index: 3
@@ -65,7 +167,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.3d
+			size: 1.94d
 			tasks: [
 				{
 					id: "48D45BD102FC8FFC"
@@ -76,8 +178,8 @@
 					type: "item"
 				}
 			]
-			x: 0.72d
-			y: 2.43d
+			x: -14.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -108,8 +210,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.1d
+			shape: "hexagon"
+			size: 1.62d
 			tasks: [
 				{
 					advancement: "undergarden:undergarden/enter_undergarden"
@@ -118,8 +220,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.17d
-			y: 2.43d
+			x: -10.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -133,6 +235,8 @@
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.62d
 			tasks: [
 				{
 					count: 8L
@@ -144,8 +248,8 @@
 					type: "item"
 				}
 			]
-			x: 3.63d
-			y: 2.43d
+			x: -6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -159,6 +263,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					id: "7E76EFAD0BA518D5"
@@ -169,8 +275,8 @@
 					type: "item"
 				}
 			]
-			x: 2.17d
-			y: 1.08d
+			x: -10.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -187,6 +293,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					advancement: "undergarden:undergarden/stoneborn_trade"
@@ -195,8 +303,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.17d
-			y: 3.78d
+			x: -7.0d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -213,6 +321,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					advancement: "undergarden:undergarden/plant_gloomgourd"
@@ -221,8 +331,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.63d
-			y: 1.08d
+			x: -4.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -240,14 +350,20 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					id: "6DC43CE49725C08B"
-					type: "checkmark"
+					type: "item"
+					item: {
+						count: 1
+						id: "undergarden:utheric_shard"
+					}
 				}
 			]
-			x: 3.63d
-			y: 3.78d
+			x: -3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -264,6 +380,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					advancement: "undergarden:undergarden/cure_utheric_infection"
@@ -272,8 +390,8 @@
 					type: "advancement"
 				}
 			]
-			x: 5.08d
-			y: 3.78d
+			x: 0.0d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -287,6 +405,8 @@
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.45d
 			tasks: [
 				{
 					count: 8L
@@ -298,8 +418,8 @@
 					type: "item"
 				}
 			]
-			x: 5.08d
-			y: 2.43d
+			x: -1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -313,6 +433,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					id: "32D3FE751C25C33A"
@@ -323,8 +445,8 @@
 					type: "item"
 				}
 			]
-			x: 6.52d
-			y: 1.08d
+			x: 2.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -338,6 +460,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					count: 4L
@@ -349,8 +473,8 @@
 					type: "item"
 				}
 			]
-			x: 6.52d
-			y: 2.43d
+			x: 3.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -364,6 +488,8 @@
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.7d
 			tasks: [
 				{
 					id: "53575E86C82990DD"
@@ -374,8 +500,8 @@
 					type: "item"
 				}
 			]
-			x: 7.97d
-			y: 2.43d
+			x: 7.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -389,6 +515,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					count: 4L
@@ -400,8 +528,8 @@
 					type: "item"
 				}
 			]
-			x: 9.42d
-			y: 1.08d
+			x: 10.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -431,8 +559,8 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
-			size: 1.3d
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					advancement: "undergarden:undergarden/kill_forgotten_guardian"
@@ -441,8 +569,8 @@
 					type: "advancement"
 				}
 			]
-			x: 9.42d
-			y: 2.43d
+			x: 11.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -459,6 +587,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					advancement: "undergarden:undergarden/catacombs"
@@ -467,8 +597,8 @@
 					type: "advancement"
 				}
 			]
-			x: 9.42d
-			y: 3.78d
+			x: 10.0d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -490,7 +620,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:diamond_block"
+				id: "minecraft:gold_block"
 			}
 			id: "6C73421CF7540014"
 			min_required_dependencies: 13
@@ -529,16 +659,21 @@
 					type: "item"
 				}
 			]
-			shape: "octagon"
-			size: 1.3d
+			shape: "diamond"
+			size: 1.52d
 			tasks: [
 				{
 					id: "6CE41CCB609BD917"
-					type: "checkmark"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:glowstone"
+					}
+					count: 4L
 				}
 			]
-			x: 8.15d
-			y: 3.7d
+			x: 14.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -557,15 +692,20 @@
 				}
 			]
 			shape: "octagon"
-			size: 2.0d
+			size: 1.65d
 			tasks: [
 				{
 					id: "34A9C713A85959C2"
-					type: "checkmark"
+					type: "item"
+					item: {
+						count: 1
+						id: "undergarden:utheric_shard"
+					}
+					count: 4L
 				}
 			]
-			x: -2.28d
-			y: 1.08d
+			x: 9.5283d
+			y: -12d
 		}
 	]
 }

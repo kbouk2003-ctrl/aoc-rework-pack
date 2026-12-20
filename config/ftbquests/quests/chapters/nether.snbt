@@ -7,54 +7,207 @@
 		id: "naturescompass:naturescompass"
 	}
 	id: "6F48D8F074EB8F16"
-	images: [ ]
+	images: [
+		{
+			click_action: "none:"
+			height: 36.0d
+			id: "71DB94631A511000"
+			image: "kubejs:block/ac_nether"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 64.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 3.6d
+			id: "71DB94631A511001"
+			image: "kubejs:textures/quest/ac_ch_11_the_nether.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 17.4462d
+			x: -1.6d
+			y: -8.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.57d
+			id: "71DB94631A511002"
+			image: "#123C39"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.57d
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.25d
+			id: "71DB94631A511003"
+			image: "#63FFCA"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.25d
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.94d
+			id: "71DB94631A511004"
+			image: "#125C50"
+			order: -5
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.94d
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 7.9333d
+			id: "6FEA250600000061"
+			image: "kubejs:textures/quest/ref_left.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 13.6d
+			x: -14.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 7.9333d
+			id: "6FEA250600000062"
+			image: "kubejs:textures/quest/ref_right.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 13.6d
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 9.1d
+			id: "6FEA250600000063"
+			image: "kubejs:textures/quest/ref_bottom.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 15.6d
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000083"
+			image: "#4D2918"
+			height: 2.24d
+			width: 2.24d
+			x: 9.9731d
+			y: -8d
+			rotation: 45d
+			position_locked: 1b
+			order: -9
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000084"
+			image: "#FFCB51"
+			height: 2.02d
+			width: 2.02d
+			x: 9.9731d
+			y: -8d
+			rotation: 45d
+			position_locked: 1b
+			order: -8
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000085"
+			image: "#30201C"
+			height: 1.79d
+			width: 1.79d
+			x: 9.9731d
+			y: -8d
+			rotation: 45d
+			position_locked: 1b
+			order: -7
+		}
+	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["22E2E4CAE2E08266"]
+			dependencies: [
+				"22E2E4CAE2E08266"
+			]
 			hide_dependency_lines: true
 			id: "2D658F9FFFC81681"
-			rewards: [{
-				id: "1097BF0B6431B304"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "1097BF0B6431B304"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.94d
 			tasks: [
 				{
 					count: 16L
 					id: "6C2597DABD0AC697"
-					item: { count: 1, id: "netherexp:soul_slate" }
+					item: {
+						count: 1
+						id: "netherexp:soul_slate"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "45318B7E36CDEDC7"
-					item: { count: 1, id: "netherexp:fossil_fuel" }
+					item: {
+						count: 1
+						id: "netherexp:fossil_fuel"
+					}
 					type: "item"
 				}
 			]
-			x: 6.4d
-			y: -3.4d
+			x: -5.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["2D658F9FFFC81681"]
+			dependencies: [
+				"2D658F9FFFC81681"
+			]
 			icon: {
 				id: "netherexp:black_ice"
 			}
 			id: "34252ADBC8AECA04"
-			rewards: [{
-				id: "1BD4FD89E1840239"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				biome: "netherexp:black_ice_glaciers"
-				id: "2F0AAF2ABC609F89"
-				type: "biome"
-			}]
-			x: 7.7d
-			y: -3.4d
+			rewards: [
+				{
+					id: "1BD4FD89E1840239"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			tasks: [
+				{
+					biome: "netherexp:black_ice_glaciers"
+					id: "2F0AAF2ABC609F89"
+					type: "biome"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -66,19 +219,28 @@
 				id: "minecraft:beacon"
 			}
 			id: "6619E262CF18882E"
-			rewards: [{
-				id: "17F70F931C241D42"
-				type: "xp_levels"
-				xp_levels: 10
-			}]
+			rewards: [
+				{
+					id: "17F70F931C241D42"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
 			shape: "octagon"
-			size: 2.0d
-			tasks: [{
-				id: "715FF120C415B0D9"
-				type: "checkmark"
-			}]
-			x: 3.4d
-			y: -3.4d
+			size: 1.65d
+			tasks: [
+				{
+					id: "715FF120C415B0D9"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					count: 4L
+				}
+			]
+			x: 9.9731d
+			y: -8d
 		}
 	]
 }

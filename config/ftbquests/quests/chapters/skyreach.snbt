@@ -9,24 +9,136 @@
 	id: "313654BF12C656FE"
 	images: [
 		{
-			height: 3.74d
-			id: "73E1D59755A3B55E"
-			image: "kubejs:textures/quest/other_worlds_2.png"
-			order: -1
+			click_action: "none:"
+			height: 36.0d
+			id: "71DB94631A515000"
+			image: "kubejs:block/rv_skyreach"
+			order: -20
+			position_locked: 1b
 			rotation: 0.0d
-			width: 6.75d
-			x: 4.35d
-			y: -3.31d
+			width: 64.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			height: 6.08d
-			id: "5F7773C4834D110C"
-			image: "kubejs:textures/quest/img_skyreach_tower.png"
-			order: -1
+			click_action: "none:"
+			height: 3.0d
+			id: "71DB94631A515001"
+			image: "kubejs:textures/quest/ac_ch_15_skyreach.png"
+			order: -2
+			position_locked: 1b
 			rotation: 0.0d
-			width: 11d
-			x: 2.84d
-			y: -8.52d
+			width: 11.7692d
+			x: -1.6d
+			y: -9.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.57d
+			id: "71DB94631A515002"
+			image: "#123C39"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.57d
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.25d
+			id: "71DB94631A515003"
+			image: "#63FFCA"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.25d
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.94d
+			id: "71DB94631A515004"
+			image: "#125C50"
+			order: -5
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.94d
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.84d
+			id: "71DB94631A515005"
+			image: "#4D2918"
+			order: -8
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.84d
+			x: 10.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.6d
+			id: "71DB94631A515006"
+			image: "#FFCB51"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.6d
+			x: 10.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.39d
+			id: "71DB94631A515007"
+			image: "#30201C"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.39d
+			x: 10.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000098"
+			image: "#4D2918"
+			height: 2.24d
+			width: 2.24d
+			x: 7.1346d
+			y: -9d
+			rotation: 45d
+			position_locked: 1b
+			order: -9
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000099"
+			image: "#FFCB51"
+			height: 2.02d
+			width: 2.02d
+			x: 7.1346d
+			y: -9d
+			rotation: 45d
+			position_locked: 1b
+			order: -8
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000100"
+			image: "#30201C"
+			height: 1.79d
+			width: 1.79d
+			x: 7.1346d
+			y: -9d
+			rotation: 45d
+			position_locked: 1b
+			order: -7
 		}
 	]
 	order_index: 0
@@ -51,15 +163,20 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.3d
+			size: 1.94d
 			tasks: [
 				{
 					id: "44D608A5CE059E5E"
-					type: "checkmark"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					count: 4L
 				}
 			]
-			x: 3.63d
-			y: -2.43d
+			x: -10.0d
+			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -89,8 +206,8 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
-			size: 1.3d
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					dimension: "aoc:skyreach"
@@ -98,8 +215,8 @@
 					type: "dimension"
 				}
 			]
-			x: 2.17d
-			y: -3.78d
+			x: -6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -113,6 +230,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					count: 16L
@@ -124,8 +243,8 @@
 					type: "item"
 				}
 			]
-			x: 5.08d
-			y: -2.43d
+			x: -6.0d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -142,6 +261,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					biome: "aeroscapes:voidsea"
@@ -149,8 +270,8 @@
 					type: "biome"
 				}
 			]
-			x: 3.63d
-			y: -3.78d
+			x: -2.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -164,6 +285,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					count: 8L
@@ -175,8 +298,8 @@
 					type: "item"
 				}
 			]
-			x: 5.08d
-			y: -3.78d
+			x: 2.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -199,16 +322,21 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.1d
+			shape: "circle"
+			size: 1.22d
 			tasks: [
 				{
 					id: "2F47F8C1ACFD1DDD"
-					type: "checkmark"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					count: 8L
 				}
 			]
-			x: 6.52d
-			y: -3.78d
+			x: 6.0d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -221,7 +349,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:diamond_block"
+				id: "minecraft:gold_block"
 			}
 			id: "6C45FC73CDE008D2"
 			progression_mode: "linear"
@@ -259,16 +387,21 @@
 					type: "item"
 				}
 			]
-			shape: "octagon"
-			size: 1.3d
+			shape: "diamond"
+			size: 1.52d
 			tasks: [
 				{
 					id: "6C17E26FEDCEF61C"
-					type: "checkmark"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:scaffolding"
+					}
+					count: 16L
 				}
 			]
-			x: 6.44d
-			y: -2.51d
+			x: 10.0d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -287,15 +420,20 @@
 				}
 			]
 			shape: "octagon"
-			size: 2.0d
+			size: 1.65d
 			tasks: [
 				{
 					id: "695CDBA5021E9B78"
-					type: "checkmark"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:propeller"
+					}
+					count: 2L
 				}
 			]
-			x: -0.83d
-			y: -3.78d
+			x: 7.1346d
+			y: -9d
 		}
 	]
 }

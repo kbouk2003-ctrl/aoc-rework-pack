@@ -7,284 +7,166 @@
 		id: "create:goggles"
 	}
 	id: "6CFBB87ED662277F"
-	images: [ ]
-	order_index: 1
-	quest_links: [
+	images: [
 		{
-			id: "59AC470C00000001"
-			linked_quest: "50D9453706C43110"
-			shape: "gear"
-			size: 0.86d
-			x: -2.25d
-			y: -1.35d
-		}
-		{
-			id: "59AC470C00000002"
-			linked_quest: "54089363C5200EED"
-			shape: "gear"
-			size: 0.68d
-			x: -3.9d
-			y: -1.35d
-		}
-		{
-			id: "59AC470C00000003"
-			linked_quest: "1E1D9A1F991AE6BA"
-			shape: "diamond"
-			size: 0.86d
-			x: 2.25d
-			y: -1.35d
-		}
-		{
-			id: "59AC470C00000004"
-			linked_quest: "79038CAD48F25991"
-			shape: "diamond"
-			size: 0.68d
-			x: 3.9d
-			y: -1.35d
-		}
-		{
-			id: "59AC470C00000005"
-			linked_quest: "78C1A683DC873461"
-			shape: "pentagon"
-			size: 0.86d
-			x: -2.25d
-			y: 1.35d
-		}
-		{
-			id: "59AC470C00000006"
-			linked_quest: "70A34CEE7940B19A"
-			shape: "pentagon"
-			size: 0.68d
-			x: -3.9d
-			y: 1.35d
-		}
-		{
-			id: "59AC470C00000007"
-			linked_quest: "27C0286426454603"
-			shape: "circle"
-			size: 0.86d
-			x: 2.25d
-			y: 1.35d
-		}
-		{
-			id: "59AC470C00000008"
-			linked_quest: "758B4E5E3A25D5FA"
-			shape: "circle"
-			size: 0.68d
-			x: 3.9d
-			y: 1.35d
-		}
-		{
-			id: "59AC470C00000009"
-			linked_quest: "4CFC45FB5261927D"
-			shape: "gear"
-			size: 0.66d
-			x: -5.275d
-			y: -1.35d
-		}
-		{
-			id: "59AC470C0000000A"
-			linked_quest: "0FCA9B992F6FC084"
-			shape: "gear"
-			size: 0.725d
-			x: -5.95d
-			y: -2.875d
-		}
-		{
-			id: "59AC470C0000000B"
-			linked_quest: "697A75979171E953"
-			shape: "gear"
-			size: 0.56d
-			x: -5.95d
-			y: -4.12d
-		}
-		{
-			id: "59AC470C0000000C"
-			linked_quest: "590BEA63A109055A"
-			shape: "gear"
-			size: 0.725d
-			x: -3.2d
-			y: -2.875d
-		}
-		{
-			id: "59AC470C0000000D"
-			linked_quest: "2B44436B29916B6B"
-			shape: "gear"
-			size: 0.56d
-			x: -3.2d
-			y: -4.12d
-		}
-		{
-			id: "59AC470C0000000E"
-			linked_quest: "3D47712009E910D3"
-			shape: "diamond"
-			size: 0.725d
-			x: 3.2d
-			y: -2.875d
-		}
-		{
-			id: "59AC470C0000000F"
-			linked_quest: "3C791B7AEB776A05"
-			shape: "diamond"
-			size: 0.56d
-			x: 3.2d
-			y: -4.12d
-		}
-		{
-			id: "59AC470C00000010"
-			linked_quest: "5220B1E293FD36D1"
-			shape: "diamond"
-			size: 0.725d
-			x: 5.95d
-			y: -2.875d
-		}
-		{
-			id: "59AC470C00000011"
-			linked_quest: "39F681AE689F487D"
-			shape: "diamond"
-			size: 0.56d
-			x: 5.95d
-			y: -4.12d
-		}
-		{
-			id: "59AC470C00000012"
-			linked_quest: "4024D62A6C096BE5"
-			shape: "pentagon"
-			size: 0.725d
-			x: -5.95d
-			y: 2.85d
-		}
-		{
-			id: "59AC470C00000013"
-			linked_quest: "1530A5BFAEE97EC5"
-			shape: "pentagon"
-			size: 0.56d
-			x: -5.95d
-			y: 4.095d
-		}
-		{
-			id: "59AC470C00000014"
-			linked_quest: "38D6DE63325E6413"
-			shape: "pentagon"
-			size: 0.725d
-			x: -3.2d
-			y: 2.85d
-		}
-		{
-			id: "59AC470C00000015"
-			linked_quest: "22E2E4CAE2E08266"
-			shape: "pentagon"
-			size: 0.56d
-			x: -3.2d
-			y: 4.095d
-		}
-		{
-			id: "59AC470C00000016"
-			linked_quest: "7DF43C3B7EC4DCEB"
-			shape: "circle"
-			size: 0.725d
-			x: 3.2d
-			y: 2.85d
-		}
-		{
-			id: "59AC470C00000017"
-			linked_quest: "7758A35F7D22E0D7"
-			shape: "circle"
-			size: 0.56d
-			x: 3.2d
-			y: 4.095d
-		}
-		{
-			id: "59AC470C00000018"
-			linked_quest: "3B286A2EDF02A87D"
-			shape: "circle"
-			size: 0.725d
-			x: 5.95d
-			y: 2.85d
-		}
-		{
-			id: "59AC470C00000019"
-			linked_quest: "22FDBBD35DD48545"
-			shape: "circle"
-			size: 0.56d
-			x: 5.95d
-			y: 4.095d
-		}
-		{
-			id: "59AC470C0000001A"
-			linked_quest: "39788E00C780C660"
-			shape: "rsquare"
-			size: 0.74d
-			x: -1.325d
-			y: 2.85d
-		}
-		{
-			id: "59AC470C0000001B"
-			linked_quest: "4D9B72A89A37F41F"
-			shape: "rsquare"
-			size: 0.57d
-			x: -1.325d
-			y: 4.095d
-		}
-		{
-			id: "59AC470C0000001C"
-			linked_quest: "596C7E0902D9CEA2"
-			shape: "rsquare"
-			size: 0.74d
+			click_action: "none:"
+			height: 36.0d
+			id: "71DB94631A513000"
+			image: "kubejs:block/ac_playstyles"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 64.0d
 			x: 0.0d
-			y: 2.85d
+			y: 0.0d
 		}
 		{
-			id: "59AC470C0000001D"
-			linked_quest: "3068EAB387B8E012"
-			shape: "rsquare"
-			size: 0.57d
-			x: 0.0d
-			y: 4.095d
+			click_action: "none:"
+			height: 3.0d
+			id: "71DB94631A513001"
+			image: "kubejs:textures/quest/ac_ch_13_playstyles_and_classes.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 31.1538d
+			x: -1.6d
+			y: -6.0d
 		}
 		{
-			id: "59AC470C0000001E"
-			linked_quest: "30283541435B3BDF"
-			shape: "rsquare"
-			size: 0.74d
-			x: 1.325d
-			y: 2.85d
+			click_action: "none:"
+			height: 2.57d
+			id: "71DB94631A513002"
+			image: "#123C39"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.57d
+			x: -4.0d
+			y: 1.0d
 		}
 		{
-			id: "59AC470C0000001F"
-			linked_quest: "2D5125F1DDD2258F"
-			shape: "rsquare"
-			size: 0.57d
-			x: 1.325d
-			y: 4.095d
+			click_action: "none:"
+			height: 2.25d
+			id: "71DB94631A513003"
+			image: "#63FFCA"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.25d
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.94d
+			id: "71DB94631A513004"
+			image: "#125C50"
+			order: -5
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.94d
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.3d
+			id: "71DB94631A513005"
+			image: "kubejs:textures/quest/ac_ch_13_choose_a_path.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 8.1d
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.3d
+			id: "71DB94631A513006"
+			image: "kubejs:textures/quest/ac_ch_13_skill_trees.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.9d
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000089"
+			image: "#4D2918"
+			height: 2.24d
+			width: 2.24d
+			x: 16.8269d
+			y: -6d
+			rotation: 45d
+			position_locked: 1b
+			order: -9
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000090"
+			image: "#FFCB51"
+			height: 2.02d
+			width: 2.02d
+			x: 16.8269d
+			y: -6d
+			rotation: 45d
+			position_locked: 1b
+			order: -8
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000091"
+			image: "#30201C"
+			height: 1.79d
+			width: 1.79d
+			x: 16.8269d
+			y: -6d
+			rotation: 45d
+			position_locked: 1b
+			order: -7
 		}
 	]
+	order_index: 1
+	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["690432595BA4EA4C"]
-			hide_dependency_lines: true
+			dependencies: [
+				"690432595BA4EA4C"
+			]
 			icon: {
 				id: "minecraft:experience_bottle"
 			}
 			id: "7AA742F8751DD8FB"
 			progression_mode: "linear"
-			rewards: [{
-				id: "312B92394AE27A41"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "diamond"
-			size: 0.775d
-			tasks: [{
-				id: "771BA2D042E8ABDC"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: -1.5d
+			rewards: [
+				{
+					id: "312B92394AE27A41"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.25d
+			tasks: [
+				{
+					id: "771BA2D042E8ABDC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:stone_sword"
+					}
+				}
+			]
+			x: 4.0d
+			y: 1.0d
 		}
 		{
-			dependencies: ["6331383D407D9072"]
-			hide_dependency_lines: true
+			dependencies: [
+				"6331383D407D9072"
+			]
 			icon: {
 				id: "minecraft:compass"
 			}
@@ -303,13 +185,19 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.05d
-			tasks: [{
-				id: "1769379255F7A732"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 0.0d
+			size: 1.94d
+			tasks: [
+				{
+					id: "1769379255F7A732"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:stone_pickaxe"
+					}
+				}
+			]
+			x: -4.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -321,19 +209,27 @@
 				id: "minecraft:beacon"
 			}
 			id: "2ADB5AE2511925B2"
-			rewards: [{
-				id: "20FD4F335B3E1BF8"
-				type: "xp_levels"
-				xp_levels: 10
-			}]
+			rewards: [
+				{
+					id: "20FD4F335B3E1BF8"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
 			shape: "octagon"
-			size: 0.89d
-			tasks: [{
-				id: "452C3FB536805CF6"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: -3.05d
+			size: 1.65d
+			tasks: [
+				{
+					id: "452C3FB536805CF6"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_pickaxe"
+					}
+				}
+			]
+			x: 16.8269d
+			y: -6d
 		}
 	]
 }

@@ -4,294 +4,198 @@
 	filename: "arcane_overview"
 	group: "24D8C97C99F7384D"
 	icon: {
-		components: {
-			"irons_spellbooks:spell_container": {
-				data: [ ]
-				maxSpells: 6
-				mustEquip: 1b
-				spellWheel: 1b
-			}
-		}
-		id: "irons_spellbooks:iron_spell_book"
+		id: "minecraft:ladder"
 	}
 	id: "5215BB93D925F3FA"
 	images: [
 		{
-			height: 20.833d
-			id: "58AC460B0000002B"
-			image: "kubejs:textures/quest/core_arcane.png"
-			order: -1
+			click_action: "none:"
+			height: 36.0d
+			id: "6C3EFA95BD301000"
+			image: "kubejs:block/ac_arcane_overview"
+			order: -20
+			position_locked: 1b
 			rotation: 0.0d
-			width: 29.93d
+			width: 64.0d
 			x: 0.0d
 			y: 0.0d
 		}
+		{
+			click_action: "none:"
+			height: 3.15d
+			id: "739F5C1A92242001"
+			image: "kubejs:textures/quest/ac_path_2_arcane_overview.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 22.5346d
+			x: -1.6d
+			y: -16.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.86d
+			id: "739F5C1A92242002"
+			image: "kubejs:textures/quest/ac_path_2_1__spellcraft.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 11.5892d
+			x: 0.0d
+			y: -12.25d
+		}
+		{
+			click_action: "none:"
+			height: 2.52d
+			id: "739F5C1A92242003"
+			image: "#123C39"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.52d
+			x: -2.75d
+			y: -9.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.24d
+			id: "739F5C1A92242004"
+			image: "#63FFCA"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.24d
+			x: -2.75d
+			y: -9.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.94d
+			id: "739F5C1A92242005"
+			image: "#125C50"
+			order: -5
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.94d
+			x: -2.75d
+			y: -9.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.86d
+			id: "739F5C1A92242006"
+			image: "kubejs:textures/quest/ac_path_2_2__runes.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.2969d
+			x: -9.0d
+			y: -4.25d
+		}
+		{
+			click_action: "none:"
+			height: 1.86d
+			id: "739F5C1A92242007"
+			image: "kubejs:textures/quest/ac_path_2_3__liquid_mana.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 12.4477d
+			x: 9.0d
+			y: -4.25d
+		}
+		{
+			click_action: "none:"
+			height: 1.86d
+			id: "739F5C1A92242008"
+			image: "kubejs:textures/quest/ac_path_2_4__infusion.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 9.8723d
+			x: -10.0d
+			y: 3.75d
+		}
+		{
+			click_action: "none:"
+			height: 1.86d
+			id: "739F5C1A92242009"
+			image: "kubejs:textures/quest/ac_path_2_5__stellarite.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 11.5892d
+			x: 10.0d
+			y: 3.75d
+		}
+		{
+			click_action: "none:"
+			height: 1.86d
+			id: "739F5C1A92242010"
+			image: "kubejs:textures/quest/ac_path_2_6__mastery.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 9.0138d
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			click_action: "none:"
+			height: 2.0d
+			id: "739F5C1A92242011"
+			image: "#EFB747"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.0d
+			x: 4.4d
+			y: 15.0d
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000028"
+			image: "#4D2918"
+			height: 2.24d
+			width: 2.24d
+			x: 12.5173d
+			y: -16d
+			rotation: 45d
+			position_locked: 1b
+			order: -9
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000029"
+			image: "#FFCB51"
+			height: 2.02d
+			width: 2.02d
+			x: 12.5173d
+			y: -16d
+			rotation: 45d
+			position_locked: 1b
+			order: -8
+		}
+		{
+			click_action: "none:"
+			id: "6ACB210000000030"
+			image: "#30201C"
+			height: 1.79d
+			width: 1.79d
+			x: 12.5173d
+			y: -16d
+			rotation: 45d
+			position_locked: 1b
+			order: -7
+		}
 	]
 	order_index: 3
-	quest_links: [
-		{
-			id: "58AC460B0000002C"
-			linked_quest: "5F88A279B93F729A"
-			shape: "hexagon"
-			size: 1.07d
-			x: -11.71d
-			y: -3.985d
-		}
-		{
-			id: "58AC460B0000002D"
-			linked_quest: "10E054ED6297A270"
-			shape: "rsquare"
-			size: 1.02d
-			x: 2.67d
-			y: -3.985d
-		}
-		{
-			id: "58AC460B0000002E"
-			linked_quest: "7D51FFACA714CA0C"
-			shape: "rsquare"
-			size: 1.02d
-			x: 5.24d
-			y: -3.985d
-		}
-		{
-			id: "58AC460B0000002F"
-			linked_quest: "5220B1E293FD36D1"
-			shape: "rsquare"
-			size: 1.02d
-			x: 7.81d
-			y: -3.985d
-		}
-		{
-			id: "58AC460B00000030"
-			linked_quest: "27B0D6FCE1673AFB"
-			shape: "hexagon"
-			size: 1.07d
-			x: 11.01d
-			y: -3.985d
-		}
-		{
-			id: "58AC460B00000031"
-			linked_quest: "2D807798021167E1"
-			shape: "hexagon"
-			size: 1.07d
-			x: -11.71d
-			y: -1.945d
-		}
-		{
-			id: "58AC460B00000032"
-			linked_quest: "6B26E696A65AEB5A"
-			shape: "rsquare"
-			size: 1.02d
-			x: 2.67d
-			y: -1.945d
-		}
-		{
-			id: "58AC460B00000033"
-			linked_quest: "3559AA2E39B0C9A8"
-			shape: "rsquare"
-			size: 1.02d
-			x: 5.24d
-			y: -1.945d
-		}
-		{
-			id: "58AC460B00000034"
-			linked_quest: "1E3A263CCB94A3EB"
-			shape: "rsquare"
-			size: 1.02d
-			x: 7.81d
-			y: -1.945d
-		}
-		{
-			id: "58AC460B00000035"
-			linked_quest: "2BC0FFE65F848FE7"
-			shape: "hexagon"
-			size: 1.07d
-			x: 11.01d
-			y: -1.945d
-		}
-		{
-			id: "58AC460B00000036"
-			linked_quest: "37F26FBD5919A349"
-			shape: "hexagon"
-			size: 1.07d
-			x: -11.71d
-			y: 0.095d
-		}
-		{
-			id: "58AC460B00000037"
-			linked_quest: "76994EF65BDB1663"
-			shape: "rsquare"
-			size: 1.02d
-			x: 2.67d
-			y: 0.095d
-		}
-		{
-			id: "58AC460B00000038"
-			linked_quest: "2E1D453F6E83FA05"
-			shape: "rsquare"
-			size: 1.02d
-			x: 5.24d
-			y: 0.095d
-		}
-		{
-			id: "58AC460B00000039"
-			linked_quest: "4AB11D3CE6BD38F7"
-			shape: "rsquare"
-			size: 1.02d
-			x: 7.81d
-			y: 0.095d
-		}
-		{
-			id: "58AC460B0000003A"
-			linked_quest: "3422590F32B086DE"
-			shape: "hexagon"
-			size: 1.07d
-			x: 11.01d
-			y: 0.095d
-		}
-		{
-			id: "58AC460B0000003B"
-			linked_quest: "24AECFF51C593718"
-			shape: "hexagon"
-			size: 1.07d
-			x: -11.71d
-			y: 2.135d
-		}
-		{
-			id: "58AC460B0000003C"
-			linked_quest: "2374B31268243CB8"
-			shape: "rsquare"
-			size: 1.02d
-			x: 2.67d
-			y: 2.135d
-		}
-		{
-			id: "58AC460B0000003D"
-			linked_quest: "7319393FB687804B"
-			shape: "rsquare"
-			size: 1.02d
-			x: 5.24d
-			y: 2.135d
-		}
-		{
-			id: "58AC460B0000003E"
-			linked_quest: "6246B3F422626829"
-			shape: "rsquare"
-			size: 1.02d
-			x: 7.81d
-			y: 2.135d
-		}
-		{
-			id: "58AC460B0000003F"
-			linked_quest: "6DED9A447D88A401"
-			shape: "hexagon"
-			size: 1.07d
-			x: 11.01d
-			y: 2.135d
-		}
-		{
-			id: "58AC460B00000040"
-			linked_quest: "7AF9EC379333512B"
-			shape: "hexagon"
-			size: 1.07d
-			x: -11.71d
-			y: 4.175d
-		}
-		{
-			id: "58AC460B00000041"
-			linked_quest: "30AF4B5F8C2290B7"
-			shape: "rsquare"
-			size: 1.02d
-			x: 2.67d
-			y: 4.175d
-		}
-		{
-			id: "58AC460B00000042"
-			linked_quest: "7EC269C89892B52F"
-			shape: "rsquare"
-			size: 1.02d
-			x: 5.24d
-			y: 4.175d
-		}
-		{
-			id: "58AC460B00000043"
-			linked_quest: "5C9D07D720B1D93B"
-			shape: "rsquare"
-			size: 1.02d
-			x: 7.81d
-			y: 4.175d
-		}
-		{
-			id: "58AC460B00000044"
-			linked_quest: "535D873834CB41E9"
-			shape: "hexagon"
-			size: 1.07d
-			x: 11.01d
-			y: 4.175d
-		}
-		{
-			id: "58AC460B00000045"
-			linked_quest: "7487E676262D45ED"
-			shape: "hexagon"
-			size: 1.07d
-			x: -11.71d
-			y: 6.215d
-		}
-		{
-			id: "58AC460B00000046"
-			linked_quest: "6E5CE76A488E8B72"
-			shape: "rsquare"
-			size: 1.02d
-			x: 2.67d
-			y: 6.215d
-		}
-		{
-			id: "58AC460B00000047"
-			linked_quest: "2DF30E517EB5D54B"
-			shape: "rsquare"
-			size: 1.02d
-			x: 5.24d
-			y: 6.215d
-		}
-		{
-			id: "58AC460B00000048"
-			linked_quest: "354F28D7F8C93B01"
-			shape: "rsquare"
-			size: 1.02d
-			x: 7.81d
-			y: 6.215d
-		}
-		{
-			id: "58AC460B00000049"
-			linked_quest: "35064538AD0BC051"
-			shape: "hexagon"
-			size: 1.07d
-			x: 11.01d
-			y: 6.215d
-		}
-		{
-			id: "58AC460B0000004A"
-			linked_quest: "1E9A82EC578E243A"
-			shape: "rsquare"
-			size: 0.9d
-			x: 6.4d
-			y: 8.075d
-		}
-		{
-			id: "58AC460B0000004B"
-			linked_quest: "3915BD8B2F30B993"
-			shape: "rsquare"
-			size: 0.9d
-			x: 9.83d
-			y: 8.075d
-		}
-	]
+	quest_links: [ ]
 	quests: [
 		{
 			dependencies: [
 				"5F88A279B93F729A"
 			]
-			hide_dependency_lines: true
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -311,8 +215,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.07d
+			shape: "hexagon"
+			size: 1.92d
 			tasks: [
 				{
 					id: "2F4DD34245102734"
@@ -326,14 +230,13 @@
 					type: "item"
 				}
 			]
-			x: -5.99d
-			y: -3.985d
+			x: -2.75d
+			y: -9.0d
 		}
 		{
 			dependencies: [
 				"497849D1FBD1D5A8"
 			]
-			hide_dependency_lines: true
 			id: "7320CE570860DD1A"
 			rewards: [
 				{
@@ -365,7 +268,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.22d
+			size: 1.86d
 			tasks: [
 				{
 					id: "7B2E91A27EBDA25A"
@@ -376,14 +279,13 @@
 					type: "item"
 				}
 			]
-			x: -0.2d
-			y: -3.985d
+			x: 2.75d
+			y: -9.0d
 		}
 		{
 			dependencies: [
 				"2D807798021167E1"
 			]
-			hide_dependency_lines: true
 			id: "640C85E104FE2567"
 			rewards: [
 				{
@@ -392,8 +294,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.07d
+			shape: "hexagon"
+			size: 1.7d
 			tasks: [
 				{
 					count: 4L
@@ -405,14 +307,13 @@
 					type: "item"
 				}
 			]
-			x: -7.15d
-			y: -1.945d
+			x: -13.4d
+			y: -1.0d
 		}
 		{
 			dependencies: [
 				"640C85E104FE2567"
 			]
-			hide_dependency_lines: true
 			id: "79244AAE5D79F04D"
 			rewards: [
 				{
@@ -422,7 +323,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.07d
+			size: 1.45d
 			tasks: [
 				{
 					id: "7A8A0BEB535C64D9"
@@ -433,14 +334,13 @@
 					type: "item"
 				}
 			]
-			x: -3.675d
-			y: -1.945d
+			x: -9.0d
+			y: -2.28d
 		}
 		{
 			dependencies: [
 				"79244AAE5D79F04D"
 			]
-			hide_dependency_lines: true
 			id: "11B8F5011B08EC26"
 			rewards: [
 				{
@@ -472,7 +372,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.22d
+			size: 1.86d
 			tasks: [
 				{
 					count: 4L
@@ -484,14 +384,13 @@
 					type: "item"
 				}
 			]
-			x: -0.2d
-			y: -1.945d
+			x: -4.6d
+			y: -1.0d
 		}
 		{
 			dependencies: [
 				"37F26FBD5919A349"
 			]
-			hide_dependency_lines: true
 			id: "5D68D4365CC32F0E"
 			rewards: [
 				{
@@ -500,8 +399,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.07d
+			shape: "hexagon"
+			size: 1.7d
 			tasks: [
 				{
 					id: "78C3A46B0B795123"
@@ -512,14 +411,13 @@
 					type: "item"
 				}
 			]
-			x: -7.15d
-			y: 0.095d
+			x: 4.6d
+			y: -1.0d
 		}
 		{
 			dependencies: [
 				"5D68D4365CC32F0E"
 			]
-			hide_dependency_lines: true
 			id: "73574EDE571E0432"
 			rewards: [
 				{
@@ -529,7 +427,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.07d
+			size: 1.45d
 			tasks: [
 				{
 					count: 4L
@@ -541,14 +439,13 @@
 					type: "item"
 				}
 			]
-			x: -3.675d
-			y: 0.095d
+			x: 9.0d
+			y: -2.28d
 		}
 		{
 			dependencies: [
 				"73574EDE571E0432"
 			]
-			hide_dependency_lines: true
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
@@ -591,7 +488,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.22d
+			size: 1.86d
 			tasks: [
 				{
 					id: "560E95FF96302903"
@@ -605,14 +502,13 @@
 					type: "item"
 				}
 			]
-			x: -0.2d
-			y: 0.095d
+			x: 13.4d
+			y: -1.0d
 		}
 		{
 			dependencies: [
 				"24AECFF51C593718"
 			]
-			hide_dependency_lines: true
 			id: "4755057A3BADED31"
 			rewards: [
 				{
@@ -621,8 +517,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.07d
+			shape: "hexagon"
+			size: 1.7d
 			tasks: [
 				{
 					id: "45A27F7EE3E85FE2"
@@ -633,14 +529,13 @@
 					type: "item"
 				}
 			]
-			x: -7.15d
-			y: 2.135d
+			x: -14.4d
+			y: 7.0d
 		}
 		{
 			dependencies: [
 				"4755057A3BADED31"
 			]
-			hide_dependency_lines: true
 			id: "5D5319A32EBA94AE"
 			rewards: [
 				{
@@ -650,7 +545,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.07d
+			size: 1.45d
 			tasks: [
 				{
 					id: "2EC63EEA6478392A"
@@ -661,14 +556,13 @@
 					type: "item"
 				}
 			]
-			x: -3.675d
-			y: 2.135d
+			x: -10.0d
+			y: 5.72d
 		}
 		{
 			dependencies: [
 				"5D5319A32EBA94AE"
 			]
-			hide_dependency_lines: true
 			id: "4913F9AD44C3255F"
 			rewards: [
 				{
@@ -700,7 +594,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.22d
+			size: 1.86d
 			tasks: [
 				{
 					id: "1D0D53F76753E296"
@@ -711,14 +605,13 @@
 					type: "item"
 				}
 			]
-			x: -0.2d
-			y: 2.135d
+			x: -5.6d
+			y: 7.0d
 		}
 		{
 			dependencies: [
 				"7AF9EC379333512B"
 			]
-			hide_dependency_lines: true
 			id: "69C01CF3C6007B78"
 			rewards: [
 				{
@@ -727,8 +620,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.07d
+			shape: "hexagon"
+			size: 1.7d
 			tasks: [
 				{
 					id: "6C038C89B269442A"
@@ -739,14 +632,13 @@
 					type: "item"
 				}
 			]
-			x: -7.15d
-			y: 4.175d
+			x: 5.6d
+			y: 7.0d
 		}
 		{
 			dependencies: [
 				"69C01CF3C6007B78"
 			]
-			hide_dependency_lines: true
 			icon: {
 				id: "irons_spellbooks:portal_frame"
 			}
@@ -759,7 +651,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.07d
+			size: 1.45d
 			tasks: [
 				{
 					id: "584C53727E42FF84"
@@ -773,14 +665,13 @@
 					type: "item"
 				}
 			]
-			x: -3.675d
-			y: 4.175d
+			x: 10.0d
+			y: 5.72d
 		}
 		{
 			dependencies: [
 				"791ACA4D8FAA5153"
 			]
-			hide_dependency_lines: true
 			icon: {
 				id: "irons_spellbooks:eldritch_manuscript"
 			}
@@ -815,7 +706,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.22d
+			size: 1.86d
 			tasks: [
 				{
 					id: "1A7B1F6593D28794"
@@ -829,14 +720,13 @@
 					type: "item"
 				}
 			]
-			x: -0.2d
-			y: 4.175d
+			x: 14.4d
+			y: 7.0d
 		}
 		{
 			dependencies: [
 				"7487E676262D45ED"
 			]
-			hide_dependency_lines: true
 			id: "152FC3EBE03AEA8E"
 			rewards: [
 				{
@@ -853,8 +743,8 @@
 					type: "command"
 				}
 			]
-			shape: "circle"
-			size: 1.07d
+			shape: "hexagon"
+			size: 1.7d
 			tasks: [
 				{
 					id: "67A02E832B2DAC7C"
@@ -865,14 +755,13 @@
 					type: "item"
 				}
 			]
-			x: -7.15d
-			y: 6.215d
+			x: -4.4d
+			y: 15.0d
 		}
 		{
 			dependencies: [
 				"152FC3EBE03AEA8E"
 			]
-			hide_dependency_lines: true
 			id: "5FB75D567ACFA7F1"
 			rewards: [
 				{
@@ -882,7 +771,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.07d
+			size: 1.45d
 			tasks: [
 				{
 					id: "41188E1EAA8F9673"
@@ -893,14 +782,13 @@
 					type: "item"
 				}
 			]
-			x: -3.675d
-			y: 6.215d
+			x: 0.0d
+			y: 13.72d
 		}
 		{
 			dependencies: [
 				"5FB75D567ACFA7F1"
 			]
-			hide_dependency_lines: true
 			icon: {
 				id: "tempad:tempad"
 			}
@@ -935,7 +823,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.22d
+			size: 2.15d
 			tasks: [
 				{
 					id: "3936809FBA2BE213"
@@ -949,8 +837,8 @@
 					type: "item"
 				}
 			]
-			x: -0.2d
-			y: 6.215d
+			x: 4.4d
+			y: 15.0d
 		}
 		{
 			dependencies: [
@@ -986,15 +874,20 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.46d
+			size: 1.65d
 			tasks: [
 				{
 					id: "193A44E8730F683E"
-					type: "checkmark"
+					type: "item"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					count: 12L
 				}
 			]
-			x: 11.1d
-			y: -7.565d
+			x: 12.5173d
+			y: -16d
 		}
 	]
 }

@@ -934,171 +934,175 @@ hash = "c97df82ea79dfc54a9ed12424c783858861339e5842a97c9355f473149fa6522"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/addons_connected.snbt"
-hash = "e5d01657b0bcf8289de6e4804bd883512e81649b0afd609043debd35fae51747"
+hash = "2cde0534860da48e950882f1f65d9c9371bc3469ee51a5f59c44b28ad156bc32"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/addons_late.snbt"
-hash = "32890cb1e2c91e6b7bb6746aa6877ece7234295cf2ddde0313225ca76d26e2cf"
+hash = "71000654fca3e68e91da9b7cbb2dc44c24847e0a237b5e430dd01b2af43230a6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/addons_metalworking.snbt"
-hash = "c813af302d70b213cbf4f48b269c4c108bec81200202fea1fd15966b645dc139"
+hash = "a205d2ba6206ee8da1ba8b3ae84d2eed33d5e03f78d3d390ceb553bf62035f54"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/adventurer_overview.snbt"
-hash = "478cb7a5b937819a94ab5e9ace6c280762b76467797409a20711e49068572cae"
+hash = "cff47838aa7cf4041c3ee8569ffb80e7291a9516d006dfe53f0b36dff7163805"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2.snbt"
-hash = "a549ef2457294b1b9941c27dc54c6b5414ca7dbe091552d13e45774e2fe316d0"
+hash = "cb908cc95e8608593d58e6e54c8cc785da44c8b01bcc928dd7e0b2f66e8af885"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aeronautics.snbt"
-hash = "d88fd030643303683667ef2d5b78b6d49941ebc6cc2fc4394aa5eb9a2f953883"
+hash = "bafe10258901c4d7db57d259274bc18377b962dd4e6d00f02c752dfc042128cb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aether.snbt"
-hash = "bcd64ed90fcc44234374221766d71f76be3ac6c2e7bd47ec787d74c371c18d92"
+hash = "ff45f1401a39bec26a7be8ce142081f69f20f02903e737d07ce072e8046db0d3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arcane_machines.snbt"
-hash = "06e04b91d1ac606d35f284ef44a21b0c3cd98363059725e58314e42187c16248"
+hash = "8ad242cc4e4a615501246bb42bb529f9ab5958b7e2b0c75ef08f85233e50c971"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arcane_overview.snbt"
-hash = "9f6538cc765fee0af0961cc725b3bd32f70ab0f6f2fcc47500451f3c755b45ea"
+hash = "eb8616cfd64198e27ca3a370e77d7a6d39286fbeb51f10a169ab382ac0977975"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bees.snbt"
-hash = "d03e637cfaeb4b3f809948e7f96ca9a1207b7930765487cc27f21e4d147ccea4"
+hash = "09549802489ccd63ed1388cd57a31ee33d8efdc1bc865e6f20cfd07742fb85d8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/building.snbt"
-hash = "58659fd273c1d904d41ff458ca03a86cfd05d81ac7f9312b778edd7da89dfe3f"
+hash = "1887cea91bb4b30f115c0a225f4ec39adc8c8c9f9e21e6f1a42862ee97abe6d1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cataclysm.snbt"
-hash = "35cbad39b016019d652f051d0954ed0285369d0e824eadc4a1cc1e5a30ad133a"
+hash = "02a700799e73b7ff3f7fbb56b6964754f189ccceedaba2ce502e719fbd829df7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/collections.snbt"
-hash = "d84a8fa151795fb51ac24bf8eccafce0eb6caea1d7a28eff529867a30d83cbb0"
+hash = "864d1aecd7d8edcc549f6167ff6ddbdfe1554e7059e837366739932686c1182a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "70048a253ef6b8990f5da5e01c235fcf3fa814eb38ae32b579973297f2fb2298"
+hash = "a45f41c8c1da38137b71a178d86a759afe26c6523c9207853263941238225c62"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/crystal_chronicles.snbt"
-hash = "7f8e873a21245ac7d0fec4c4d397e55d0eac0d42eaf7feb6d983f9237989cc00"
+hash = "7a6c037145e48fc9a8a03f3fad0ffd19ebc9cbf2252a44c1473918fe745ad692"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/crystal_realm.snbt"
-hash = "a1294a071c2e7c7f73f32b8bc1248f0b53342fb65dbac481900921433972bebb"
+hash = "5e2431e627e3716d9d0f565b85ef2e313ef76ddd69bc21bf64b5709a813267e9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deeper_dark.snbt"
-hash = "19366cfafc5239cec92f66c5e9a623971be098ddd223b57d5ca6e50928e81d1c"
+hash = "af3746e68cee5cf31f5394bd328d7d21fe4b43cce63ffe7dc017f8dc14ec4c0c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/eldritch.snbt"
+hash = "6262ca4735efd06315f35703bc5022bb7d3b0839058580060e3f638c4dedff04"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/enchanting.snbt"
-hash = "ae035a203c94d012a0b80c7b3466dca63ead5d653b0ad83d07c270a262032ee5"
+hash = "eae0c58b66c03af906a4fe1d2cbc407bb6cb806149f95a9c686f67bbe90dda81"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/equipment.snbt"
-hash = "e8d58da44c283cfeb7fdfce82d9e952888c3cd752cd4c822e940b6fe396dcace"
+hash = "5a19a2d125891108602d36e9c9b4cd293e42028222d3ed372caa4e8e6afb8af9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
-hash = "37f9f4c750eb98f45962a8bd5e6f2048b0f7967dd21360265076f8fbf3c769f2"
+hash = "a477e48d251e1aa1a6170d3bdf7a45f1be378d867d01948d0e0add34a90886f9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/food.snbt"
-hash = "5413ddc96260cc7b7a25eb88ddeca3b8598b2851453c0d342915cccd08ea7fc0"
+hash = "84f10e7f388bda721771215d8eb690d5dd184a0e5ba547c86be6370cda2c43ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forbidden_arcanus.snbt"
-hash = "42327202e94138cd5d8f3ee7f3cc43acbf60bd77941a085b07d1caf5b059addc"
+hash = "c0a1ee08ec94dee5f0f2db7f31ef1f2ed446fae4faa803ec3f361158b2b7241f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hexerei.snbt"
-hash = "01749d017373e77e79374eaf54e50180b96ecd8caa939c946b19e51fa07f8ad2"
+hash = "64e1fbebb83e61e7b0c171a70f301bdd54ff8ea69da60b27f063bdf47ddcc3e0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spells.snbt"
-hash = "83f46c58c37a72dc832ffc17c5f7d71e1f367f4b7e3ae94193f1fefcd540150d"
+hash = "e7809f9469393cc89cd3961117edb8d1fa5a05c04325579799dbd03fdb43b76c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/just_dire_things.snbt"
-hash = "415af76388eec60dcab0107c65ca8fc896d549a0abfce056a9c77c82037d7fa9"
+hash = "f4da9cf8f38f6287eea0f573479c1c3f4e0a566507397690b845b983e0b60527"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/main_progression.snbt"
-hash = "84818f77189522a6cdd265e95c1263ad331fb951e8b15bba28038df70f759c33"
+hash = "f36962ba50baf121b6f8510befd1f0dd3a53acaba8d24ee2b3c192d46b1f54c3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether.snbt"
-hash = "590cfb7cd45bc4815492c92f2ceb64fd6aa0afbccd659ec0f373ebb24de7eaca"
+hash = "5eee5b3d7d3fa7db5035d23381f5e0a67c0dd7fa2490fde8cf4d77abedb8b82d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/numismatics.snbt"
-hash = "61d5f23e3e33dcb62b7cf20f27206090d080cf070c2cebee337c25a36f62fa0e"
+hash = "f2c097cb479be2dd202dc0ad8f2857c10a887fd5076c5d6435585413268271b6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/oathbound.snbt"
+hash = "0b741a38722966862662a41442bd8d4545999451ec202fa7d7b1593caea59554"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/playstyles.snbt"
-hash = "061da6f41a1d948bfa2e47c33bbc9c9da21705e5648ae877b726b2e2b699513e"
+hash = "827bedddb6dc284917011beb5b31092063323d3c3311d41032f7a3a1b101a502"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power.snbt"
-hash = "0428a17c4ffc12d855c6ca1347b5a8a81fefcb872b5f285a244975740be554ca"
+hash = "36bd3159d91d066a68b13a177cf92a2647230b8aac9429005de57c089b2eb964"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/riftborne.snbt"
-hash = "78473833fbffaee0391d7df765e413b2bd323bf46b96138ca5d6d079d9fe945f"
+hash = "6f94d6a672968f4f20ef7ac1b0ddeccfc7c538ca22bb9de73c8c8e5993bd7471"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skyreach.snbt"
-hash = "e7488decf421787014855e53fa36772c278d897d11b0fecffefe13e4dc17202e"
+hash = "aa3750e71123fca396fbe62c448fe50c3ca59fac892029374d983b5aa07e9a9c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/spell_schools.snbt"
-hash = "bba5c4a35d490bef2acc24a3a7c42d33c655291f55654b7d01acaa2a38bf3164"
+hash = "39355bf0dbd07206260223fc12cdb4bb11a77981d950c14041ae9c37b61e26ef"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/starlight.snbt"
-hash = "9aed1807e43e491eea402cd6eefbfe5fdc89f37f6cf0a19aa8cb8e46a3942358"
+hash = "c43ac102269c13d005ffefcf5287b863a5f868cd74d23414fdde134998f21aae"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage_qol.snbt"
-hash = "a90df8ea0e0bc768258425741433e3c8f7d55af7494a7710a5c0844ac7067325"
+hash = "51793ddc6382956cd57d10401082915eb75238ab9eaaa2f2122d8f01421d568c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/summoning.snbt"
-hash = "90c80f5fed6e83f9be8b2562f9424500c90674fd3f6fe2c0c1e7919c18a8acec"
+hash = "baa985dbb3bc0a584b623db692d2c3a0f74420f0cefce54dab753d0cad04ef5f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tech_overview.snbt"
-hash = "6395eaba88addf79e542bfbc2eff9fea7ca80e45cd04a3b7431f07842edea89e"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/the_beyond.snbt"
-hash = "df99e3c641b138eeb80022bdd8ce9e9ba14387ea15570eadc8d4bdd3fe39b316"
+hash = "b0e3fd8776aa9fa2bf33c85a1662951f8c364355ce5f486ff27e8936c980d569"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_end.snbt"
-hash = "4b0bda86322d3589507dd592a237c6088159b51716e7d1aa6429d92eb905eadd"
+hash = "6ba04eab56e0962ad19a05a16332a85ab6daf6419eb2fe2ab904bbf59a326574"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trains.snbt"
-hash = "9c7d0f7155b3cbd624d642d6e0bd307cc8fa3a2b87276f1fba76298aa77b82ab"
+hash = "99aad68499fd98a22a143eb51fa3e6171ea5eda3f36e17f534bf0d5cde1929af"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/transportation.snbt"
-hash = "c67e0271af11ae2bf9d7d967e5f2262051f12e643728c54b30a2c8063ab898b2"
+hash = "0b47c0d5f2240798d46d79d18ef41a2fb1120bd3e2a49aeafffa1fed05ce3bcb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/undergarden.snbt"
-hash = "203a66845d7e2b25f741eb361a6d9ae57728fcdb986bbcd50687263546410d48"
+hash = "c1c7954c7fc12f3f497d719638b017b0fb9c4947aa176abaddab98e96447b41c"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1106,11 +1110,11 @@ hash = "6b47478d923be2262f3332b5e41d64911b0241e4edbcac5d5613b6f3f1fc6664"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8f3a038a53ec7d6789f72b735e123192ce1b65f77ac66ba26f2beaff8a7c32ce"
+hash = "f35dd61796f946edfd3c016be44e9c2ff4ffecd95f2ef81b863cc64fa51d8d5e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "b7189a2eab21043429342207efbd6595746ff4845fa079e978f99f27f8258db2"
+hash = "f07da78c5d9b8076ff4f3ce3f6a9a98bbc128cbe1de98bd577affc332ed0cad8"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/adventure.snbt"
@@ -6861,8 +6865,816 @@ file = "kubejs/assets/fantasy_armor/lang/en_us.json"
 hash = "94ddf9cebba52b1898729493de0251b7122c287f24a27674a5be6fd978299c69"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_adventurer_overview.png"
+hash = "ca467fceb176d50a086239a3d16f6b1d736e8c825745877387a4d19c1347cdc0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_adventurer_overview.png.mcmeta"
+hash = "d31a00c3f95f7d03544950e128094097d10cf78f11e57fbe432fbe36e056dd94"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_ae2.png"
+hash = "b69f506ab058ba806b3d119e7577f00890b36ffaba9d52bcac7384fc7ac8d90a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_ae2.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_aether.png"
+hash = "31e0f5633172c7ef4dd105687476cba1ed33af8e74f7c7122cc58190b5101fa2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_aether.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_arcane_machines.png"
+hash = "f48d86a5df5a0a99eae98dd748c56a24832055d7b11935094fd2cda22dd87343"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_arcane_machines.png.mcmeta"
+hash = "b208e978712d5be287d52edc29a13c53bf5c39146f38c591139ef8fbb06228c2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_arcane_overview.png"
+hash = "6efb1968cb7d76f88f20bae8ac6439ec86e8af60ce54555270c2a2cd95071efe"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_arcane_overview.png.mcmeta"
+hash = "d31a00c3f95f7d03544950e128094097d10cf78f11e57fbe432fbe36e056dd94"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_bees.png"
+hash = "87f5633ff41eeda5edfcc23d2cc0843b5b1f4e93088afc5fd6895db2c0f4cd09"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_bees.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_cataclysm.png"
+hash = "1c5b660c75cfe4b1dde0cdc5d42e0da8759f982ebfbad6c7475ed8e4360ac13f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_cataclysm.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_circuit.png"
+hash = "e16fd6e8e73cd8117b855f5b812dd56ecc79306dd5d0e61fc4afcc0478bb0cae"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_circuit.png.mcmeta"
+hash = "a31ec797d511d06013d7d5769cfdbfc4a6ec09fd7ba42666ea04994b9f10c336"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_cloud.png"
+hash = "c331abc1445fe4f10968d465da45bea1d85549a8bca70e14b994bb005b6029a9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_cloud.png.mcmeta"
+hash = "76a01584a563aace26061c2c1f6cf9ac85663b09be3c8dd34aebcde43a8547c5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_convergence.png"
+hash = "47406a11fa34772c3de82f7e607bdb2910ecf3ac167a4b523d1a1b383cea3518"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_convergence.png.mcmeta"
+hash = "9d38200a894d7313f49d26fa401776ebf75969b770effabedd7c82be36d19e67"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_crucible.png"
+hash = "0e9af56d340457184fb85018068b2dc4da52dd71fa7ae1e91390f0c42a647ff0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_crucible.png.mcmeta"
+hash = "a31ec797d511d06013d7d5769cfdbfc4a6ec09fd7ba42666ea04994b9f10c336"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_crystal_chronicles.png"
+hash = "2afc19284d9a07da7c0d3b14b52ff00c1363636bb44e7128f6d07f7cd7f2ccca"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_crystal_chronicles.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_crystal_realm.png"
+hash = "daed4148bb3a28aee5666efe4271d31e4b11f885fd328085003ac8b4a0cd9c24"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_crystal_realm.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_deeper_dark.png"
+hash = "be51b9a4859dceae37f787f2ca9ad827d065fde539abe66801819624247f3303"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_deeper_dark.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_enchanting.png"
+hash = "43c0589643949e8b199603114166fe4cde142aa887aa72322fcd54db5e2322da"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_enchanting.png.mcmeta"
+hash = "b208e978712d5be287d52edc29a13c53bf5c39146f38c591139ef8fbb06228c2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_frost.png"
+hash = "4ff0eb5ceaa4db49317b6e50619ddb0095bb3d2b6c67e6d0f4a626d49fae3200"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_frost.png.mcmeta"
+hash = "a31ec797d511d06013d7d5769cfdbfc4a6ec09fd7ba42666ea04994b9f10c336"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_irons_spells.png"
+hash = "761b1b2516b542e6a0b70a5d594be00b5de7c46246615020c8bd056ea6c4c864"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_irons_spells.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_just_dire_things.png"
+hash = "7d49c1120b9042e809095729949fcedb0d7e4ab578492c5bae4e63b88eb3e126"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_just_dire_things.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_nether.png"
+hash = "28d3d6142c82f3fe3e0551049104aa54758a0903f410610043c16c2988006ce0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_nether.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_playstyles.png"
+hash = "79ecbd49b87b9948294e0ce8e2b6cb4d092da33c7ebebfcb369b4e7ff7ecf794"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_playstyles.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_riftborne.png"
+hash = "7ec96d1ead78797be22733ef1a554377152cd1354f5378dc2fae9a2523429e04"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_riftborne.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_spell_schools.png"
+hash = "62560c13bf497c41fdc030081cb936c8a6fd593289bee48014a5cd40f8238805"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_spell_schools.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_starlight.png"
+hash = "af99c129f1f0397079ecab1a8366fbed5d0b857b610a90860812b7a82f105a98"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_starlight.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_tech_overview.png"
+hash = "10098efa111d052296b00fa75ff8883b0c7d762c0c62b14f6eb8189a80a9cd08"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_tech_overview.png.mcmeta"
+hash = "d31a00c3f95f7d03544950e128094097d10cf78f11e57fbe432fbe36e056dd94"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_the_end.png"
+hash = "5a4a359ed0f76c268db2254744fb83caa49e7cd849e7fc1c8bd6a324bfb57ad0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_the_end.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_tide.png"
+hash = "2ef85ca3dd2817313ec9aaa91494ef1cb57cf945adf64cecd28bf1b310d5d56f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_tide.png.mcmeta"
+hash = "a31ec797d511d06013d7d5769cfdbfc4a6ec09fd7ba42666ea04994b9f10c336"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_undergarden.png"
+hash = "dba1d9b59d0401327be9d9145671f4c8accdb80906b6453393bb5121e5413f38"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/ac_undergarden.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/create_foundry_demo.png"
+hash = "2e372ce20c1e5c9cbdda095db3ac4bc772118c1e86e9fc68199d026b01e2995f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/create_foundry_demo.png.mcmeta"
+hash = "9e015dfe33fd4d3ea6ea1cc5d472411e2cc927e4aba1389d9b9e969fadab69f9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/power_soft.png"
+hash = "4afe82455250c66d341c221a6926d179833cb8a8f17ff1fb0303d3d74e1cb578"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/power_soft.png.mcmeta"
+hash = "8fb33573d962eee0864c2efb2acc990fd1947e8654b86ae2deba507213379a09"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_blood_magic.png"
+hash = "b30624f97d1bdfbdc7918d072073160f0958edf1e1a343e0f19d09a333737503"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_blood_magic.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_equipment.png"
+hash = "4eaf1f6bc6a387a6c37ae7cffc9534dcddc15c594e91c713768ca483e25dfde3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_equipment.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_fishing.png"
+hash = "5a108e3486f0929a77316efedf9074609cb370bc8cbe4a305a5ea03570a6c155"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_fishing.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_hexerei.png"
+hash = "ae1b9cad04117180bcc768e69926689543a65d6cb055711817770a2be85e5365"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_hexerei.png.mcmeta"
+hash = "4c5a7210417878f819c7453dcf4fd2b2376640c70f2deb995eb557e1a26d651b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_oathbound.png"
+hash = "b9cb5a228dfba44bf18af6a10dc9eca0ecdd73edc25306eaca4186657d917f7a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_oathbound.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_skyreach.png"
+hash = "fcd1c78aebbcc78ea1748a102e3e975db5478213d5f1b6c39dc05c755b488174"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_skyreach.png.mcmeta"
+hash = "37d6756dd999720f50afca8b0354de0abf56650e2aaa01e77c8ba4450fe12cbd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_summoning.png"
+hash = "e889ef9f33e1de146cf0b724af82a32b47c42b67edf7a9cc508f63e8c59bd592"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/rv_summoning.png.mcmeta"
+hash = "4c5a7210417878f819c7453dcf4fd2b2376640c70f2deb995eb557e1a26d651b"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/quest/6minecarts_end.png"
 hash = "1022ec2efe239964001e82a9cd23329b8fcdfaca59ec7f5c63328933fc193eca"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_aeronautics.png"
+hash = "f1ab3986134c0a312b60c1adfe288ee2b672fb7bbd7459c13e3c9799c6a28dc4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_10_automation.png"
+hash = "b185f9f386da204512f8e2e3310c4b67acfa1eba230175f0e0629b54c7f4a96c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_10_chefs.png"
+hash = "8421fdcae298fc1facde02feb12ff298aa4d8353f3d77d2fe31b3fd4ec9a4ea2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_10_confectionery.png"
+hash = "5d6327c977a29123b3ed8642b805b8d859cb8596e075b5fe08b4bb5d5b8dce4f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_10_food_and_drink.png"
+hash = "0cb11907319a13a0eb1b26473ad3cff19fb9c174fe7ea34411c77b5cb4bb450a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_10_kitchen.png"
+hash = "4d9fa67016f8e6e9ca5f7be5216ad401ca5e1459df436d0675d633f92421bc41"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_10_tavern.png"
+hash = "5749d1c0bb25c58d64bde11b6156cff281b6ce83de17621706df96d361f511c7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_11_the_nether.png"
+hash = "dc0b5b97083964d135252ccd2b09b2c14e2d8cffc6218aa5b86bdbff26908de4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_12_trade_and_shops.png"
+hash = "51a854f3484712945f80ee8663fc5f8a8d7e21bcded58aedcf1c184a06815d2b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_13_choose_a_path.png"
+hash = "8c17868049369fca1b8f7a368652244473df144bf99207c0402526d002f2f825"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_13_playstyles_and_classes.png"
+hash = "dda67afc0d6ecb977bf580f1ecc367df8a36c2ca303c52738c1863bc7e636737"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_13_skill_trees.png"
+hash = "58e597780a4f697046839e9c2c6fc771ab759e54b417ef2ffb913fb15982f69b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_14_the_rift.png"
+hash = "e64a8919ce0ad9d4e70b6f69b72038ebf22783a5d5e0101a1c1dee1467acc03d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_15_skyreach.png"
+hash = "10cdb7733a5b505ff4425c0528b3f103322115633fb77840d6aa0920e698a83d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_17_storage_and_comfort.png"
+hash = "9351f070e51c2a3322a2c49ba754d28d9e2a2c0d38c61b78990159f750dd83c1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_19_the_end.png"
+hash = "7dfcb861fd27d573793d7220081bd9d43fb2fe7fef05d02f023726f1732c40b9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_1_bees_and_breeding.png"
+hash = "701fd6504dd9bb2276749a37fdc792ab7cd4aabe509ec79128eaa295d1bb9f79"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_1_breeding.png"
+hash = "b6050c577ea6490951500e160575963383fa2c2e210e65e2fd4201cd56e5d40b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_1_field_guide.png"
+hash = "50ac1c3a76d220277dd0f328d1b5a2b202c12138c87269768b29f79573cca3e7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_1_industrial_beekeeping.png"
+hash = "1eb964ebf9dc7aa08ee7aa3768d83675ce06b49e0e9f5bc8fdf68a5c66a7aaaf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_1_solitary_nests.png"
+hash = "160712fc52e49a838c586b8ca280f35ba1f48a594bcdb4ec72fb9d2b42eeba47"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_1_the_hive.png"
+hash = "a21482b27801bec3b4929025b0b16d7c16f274a2d6c32665bb19d38bc20a576d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_20_aircraft.png"
+hash = "37c147b6897f2ccbc4ac237221eeb7a0f1f940b88872181d63f9f016b470e37a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_20_minecarts.png"
+hash = "75a5d8875e7010811dfc5736b814b2a0f894c45dfb697eb30d5b918abf372bca"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_20_offroad.png"
+hash = "21857bd0e6d6e5191d723952b528110489b8d585ecb9060a1a7e5c7a5884659c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_20_transportation.png"
+hash = "87a875d41f4bd6685cac54322230520f27fc44d1211f45223d8e8059c46b8dc3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_20_travel.png"
+hash = "fca9feeece77b33b38dbfd3484713ff664c0858da53d87f862072c0d7b084e3b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_2_build_something_nice.png"
+hash = "234873a644767bbc65fb2fd140589d7be5dd5f25467991f67536cbd779e1cf4b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_3_l_ender_s_cataclysm.png"
+hash = "a3230fb09ffd682ef37244a298e676f8ab70cef9f3d4f9d7bcdd6f3398ea1d92"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_4_clutter.png"
+hash = "756eab89e6470de1a0ec9b6dcee8218dd5300a014b34510bacc9cc7941e9dd52"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_4_collections.png"
+hash = "bf4c446499be7a9da60681bfb4e947f4d471062f8ed2ec6845841fd606246ebd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_4_critters___co_.png"
+hash = "eede7c751766e804442f33545c199e8a150a9fe9d878beb22a1badfc31ef0ba1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_4_fintastic.png"
+hash = "b1214bfe74e69bb1930602c0e2aaea16e52ad436e742a06c40ad421cb4ba085c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_4_hybrid_aquatic.png"
+hash = "c1df4c1c8252174ed02671c9d206edb30a9f12e1c08a4673243f2253069895e2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_4_hybrid_birds.png"
+hash = "ec8daca57a1793d29b31283597b0579e6cbdb80b543e2b9449bab085ea5dbf14"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_4_naturalist.png"
+hash = "c9309ed04c404936027853b02963520d9872daa24e6587426f947cd199c652cb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_4_odd_ones_out.png"
+hash = "327188a5a51d860e76192b4e84a237d4688a607d42adb1e175f06c066fc124ed"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_5_elemental_knights.png"
+hash = "78ca8fbcc2d2ff9fa3b1780ecc39c54e13c7ea538a6a8d530ab295f44b7115fd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_6_the_crystal_realm.png"
+hash = "800622d59278f2db4df1e231c5e734769e0f772b317b953f037ac269626329c1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_8_armory_and_relics.png"
+hash = "def739f067e064a04a0faf8f83d493bb52380fcf4c925f01ea0f646ff85217cb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_8_tarnished.png"
+hash = "4edaecb0bc38c796db550c65c2398035ebcbbfedac4531a88966a50c06e788fb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_8_treasure.png"
+hash = "7c4cea384632c9d480cd77c3ae60219cdfff927f2a624b375c18360e1a337f76"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_ch_9_gone_fishing.png"
+hash = "94d604b30f64039df02768e987d15d9716b4b9718bba43962e8b58e80e40c0d6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_codex.png"
+hash = "c8a327caf6a5ef89109e2eae8ffdfd8e364d053f6f8adfbda82aae944941bc7b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_connected_parts.png"
+hash = "dd41fa759482b30ea0f2973ee58366de8538bc5461a83eb27bc312557d3d980b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_crafted_beginning.png"
+hash = "d334a5cf5ddf1eb2b0b3fc149421cac192af0be22734b530352ad759a5391157"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_create_connected.png"
+hash = "22ecfe862c9169d8fdfb19e198a64e37ba200decc16252ab1104b3d2589c16bf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_create_wizardry.png"
+hash = "6f68e176f4cf49d25f9d36a86b8ae9b5ec447a82b6eef015c1d114da3369cc29"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_electricity.png"
+hash = "bcdfe6dbe85105ea945b3cacd27168e097cc7fce7d270d56030765dde8a6a0d6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_eng_just_dire_things.png"
+hash = "2ca7bf92ef9bd745011101f37554077a495e89ec73af79977e6bf85b6300e009"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_flight_control.png"
+hash = "533ab38fe527086300d09b7eaa65f9acacbbd949631a1bc349e107d6d8d73bd7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_flight_systems.png"
+hash = "0683dfa33754ad9571b1e081057eb2f5f2d5f88ad791705037f22d80109d453f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_fun_additions.png"
+hash = "db2afbabb2f9cbee63ecdecd99e3867e737f41ec4d7f8c45dff8623d930235df"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_gadgets_and_gizmos.png"
+hash = "4870bd4dbf20600f1ad72467819d3ee14fbd5be784a8c6b7360e29aa7829464a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_hephaestus.png"
+hash = "6f49f1b1cbea7e6cd0b4cac8f0bdaa03b17745f642fe0587e884bbad8df6d7f2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_hephaestus_forge.png"
+hash = "e6548b643d0af96d2709cdd1ca35020ab2193494129301d56d546a9c9937cbb7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_metalworking.png"
+hash = "b93d9251e66527d2ab23ca70233b8ada3b31a2788ea877c8fd9a848312dccd5d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_mid_and_late.png"
+hash = "ea7e7bb8389248ebc87ca1e52e4471cd1f15240987df1a67a980cf3647e9a71b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_nuclear.png"
+hash = "d7dc14506d08f84eb31fc86b6cd49e8a3f421d16ceaa089d5aa35fd139f22f4b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_0_commerce.png"
+hash = "b1274b039e389e8cec6fcca111090e29b634d053c11a83d084d4d65ba702b26e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_0_four_paths.png"
+hash = "a0aaa4dc97735fe9faaf7a2b77e9e81e3841b90e65694ff8f189cf54b0673f10"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_0_orrin.png"
+hash = "8ff092ec36de6cef4c64777c9fb4b105fc589d5ad9fb519d27a41f91ac162fb6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_0_paths_meet.png"
+hash = "83a1b6f4cd8ba0bae4c97ea37b0f2b9fd0eee048107c5e65f4d1d6cc1d945db4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_0_start_here.png"
+hash = "b8c978067452e3e9eef560fc45fd193be229047da593b73475a1372e67262574"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_0_the_basics.png"
+hash = "8dda582a7f0ffd715e1e4f5f0d49aa2e15aeb80853f11d2cda48dde01f9b08f6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_0_the_six_tiers.png"
+hash = "141b68375b5962a71fc3fcafc2e6c65ed02982afe0819f99a6e9fbe4b990eb22"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_1_1__first_machines.png"
+hash = "33e1966bcc1fc9857bec00d19fb8df78fdfd0ce6aef5e8559458af4f8ef71d78"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_1_2__logistics.png"
+hash = "9ab2c1ffd489f9475549376d4e43a726e12afee3fa7dadaafd90435640f037da"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_1_3__steel.png"
+hash = "474d90866e533451d7224434e3855f6d9a402a94146a0fe2c5cb6f1ea9f50e12"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_1_4__refining.png"
+hash = "fc7ff3346a67dcc9705508a6f21d57527a92dccf29d418321bbe15eb566315e0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_1_5__networks.png"
+hash = "5624be5e50e5c52e8f26959dba84554dd5b42573088567f26bf9241ea1889efa"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_1_6__mastery.png"
+hash = "25dc790bcb29edec92cf02424e2a1c4cf67270ddfdee68114f41b869211c468f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_1_tech_overview.png"
+hash = "2ed3967d16564d41b064b2d0c86d2ab4d2073c53df1257dc65c0c62688b7c8bf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_2_1__spellcraft.png"
+hash = "06b6306410803c4476a9ef8b727ea59c9552002e23658acf1763f0febdaecab3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_2_2__runes.png"
+hash = "fd0441607a7873174bfe6075e4515209027191c977c04ade916c9eba413d0031"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_2_3__liquid_mana.png"
+hash = "ed9e42afe073e56c1ad769d22d2d877e77dea37873af0ac1cad21d5bad30053f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_2_4__infusion.png"
+hash = "1d4a9b6b5a61f619d8cd39d6913c5797c27283b67af50a71d1cda5d1496999e4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_2_5__stellarite.png"
+hash = "3535f86cad68d34bef59fe20b328db84ab7b4e09eaac785d84e5fe102993439f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_2_6__mastery.png"
+hash = "db97659fae859448e063d222980e6cc89dca8cb961bd38247fe5b4c2810a7f20"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_2_arcane_overview.png"
+hash = "7ea46433bf25830dcd3b0c86c4965ca875407a0559b113127cc6c7a605ac0fbf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_3_1__haven.png"
+hash = "37d5830caed8623ad5d4e73ca3b03549aab393fcdc3cac470a34d84230dfde00"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_3_2__frontier.png"
+hash = "cdff3811787b6c8b9a778cb4bc6bb55701bc754e18af1da38b60cd9ddefa1c36"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_3_3__ascent.png"
+hash = "487b624c51bb749380d9fd4da257c1c3426ca17e9069a915fac9be8a6b7e161a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_3_4__the_end.png"
+hash = "e7505901dc93bb4e173b2326cae0959f63b1af49706050d53c71489dddd3d6d1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_3_5__otherside.png"
+hash = "dd2a34b8fda2ebc6e97518858793a66123f298307af46b409732f2f169070858"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_3_6__pinnacle.png"
+hash = "153ba7be2ff16af88c4a6d3f5c6eaed5841eed11a0479d3a62f1e06ada221e62"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_3_adventurer_overview.png"
+hash = "0a05b37bfe1d309b00991d747320340b276bb7146acc827dcf2900a3b624f458"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_3_biomes.png"
+hash = "7cc74ac0fcd1c2752479c0c14ace49895dee3ffdf0f22f1f519c97dbe800ae2e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_3_exploration.png"
+hash = "377d725ca2b9d3a75ac064fce48f12b0bdb8bd3813d4201f5afbb7b28f3c72df"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_3_landmarks.png"
+hash = "5a0de42203e9315e2261ec18a2e196dece590dd7824ca23d849d119842d87cd0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_3_world_tiers.png"
+hash = "40338bd2af29c6ef32f8c0182ceed5bc853f799eeefeab2b08422992aae8f863"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_4_bits_and_tracks.png"
+hash = "c0b52b60a1a31109d5d296728260d6c316ff6d89f97ba705370fb5207aead3dc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_4_locomotive_age.png"
+hash = "0fddee82b2fd47c81f4593a69f02522fbba7de2d7d8f0bc5bb0f69fa92da4e5c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_4_rail_and_freight.png"
+hash = "1ef08ebde6459140ae3484dc6180360e599751454f37e3a5ff2634f52728229e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_path_4_train_assembly.png"
+hash = "bb8a601ab3b4384bd35e0ad018fb2c0d57cee8ca76153cb1ad594aaa965fc1b5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_petrochem.png"
+hash = "a9ceb3aafa8d611b519872cd4f216d4b9e7a076c329f049604c5b69670c78aca"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_power.png"
+hash = "1d8e04633a718945b35cda964ec94597e7d89b59dc500ab9b3fe483c251abf2e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_propulsion.png"
+hash = "b8d10c665a149b198d1f9a34f0a8d8acf1c8fe746eca4a803b648db363267a7e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_riftborne.png"
+hash = "73c11e2194e3f179fb3a5c74f7a52e8340a568e77ff51abff4120cee4f9b4672"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sigil_accelerator.png"
+hash = "c6f5216e3c1c2998cf0f229136cf13f2e118684ef4f57d49a72bf6da85fc7678"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sigil_arcane_machines.png"
+hash = "cf63f414d9eb3f54ffade5c336ad2a4f40987fc53f1320d2714aabba46c5d33b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sigil_bookshelves.png"
+hash = "adc45ec4b0340c7e3a62aa5b9c2475d8787564fd7a71252c91f91bb27ac5956c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sigil_crucible.png"
+hash = "23609c55410d0bf711a52b074f99f6327b034ae1b4b177fccc0a592868861568"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sigil_enchanting.png"
+hash = "c9e58e44933e378a87d66fe1a8e6a3cfc119af25ad4c5f25be49b5f731331ead"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sigil_forge.png"
+hash = "a0e94f7ec0f2924a5a9d43969af9d3c6e72410454f8c7580073afea7fabeb0b6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sigil_industry.png"
+hash = "19196eccffcec3eb1fbd831d80847b1f5a94fed1e5ac194c63c5477e9f1b265b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sigil_pentagram.png"
+hash = "935527d184744fa0a6861380e9959757c5d19346a5c83ee7ec4eb80d1475baa7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sigil_reactor.png"
+hash = "d961d408300667fea31e6b4366a95e75dccd77f5aa73d58ad4546026047a2ab8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sigil_reforging.png"
+hash = "1b8c5340c0f84414fd9dd613b8157293fda6d141b786e52abd9de06635ddddbb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sigil_spire.png"
+hash = "409ee42f110cc774bc6fe07cd126923ed4effce460afa4c559e848f9cce30537"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_simulated.png"
+hash = "050e6d44f7a9e361478e8dfa4521cffab4124223cf87299c722a730d9f6ca7b7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_blood.png"
+hash = "2fa695fa1741176433c9959dcb9edd488cf3bda509d45c188617ff4c31ea7c1c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_brooms.png"
+hash = "033b508450628954a685c14ef2e4443209ca1fe3be98c45ba62e20d83678f759"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_candles.png"
+hash = "6727e0924ef8765a65816b7a5701ecb014bb017c91d29e1bb938e743212a8114"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_eldritch.png"
+hash = "487c712eb3a0f366753af25cfd9163459314e5065bef859fa6f8504d985aa46d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_ender.png"
+hash = "e6d708d8aef0da6376716c48c9d0fa0f7135712579674f842078444846a7f8eb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_evocation.png"
+hash = "1e0cc0ad9fa9d17c44ff2148f96c8f3a2445ddcdf2f39dca47dabb6dceab2932"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_familiars.png"
+hash = "9425cf09612131a5bee93a9bd04d7c92a537f75881dbc838c15404c376767c51"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_fire.png"
+hash = "096e7b75699cdc0e8ddc444a4142a34c7847555ebdd8a6865d672904236e4e31"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_herbs.png"
+hash = "25d00d8095a7554044c9a292887273834f2b15b50ee88fcdf6fd19e2d9d662c6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_holy.png"
+hash = "5b5625d22ac86928dbcd736c1653e3c991d731c4da12c3126e2b5a77cd74ca40"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_ice.png"
+hash = "46f5ce9b9b0e41c3447f78676af49a1fd84436c3f2559e5be50291951c170b97"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_inscription.png"
+hash = "711105e647aea1404bb93b8965245b15ee0e763f81fa8b46a98332172991167d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_lightning.png"
+hash = "16a404d515ad5dfe16b5b3501f188ff38b1d7e5a308a34eebfe56c8a296d8b06"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_nature.png"
+hash = "0cbcab699fdaee7220f6ab69e9dbcb0a58bcc1a301255f0c99076fe67c0c2f34"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_spell_schools.png"
+hash = "bd49405bcfaaa071d99efc337a8f98813b6e6eafd3d6e88f24ce8ea340feee6b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_spellbooks.png"
+hash = "136d3287de3e629fe47f15c9fefaeb105be5d6119baf9cb8cfb6535a4234a46d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_summoner.png"
+hash = "c15e730efddc702b7289a44e5f1cfd6efeaf20968204c3f0a17af8e95fe7ce72"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_summoning.png"
+hash = "a6c1fa7f0cc32cdf5b13b282be5804e2bcef8a63d373200addd22dc6561f44b7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ac_sorcery_upgrades.png"
+hash = "06d6c57951d30d3fb6beab2ad343c5964c82e5b59822f1c242f9e3f8e07950dc"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/ae2_end.png"
@@ -6987,6 +7799,10 @@ hash = "1022ec2efe239964001e82a9cd23329b8fcdfaca59ec7f5c63328933fc193eca"
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/create_connected_end.png"
 hash = "9e8def8e7b7016ce7cd106ed30d0bb4f24299d523a5d82df689613f02a10e2b2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/create_heading.png"
+hash = "dbe5ab4241f3580beb26b0110eeb4f3e1d5e0cfa08f3b2193d0cac526c037249"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/create_nuclear_end.png"
@@ -7481,6 +8297,42 @@ file = "kubejs/assets/kubejs/textures/quest/other_worlds_end.png"
 hash = "1022ec2efe239964001e82a9cd23329b8fcdfaca59ec7f5c63328933fc193eca"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/quest/pathlogo_ae2.png"
+hash = "c86b0d1fcebd6e7cc4cda2b1d44769d1739bf6cda793e7051ec1c28dae8530c3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/pathlogo_aether.png"
+hash = "000d67656eacf0c87ee8d106ff1c312103dcb1bc83c08c838a9d1f8ee360667d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/pathlogo_aquatic.png"
+hash = "ad675005054e6f26a846d90a6624cd1fc9bfe5d01dd308d8f53bfe108f75c6c1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/pathlogo_deeper_dark.png"
+hash = "bc18e9725b939203c7290b1105940663366d7d8d583845d116b63c53865912ca"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/pathlogo_frostworks.png"
+hash = "ae6c994906663c27f1da578f4a353584fd510238ca9a11c570f1f67aab8944ec"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/pathlogo_irons_spells.png"
+hash = "459b5aefa4f19a65ee663f35253e79cadf2e55b4551707c333eb5f9da07feda8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/pathlogo_loconautics.png"
+hash = "7cc51729b9195231bd85069c641978dcf45f0894290337544127e1f6eb43d7bf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/pathlogo_starlight.png"
+hash = "be4a0cf10edd1161f93b8df650e30d2faef3a2f9394dbfaa74f2df75c8697119"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/pathlogo_undergarden.png"
+hash = "33301cebb072aa6265804c1616e10b1ff79ac4304e4ee738f01dad78ff43f4b3"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/quest/petrochem_power_0.png"
 hash = "c3ea3c956c20a534cc0fcff253b83bfef9c8981a1b97b46dd5d538e0586d3bc9"
 
@@ -7499,6 +8351,94 @@ hash = "9e8def8e7b7016ce7cd106ed30d0bb4f24299d523a5d82df689613f02a10e2b2"
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/propulsion_end.png"
 hash = "1022ec2efe239964001e82a9cd23329b8fcdfaca59ec7f5c63328933fc193eca"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_blood_magic.png"
+hash = "0c5601501abcc6222f96f06f05377389c7d98821bdd6f42701a903d6e89eae2e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_bottom.png"
+hash = "2cb5c20757227e7667378d11db1d1bb08da4316da60082899db216700de8145c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_building.png"
+hash = "c03531d0ce617a0b8b8b819a6276d1396a7feb491d3f0c1deaf67fdd2705e76e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_collections.png"
+hash = "4873f8d6ca4fd0f86d169768aeaaab321abd05b1367692e2955f416457772758"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_crow.png"
+hash = "cb6292fdbdc352007ed4b812430790ecee646646be2b208ad4adbbaa7f65d997"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_crucible.png"
+hash = "ed49e13c40da69db1248f31219a4de10fbfe5b0da2a5e3f4b65d69981eceac41"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_eldritch.png"
+hash = "340c9ea2fda3f32fbf528b4c87bfc378687589ddc8fb07f959d191e4b22d5a21"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_food.png"
+hash = "c508e0948691e9f0778692f606d2023bf8d1e71ef46c81729d3f912c58973e2d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_forge.png"
+hash = "f6055903c59ae69e3fde0d26c3de78aed15cbf3f910414b3a61b6505d04fa01f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_hexlogo.png"
+hash = "94e3eecdfedb25b2825dfc63727dca9091e052d5742839d26840f7b7bc1758b7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_left.png"
+hash = "3579b92bacc382868556a4d7012a74a2b4f9a830bd94c556eea27d60a2517827"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_numismatics.png"
+hash = "13b427ee29109af201d7b8f0d0e3ec02b09681b2d113d56eecf454274710d5d6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_oathbound.png"
+hash = "d1090d536666c4d337e78811a068c28034192c904aedea35f7d88b109e78c8cf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_pentagram.png"
+hash = "f6ce797ec8bb5b6af6161cc8a6431956c2e3ad12d4904ed8273743d658e8c157"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_reactor.png"
+hash = "e1fbd94c1e5b0fe63e5da1ec55b6abec28c8b515ab3ddfc84b11bffb23b9facd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_right.png"
+hash = "3b830f2c5daa5057555c7daee2f07f8d75a47bddb59c6ff55e66db03d95d0d1c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_ring.png"
+hash = "263072eaa8d632cd0ae62190777b8c21798372043b1171d53bc58002290300ec"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_spire.png"
+hash = "15c20a6d25744445a81e15affc4e9567e257f1518d7d046d3a13185d51ed63a6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_storage_qol.png"
+hash = "6c0ea5864da4ed1a22be96755ec00086e2aee37cc82c730ca2e7c474d0cf9dae"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_the_end.png"
+hash = "e5a1bdc4ad2d15a317fbce87c5419927d755432bbaf4ca05351741315a0ff26d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_trains.png"
+hash = "63e778713c74dd5f896965c5a3f241a1a688ea4d69322b0f130b02a12603d7b8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/ref_transportation.png"
+hash = "790e664646e5e662594a91d6e371e48f926147a1f7bdf514c8c8b2c0dfa37ab6"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/relics_artifacts_end.png"
@@ -7735,6 +8675,10 @@ hash = "174bc7e6d3b25049c05eb4e5e4654c0625f2d7c6826794e4ef5162c1e02133ae"
 [[files]]
 file = "kubejs/startup_scripts/banned_effects.js"
 hash = "24dfca699711bd0cd0ec6c7e5d000524e2f65fc153f8ea103f03e0e47202cdf8"
+
+[[files]]
+file = "kubejs/startup_scripts/foundry_screen.js"
+hash = "661f77c27e14a17930bdf90405617d5fec41c01149661f06b0dc46aa3790406b"
 
 [[files]]
 file = "kubejs/startup_scripts/keep_effects.js"
