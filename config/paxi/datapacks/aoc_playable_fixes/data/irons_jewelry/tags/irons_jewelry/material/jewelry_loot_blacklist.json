@@ -1,0 +1,36 @@
+{
+  "values": [
+    "irons_jewelry:netherite",
+    "irons_jewelry:allthemodium",
+    "irons_jewelry:vibranium",
+    "irons_jewelry:unobtainium",
+    {
+      "id": "irons_spellbooks:pyrium",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:mithril",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:chlorophyte",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:dreadsteel",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:hallowed",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:rose_gold",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:zenalite",
+      "required": false
+    }
+  ]
+}

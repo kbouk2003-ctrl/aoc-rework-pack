@@ -1,0 +1,15 @@
+{
+  "descriptionId": "material.hazennstuff.rune_archery",
+  "ingredient": {
+    "item": "hazennstuff:archery_rune"
+  },
+  "paletteLocation": "hazennstuff:palettes/rune_archery",
+  "quality": 1.5,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "irons_lib:arrow_damage",
+      "amount": 0.1875,
+      "operation": "add_multiplied_total"
+    }
+  }
+}

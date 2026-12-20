@@ -1,0 +1,29 @@
+{
+  "descriptionId": "material.hazennstuff.permafrost_shard",
+  "ingredient": {
+    "item": "irons_spellbooks:permafrost_shard"
+  },
+  "paletteLocation": "hazennstuff:palettes/permafrost_shard",
+  "quality": 1,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "irons_lib:crit_damage",
+      "amount": 0.375,
+      "operation": "add_value"
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "irons_spellbooks:chilled"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "irons_spellbooks:frostbite"
+    },
+    "irons_jewelry:action": {
+      "targetSelf": false,
+      "action": {
+        "type": "irons_jewelry:apply_freeze",
+        "amount": 50.0,
+        "instaFreeze": true
+      }
+    }
+  }
+}

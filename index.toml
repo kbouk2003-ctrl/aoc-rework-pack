@@ -3401,12 +3401,84 @@ file = "config/paxi/datapacks/aoc_playable_fixes/data/aoc/function/rewards/point
 hash = "2d384532a0d047a996a3f1c9eace80118177c7a29bc470599e2e50abd9e8dd0b"
 
 [[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/discerning_the_eldritch/irons_jewelry/material/rune_eldritch.json"
+hash = "05a9d801914b8a0c40aab145e7c1c406f8d7f39b26cfa27b6005804bded2904f"
+
+[[files]]
 file = "config/paxi/datapacks/aoc_playable_fixes/data/discerning_the_eldritch/loot_table/spawners/cultist_base/apothic_ominous_items.json"
 hash = "d01bd06ffbd1a1ad2406ecce85e299c1d69ebcd74caf486c348dcb2947c32116"
 
 [[files]]
 file = "config/paxi/datapacks/aoc_playable_fixes/data/farmersdelight/recipe/pot/add/cooked_mutton_chops.json"
 hash = "2960476ff8762ffa70a1c448caa6b177fdcbbb710bbdb273799ce67abb70115a"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazennstuff/irons_jewelry/material/archery_rune.json"
+hash = "188a1b495e9a5c378e648303c76e322be276974c96ff7c83419ef656afe23d08"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazennstuff/irons_jewelry/material/chlorophyte.json"
+hash = "2a50d20b923777b739662d1b8aab70728eb94df8447a4d852ccf1f22d4c99ee3"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazennstuff/irons_jewelry/material/dreadsteel.json"
+hash = "b9787cc6085ee1636bebb4e598e034d8990bc046c933bd1c018e146d182e5777"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazennstuff/irons_jewelry/material/eldritch_rune.json"
+hash = "14beed5ba071e7c2858141def74b2be11717472b9f8a27053bff49d5789f6de4"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazennstuff/irons_jewelry/material/hallowed.json"
+hash = "78926b5aa2ee11d7ef38efe13c4df828b2fcdefecdad5701f286a1fe1a8bf485"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazennstuff/irons_jewelry/material/health_rune.json"
+hash = "82892117e78b6e4e155bfe3e4bd8f7d2c5d5523780a7604db70473c92d958618"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazennstuff/irons_jewelry/material/melee_rune.json"
+hash = "f27ef4fc40ed0818c0e4182296876f40241d839961946ab26e681da67e54d353"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazennstuff/irons_jewelry/material/permafrost_shard.json"
+hash = "a071b4199a7b946624ffbce10de7a0ebb278d19873d2ebd3380f82815c681ae0"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazennstuff/irons_jewelry/material/rose_gold.json"
+hash = "147325057271e0fbea29848b77089054523d392da203ce957377831615b48f41"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazennstuff/irons_jewelry/material/solar_core.json"
+hash = "c1e263205f15881adc879dad8a59d8e262ebeafd29d621a5f0ae82872eaef303"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazennstuff/irons_jewelry/material/steel.json"
+hash = "6516546fb8931176a231cc83459db2825db6d9db397592c1f214bfdef53df86b"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazennstuff/irons_jewelry/material/volt_core.json"
+hash = "ac4f2d90c96eb52de62b5ff8c8ff8229ceeda91b4a2b4d1b5fff997256aa34c2"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazennstuff/irons_jewelry/material/zenalite.json"
+hash = "740ef349fdfadbf75241fc8f26a28b68f3a774bd10410b97af12c75f3cb98695"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazentouvelib/irons_jewelry/material/cosmic_rune.json"
+hash = "e1f4de4132ccc9f262f4d19ac437086e279f0d47042de5b94fc2c8f792962a12"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazentouvelib/irons_jewelry/material/radiance_rune.json"
+hash = "0d0a480fb6a38256a5293ab830f6bf44a2120c8e6e0d2a34210d668ec93c7dc9"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazentouvelib/irons_jewelry/material/shadow_rune.json"
+hash = "8b0541f3c608bb8cfbed1b157b3ccee59f4646d2ec9369f5791366eb6ff31ffe"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/hazentouvelib/irons_jewelry/material/steel.json"
+hash = "7b0fc160b94b81a9d94a5f3e1a17a7ca0fac8ddd0d8cdec88a61eab440ec50d8"
 
 [[files]]
 file = "config/paxi/datapacks/aoc_playable_fixes/data/idas/tags/worldgen/biome/has_structure/bopmohogany_biomes.json"
@@ -3425,8 +3497,164 @@ file = "config/paxi/datapacks/aoc_playable_fixes/data/idas/tags/worldgen/biome/h
 hash = "1ad4bb0736c80abcec524d98f702e7d5a175b2542ee0a5d66e7d8a8aea21fae2"
 
 [[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/allthemodium.json"
+hash = "2a5103dbc546fb94a79b3396c6a2a432509400b870e7d5fa725f2f9e0fd60e7e"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/amethyst.json"
+hash = "c08be7698be5c22288007d852ade0224edbf81725f157c857376ce951884d757"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/brass.json"
+hash = "056af8853e7909bca5db5740923518ebb610b8db75277696b7e228998ef10632"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/bronze.json"
+hash = "b392ea20704c3b8870de4d3e82c5c4f321859d352c88d18a39e2592770a47c6b"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/copper.json"
+hash = "5b46348dac97a50c956de74f20c91628f8cefde393201d87a80e269b2ce6b115"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/diamond.json"
+hash = "b383441d4cd0fa2514306a991b5b948d9814cbf1d0ab2991cd15961d6f8c8c28"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/emerald.json"
+hash = "b8505345610fbaf59e5c00270ea7b3d2d60180535995121104d2ef001d25ad35"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/garnet.json"
+hash = "5df7aeb997b9271e03944eaa253836417109a5f80e5ec73c7b265da737026062"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/gold.json"
+hash = "1fd480381943305cb3c91e20977f5e5e3450beb29b816269c843999fae7832fd"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/iron.json"
+hash = "2296fc17459a6523fd4c2b98b6aa5f3b521e086da88214995ac8dd364130ebf4"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/lapis.json"
+hash = "b035414edf37c9632278d8fc2bd2cf6c6ed6a44f2876901d0de9c537a9e51ebb"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/moonstone.json"
+hash = "bfe36213058c4844c4bb87870b0c9fb9ab7e89ece2801bf31a5dd0ecccb5b691"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/netherite.json"
+hash = "5e838c64540c69a05d20754c86f59ba0536f88bce9dbd4cb3612ca15da6d001e"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/onyx.json"
+hash = "f2a49a4ad1d86ba72d5601743bba334ece81a604d25acbf4a1b3e8b05828121b"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/peridot.json"
+hash = "ea7f667ce2ee9c07651c352de0e985cdcadb9aae03eb5b7ccd42497f3ffebdae"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/platinum.json"
+hash = "c37e8809dd0999ae0310e349ec4418734d563cdc73bfb88e9a979c6f7255873c"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/ruby.json"
+hash = "f0dc7bc534a4cd6fce58629d2a61ae33b974ee3ef4ae4e066fb60e1ce9e31cac"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/sapphire.json"
+hash = "7e1e2bf649eedbc72670caf806d11a1f99ef889d127c665865ea1991e950f9c1"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/silver.json"
+hash = "14525970ca996f9c93db2a2045559b51cd7b1f6832091f5bcbfdaf63cf7aad9e"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/topaz.json"
+hash = "3dc4a98c1eff0a3836308b429586d3c96fec83acad2b7b81a734c6753be004ae"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/unobtainium.json"
+hash = "cd37ab04ec1e8f5709845929ad3cb0005c27176d476543fb280b2dfef87beb17"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/irons_jewelry/material/vibranium.json"
+hash = "acc183c9ff508e940011e61444c565c543d632e9a69a16f435b1683e8ebdd257"
+
+[[files]]
 file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/loot_table/generate_jewelry_test_materials.json"
 hash = "8c4c67226456d79a634c504b3dda660f9603fd0714b4ff38426715a1fe6d1949"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/tags/irons_jewelry/material/jewelry_loot_blacklist.json"
+hash = "4d62264220c31f31bd611983380540a1ac383be540a9c170138cd1a40299f9f3"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_jewelry/tags/irons_jewelry/pattern/all_lootable.json"
+hash = "9fc9641db370e1b3527bc373e9543fb40fb6a0c7dd7b4e3b54064a2c8ef3e4e6"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/arcane.json"
+hash = "0dc53340e0e34b63f85ba2dff37a09eb8bff7b954dcdcf9cd4262b3b1a9077db"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/divine_pearl.json"
+hash = "1a6afcf00a25a2580a6cecb68741fcad8c72b710774b04e68c68861039c11288"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/mithril.json"
+hash = "9bc23da2b2ef2f9635658ed8e5aceb059e4fe3884c281ab95c1aa614d8780568"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/pyrium.json"
+hash = "d669f850554f2b1f9ae310aa7bd17926b51cb6c765709123908781c2b774df2c"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/rune_arcane.json"
+hash = "6d1c470f80b25233e185c1bdde6b540d9375845474256c2cb3c3b76a06dcf3d3"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/rune_blood.json"
+hash = "ddba73750481449cbd2fc9b82bb9c5a8da803b0d5f055b4bda572290e3b4a755"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/rune_cooldown.json"
+hash = "b39f34e554560c3aa264b29a04f1ac2d221c5946d45254749a122dfb4466c5a6"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/rune_ender.json"
+hash = "0f0890724b0cbe73b4c4ff2b2ccedea8bac1ceacbb213d6371d373027a2d967d"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/rune_evocation.json"
+hash = "24cb061b1d0c1bb0d3a94378d3f41a2c122f8da6e90be2c442685fd2444a0022"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/rune_fire.json"
+hash = "07febe77e9393ab8d019489b568eb98306cc01773783cf9717705e5e19990c1b"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/rune_holy.json"
+hash = "b19d4754b84ca7e9a1cba3735077367110eae955a0db673ab5ade1bb9fdaffc0"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/rune_ice.json"
+hash = "09beb3b1d8bd75d681a540ce09c0106766e5aea6da2f604e4c1f83ddd650ac36"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/rune_lightning.json"
+hash = "f83fa4daf0e39974dcfb46d063652f37df371f75e01b89662a975b5cd103dcd1"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/rune_nature.json"
+hash = "d48a29c2b7b5e956e069ddbae24207cd958189a4a164ca5a59da655c7c3bba4d"
+
+[[files]]
+file = "config/paxi/datapacks/aoc_playable_fixes/data/irons_spellbooks/irons_jewelry/material/rune_protection.json"
+hash = "592b3ebd42681e04945ae5daa54f19a963daa7d413670192293068ecd770ed50"
 
 [[files]]
 file = "config/paxi/datapacks/aoc_playable_fixes/data/kaleidoscope_cookery/tags/item/cookery_mod_items.json"

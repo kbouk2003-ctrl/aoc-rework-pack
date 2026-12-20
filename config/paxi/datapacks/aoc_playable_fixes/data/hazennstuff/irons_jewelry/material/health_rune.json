@@ -1,0 +1,15 @@
+{
+  "descriptionId": "material.hazennstuff.rune_health",
+  "ingredient": {
+    "item": "hazennstuff:health_rune"
+  },
+  "paletteLocation": "hazennstuff:palettes/rune_health",
+  "quality": 1.5,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "minecraft:generic.max_health",
+      "amount": 0.125,
+      "operation": "add_value"
+    }
+  }
+}

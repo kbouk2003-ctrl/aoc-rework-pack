@@ -1,0 +1,15 @@
+{
+  "descriptionId": "material.hazentouvelib.rune_cosmic",
+  "ingredient": {
+    "item": "hazentouvelib:cosmic_rune"
+  },
+  "paletteLocation": "hazentouvelib:palettes/rune_cosmic",
+  "quality": 1.5,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "hazentouvelib:cosmic_spell_power",
+      "amount": 0.0063,
+      "operation": "add_multiplied_total"
+    }
+  }
+}

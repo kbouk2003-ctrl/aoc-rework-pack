@@ -1,0 +1,15 @@
+{
+  "descriptionId": "material.hazentouvelib.rune_shadow",
+  "ingredient": {
+    "item": "hazentouvelib:shadow_rune"
+  },
+  "paletteLocation": "hazentouvelib:palettes/rune_shadow",
+  "quality": 1.5,
+  "bonusParameters": {
+    "irons_jewelry:attribute": {
+      "attribute": "hazentouvelib:shadow_spell_power",
+      "amount": 0.0063,
+      "operation": "add_multiplied_total"
+    }
+  }
+}
