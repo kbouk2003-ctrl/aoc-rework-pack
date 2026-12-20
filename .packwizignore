@@ -7,3 +7,4 @@ config/crash_assistant/
 tools/
 update-pack.bat
 UPDATING.md
+install/
