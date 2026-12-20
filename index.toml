@@ -477,14 +477,6 @@ file = "config/createaddition-common.toml"
 hash = "976e2703d09fd00139d5f680a2dbeab03b71654f88821c510ee46e2c6e0911ed"
 
 [[files]]
-file = "config/createcafe-common.toml"
-hash = "cee49775472cf9f1097cd3776abab89f3201fb0e896d8713f4208581cdbf8ebd"
-
-[[files]]
-file = "config/createcafe-server.toml"
-hash = "b1237ef6294302e71424fd99764f4b2fca53aca794c383881236f0081c23a699"
-
-[[files]]
 file = "config/createcasing-common.toml"
 hash = "6c77e1474f36504bf1efdd1dda0dc25b56f42cd88dd6eb334ddf77cf08b71c96"
 
@@ -982,7 +974,7 @@ hash = "d03e637cfaeb4b3f809948e7f96ca9a1207b7930765487cc27f21e4d147ccea4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/building.snbt"
-hash = "002e2d482ac44109a5b0173dcfa761ac357618b416e9cbbb8d785ff1481404cc"
+hash = "58659fd273c1d904d41ff458ca03a86cfd05d81ac7f9312b778edd7da89dfe3f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cataclysm.snbt"
@@ -1010,7 +1002,7 @@ hash = "19366cfafc5239cec92f66c5e9a623971be098ddd223b57d5ca6e50928e81d1c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/enchanting.snbt"
-hash = "4f7653dc2442a4bf77f069cba05749c6f5313147e90e22742b15c3c6695dd9cc"
+hash = "ae035a203c94d012a0b80c7b3466dca63ead5d653b0ad83d07c270a262032ee5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/equipment.snbt"
@@ -1022,7 +1014,7 @@ hash = "37f9f4c750eb98f45962a8bd5e6f2048b0f7967dd21360265076f8fbf3c769f2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/food.snbt"
-hash = "d940c80364ece626249308cdc66d856917ee2c805714970452a3777a661e7619"
+hash = "5413ddc96260cc7b7a25eb88ddeca3b8598b2851453c0d342915cccd08ea7fc0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forbidden_arcanus.snbt"
@@ -1114,11 +1106,11 @@ hash = "6b47478d923be2262f3332b5e41d64911b0241e4edbcac5d5613b6f3f1fc6664"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "11be740cc3a9f4142af986358371a171a343d2edf0c1f8370b0a4ace7d6d7216"
+hash = "8f3a038a53ec7d6789f72b735e123192ce1b65f77ac66ba26f2beaff8a7c32ce"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "5d6fe359f2be6a8063b8a0946566c557bdc22baedec6acebd13eba9f05156833"
+hash = "b7189a2eab21043429342207efbd6595746ff4845fa079e978f99f27f8258db2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/adventure.snbt"
@@ -6577,14 +6569,6 @@ file = "config/sodiumextras-client.toml"
 hash = "a07b17759770e4e40ea1737160aa1fd169e91cb70bc7ffdc635bdde2881293ef"
 
 [[files]]
-file = "config/someassemblyrequired-client.toml"
-hash = "82f5c37e7b989117db5f31fd5159fde1dd31365e77f44b68c4ea55645134881b"
-
-[[files]]
-file = "config/someassemblyrequired-server.toml"
-hash = "47f098a882e820806feca672fbe6e90ae65bd9b34440d8d723af121c7a3129f6"
-
-[[files]]
 file = "config/sophisticatedbackpacks-common.toml"
 hash = "390cb983090cdc5ba9013c0551fcde8ecf579040f970e33de5ecfc500841cb7f"
 
@@ -8151,11 +8135,6 @@ hash = "b4d7c7ff23a902bfdf4a0edecec1823e4b8b373db546fa3413bbb6cfa8377852"
 metafile = true
 
 [[files]]
-file = "mods/crashassistant-neoforge-1-20-6-1-21-4-1-11-12.pw.toml"
-hash = "f13994485d9005720181e64c20c8b20204edea6749030877fdcbe0b6fd6de443"
-metafile = true
-
-[[files]]
 file = "mods/craterlib-neoforge-1-21-3-1-3.pw.toml"
 hash = "e22afb762eb3161a8114545dc97affda25b4cb519b79b81e9bc7533d9b09e74f"
 metafile = true
@@ -8306,11 +8285,6 @@ hash = "2c72104b4cf249d4f096f673293a41c199d611dc9b99a9055d463fa5cd90c7cd"
 metafile = true
 
 [[files]]
-file = "mods/create-vibrant-vaults-0-3-2.pw.toml"
-hash = "960645d7f385081b108208e58bbbdfc6b93288b7bd7da90e6f229a57b237234a"
-metafile = true
-
-[[files]]
 file = "mods/create-winery-2-0-3-neoforge-1-21-1.pw.toml"
 hash = "8718f6d8d577f4654809d4f600d747e0b7ee36017e57f780a563f450e4f19bc8"
 metafile = true
@@ -8333,11 +8307,6 @@ metafile = true
 [[files]]
 file = "mods/createaeronauticscurios-neoforge-1-21-1-2-3.pw.toml"
 hash = "f96d84b794bc05ebfe1fb90b9b0d30c45b482a3545b722c96772ff2c8b9bf69c"
-metafile = true
-
-[[files]]
-file = "mods/createcafe-1-4-3.pw.toml"
-hash = "b79238bd1e524932445f1eadbb6d4944a0890189f8ffc9499662db98c14aac63"
 metafile = true
 
 [[files]]
@@ -8780,11 +8749,6 @@ hash = "9163b758163681f75e2048c798be880c50392684b127d7d87f42ea588deceb62"
 metafile = true
 
 [[files]]
-file = "mods/homestyle-1-10-73-1-21-1-neoforge.pw.toml"
-hash = "595718e8cb6fedb2c09314bfac804d5f8e073cc3d7979d7ac4b9303b97440551"
-metafile = true
-
-[[files]]
 file = "mods/hybrid-aquatic-neoforge-1-21-1-1-7-4.pw.toml"
 hash = "af60f4cd6512a46528cc606f854354c6a261a79bdf2ced261b89b42905bbd7c0"
 metafile = true
@@ -8942,16 +8906,6 @@ metafile = true
 [[files]]
 file = "mods/kaleidoscope-contraption.pw.toml"
 hash = "ecc8cd62bddaa3387955834a30ecbf1cdbedb27ecf2e5d29f6ca1b24d0058b47"
-metafile = true
-
-[[files]]
-file = "mods/kaleidoscope-doll-workshop.pw.toml"
-hash = "68f1393bc86b7a0dab47642aade53a0d2d6c24126299b87124a839ebd1f32d89"
-metafile = true
-
-[[files]]
-file = "mods/kaleidoscope-doll.pw.toml"
-hash = "f0b69d6aa913ac05c24121a667c9b5c2a29a4418d4ad781d0db53b28b0a6459f"
 metafile = true
 
 [[files]]
@@ -9617,11 +9571,6 @@ metafile = true
 [[files]]
 file = "mods/sodium-neoforge-0-8-13-mc1-21-1.pw.toml"
 hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
-metafile = true
-
-[[files]]
-file = "mods/someassemblyrequired-5-2-8.pw.toml"
-hash = "04f06b630fb9479786c6b86696af543d7108b3dba50f651437c865d02e773a0f"
 metafile = true
 
 [[files]]

@@ -1793,47 +1793,6 @@
 		{
 			dependencies: [
 				"5F5C3890021C01B8"
-			]
-			id: "15868B3FD760A9AF"
-			rewards: [
-				{
-					id: "5607E8B4273476FA"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "1680A241E6D89DE3"
-					table_id: 7750418719788660945L
-					type: "random"
-				}
-				{
-					count: 3
-					id: "6BA429DFF3DE3FBD"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-			]
-			shape: "gear"
-			size: 1.1d
-			tasks: [
-				{
-					id: "7484412593EF3584"
-					item: {
-						count: 1
-						id: "kaleidoscope_doll:doll_machine"
-					}
-					type: "item"
-				}
-			]
-			x: 15.15d
-			y: 6.55d
-		}
-		{
-			dependencies: [
-				"5F5C3890021C01B8"
 				"5E6B32C3C59C70D7"
 				"489B37E9FA4B1C5F"
 				"1122C18E94EC708D"
@@ -1856,14 +1815,13 @@
 				"2FC8192EFC465C66"
 				"7D61B8025A37E532"
 				"6A4ABE9D9E4A4BB3"
-				"15868B3FD760A9AF"
 			]
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:diamond_block"
 			}
 			id: "6CEA55424491861E"
-			min_required_dependencies: 24
+			min_required_dependencies: 23
 			progression_mode: "linear"
 			rewards: [
 				{
@@ -2272,126 +2230,6 @@
 		{
 			dependencies: [
 				"1C901D6957027EB8"
-			]
-			id: "0E4AC2D4FA50A4E2"
-			rewards: [
-				{
-					id: "6419C8AC1DBD9E49"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "7C0B5178A6CD8B39"
-					item: {
-						count: 1
-						id: "someassemblyrequired:sandwiching_station"
-					}
-					type: "item"
-				}
-			]
-			x: 33.6d
-			y: 3.5d
-		}
-		{
-			dependencies: [
-				"0E4AC2D4FA50A4E2"
-			]
-			id: "071F9DA863D5E146"
-			rewards: [
-				{
-					id: "0839397D146711CF"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "21320F1E8B26E8E3"
-					item: {
-						components: {
-							"someassemblyrequired:sandwich_contents": [
-								{
-									count: 1
-									id: "someassemblyrequired:bread_slice"
-								}
-								{
-									count: 1
-									id: "farmersdelight:cooked_chicken_cuts"
-								}
-								{
-									count: 1
-									id: "someassemblyrequired:bread_slice"
-								}
-							]
-						}
-						count: 1
-						id: "someassemblyrequired:sandwich"
-					}
-					type: "item"
-				}
-			]
-			x: 32.1d
-			y: 2.0d
-		}
-		{
-			dependencies: [
-				"0E4AC2D4FA50A4E2"
-			]
-			id: "302167AFA048184F"
-			rewards: [
-				{
-					id: "0F939382DC97A9FB"
-					table_id: 5001068052608706388L
-					team_reward: false
-					type: "choice"
-				}
-			]
-			tasks: [
-				{
-					id: "10C042D9A4248B66"
-					item: {
-						components: {
-							"someassemblyrequired:sandwich_contents": [
-								{
-									count: 1
-									id: "someassemblyrequired:burger_bun_bottom"
-								}
-								{
-									count: 1
-									id: "farmersdelight:beef_patty"
-								}
-								{
-									count: 1
-									id: "farmersdelight:cabbage_leaf"
-								}
-								{
-									count: 1
-									id: "someassemblyrequired:tomato_slices"
-								}
-								{
-									count: 1
-									id: "someassemblyrequired:sliced_onion"
-								}
-								{
-									count: 1
-									id: "someassemblyrequired:burger_bun_top"
-								}
-							]
-						}
-						count: 1
-						id: "someassemblyrequired:sandwich"
-					}
-					type: "item"
-				}
-			]
-			x: 31.6d
-			y: 3.5d
-		}
-		{
-			dependencies: [
-				"1C901D6957027EB8"
 				"75BA8D3D6C0B9D1C"
 				"410C2567BCB30109"
 				"7C490456FC7E561C"
@@ -2403,16 +2241,13 @@
 				"14F9238BF932A5EB"
 				"1087DA469F3A10E8"
 				"59BF777461296B9A"
-				"0E4AC2D4FA50A4E2"
-				"071F9DA863D5E146"
-				"302167AFA048184F"
 			]
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:diamond_block"
 			}
 			id: "6C4AFEDD217F65C9"
-			min_required_dependencies: 15
+			min_required_dependencies: 12
 			progression_mode: "linear"
 			rewards: [
 				{

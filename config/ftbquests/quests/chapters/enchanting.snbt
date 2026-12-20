@@ -421,32 +421,8 @@
 					count: 5
 					id: "064E30913BD012B4"
 					item: {
-						components: {
-							"someassemblyrequired:sandwich_contents": [
-								{
-									count: 1
-									id: "someassemblyrequired:bread_slice"
-								}
-								{
-									count: 1
-									id: "someassemblyrequired:tomato_slices"
-								}
-								{
-									count: 1
-									id: "farmersdelight:cabbage_leaf"
-								}
-								{
-									count: 1
-									id: "farmersdelight:cooked_bacon"
-								}
-								{
-									count: 1
-									id: "someassemblyrequired:bread_slice"
-								}
-							]
-						}
 						count: 1
-						id: "someassemblyrequired:sandwich"
+						id: "farmersdelight:bacon_sandwich"
 					}
 					type: "item"
 				}

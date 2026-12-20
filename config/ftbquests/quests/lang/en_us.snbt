@@ -166,11 +166,6 @@
 		"It only takes ripe crops and leaves the plant in the ground."
 	]
 	quest.06E1BE9BBC046094.quest_subtitle: "&6Mechanical Harvesters&r allow contraptions to harvest crops"
-	quest.071F9DA863D5E146.quest_desc: [
-		"Put a bread slice on the station, then cooked chicken and anything you like, then a second slice."
-	]
-	quest.071F9DA863D5E146.quest_subtitle: "Start by making bread slices with Farmer's Delight's cutting board, or craft a burger bun. Place a Sandwich Station, put a bread slice or bun on top, and begin adding ingredients of your choice. Along with food, potions can also be added. When you're done, break the sandwich to collect it. You can place sandwiches anywhere by shift-right-clicking"
-	quest.071F9DA863D5E146.title: "&eMake a &2Chicken Sandwich"
 	quest.07B2E02E2328F4C2.quest_desc: [
 		"Made from an Ion Thruster, so it runs on FE. Every side has its own place for a redstone signal, and it turns to the side that gets one."
 		"The signal strength sets how far it turns."
@@ -266,11 +261,6 @@
 		"An Andesite Casing above a track, with a metal girder on both sides. Makes two."
 		"Put it at the end of your line."
 	]
-	quest.0E4AC2D4FA50A4E2.quest_desc: [
-		"2 smooth stone above 2 planks."
-	]
-	quest.0E4AC2D4FA50A4E2.quest_subtitle: "A Create add-on for crafting custom sandwiches. Compatible with Farmer's Delight. Build a Sandwich Station to begin"
-	quest.0E4AC2D4FA50A4E2.title: "&eCraft the &2Sandwich Station"
 	quest.0EC563188254E0A6.quest_desc: [
 		"Connect it to a Rope Connector with a Rope Coupling. Two winches cannot be joined."
 		"Rotation pulls the rope in or lets it out. Use it to lift cargo."
@@ -817,11 +807,6 @@
 	]
 	quest.157DAE6EC4155F82.quest_subtitle: "Can be found in &6caves&r."
 	quest.157DAE6EC4155F82.title: "&aObtain Limestone"
-	quest.15868B3FD760A9AF.quest_desc: [
-		"Right-click it with a token. Iron pays for Overworld dolls, gold for Nether dolls, a diamond for End dolls."
-	]
-	quest.15868B3FD760A9AF.quest_subtitle: "Copper, a jukebox and oxidized copper"
-	quest.15868B3FD760A9AF.title: "&dDoll Machine"
 	quest.159A0127EFBDA9D8.quest_desc: [
 		"Each costs 4 tier 5 materials, or 2 from different paths."
 		"The reactor does not need a Nether star in this pack."
@@ -885,10 +870,10 @@
 	quest.16902179EB468EC6.quest_subtitle: "Almost every Oathbound recipe needs one"
 	quest.16902179EB468EC6.title: "&8Oblivion Stone"
 	quest.169FCB6A65A640D4.quest_desc: [
-		"Hundreds of pieces in sets: cottage, gothic, bakery, diner, market stalls and more. Also wallpaper, plushies and a grand piano."
-		"Most need only wood, wool and dye. Search &e@homestyle&r and pick one set for each room."
+		"Beds, tables, desks, cupboards, counters and shelves in every wood, plus cushions and sheets in every color."
+		"Most need only wood and wool. Search &e@handcrafted&r and furnish each room."
 	]
-	quest.169FCB6A65A640D4.quest_subtitle: "Any one piece from Homestyle"
+	quest.169FCB6A65A640D4.quest_subtitle: "A bed, table, desk or cupboard from Handcrafted"
 	quest.169FCB6A65A640D4.title: "&dWhole Rooms"
 	quest.169FECF828A152B4.quest_desc: [
 		"Find and look at: bear, deer, boar, hedgehog."
@@ -3111,11 +3096,6 @@
 		"&cDo not glue the two hands together.&r"
 	]
 	quest.3013102F588F3BB7.quest_subtitle: "A &6Clockwork Bearing&r lets you create your own custom functional clock"
-	quest.302167AFA048184F.quest_desc: [
-		"The same station, but start with the lower half of a burger bun and end with the upper half."
-	]
-	quest.302167AFA048184F.quest_subtitle: "After crafting your first Chicken Sandwich, you gain access to a wide range of custom sandwich recipes, allowing you to create your own unique burgers"
-	quest.302167AFA048184F.title: "&eMake a &3Burger"
 	quest.30283541435B3BDF.quest_desc: [
 		"Sell what you have too much of. Buy what you do not want to make."
 		"A builder sells machines, a naturalist sells honey, an adventurer sells loot."

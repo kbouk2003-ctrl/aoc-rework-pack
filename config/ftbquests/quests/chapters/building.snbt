@@ -252,7 +252,7 @@
 		{
 			dependencies: ["5B6AEE626A68625C"]
 			icon: {
-				id: "homestyle:cottage_fireplace"
+				id: "handcrafted:oak_fancy_bed"
 			}
 			id: "169FCB6A65A640D4"
 			rewards: [
@@ -280,7 +280,7 @@
 			size: 1.1d
 			tasks: [{
 				id: "78E3A2095D293193"
-				item: { components: { "ftbfiltersystem:filter": "or(item(homestyle:grand_piano)item(homestyle:cottage_fireplace)item(homestyle:cast_iron_cookstove)item(homestyle:flat_screen_tv)item(homestyle:bee_plushie)item(homestyle:empty_market_stall))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(handcrafted:oak_fancy_bed)item(handcrafted:oak_table)item(handcrafted:oak_desk)item(handcrafted:oak_cupboard)item(handcrafted:oak_nightstand)item(handcrafted:oak_counter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -6.0d
@@ -880,7 +880,7 @@
 				"52F0ED84513ADA7B"
 			]
 			icon: {
-				id: "homestyle:market_lantern_post"
+				id: "handcrafted:oak_table"
 			}
 			id: "5A6F60DA6B28828D"
 			progression_mode: "linear"
