@@ -10,12 +10,12 @@
 	images: [
 		{
 			click_action: "none:"
-			height: 17.75d
+			height: 20.833d
 			id: "58AC460B00000001"
 			image: "kubejs:textures/quest/core_tech.png"
 			order: -1
 			rotation: 0.0d
-			width: 23.5d
+			width: 27.582d
 			x: 0.0d
 			y: 0.0d
 		}

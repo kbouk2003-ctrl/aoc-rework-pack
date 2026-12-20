@@ -9,12 +9,12 @@
 	id: "3E34934F09B08365"
 	images: [
 		{
-			height: 23.5d
+			height: 27.582d
 			id: "58AC460B0000004C"
 			image: "kubejs:textures/quest/core_story.png"
 			order: -1
 			rotation: 0.0d
-			width: 32d
+			width: 37.559d
 			x: 0.0d
 			y: 0.0d
 		}

@@ -9,12 +9,12 @@
 	id: "68EAC271DD0DA72C"
 	images: [
 		{
-			height: 23.5d
+			height: 27.582d
 			id: "58AC460B0000001C"
 			image: "kubejs:textures/quest/core_adventure.png"
 			order: -1
 			rotation: 0.0d
-			width: 31.5d
+			width: 36.972d
 			x: 0.0d
 			y: 0.0d
 		}

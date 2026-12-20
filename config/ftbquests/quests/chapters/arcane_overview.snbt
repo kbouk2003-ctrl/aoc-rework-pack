@@ -17,12 +17,12 @@
 	id: "5215BB93D925F3FA"
 	images: [
 		{
-			height: 17.75d
+			height: 20.833d
 			id: "58AC460B0000002B"
 			image: "kubejs:textures/quest/core_arcane.png"
 			order: -1
 			rotation: 0.0d
-			width: 25.5d
+			width: 29.93d
 			x: 0.0d
 			y: 0.0d
 		}
