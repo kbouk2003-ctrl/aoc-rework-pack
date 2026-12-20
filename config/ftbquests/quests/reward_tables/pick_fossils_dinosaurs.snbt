@@ -1,28 +1,10 @@
 {
 	id: "6C7068EA52AEC65E"
 	loot_size: 1
-	order_index: 65
+	order_index: 52
 	rewards: [
-		{
-			id: "6CF63AC3CC8BFE01"
-			item: {
-				count: 1
-				id: "artifacts:digging_claws"
-			}
-		}
-		{
-			id: "6CFAA08A334DF236"
-			item: {
-				count: 1
-				id: "artifacts:feral_claws"
-			}
-		}
-		{
-			id: "6C9D449AA4E359CA"
-			item: {
-				count: 1
-				id: "artifacts:cowboy_hat"
-			}
-		}
+		{ id: "6CF63AC3CC8BFE01", item: { count: 1, id: "artifacts:digging_claws" } }
+		{ id: "6CFAA08A334DF236", item: { count: 1, id: "artifacts:feral_claws" } }
+		{ id: "6C9D449AA4E359CA", item: { count: 1, id: "artifacts:cowboy_hat" } }
 	]
 }

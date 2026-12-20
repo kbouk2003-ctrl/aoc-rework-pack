@@ -1,28 +1,10 @@
 {
 	id: "6CB258D954DD46B9"
 	loot_size: 1
-	order_index: 66
+	order_index: 53
 	rewards: [
-		{
-			id: "6C28068753FB21F3"
-			item: {
-				count: 1
-				id: "apotheosis:potion_charm"
-			}
-		}
-		{
-			id: "6CA6F9260F68FFFD"
-			item: {
-				count: 1
-				id: "artifacts:vampiric_glove"
-			}
-		}
-		{
-			id: "6C60F60ECAC3D81B"
-			item: {
-				count: 1
-				id: "irons_spellbooks:upgrade_orb"
-			}
-		}
+		{ id: "6C28068753FB21F3", item: { count: 1, id: "apotheosis:potion_charm" } }
+		{ id: "6CA6F9260F68FFFD", item: { count: 1, id: "artifacts:vampiric_glove" } }
+		{ id: "6C60F60ECAC3D81B", item: { count: 1, id: "irons_spellbooks:upgrade_orb" } }
 	]
 }

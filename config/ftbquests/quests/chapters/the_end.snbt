@@ -12,9 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [
-				"22E2E4CAE2E08266"
-			]
+			dependencies: ["22E2E4CAE2E08266"]
 			id: "1CCE02BE6C4CEE3A"
 			rewards: [
 				{
@@ -28,17 +26,19 @@
 					type: "random"
 				}
 				{
+					count: 16
 					id: "48140ABA9A575979"
 					item: {
-						count: 16
+						count: 1
 						id: "minecraft:ender_pearl"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6BA7ABEE4F87088E"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -62,25 +62,43 @@
 			y: -3.4d
 		}
 		{
+			dependencies: ["1CCE02BE6C4CEE3A"]
+			id: "2DD63C984B4FE0AF"
+			rewards: [{
+				id: "7D414617BDF82C3C"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "27A82240909B5DE1"
+				structure: "nullscape:dragon_skeleton"
+				type: "structure"
+			}]
+			x: 4.86d
+			y: -3.4d
+		}
+		{
 			dependencies: [
 				"1CCE02BE6C4CEE3A"
+				"2DD63C984B4FE0AF"
 			]
-			id: "2DD63C984B4FE0AF"
-			rewards: [
-				{
-					id: "7D414617BDF82C3C"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "27A82240909B5DE1"
-					structure: "nullscape:dragon_skeleton"
-					type: "structure"
-				}
-			]
-			x: 4.86d
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "6B67E527EEED6446"
+			rewards: [{
+				id: "3E411550F4B8E297"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "55F7F4B46CA94DEA"
+				type: "checkmark"
+			}]
+			x: 0.51d
 			y: -3.4d
 		}
 	]

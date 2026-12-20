@@ -7,18 +7,16 @@
 		id: "aether:blue_aercloud"
 	}
 	id: "313654BF12C656FE"
-	images: [
-		{
-			height: 3.74d
-			id: "73E1D59755A3B55E"
-			image: "kubejs:textures/quest/other_worlds_2.png"
-			order: -1
-			rotation: 0.0d
-			width: 6.75d
-			x: 4.35d
-			y: -3.31d
-		}
-	]
+	images: [{
+		height: 3.74d
+		id: "73E1D59755A3B55E"
+		image: "kubejs:textures/quest/other_worlds_2.png"
+		order: -1
+		rotation: 0.0d
+		width: 6.75d
+		x: 4.35d
+		y: -3.31d
+	}]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -27,6 +25,7 @@
 				id: "create:propeller"
 			}
 			id: "55ED1F85A62DEFA8"
+			progression_mode: "linear"
 			rewards: [
 				{
 					id: "3223E336FFA54DD5"
@@ -41,20 +40,15 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "44D608A5CE059E5E"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "44D608A5CE059E5E"
+				type: "checkmark"
+			}]
 			x: 3.63d
 			y: -2.43d
-			progression_mode: "linear"
 		}
 		{
-			dependencies: [
-				"55ED1F85A62DEFA8"
-			]
+			dependencies: ["55ED1F85A62DEFA8"]
 			icon: {
 				id: "aeroscapes:aerolite"
 			}
@@ -81,101 +75,74 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					dimension: "aoc:skyreach"
-					id: "4F8E7591C6F23FA4"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "aoc:skyreach"
+				id: "4F8E7591C6F23FA4"
+				type: "dimension"
+			}]
 			x: 2.17d
 			y: -3.78d
 		}
 		{
-			dependencies: [
-				"55ED1F85A62DEFA8"
-			]
+			dependencies: ["55ED1F85A62DEFA8"]
 			id: "4C9CC858ACC659AD"
-			rewards: [
-				{
-					id: "146DA1DBA7A58827"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 16L
-					id: "1D4845F86BAC9940"
-					item: {
-						count: 1
-						id: "aeroscapes:aerolite_twig"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "146DA1DBA7A58827"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				count: 16L
+				id: "1D4845F86BAC9940"
+				item: { count: 1, id: "aeroscapes:aerolite_twig" }
+				type: "item"
+			}]
 			x: 5.08d
 			y: -2.43d
 		}
 		{
-			dependencies: [
-				"6905F0FD21617247"
-			]
+			dependencies: ["6905F0FD21617247"]
 			icon: {
 				id: "aeroscapes:quickslate"
 			}
 			id: "5946CBFC98860646"
-			rewards: [
-				{
-					id: "448E330D984E7934"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					biome: "aeroscapes:voidsea"
-					id: "1B1F1CF39C728994"
-					type: "biome"
-				}
-			]
+			rewards: [{
+				id: "448E330D984E7934"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				biome: "aeroscapes:voidsea"
+				id: "1B1F1CF39C728994"
+				type: "biome"
+			}]
 			x: 3.63d
 			y: -3.78d
 		}
 		{
-			dependencies: [
-				"5946CBFC98860646"
-			]
+			dependencies: ["5946CBFC98860646"]
 			id: "136CD1098F58AE8F"
-			rewards: [
-				{
-					id: "30DFD5F789223A75"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 8L
-					id: "1344B4FFABB8B234"
-					item: {
-						count: 1
-						id: "aeroscapes:selenite_crystal"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "30DFD5F789223A75"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "1344B4FFABB8B234"
+				item: { count: 1, id: "aeroscapes:selenite_crystal" }
+				type: "item"
+			}]
 			x: 5.08d
 			y: -3.78d
 		}
 		{
-			dependencies: [
-				"136CD1098F58AE8F"
-			]
+			dependencies: ["136CD1098F58AE8F"]
 			icon: {
 				id: "minecraft:beacon"
 			}
 			id: "7DDCC7B996C50CD5"
+			progression_mode: "linear"
 			rewards: [
 				{
 					id: "33EE590E4A9475D1"
@@ -190,15 +157,12 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "2F47F8C1ACFD1DDD"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "2F47F8C1ACFD1DDD"
+				type: "checkmark"
+			}]
 			x: 6.52d
 			y: -3.78d
-			progression_mode: "linear"
 		}
 		{
 			dependencies: [
@@ -211,7 +175,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:gold_block"
+				id: "minecraft:diamond_block"
 			}
 			id: "6C45FC73CDE008D2"
 			progression_mode: "linear"
@@ -222,25 +186,28 @@
 					xp_levels: 9
 				}
 				{
+					count: 3
 					id: "6CEC049244C8B49B"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6CABEDD49E788D21"
 					item: {
-						count: 3
+						count: 1
 						id: "apotheosis:luminous_crystal_shard"
 					}
 					type: "item"
 				}
 				{
+					count: 4
 					id: "6C9121C0CACE97DD"
 					item: {
-						count: 4
+						count: 1
 						id: "minecraft:golden_apple"
 					}
 					type: "item"
@@ -248,14 +215,33 @@
 			]
 			shape: "octagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "6C17E26FEDCEF61C"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "6C17E26FEDCEF61C"
+				type: "checkmark"
+			}]
 			x: 6.44d
 			y: -2.51d
+		}
+		{
+			dependencies: ["6C45FC73CDE008D2"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "1D728B743B3CBDF3"
+			rewards: [{
+				id: "6524CF28A27C3E31"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "695CDBA5021E9B78"
+				type: "checkmark"
+			}]
+			x: -0.83d
+			y: -3.78d
 		}
 	]
 }

@@ -7,18 +7,16 @@
 		id: "justdirethings:gooblock_tier1"
 	}
 	id: "6626E3F046DE9BAF"
-	images: [
-		{
-			height: 2.92d
-			id: "6B04B1FFFACED509"
-			image: "kubejs:textures/quest/just_dire_things_end.png"
-			order: -1
-			rotation: 0.0d
-			width: 5.13d
-			x: 9.31d
-			y: 5.43d
-		}
-	]
+	images: [{
+		height: 2.92d
+		id: "6B04B1FFFACED509"
+		image: "kubejs:textures/quest/just_dire_things_end.png"
+		order: -1
+		rotation: 0.0d
+		width: 5.13d
+		x: 9.31d
+		y: 5.43d
+	}]
 	order_index: 7
 	quest_links: [ ]
 	quests: [
@@ -27,6 +25,7 @@
 				id: "justdirethings:gooblock_tier1"
 			}
 			id: "39AD1C9AF86DF37F"
+			progression_mode: "linear"
 			rewards: [
 				{
 					id: "7A94A415F578D2BF"
@@ -41,46 +40,32 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "5FA3C5ABDFB73C39"
-					type: "checkmark"
-				}
-			]
-			x: 0.00d
-			y: 0.00d
-			progression_mode: "linear"
+			tasks: [{
+				id: "5FA3C5ABDFB73C39"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			dependencies: [
-				"39AD1C9AF86DF37F"
-			]
+			dependencies: ["39AD1C9AF86DF37F"]
 			hide_dependency_lines: true
 			id: "514A39D635A5FCA1"
-			rewards: [
-				{
-					id: "2600F3030E25862A"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "18445A0ED6425839"
-					item: {
-						count: 1
-						id: "justdirethings:gooblock_tier1"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "2600F3030E25862A"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "18445A0ED6425839"
+				item: { count: 1, id: "justdirethings:gooblock_tier1" }
+				type: "item"
+			}]
 			x: 2.16d
 			y: -3.48d
 		}
 		{
-			dependencies: [
-				"514A39D635A5FCA1"
-			]
+			dependencies: ["514A39D635A5FCA1"]
 			id: "477B789D93A10796"
 			rewards: [
 				{
@@ -94,17 +79,19 @@
 					type: "random"
 				}
 				{
+					count: 8
 					id: "158018F61E1B6D84"
 					item: {
-						count: 8
+						count: 1
 						id: "justdirethings:raw_ferricore"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6BBF3B3C7A8807B8"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -115,18 +102,12 @@
 			tasks: [
 				{
 					id: "74127B8516FD81EC"
-					item: {
-						count: 1
-						id: "justdirethings:raw_ferricore"
-					}
+					item: { count: 1, id: "justdirethings:raw_ferricore" }
 					type: "item"
 				}
 				{
 					id: "6AE7AF036103B5AE"
-					item: {
-						count: 1
-						id: "justdirethings:ferricore_ingot"
-					}
+					item: { count: 1, id: "justdirethings:ferricore_ingot" }
 					type: "item"
 				}
 			]
@@ -134,9 +115,7 @@
 			y: -3.48d
 		}
 		{
-			dependencies: [
-				"477B789D93A10796"
-			]
+			dependencies: ["477B789D93A10796"]
 			id: "229455039B45885C"
 			rewards: [
 				{
@@ -145,9 +124,10 @@
 					type: "random"
 				}
 				{
+					count: 16
 					id: "3AB6923CBF7542FC"
 					item: {
-						count: 16
+						count: 1
 						id: "justdirethings:coal_t1"
 					}
 					type: "item"
@@ -156,18 +136,12 @@
 			tasks: [
 				{
 					id: "1EFA5DD47951B2D0"
-					item: {
-						count: 1
-						id: "justdirethings:gooblock_tier2"
-					}
+					item: { count: 1, id: "justdirethings:gooblock_tier2" }
 					type: "item"
 				}
 				{
 					id: "1667846AE3E68B19"
-					item: {
-						count: 1
-						id: "justdirethings:blazegold_ingot"
-					}
+					item: { count: 1, id: "justdirethings:blazegold_ingot" }
 					type: "item"
 				}
 			]
@@ -175,9 +149,7 @@
 			y: -3.48d
 		}
 		{
-			dependencies: [
-				"229455039B45885C"
-			]
+			dependencies: ["229455039B45885C"]
 			id: "46D4C5594182D07D"
 			rewards: [
 				{
@@ -191,17 +163,19 @@
 					type: "random"
 				}
 				{
+					count: 2
 					id: "6AF5A31DB67B88C1"
 					item: {
-						count: 2
+						count: 1
 						id: "justdirethings:celestigem"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6B6C4B9F1BC81F4D"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -212,18 +186,12 @@
 			tasks: [
 				{
 					id: "14A0D15E6DA97F63"
-					item: {
-						count: 1
-						id: "justdirethings:gooblock_tier3"
-					}
+					item: { count: 1, id: "justdirethings:gooblock_tier3" }
 					type: "item"
 				}
 				{
 					id: "2223B4B4E6463371"
-					item: {
-						count: 1
-						id: "justdirethings:celestigem"
-					}
+					item: { count: 1, id: "justdirethings:celestigem" }
 					type: "item"
 				}
 			]
@@ -231,9 +199,7 @@
 			y: -3.48d
 		}
 		{
-			dependencies: [
-				"46D4C5594182D07D"
-			]
+			dependencies: ["46D4C5594182D07D"]
 			id: "477C6BED8D7CA850"
 			rewards: [
 				{
@@ -247,9 +213,10 @@
 					type: "random"
 				}
 				{
+					count: 2
 					id: "7B96F62F8E2F5C01"
 					item: {
-						count: 2
+						count: 1
 						id: "justdirethings:eclipsealloy_ingot"
 					}
 					type: "item"
@@ -268,18 +235,12 @@
 			tasks: [
 				{
 					id: "4199330DBDC8CD17"
-					item: {
-						count: 1
-						id: "justdirethings:gooblock_tier4"
-					}
+					item: { count: 1, id: "justdirethings:gooblock_tier4" }
 					type: "item"
 				}
 				{
 					id: "50AD2169F5064F18"
-					item: {
-						count: 1
-						id: "justdirethings:eclipsealloy_ingot"
-					}
+					item: { count: 1, id: "justdirethings:eclipsealloy_ingot" }
 					type: "item"
 				}
 			]
@@ -287,9 +248,7 @@
 			y: -3.48d
 		}
 		{
-			dependencies: [
-				"514A39D635A5FCA1"
-			]
+			dependencies: ["514A39D635A5FCA1"]
 			hide_dependency_lines: true
 			id: "37A5CAC9B6DDF630"
 			rewards: [
@@ -299,221 +258,140 @@
 					type: "random"
 				}
 				{
+					count: 16
 					id: "5E4C9BF1E100EF68"
 					item: {
-						count: 16
+						count: 1
 						id: "justdirethings:coal_t1"
 					}
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "2941F0CB92C02557"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(justdirethings:coal_t1)item(justdirethings:coal_t2)item(justdirethings:coal_t3)item(justdirethings:coal_t4))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "2941F0CB92C02557"
+				item: { components: { "ftbfiltersystem:filter": "or(item(justdirethings:coal_t1)item(justdirethings:coal_t2)item(justdirethings:coal_t3)item(justdirethings:coal_t4))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 2.16d
-			y: -1.20d
+			y: -1.2d
 		}
 		{
-			dependencies: [
-				"37A5CAC9B6DDF630"
-			]
+			dependencies: ["37A5CAC9B6DDF630"]
 			id: "2A1AE3B624877A3D"
-			rewards: [
-				{
-					id: "7A432EC703DB08E4"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4CC16EEF94370A58"
-					item: {
-						count: 1
-						id: "justdirethings:generatort1"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "7A432EC703DB08E4"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4CC16EEF94370A58"
+				item: { count: 1, id: "justdirethings:generatort1" }
+				type: "item"
+			}]
 			x: 3.51d
-			y: -1.80d
+			y: -1.8d
 		}
 		{
-			dependencies: [
-				"37A5CAC9B6DDF630"
-			]
+			dependencies: ["37A5CAC9B6DDF630"]
 			id: "426B0FDA3C07660D"
-			rewards: [
-				{
-					id: "1E421A89CDB89E77"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "11D05198BCC55849"
-					item: {
-						count: 1
-						id: "justdirethings:pocket_generator"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "1E421A89CDB89E77"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "11D05198BCC55849"
+				item: { count: 1, id: "justdirethings:pocket_generator" }
+				type: "item"
+			}]
 			x: 3.51d
-			y: -0.60d
+			y: -0.6d
 		}
 		{
-			dependencies: [
-				"477B789D93A10796"
-			]
+			dependencies: ["477B789D93A10796"]
 			hide_dependency_lines: true
 			id: "706DC3ED9A2BF837"
-			rewards: [
-				{
-					id: "6845CBDDD4ED3340"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "43A309AC33832BBB"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(justdirethings:ferricore_pickaxe)item(justdirethings:ferricore_sword)item(justdirethings:ferricore_axe)item(justdirethings:ferricore_shovel))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "6845CBDDD4ED3340"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "43A309AC33832BBB"
+				item: { components: { "ftbfiltersystem:filter": "or(item(justdirethings:ferricore_pickaxe)item(justdirethings:ferricore_sword)item(justdirethings:ferricore_axe)item(justdirethings:ferricore_shovel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 2.16d
 			y: 1.08d
 		}
 		{
-			dependencies: [
-				"706DC3ED9A2BF837"
-			]
+			dependencies: ["706DC3ED9A2BF837"]
 			id: "40DD44376A8E5B92"
-			rewards: [
-				{
-					id: "10B38DF1EC3C7AAC"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "7C50D073DD6B75CE"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(justdirethings:upgrade_mobscanner)item(justdirethings:upgrade_hammer)item(justdirethings:upgrade_orescanner))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "10B38DF1EC3C7AAC"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7C50D073DD6B75CE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(justdirethings:upgrade_mobscanner)item(justdirethings:upgrade_hammer)item(justdirethings:upgrade_orescanner))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 3.51d
 			y: 1.08d
 		}
 		{
-			dependencies: [
-				"40DD44376A8E5B92"
-			]
+			dependencies: ["40DD44376A8E5B92"]
 			id: "109B09B79E558570"
-			rewards: [
-				{
-					id: "7D25FE7D3395ACAB"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "7799674BA23099C6"
-					item: {
-						count: 1
-						id: "justdirethings:template_blazegold"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "7D25FE7D3395ACAB"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7799674BA23099C6"
+				item: { count: 1, id: "justdirethings:template_blazegold" }
+				type: "item"
+			}]
 			x: 4.86d
 			y: 1.08d
 		}
 		{
-			dependencies: [
-				"477B789D93A10796"
-			]
+			dependencies: ["477B789D93A10796"]
 			hide_dependency_lines: true
 			id: "65F4A8E9986F2E51"
-			rewards: [
-				{
-					id: "5BB23A7D911A97C6"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "29219EFBBB52CCCF"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(justdirethings:ferricore_helmet)item(justdirethings:ferricore_chestplate)item(justdirethings:ferricore_leggings)item(justdirethings:ferricore_boots))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "5BB23A7D911A97C6"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29219EFBBB52CCCF"
+				item: { components: { "ftbfiltersystem:filter": "or(item(justdirethings:ferricore_helmet)item(justdirethings:ferricore_chestplate)item(justdirethings:ferricore_leggings)item(justdirethings:ferricore_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 2.16d
 			y: 2.28d
 		}
 		{
-			dependencies: [
-				"477B789D93A10796"
-			]
+			dependencies: ["477B789D93A10796"]
 			hide_dependency_lines: true
 			id: "6E4ADC85952DB22D"
-			rewards: [
-				{
-					id: "599DCA6C444ACDE1"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1749E28CEB078E31"
-					item: {
-						count: 1
-						id: "justdirethings:ferricore_wrench"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "599DCA6C444ACDE1"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1749E28CEB078E31"
+				item: { count: 1, id: "justdirethings:ferricore_wrench" }
+				type: "item"
+			}]
 			x: 2.16d
 			y: 3.48d
 		}
 		{
-			dependencies: [
-				"477B789D93A10796"
-			]
+			dependencies: ["477B789D93A10796"]
 			hide_dependency_lines: true
 			id: "5310F71C179CDC93"
 			rewards: [
@@ -528,9 +406,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6BCEF423A52F1052"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -538,232 +417,147 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "5123A049B3E28F21"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(justdirethings:blockbreakert1)item(justdirethings:blockplacert1)item(justdirethings:clickert1)item(justdirethings:droppert1)item(justdirethings:sensort1))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "5123A049B3E28F21"
+				item: { components: { "ftbfiltersystem:filter": "or(item(justdirethings:blockbreakert1)item(justdirethings:blockplacert1)item(justdirethings:clickert1)item(justdirethings:droppert1)item(justdirethings:sensort1))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 9.72d
 			y: -1.68d
 		}
 		{
-			dependencies: [
-				"5310F71C179CDC93"
-			]
+			dependencies: ["5310F71C179CDC93"]
 			id: "386FBBEA3CEB93BC"
-			rewards: [
-				{
-					id: "5609C90D44B1C0A3"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "491AEAA097434AD8"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(justdirethings:blockbreakert2)item(justdirethings:blockplacert2)item(justdirethings:clickert2)item(justdirethings:droppert2)item(justdirethings:sensort2))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "5609C90D44B1C0A3"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "491AEAA097434AD8"
+				item: { components: { "ftbfiltersystem:filter": "or(item(justdirethings:blockbreakert2)item(justdirethings:blockplacert2)item(justdirethings:clickert2)item(justdirethings:droppert2)item(justdirethings:sensort2))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 11.07d
 			y: -3.48d
 		}
 		{
-			dependencies: [
-				"5310F71C179CDC93"
-			]
+			dependencies: ["5310F71C179CDC93"]
 			id: "3C5F7DDF674BEB66"
-			rewards: [
-				{
-					id: "4B73C358FF0D9D27"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "2F292461816C8B5E"
-					item: {
-						count: 1
-						id: "justdirethings:itemcollector"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "4B73C358FF0D9D27"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F292461816C8B5E"
+				item: { count: 1, id: "justdirethings:itemcollector" }
+				type: "item"
+			}]
 			x: 11.07d
 			y: -2.28d
 		}
 		{
-			dependencies: [
-				"5310F71C179CDC93"
-			]
+			dependencies: ["5310F71C179CDC93"]
 			id: "3AB2296E9E3AC9EE"
-			rewards: [
-				{
-					id: "12302E065433D8CC"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "461BE80DB586F658"
-					item: {
-						count: 1
-						id: "justdirethings:experienceholder"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "12302E065433D8CC"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "461BE80DB586F658"
+				item: { count: 1, id: "justdirethings:experienceholder" }
+				type: "item"
+			}]
 			x: 11.07d
 			y: -1.08d
 		}
 		{
-			dependencies: [
-				"5310F71C179CDC93"
-			]
+			dependencies: ["5310F71C179CDC93"]
 			id: "750186811B7F6AA0"
-			rewards: [
-				{
-					id: "27F86ADFF4BEED1E"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "52B1ACCC39E95F36"
-					item: {
-						count: 1
-						id: "justdirethings:machinesettingscopier"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "27F86ADFF4BEED1E"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "52B1ACCC39E95F36"
+				item: { count: 1, id: "justdirethings:machinesettingscopier" }
+				type: "item"
+			}]
 			x: 11.07d
 			y: 0.12d
 		}
 		{
-			dependencies: [
-				"477B789D93A10796"
-			]
+			dependencies: ["477B789D93A10796"]
 			hide_dependency_lines: true
 			id: "186A1E1A2153F7F6"
-			rewards: [
-				{
-					id: "109748D181803FA0"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "25F69AE10ADF3567"
-					item: {
-						count: 1
-						id: "justdirethings:creaturecatcher"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "109748D181803FA0"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "25F69AE10ADF3567"
+				item: { count: 1, id: "justdirethings:creaturecatcher" }
+				type: "item"
+			}]
 			x: 13.23d
 			y: -3.48d
 		}
 		{
-			dependencies: [
-				"477B789D93A10796"
-			]
+			dependencies: ["477B789D93A10796"]
 			hide_dependency_lines: true
 			id: "20C65DCF0AF0B5F0"
-			rewards: [
-				{
-					id: "186821C7C87CE178"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "21C13C2040CB03D4"
-					item: {
-						count: 1
-						id: "justdirethings:totem_of_death_recall"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "186821C7C87CE178"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "21C13C2040CB03D4"
+				item: { count: 1, id: "justdirethings:totem_of_death_recall" }
+				type: "item"
+			}]
 			x: 13.23d
 			y: -2.28d
 		}
 		{
-			dependencies: [
-				"229455039B45885C"
-			]
+			dependencies: ["229455039B45885C"]
 			hide_dependency_lines: true
 			id: "1ECE48DEDA9C39AE"
-			rewards: [
-				{
-					id: "35B87304536C864C"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "29873CDEAF801B7E"
-					item: {
-						count: 1
-						id: "justdirethings:blazejet_wand"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "35B87304536C864C"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29873CDEAF801B7E"
+				item: { count: 1, id: "justdirethings:blazejet_wand" }
+				type: "item"
+			}]
 			x: 14.58d
 			y: -1.08d
 		}
 		{
-			dependencies: [
-				"1ECE48DEDA9C39AE"
-			]
+			dependencies: ["1ECE48DEDA9C39AE"]
 			id: "200FC7933FB55DB1"
-			rewards: [
-				{
-					id: "5DD892EA7911F085"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "21E1290A2973426C"
-					item: {
-						count: 1
-						id: "justdirethings:voidshift_wand"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "5DD892EA7911F085"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "21E1290A2973426C"
+				item: { count: 1, id: "justdirethings:voidshift_wand" }
+				type: "item"
+			}]
 			x: 15.93d
 			y: -1.08d
 		}
 		{
-			dependencies: [
-				"46D4C5594182D07D"
-			]
+			dependencies: ["46D4C5594182D07D"]
 			hide_dependency_lines: true
 			id: "7C23FADC9F07CCB0"
 			rewards: [
@@ -778,9 +572,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B2D2E9BFAB84316"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -788,118 +583,86 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "5D4125AB4C615CF9"
-					item: {
-						count: 1
-						id: "justdirethings:portalgun"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "5D4125AB4C615CF9"
+				item: { count: 1, id: "justdirethings:portalgun" }
+				type: "item"
+			}]
 			x: 15.93d
 			y: 0.12d
 		}
 		{
-			dependencies: [
-				"229455039B45885C"
-			]
+			dependencies: ["229455039B45885C"]
 			hide_dependency_lines: true
 			id: "45A86EB749ED98E3"
-			rewards: [
-				{
-					id: "52E1ADD40FD05EC7"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "52E1ADD40FD05EC7"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			tasks: [
 				{
 					id: "786A0A5AB5DD28E3"
-					item: {
-						count: 1
-						id: "justdirethings:polymorphic_catalyst"
-					}
+					item: { count: 1, id: "justdirethings:polymorphic_catalyst" }
 					type: "item"
 				}
 				{
 					id: "519B37F66D1D3DDD"
-					item: {
-						count: 1
-						id: "justdirethings:polymorphic_fluid_bucket"
-					}
+					item: { count: 1, id: "justdirethings:polymorphic_fluid_bucket" }
 					type: "item"
 				}
 			]
 			x: 13.23d
-			y: 1.80d
+			y: 1.8d
 		}
 		{
-			dependencies: [
-				"45A86EB749ED98E3"
-			]
+			dependencies: ["45A86EB749ED98E3"]
 			id: "357EFD4CF821E62C"
-			rewards: [
-				{
-					id: "3317FE0ED816FC3B"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "3317FE0ED816FC3B"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			tasks: [
 				{
 					id: "4EEE836682BA5E82"
-					item: {
-						count: 1
-						id: "justdirethings:portal_fluid_catalyst"
-					}
+					item: { count: 1, id: "justdirethings:portal_fluid_catalyst" }
 					type: "item"
 				}
 				{
 					id: "4A30D74F9125A039"
-					item: {
-						count: 1
-						id: "justdirethings:portal_fluid_bucket"
-					}
+					item: { count: 1, id: "justdirethings:portal_fluid_bucket" }
 					type: "item"
 				}
 			]
 			x: 14.58d
-			y: 1.80d
+			y: 1.8d
 		}
 		{
-			dependencies: [
-				"477C6BED8D7CA850"
-			]
+			dependencies: ["477C6BED8D7CA850"]
 			hide_dependency_lines: true
-			id: "3FC8E286F652252B"
-			rewards: [
-				{
-					id: "589B2EBE70C08EEE"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5CF0BEBD0271D7AA"
-					observe_type: 0
-					timer: 0L
-					to_observe: "justdirethings:time_crystal_budding_block"
-					type: "observation"
-				}
-			]
-			x: 15.93d
-			y: 3.00d
 			icon: {
 				id: "justdirethings:time_crystal_budding_block"
 			}
+			id: "3FC8E286F652252B"
+			rewards: [{
+				id: "589B2EBE70C08EEE"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5CF0BEBD0271D7AA"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "justdirethings:time_crystal_budding_block"
+				type: "observation"
+			}]
+			x: 15.93d
+			y: 3.0d
 		}
 		{
-			dependencies: [
-				"3FC8E286F652252B"
-			]
+			dependencies: ["3FC8E286F652252B"]
 			id: "3198C9E871CC9300"
 			rewards: [
 				{
@@ -926,48 +689,33 @@
 			tasks: [
 				{
 					id: "3F8A58304E57270D"
-					item: {
-						count: 1
-						id: "justdirethings:time_crystal"
-					}
+					item: { count: 1, id: "justdirethings:time_crystal" }
 					type: "item"
 				}
 				{
 					id: "739439D0F417CD20"
-					item: {
-						count: 1
-						id: "justdirethings:time_fluid_bucket"
-					}
+					item: { count: 1, id: "justdirethings:time_fluid_bucket" }
 					type: "item"
 				}
 			]
 			x: 17.28d
-			y: 3.00d
+			y: 3.0d
 		}
 		{
-			dependencies: [
-				"3198C9E871CC9300"
-			]
+			dependencies: ["3198C9E871CC9300"]
 			id: "6DB29FF6E531D57D"
-			rewards: [
-				{
-					id: "492A9C948B272E16"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "609EF1ED02F1D50A"
-					item: {
-						count: 1
-						id: "justdirethings:time_wand"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "492A9C948B272E16"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "609EF1ED02F1D50A"
+				item: { count: 1, id: "justdirethings:time_wand" }
+				type: "item"
+			}]
 			x: 18.63d
-			y: 3.00d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -1015,25 +763,28 @@
 					xp_levels: 12
 				}
 				{
+					count: 4
 					id: "6C17DA1D3C6BEA72"
 					item: {
-						count: 4
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6C99FE42B2CDB735"
 					item: {
-						count: 3
+						count: 1
 						id: "createcasing:chorium_ingot"
 					}
 					type: "item"
 				}
 				{
+					count: 8
 					id: "6CE4BB178A24CFD0"
 					item: {
-						count: 8
+						count: 1
 						id: "create:sturdy_sheet"
 					}
 					type: "item"
@@ -1041,12 +792,10 @@
 			]
 			shape: "octagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "6C9CFBEFD3DD6248"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "6C9CFBEFD3DD6248"
+				type: "checkmark"
+			}]
 			x: 8.37d
 			y: 5.58d
 		}
@@ -1084,7 +833,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:nether_star"
+				id: "minecraft:diamond_block"
 			}
 			id: "6C2E09C465563CD4"
 			min_required_dependencies: 27
@@ -1096,9 +845,10 @@
 					xp_levels: 20
 				}
 				{
+					count: 12
 					id: "6C2475C0F1632729"
 					item: {
-						count: 12
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
@@ -1112,9 +862,10 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "6C87313E5EE0AEEE"
 					item: {
-						count: 2
+						count: 1
 						id: "minecraft:netherite_ingot"
 					}
 					type: "item"
@@ -1128,14 +879,33 @@
 			]
 			shape: "octagon"
 			size: 1.6d
-			tasks: [
-				{
-					id: "6CC13DC388D6D577"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "6CC13DC388D6D577"
+				type: "checkmark"
+			}]
 			x: 10.26d
 			y: 5.58d
+		}
+		{
+			dependencies: ["6C2E09C465563CD4"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "1A8ED06C15AB3A6E"
+			rewards: [{
+				id: "3A9A83792EBF2E65"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "50D2443C47DC9D9C"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -3.48d
 		}
 	]
 }

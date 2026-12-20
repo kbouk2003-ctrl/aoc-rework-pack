@@ -1,28 +1,10 @@
 {
 	id: "6C7ACDB1F99AE890"
 	loot_size: 1
-	order_index: 44
+	order_index: 30
 	rewards: [
-		{
-			id: "6C868C69E97616A9"
-			item: {
-				count: 1
-				id: "artifacts:running_shoes"
-			}
-		}
-		{
-			id: "6C3763FE2E192A6A"
-			item: {
-				count: 1
-				id: "artifacts:steadfast_spikes"
-			}
-		}
-		{
-			id: "6C33593F0891BD42"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:magnet_upgrade"
-			}
-		}
+		{ id: "6C868C69E97616A9", item: { count: 1, id: "artifacts:running_shoes" } }
+		{ id: "6C3763FE2E192A6A", item: { count: 1, id: "artifacts:steadfast_spikes" } }
+		{ id: "6C33593F0891BD42", item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" } }
 	]
 }

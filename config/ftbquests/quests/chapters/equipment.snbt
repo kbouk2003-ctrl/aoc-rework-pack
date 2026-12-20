@@ -4,6 +4,43 @@
 	filename: "equipment"
 	group: "2E7DE7DF3538D0B0"
 	icon: {
+		components: {
+			"relics:data": {
+				abilities: {
+					abilities: {
+						teleport: {
+							extender: {
+								cooldown: 0
+								cooldownCap: 0
+								ticking: 0b
+							}
+							lock: {
+								breaks: 5
+							}
+							points: 0
+							research: {
+								links: { }
+								researched: 0b
+							}
+							stats: {
+								cooldown: {
+									initialValue: 102.41439d
+								}
+								distance: {
+									initialValue: 632.34924d
+								}
+							}
+						}
+					}
+				}
+				leveling: {
+					experience: 0
+					level: 0
+					luck: 0
+					points: 0
+				}
+			}
+		}
 		id: "relics:magic_mirror"
 	}
 	id: "339A8B404A357A40"
@@ -15,8 +52,8 @@
 			order: -1
 			rotation: 0.0d
 			width: 5.13d
-			x: 0.00d
-			y: 10.91d
+			x: 5.65d
+			y: 10.71d
 		}
 		{
 			height: 2.92d
@@ -25,8 +62,8 @@
 			order: -1
 			rotation: 0.0d
 			width: 3.97d
-			x: 0.00d
-			y: 21.11d
+			x: 17.95d
+			y: 7.3d
 		}
 		{
 			height: 2.92d
@@ -35,8 +72,48 @@
 			order: -1
 			rotation: 0.0d
 			width: 3.97d
-			x: 0.00d
-			y: 28.91d
+			x: 5.85d
+			y: 19.07d
+		}
+		{
+			height: 2.46d
+			id: "5C848EA756C97E3D"
+			image: "kubejs:textures/quest/img_relics_title.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.0d
+			x: 3.57d
+			y: -1.93d
+		}
+		{
+			height: 2.98d
+			id: "45049A55B4D6F3E1"
+			image: "kubejs:textures/quest/img_artifice_title.png"
+			order: -1
+			rotation: 0.0d
+			width: 7.0d
+			x: 4.12d
+			y: -4.94d
+		}
+		{
+			height: 7.39d
+			id: "5303515313EA68AD"
+			image: "kubejs:textures/quest/img_oathbound_relic.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.5d
+			x: 14.95d
+			y: -4.35d
+		}
+		{
+			height: 4.86d
+			id: "3C573800432DE0AC"
+			image: "kubejs:textures/quest/img_oathbound_altar.png"
+			order: -1
+			rotation: 0.0d
+			width: 5.5d
+			x: 20.95d
+			y: -4.35d
 		}
 	]
 	order_index: 3
@@ -47,6 +124,7 @@
 				id: "minecraft:chest"
 			}
 			id: "7EFAC13C0485C0D1"
+			progression_mode: "linear"
 			rewards: [
 				{
 					id: "4873BDC1DE41D32F"
@@ -59,17 +137,19 @@
 					type: "random"
 				}
 				{
+					count: 32
 					id: "23AB6ADA2E34F9FB"
 					item: {
-						count: 32
+						count: 1
 						id: "minecraft:torch"
 					}
 					type: "item"
 				}
 				{
+					count: 16
 					id: "29EB5CAEB27A623D"
 					item: {
-						count: 16
+						count: 1
 						id: "minecraft:cooked_beef"
 					}
 					type: "item"
@@ -77,20 +157,15 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "19B862B8489E98C4"
-					type: "checkmark"
-				}
-			]
-			x: -5.10d
-			y: 4.71d
-			progression_mode: "linear"
+			tasks: [{
+				id: "19B862B8489E98C4"
+				type: "checkmark"
+			}]
+			x: 0.55d
+			y: 4.51d
 		}
 		{
-			dependencies: [
-				"7EFAC13C0485C0D1"
-			]
+			dependencies: ["7EFAC13C0485C0D1"]
 			id: "28736DC9BC382DF0"
 			rewards: [
 				{
@@ -104,17 +179,19 @@
 					type: "random"
 				}
 				{
+					count: 2
 					id: "4035172A0D589653"
 					item: {
-						count: 2
+						count: 1
 						id: "relics:relic_experience_bottle"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6B4B3AA9C2218018"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -122,51 +199,32 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "6E23A175313CBF9B"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(relics:amphibian_boot)item(relics:aqua_walker)item(relics:bastion_ring)item(relics:blazing_flask)item(relics:chorus_inhibitor)item(relics:drowned_belt)item(relics:elytra_booster)item(relics:enders_hand)item(relics:holy_locket)item(relics:hunter_belt)item(relics:ice_breaker)item(relics:ice_skates)item(relics:infinity_ham)item(relics:jellyfish_necklace)item(relics:leather_belt)item(relics:magic_mirror)item(relics:magma_walker)item(relics:midnight_robe)item(relics:phantom_boot)item(relics:rage_glove)item(relics:reflection_necklace)item(relics:roller_skates)item(relics:shadow_glaive)item(relics:space_dissector)item(relics:spore_sack)item(relics:springy_boot)item(relics:wool_mitten))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -3.65d
-			y: 2.83d
+			tasks: [{
+				id: "6E23A175313CBF9B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(relics:amphibian_boot)item(relics:aqua_walker)item(relics:bastion_ring)item(relics:blazing_flask)item(relics:chorus_inhibitor)item(relics:drowned_belt)item(relics:elytra_booster)item(relics:enders_hand)item(relics:holy_locket)item(relics:hunter_belt)item(relics:ice_breaker)item(relics:ice_skates)item(relics:infinity_ham)item(relics:jellyfish_necklace)item(relics:leather_belt)item(relics:magic_mirror)item(relics:magma_walker)item(relics:midnight_robe)item(relics:phantom_boot)item(relics:rage_glove)item(relics:reflection_necklace)item(relics:roller_skates)item(relics:shadow_glaive)item(relics:space_dissector)item(relics:spore_sack)item(relics:springy_boot)item(relics:wool_mitten))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.63d
 		}
 		{
-			dependencies: [
-				"28736DC9BC382DF0"
-			]
+			dependencies: ["28736DC9BC382DF0"]
 			id: "7E50D38AEC50CC14"
-			rewards: [
-				{
-					id: "390CBA53260CFBB2"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "3AC237D86E1F3AAF"
-					item: {
-						count: 1
-						id: "relics:relic_experience_bottle"
-					}
-					type: "item"
-				}
-			]
-			x: -2.56d
-			y: 0.70d
+			rewards: [{
+				id: "390CBA53260CFBB2"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3AC237D86E1F3AAF"
+				item: { count: 1, id: "relics:relic_experience_bottle" }
+				type: "item"
+			}]
+			x: 3.09d
+			y: 0.5d
 		}
 		{
-			dependencies: [
-				"28736DC9BC382DF0"
-			]
+			dependencies: ["28736DC9BC382DF0"]
 			id: "26D298054E623889"
 			rewards: [
 				{
@@ -175,35 +233,26 @@
 					type: "random"
 				}
 				{
+					count: 4
 					id: "6DD086C05CC9B381"
 					item: {
-						count: 4
+						count: 1
 						id: "relics:relic_experience_bottle"
 					}
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					count: 3L
-					id: "1190DFB1EAEE3383"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(relics:amphibian_boot)item(relics:aqua_walker)item(relics:bastion_ring)item(relics:blazing_flask)item(relics:chorus_inhibitor)item(relics:drowned_belt)item(relics:elytra_booster)item(relics:enders_hand)item(relics:holy_locket)item(relics:hunter_belt)item(relics:ice_breaker)item(relics:ice_skates)item(relics:infinity_ham)item(relics:jellyfish_necklace)item(relics:leather_belt)item(relics:magic_mirror)item(relics:magma_walker)item(relics:midnight_robe)item(relics:phantom_boot)item(relics:rage_glove)item(relics:reflection_necklace)item(relics:roller_skates)item(relics:shadow_glaive)item(relics:space_dissector)item(relics:spore_sack)item(relics:springy_boot)item(relics:wool_mitten))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -2.32d
-			y: 1.71d
+			tasks: [{
+				count: 3L
+				id: "1190DFB1EAEE3383"
+				item: { components: { "ftbfiltersystem:filter": "or(item(relics:amphibian_boot)item(relics:aqua_walker)item(relics:bastion_ring)item(relics:blazing_flask)item(relics:chorus_inhibitor)item(relics:drowned_belt)item(relics:elytra_booster)item(relics:enders_hand)item(relics:holy_locket)item(relics:hunter_belt)item(relics:ice_breaker)item(relics:ice_skates)item(relics:infinity_ham)item(relics:jellyfish_necklace)item(relics:leather_belt)item(relics:magic_mirror)item(relics:magma_walker)item(relics:midnight_robe)item(relics:phantom_boot)item(relics:rage_glove)item(relics:reflection_necklace)item(relics:roller_skates)item(relics:shadow_glaive)item(relics:space_dissector)item(relics:spore_sack)item(relics:springy_boot)item(relics:wool_mitten))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.33d
+			y: 1.51d
 		}
 		{
-			dependencies: [
-				"26D298054E623889"
-			]
+			dependencies: ["26D298054E623889"]
 			id: "4A4AAF946C8405CE"
 			rewards: [
 				{
@@ -217,9 +266,10 @@
 					type: "random"
 				}
 				{
+					count: 8
 					id: "2D881E588B169D94"
 					item: {
-						count: 8
+						count: 1
 						id: "relics:relic_experience_bottle"
 					}
 					type: "item"
@@ -235,48 +285,32 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "19368872478DF4AF"
-					item: {
-						count: 1
-						id: "relics:magic_mirror"
-					}
-					type: "item"
-				}
-			]
-			x: -0.51d
-			y: 1.34d
+			tasks: [{
+				id: "19368872478DF4AF"
+				item: { components: { "relics:data": { abilities: { abilities: { teleport: { extender: { cooldown: 0, cooldownCap: 0, ticking: 0b }, lock: { breaks: 5 }, points: 0, research: { links: { }, researched: 0b }, stats: { cooldown: { initialValue: 96.87034d }, distance: { initialValue: 958.60088d } } } } }, leveling: { experience: 0, level: 0, luck: 0, points: 0 } } }, count: 1, id: "relics:magic_mirror" }
+				type: "item"
+			}]
+			x: 5.14d
+			y: 1.14d
 		}
 		{
-			dependencies: [
-				"28736DC9BC382DF0"
-			]
+			dependencies: ["28736DC9BC382DF0"]
 			id: "2E1DEC9FC674C337"
-			rewards: [
-				{
-					id: "1D8A1DC6621AC1F2"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "2F4D3B54C2AD0023"
-					item: {
-						count: 1
-						id: "arcane_abilities:skills_grimoire"
-					}
-					type: "item"
-				}
-			]
-			x: -1.84d
-			y: 2.48d
+			rewards: [{
+				id: "1D8A1DC6621AC1F2"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F4D3B54C2AD0023"
+				item: { count: 1, id: "arcane_abilities:skills_grimoire" }
+				type: "item"
+			}]
+			x: 3.81d
+			y: 2.28d
 		}
 		{
-			dependencies: [
-				"7EFAC13C0485C0D1"
-			]
+			dependencies: ["7EFAC13C0485C0D1"]
 			id: "1C0379DC27308CA9"
 			rewards: [
 				{
@@ -298,9 +332,10 @@
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6B8B72F6B42D60E0"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -308,26 +343,16 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "1AE7841F2D19C119"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(artifacts:anglers_hat)item(artifacts:antidote_vessel)item(artifacts:aqua_dashers)item(artifacts:bunny_hoppers)item(artifacts:charm_of_shrinking)item(artifacts:charm_of_sinking)item(artifacts:chorus_totem)item(artifacts:cloud_in_a_bottle)item(artifacts:cross_necklace)item(artifacts:crystal_heart)item(artifacts:digging_claws)item(artifacts:everlasting_beef)item(artifacts:feral_claws)item(artifacts:fire_gauntlet)item(artifacts:flame_pendant)item(artifacts:flippers)item(artifacts:golden_hook)item(artifacts:helium_flamingo)item(artifacts:kitty_slippers)item(artifacts:lucky_scarf)item(artifacts:night_vision_goggles)item(artifacts:obsidian_skull)item(artifacts:onion_ring)item(artifacts:panic_necklace)item(artifacts:pickaxe_heater)item(artifacts:pocket_piston)item(artifacts:power_glove)item(artifacts:rooted_boots)item(artifacts:running_shoes)item(artifacts:scarf_of_invisibility)item(artifacts:shock_pendant)item(artifacts:snorkel)item(artifacts:snowshoes)item(artifacts:steadfast_spikes)item(artifacts:strider_shoes)item(artifacts:superstitious_hat)item(artifacts:thorn_pendant)item(artifacts:umbrella)item(artifacts:universal_attractor)item(artifacts:vampiric_glove)item(artifacts:villager_hat)item(artifacts:warp_drive)item(artifacts:whoopee_cushion)item(artifacts:withered_bracelet))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -3.29d
-			y: 3.73d
+			tasks: [{
+				id: "1AE7841F2D19C119"
+				item: { components: { "ftbfiltersystem:filter": "or(item(artifacts:anglers_hat)item(artifacts:antidote_vessel)item(artifacts:aqua_dashers)item(artifacts:bunny_hoppers)item(artifacts:charm_of_shrinking)item(artifacts:charm_of_sinking)item(artifacts:chorus_totem)item(artifacts:cloud_in_a_bottle)item(artifacts:cross_necklace)item(artifacts:crystal_heart)item(artifacts:digging_claws)item(artifacts:everlasting_beef)item(artifacts:feral_claws)item(artifacts:fire_gauntlet)item(artifacts:flame_pendant)item(artifacts:flippers)item(artifacts:golden_hook)item(artifacts:helium_flamingo)item(artifacts:kitty_slippers)item(artifacts:lucky_scarf)item(artifacts:night_vision_goggles)item(artifacts:obsidian_skull)item(artifacts:onion_ring)item(artifacts:panic_necklace)item(artifacts:pickaxe_heater)item(artifacts:pocket_piston)item(artifacts:power_glove)item(artifacts:rooted_boots)item(artifacts:running_shoes)item(artifacts:scarf_of_invisibility)item(artifacts:shock_pendant)item(artifacts:snorkel)item(artifacts:snowshoes)item(artifacts:steadfast_spikes)item(artifacts:strider_shoes)item(artifacts:superstitious_hat)item(artifacts:thorn_pendant)item(artifacts:umbrella)item(artifacts:universal_attractor)item(artifacts:vampiric_glove)item(artifacts:villager_hat)item(artifacts:warp_drive)item(artifacts:whoopee_cushion)item(artifacts:withered_bracelet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.36d
+			y: 3.53d
 		}
 		{
-			dependencies: [
-				"1C0379DC27308CA9"
-			]
+			dependencies: ["1C0379DC27308CA9"]
 			icon: {
 				id: "artifacts:mimic_spawn_egg"
 			}
@@ -339,29 +364,26 @@
 					type: "random"
 				}
 				{
+					count: 16
 					id: "1BAE1438C6337D8B"
 					item: {
-						count: 16
+						count: 1
 						id: "minecraft:experience_bottle"
 					}
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "artifacts:mimic"
-					id: "1D38761B7EC38AF2"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: -2.44d
-			y: 4.32d
+			tasks: [{
+				entity: "artifacts:mimic"
+				id: "1D38761B7EC38AF2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.21d
+			y: 4.12d
 		}
 		{
-			dependencies: [
-				"1C0379DC27308CA9"
-			]
+			dependencies: ["1C0379DC27308CA9"]
 			id: "1510BBDCD56B987A"
 			rewards: [
 				{
@@ -370,63 +392,42 @@
 					type: "random"
 				}
 				{
+					count: 2
 					id: "3B760D2027F6A79F"
 					item: {
-						count: 2
+						count: 1
 						id: "minecraft:golden_apple"
 					}
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					count: 5L
-					id: "3F015431B8AB2D8D"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(artifacts:anglers_hat)item(artifacts:antidote_vessel)item(artifacts:aqua_dashers)item(artifacts:bunny_hoppers)item(artifacts:charm_of_shrinking)item(artifacts:charm_of_sinking)item(artifacts:chorus_totem)item(artifacts:cloud_in_a_bottle)item(artifacts:cross_necklace)item(artifacts:crystal_heart)item(artifacts:digging_claws)item(artifacts:everlasting_beef)item(artifacts:feral_claws)item(artifacts:fire_gauntlet)item(artifacts:flame_pendant)item(artifacts:flippers)item(artifacts:golden_hook)item(artifacts:helium_flamingo)item(artifacts:kitty_slippers)item(artifacts:lucky_scarf)item(artifacts:night_vision_goggles)item(artifacts:obsidian_skull)item(artifacts:onion_ring)item(artifacts:panic_necklace)item(artifacts:pickaxe_heater)item(artifacts:pocket_piston)item(artifacts:power_glove)item(artifacts:rooted_boots)item(artifacts:running_shoes)item(artifacts:scarf_of_invisibility)item(artifacts:shock_pendant)item(artifacts:snorkel)item(artifacts:snowshoes)item(artifacts:steadfast_spikes)item(artifacts:strider_shoes)item(artifacts:superstitious_hat)item(artifacts:thorn_pendant)item(artifacts:umbrella)item(artifacts:universal_attractor)item(artifacts:vampiric_glove)item(artifacts:villager_hat)item(artifacts:warp_drive)item(artifacts:whoopee_cushion)item(artifacts:withered_bracelet))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -2.20d
-			y: 5.34d
+			tasks: [{
+				count: 5L
+				id: "3F015431B8AB2D8D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(artifacts:anglers_hat)item(artifacts:antidote_vessel)item(artifacts:aqua_dashers)item(artifacts:bunny_hoppers)item(artifacts:charm_of_shrinking)item(artifacts:charm_of_sinking)item(artifacts:chorus_totem)item(artifacts:cloud_in_a_bottle)item(artifacts:cross_necklace)item(artifacts:crystal_heart)item(artifacts:digging_claws)item(artifacts:everlasting_beef)item(artifacts:feral_claws)item(artifacts:fire_gauntlet)item(artifacts:flame_pendant)item(artifacts:flippers)item(artifacts:golden_hook)item(artifacts:helium_flamingo)item(artifacts:kitty_slippers)item(artifacts:lucky_scarf)item(artifacts:night_vision_goggles)item(artifacts:obsidian_skull)item(artifacts:onion_ring)item(artifacts:panic_necklace)item(artifacts:pickaxe_heater)item(artifacts:pocket_piston)item(artifacts:power_glove)item(artifacts:rooted_boots)item(artifacts:running_shoes)item(artifacts:scarf_of_invisibility)item(artifacts:shock_pendant)item(artifacts:snorkel)item(artifacts:snowshoes)item(artifacts:steadfast_spikes)item(artifacts:strider_shoes)item(artifacts:superstitious_hat)item(artifacts:thorn_pendant)item(artifacts:umbrella)item(artifacts:universal_attractor)item(artifacts:vampiric_glove)item(artifacts:villager_hat)item(artifacts:warp_drive)item(artifacts:whoopee_cushion)item(artifacts:withered_bracelet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.45d
+			y: 5.14d
 		}
 		{
-			dependencies: [
-				"1C0379DC27308CA9"
-			]
+			dependencies: ["1C0379DC27308CA9"]
 			id: "572B5A1AE683B8B2"
-			rewards: [
-				{
-					id: "4F2021A5A6F0E6B9"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1196D17B8DEEDC5A"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(artifacts:everlasting_beef)item(artifacts:eternal_steak))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -2.56d
-			y: 6.94d
+			rewards: [{
+				id: "4F2021A5A6F0E6B9"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1196D17B8DEEDC5A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(artifacts:everlasting_beef)item(artifacts:eternal_steak))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.09d
+			y: 6.74d
 		}
 		{
-			dependencies: [
-				"7EFAC13C0485C0D1"
-			]
+			dependencies: ["7EFAC13C0485C0D1"]
 			id: "27503FCA82653687"
 			rewards: [
 				{
@@ -440,17 +441,19 @@
 					type: "random"
 				}
 				{
+					count: 16
 					id: "3616CC632D51734D"
 					item: {
-						count: 16
+						count: 1
 						id: "irons_artifice:blackpowder"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6BB97B7CDFBEF2DE"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -461,28 +464,20 @@
 			tasks: [
 				{
 					id: "50449B5DA15BB24D"
-					item: {
-						count: 1
-						id: "irons_artifice:blackpowder"
-					}
+					item: { count: 1, id: "irons_artifice:blackpowder" }
 					type: "item"
 				}
 				{
 					id: "44AF35BF52E0FF61"
-					item: {
-						count: 1
-						id: "irons_artifice:simple_mechanical_components"
-					}
+					item: { count: 1, id: "irons_artifice:simple_mechanical_components" }
 					type: "item"
 				}
 			]
-			x: -3.65d
-			y: 6.59d
+			x: 2.0d
+			y: 6.39d
 		}
 		{
-			dependencies: [
-				"27503FCA82653687"
-			]
+			dependencies: ["27503FCA82653687"]
 			id: "37E95EED1CA024C8"
 			rewards: [
 				{
@@ -491,9 +486,10 @@
 					type: "random"
 				}
 				{
+					count: 32
 					id: "212FA3C252DA0A0A"
 					item: {
-						count: 32
+						count: 1
 						id: "irons_artifice:bullet"
 					}
 					type: "item"
@@ -502,57 +498,37 @@
 			tasks: [
 				{
 					id: "7222EE55BA0170EB"
-					item: {
-						count: 1
-						id: "irons_artifice:flintlock"
-					}
+					item: { count: 1, id: "irons_artifice:flintlock" }
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "31B61C181B06824D"
-					item: {
-						count: 1
-						id: "irons_artifice:bullet"
-					}
+					item: { count: 1, id: "irons_artifice:bullet" }
 					type: "item"
 				}
 			]
-			x: -2.08d
-			y: 8.96d
+			x: 3.57d
+			y: 8.76d
 		}
 		{
-			dependencies: [
-				"37E95EED1CA024C8"
-			]
+			dependencies: ["37E95EED1CA024C8"]
 			id: "17EA788DCEAE4BA9"
-			rewards: [
-				{
-					id: "3EE985D79078C7EA"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "29D0660DD5BE693E"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(irons_artifice:scope_attachment_modifier)item(irons_artifice:bayonet_attachment_modifier)item(irons_artifice:suppressor_attachment_modifier)item(irons_artifice:blackpowder_charge_modifier)item(irons_artifice:lead_core_modifier)item(irons_artifice:hair_trigger_modifier)item(irons_artifice:gun_oil_modifier)item(irons_artifice:incendiary_tip_modifier))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -0.63d
-			y: 6.46d
+			rewards: [{
+				id: "3EE985D79078C7EA"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29D0660DD5BE693E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(irons_artifice:scope_attachment_modifier)item(irons_artifice:bayonet_attachment_modifier)item(irons_artifice:suppressor_attachment_modifier)item(irons_artifice:blackpowder_charge_modifier)item(irons_artifice:lead_core_modifier)item(irons_artifice:hair_trigger_modifier)item(irons_artifice:gun_oil_modifier)item(irons_artifice:incendiary_tip_modifier))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.02d
+			y: 6.26d
 		}
 		{
-			dependencies: [
-				"37E95EED1CA024C8"
-			]
+			dependencies: ["37E95EED1CA024C8"]
 			id: "7521910EE5719D62"
 			rewards: [
 				{
@@ -561,29 +537,22 @@
 					type: "random"
 				}
 				{
+					count: 32
 					id: "2129FE1E7807DAB5"
 					item: {
-						count: 32
+						count: 1
 						id: "irons_artifice:bullet"
 					}
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "3DF92D3FE0C7B45A"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(irons_artifice:musket)item(irons_artifice:blunderbuss)item(irons_artifice:blackpowder_revolver)item(irons_artifice:six_shooter))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -1.11d
-			y: 8.19d
+			tasks: [{
+				id: "3DF92D3FE0C7B45A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(irons_artifice:musket)item(irons_artifice:blunderbuss)item(irons_artifice:blackpowder_revolver)item(irons_artifice:six_shooter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.54d
+			y: 7.99d
 		}
 		{
 			dependencies: [
@@ -624,56 +593,36 @@
 			tasks: [
 				{
 					id: "65D44256B80301EC"
-					item: {
-						count: 1
-						id: "irons_artifice:clockwork_components"
-					}
+					item: { count: 1, id: "irons_artifice:clockwork_components" }
 					type: "item"
 				}
 				{
 					id: "55ECB3AAADCEF8A1"
-					item: {
-						count: 1
-						id: "irons_artifice:clockwork_rifle"
-					}
+					item: { count: 1, id: "irons_artifice:clockwork_rifle" }
 					type: "item"
 				}
 			]
-			x: 0.46d
-			y: 4.95d
+			x: 6.11d
+			y: 4.75d
 		}
 		{
-			dependencies: [
-				"7521910EE5719D62"
-			]
+			dependencies: ["7521910EE5719D62"]
 			id: "6AB73F745DA07D66"
-			rewards: [
-				{
-					id: "2D4358BF151E3D3F"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "523A4705D26C9E1E"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(irons_artifice:cowboy_hat)item(irons_artifice:tricorne))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 0.58d
-			y: 6.08d
+			rewards: [{
+				id: "2D4358BF151E3D3F"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "523A4705D26C9E1E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(irons_artifice:cowboy_hat)item(irons_artifice:tricorne))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.23d
+			y: 5.88d
 		}
 		{
-			dependencies: [
-				"63BCCF4587AF5A43"
-			]
+			dependencies: ["63BCCF4587AF5A43"]
 			id: "29870A65FB3F6CF6"
 			rewards: [
 				{
@@ -687,9 +636,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6BC985242971B6FE"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -697,93 +647,61 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "5283A4F5D4802D6D"
-					item: {
-						count: 1
-						id: "artifice_heavy_artillery:heavy_components"
-					}
-					type: "item"
-				}
-			]
-			x: 2.00d
-			y: 4.95d
+			tasks: [{
+				id: "5283A4F5D4802D6D"
+				item: { count: 1, id: "artifice_heavy_artillery:heavy_components" }
+				type: "item"
+			}]
+			x: 7.65d
+			y: 4.75d
 		}
 		{
-			dependencies: [
-				"29870A65FB3F6CF6"
-			]
+			dependencies: ["29870A65FB3F6CF6"]
 			id: "50E00F3BA0A86A6D"
-			rewards: [
-				{
-					id: "398AEDB3984EBBC0"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "778B6A959E11BCE9"
-					item: {
-						count: 1
-						id: "artifice_heavy_artillery:gunsteel_gatling"
-					}
-					type: "item"
-				}
-			]
-			x: 3.50d
-			y: 3.51d
+			rewards: [{
+				id: "398AEDB3984EBBC0"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "778B6A959E11BCE9"
+				item: { count: 1, id: "artifice_heavy_artillery:gunsteel_gatling" }
+				type: "item"
+			}]
+			x: 9.15d
+			y: 3.31d
 		}
 		{
-			dependencies: [
-				"29870A65FB3F6CF6"
-			]
+			dependencies: ["29870A65FB3F6CF6"]
 			id: "556B7C0347FB3427"
-			rewards: [
-				{
-					id: "1E4C956A48405AEC"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "556852583673598E"
-					item: {
-						count: 1
-						id: "artifice_heavy_artillery:gunsteel_crucible"
-					}
-					type: "item"
-				}
-			]
-			x: 3.50d
-			y: 4.95d
+			rewards: [{
+				id: "1E4C956A48405AEC"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "556852583673598E"
+				item: { count: 1, id: "artifice_heavy_artillery:gunsteel_crucible" }
+				type: "item"
+			}]
+			x: 9.15d
+			y: 4.75d
 		}
 		{
-			dependencies: [
-				"29870A65FB3F6CF6"
-			]
+			dependencies: ["29870A65FB3F6CF6"]
 			id: "1B37420CE0AF243B"
-			rewards: [
-				{
-					id: "309CA5D086DEB2DA"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "25444584C691D7F3"
-					item: {
-						count: 1
-						id: "artifice_heavy_artillery:gunsteel_congreve"
-					}
-					type: "item"
-				}
-			]
-			x: 3.50d
-			y: 6.39d
+			rewards: [{
+				id: "309CA5D086DEB2DA"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "25444584C691D7F3"
+				item: { count: 1, id: "artifice_heavy_artillery:gunsteel_congreve" }
+				type: "item"
+			}]
+			x: 9.15d
+			y: 6.19d
 		}
 		{
 			dependencies: [
@@ -818,21 +736,13 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "697BAA90B06E1386"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(artifice_heavy_artillery:drum_magazine_modifier)item(artifice_heavy_artillery:rifled_barrel_modifier)item(artifice_heavy_artillery:powder_ram_modifier)item(artifice_heavy_artillery:portable_tripod_attachment_modifier)item(artifice_heavy_artillery:reflex_sight_attachment_modifier)item(artifice_heavy_artillery:enchanted_magazine_modifier))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 5.10d
-			y: 4.95d
+			tasks: [{
+				id: "697BAA90B06E1386"
+				item: { components: { "ftbfiltersystem:filter": "or(item(artifice_heavy_artillery:drum_magazine_modifier)item(artifice_heavy_artillery:rifled_barrel_modifier)item(artifice_heavy_artillery:powder_ram_modifier)item(artifice_heavy_artillery:portable_tripod_attachment_modifier)item(artifice_heavy_artillery:reflex_sight_attachment_modifier)item(artifice_heavy_artillery:enchanted_magazine_modifier))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.75d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -872,25 +782,28 @@
 					xp_levels: 7
 				}
 				{
+					count: 2
 					id: "6C3F4E5182AB73D1"
 					item: {
-						count: 2
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
 				}
 				{
+					count: 4
 					id: "6CBC12637FFD454E"
 					item: {
-						count: 4
+						count: 1
 						id: "apotheosis:timeworn_fabric"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6C24128B18ACBBA1"
 					item: {
-						count: 3
+						count: 1
 						id: "minecraft:golden_apple"
 					}
 					type: "item"
@@ -898,14 +811,12 @@
 			]
 			shape: "octagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "6CBE7C9DD1FA4E28"
-					type: "checkmark"
-				}
-			]
-			x: -0.95d
-			y: 11.06d
+			tasks: [{
+				id: "6CBE7C9DD1FA4E28"
+				type: "checkmark"
+			}]
+			x: 4.7d
+			y: 10.86d
 		}
 		{
 			dependencies: [
@@ -933,7 +844,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:nether_star"
+				id: "minecraft:diamond_block"
 			}
 			id: "6CA29EF56003A918"
 			min_required_dependencies: 19
@@ -945,25 +856,28 @@
 					xp_levels: 9
 				}
 				{
+					count: 6
 					id: "6CFF39808F794B07"
 					item: {
-						count: 6
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6C4C02C8F4E0E47D"
 					item: {
-						count: 3
+						count: 1
 						id: "apotheosis:luminous_crystal_shard"
 					}
 					type: "item"
 				}
 				{
+					count: 4
 					id: "6CE16BDC3E809320"
 					item: {
-						count: 4
+						count: 1
 						id: "minecraft:golden_apple"
 					}
 					type: "item"
@@ -977,20 +891,19 @@
 			]
 			shape: "octagon"
 			size: 1.6d
-			tasks: [
-				{
-					id: "6C7B36403C28AB56"
-					type: "checkmark"
-				}
-			]
-			x: 0.95d
-			y: 11.06d
+			tasks: [{
+				id: "6C7B36403C28AB56"
+				type: "checkmark"
+			}]
+			x: 6.6d
+			y: 10.86d
 		}
 		{
 			icon: {
 				id: "oathboundrelics:oathbound_relic"
 			}
 			id: "5BDDFBCFC6F02BCA"
+			progression_mode: "linear"
 			rewards: [
 				{
 					id: "348FE6853500C318"
@@ -1026,20 +939,15 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "71E79ADA7C4AA9E2"
-					type: "checkmark"
-				}
-			]
-			x: -3.90d
-			y: 15.56d
-			progression_mode: "linear"
+			tasks: [{
+				id: "71E79ADA7C4AA9E2"
+				type: "checkmark"
+			}]
+			x: 14.05d
+			y: 1.75d
 		}
 		{
-			dependencies: [
-				"5BDDFBCFC6F02BCA"
-			]
+			dependencies: ["5BDDFBCFC6F02BCA"]
 			icon: {
 				id: "oathboundrelics:hollow_eye"
 			}
@@ -1056,9 +964,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B807074354EF90A"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -1066,51 +975,32 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "7A9F589EEE9D9B54"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(oathboundrelics:hollow_eye)item(oathboundrelics:pilgrims_thorn)item(oathboundrelics:vulture_charm)item(oathboundrelics:ashen_nail)item(oathboundrelics:censer_of_ash)item(oathboundrelics:gravebell_locket)item(oathboundrelics:mourners_thread)item(oathboundrelics:executioners_coin)item(oathboundrelics:hunters_sigil)item(oathboundrelics:thornbound_carapace)item(oathboundrelics:voidstep_band)item(oathboundrelics:shroud_of_the_forsaken)item(oathboundrelics:torch_of_gravesong)item(oathboundrelics:relic_of_the_last_breath))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -1.30d
-			y: 14.36d
+			tasks: [{
+				id: "7A9F589EEE9D9B54"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oathboundrelics:hollow_eye)item(oathboundrelics:pilgrims_thorn)item(oathboundrelics:vulture_charm)item(oathboundrelics:ashen_nail)item(oathboundrelics:censer_of_ash)item(oathboundrelics:gravebell_locket)item(oathboundrelics:mourners_thread)item(oathboundrelics:executioners_coin)item(oathboundrelics:hunters_sigil)item(oathboundrelics:thornbound_carapace)item(oathboundrelics:voidstep_band)item(oathboundrelics:shroud_of_the_forsaken)item(oathboundrelics:torch_of_gravesong)item(oathboundrelics:relic_of_the_last_breath))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 16.65d
+			y: 0.55d
 		}
 		{
-			dependencies: [
-				"5BDDFBCFC6F02BCA"
-			]
+			dependencies: ["5BDDFBCFC6F02BCA"]
 			id: "5C4DFF1CE94090AF"
-			rewards: [
-				{
-					id: "37C1389CB8F52C68"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "2426BEC69F9318C2"
-					item: {
-						count: 1
-						id: "oathboundrelics:gold_ring"
-					}
-					type: "item"
-				}
-			]
-			x: -2.60d
-			y: 15.56d
+			rewards: [{
+				id: "37C1389CB8F52C68"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2426BEC69F9318C2"
+				item: { count: 1, id: "oathboundrelics:gold_ring" }
+				type: "item"
+			}]
+			x: 15.35d
+			y: 1.75d
 		}
 		{
-			dependencies: [
-				"5BDDFBCFC6F02BCA"
-			]
+			dependencies: ["5BDDFBCFC6F02BCA"]
 			id: "16902179EB468EC6"
 			rewards: [
 				{
@@ -1124,9 +1014,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B4FABA53EF2F20D"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -1134,18 +1025,13 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "6187F376540A041C"
-					item: {
-						count: 1
-						id: "oathboundrelics:oblivion_stone"
-					}
-					type: "item"
-				}
-			]
-			x: -1.30d
-			y: 16.76d
+			tasks: [{
+				id: "6187F376540A041C"
+				item: { count: 1, id: "oathboundrelics:oblivion_stone" }
+				type: "item"
+			}]
+			x: 16.65d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -1153,30 +1039,21 @@
 				"16902179EB468EC6"
 			]
 			id: "355F908D43360930"
-			rewards: [
-				{
-					id: "79ECD04508F9375C"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "469B8DC5A75134D4"
-					item: {
-						count: 1
-						id: "oathboundrelics:cyan_ring"
-					}
-					type: "item"
-				}
-			]
-			x: -1.30d
-			y: 15.56d
+			rewards: [{
+				id: "79ECD04508F9375C"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "469B8DC5A75134D4"
+				item: { count: 1, id: "oathboundrelics:cyan_ring" }
+				type: "item"
+			}]
+			x: 16.65d
+			y: 1.75d
 		}
 		{
-			dependencies: [
-				"355F908D43360930"
-			]
+			dependencies: ["355F908D43360930"]
 			id: "7AB8B0A529347A17"
 			rewards: [
 				{
@@ -1190,9 +1067,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B7AE59CA263538B"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -1200,23 +1078,16 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "1E2EFE1A699B463E"
-					item: {
-						count: 1
-						id: "oathboundrelics:nebula_ring"
-					}
-					type: "item"
-				}
-			]
-			x: 0.00d
-			y: 15.56d
+			tasks: [{
+				id: "1E2EFE1A699B463E"
+				item: { count: 1, id: "oathboundrelics:nebula_ring" }
+				type: "item"
+			}]
+			x: 17.95d
+			y: 1.75d
 		}
 		{
-			dependencies: [
-				"5BDDFBCFC6F02BCA"
-			]
+			dependencies: ["5BDDFBCFC6F02BCA"]
 			icon: {
 				id: "oathboundrelics:oathbound_relic"
 			}
@@ -1243,133 +1114,87 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					advancement: "oathboundrelics:bear_the_oath"
-					criterion: ""
-					id: "255708FC270A4D01"
-					type: "advancement"
-				}
-			]
-			x: -2.60d
-			y: 17.96d
+			tasks: [{
+				advancement: "oathboundrelics:bear_the_oath"
+				criterion: ""
+				id: "255708FC270A4D01"
+				type: "advancement"
+			}]
+			x: 15.35d
+			y: 4.15d
 		}
 		{
-			dependencies: [
-				"4464A470F14E93AA"
-			]
+			dependencies: ["4464A470F14E93AA"]
 			id: "3D8265A78F1204BB"
-			rewards: [
-				{
-					id: "23C9A8E25DE5EAEE"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "72747B124819619A"
-					item: {
-						count: 1
-						id: "oathboundrelics:rite_of_severance"
-					}
-					type: "item"
-				}
-			]
-			x: -2.60d
-			y: 19.16d
+			rewards: [{
+				id: "23C9A8E25DE5EAEE"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "72747B124819619A"
+				item: { count: 1, id: "oathboundrelics:rite_of_severance" }
+				type: "item"
+			}]
+			x: 15.35d
+			y: 5.35d
 		}
 		{
-			dependencies: [
-				"4464A470F14E93AA"
-			]
+			dependencies: ["4464A470F14E93AA"]
 			id: "33833DDBFB28BF6C"
-			rewards: [
-				{
-					id: "24A916CA0C55279C"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "6CF7733F10210F7D"
-					item: {
-						count: 1
-						id: "oathboundrelics:rite_of_repose"
-					}
-					type: "item"
-				}
-			]
-			x: -1.30d
-			y: 19.16d
+			rewards: [{
+				id: "24A916CA0C55279C"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6CF7733F10210F7D"
+				item: { count: 1, id: "oathboundrelics:rite_of_repose" }
+				type: "item"
+			}]
+			x: 16.65d
+			y: 5.35d
 		}
 		{
-			dependencies: [
-				"16902179EB468EC6"
-			]
+			dependencies: ["16902179EB468EC6"]
 			icon: {
 				id: "oathboundrelics:colossus_heart"
 			}
 			id: "11847F3A20B41DC2"
-			rewards: [
-				{
-					id: "5479A9AAF4196550"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "450D04E030B2A9FD"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(oathboundrelics:colossus_heart)item(oathboundrelics:ember_seed)item(oathboundrelics:tide_pearl)item(oathboundrelics:skybrand_feather)item(oathboundrelics:nebula_lens)item(oathboundrelics:void_pearl))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 1.30d
-			y: 14.36d
+			rewards: [{
+				id: "5479A9AAF4196550"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "450D04E030B2A9FD"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oathboundrelics:colossus_heart)item(oathboundrelics:ember_seed)item(oathboundrelics:tide_pearl)item(oathboundrelics:skybrand_feather)item(oathboundrelics:nebula_lens)item(oathboundrelics:void_pearl))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 19.25d
+			y: 0.55d
 		}
 		{
-			dependencies: [
-				"16902179EB468EC6"
-			]
+			dependencies: ["16902179EB468EC6"]
 			icon: {
 				id: "oathboundrelics:mirrorsteel_idol"
 			}
 			id: "154C703E8381EF9A"
-			rewards: [
-				{
-					id: "5B11FE95A593AD3D"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "3EDAF5A5B70B2AA5"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(oathboundrelics:burdened_flail_idol)item(oathboundrelics:mirrorsteel_idol)item(oathboundrelics:hollow_fang_idol)item(oathboundrelics:grudgebound_idol)item(oathboundrelics:sanguine_idol))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 1.30d
-			y: 16.76d
+			rewards: [{
+				id: "5B11FE95A593AD3D"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3EDAF5A5B70B2AA5"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oathboundrelics:burdened_flail_idol)item(oathboundrelics:mirrorsteel_idol)item(oathboundrelics:hollow_fang_idol)item(oathboundrelics:grudgebound_idol)item(oathboundrelics:sanguine_idol))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 19.25d
+			y: 2.95d
 		}
 		{
-			dependencies: [
-				"16902179EB468EC6"
-			]
+			dependencies: ["16902179EB468EC6"]
 			icon: {
 				id: "oathboundrelics:aredrite_chestplate"
 			}
@@ -1386,9 +1211,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6BB9DD938E56ECE6"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -1396,21 +1222,13 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "5EED24E7F4637A3B"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(oathboundrelics:aredrite_chestplate)item(oathboundrelics:aredrite_leggings))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 0.00d
-			y: 17.96d
+			tasks: [{
+				id: "5EED24E7F4637A3B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oathboundrelics:aredrite_chestplate)item(oathboundrelics:aredrite_leggings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 17.95d
+			y: 4.15d
 		}
 		{
 			dependencies: [
@@ -1444,48 +1262,34 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "16A23AA6B68AFC5D"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(oathboundrelics:lethargic_greatsword)item(oathboundrelics:vanitys_edge)item(oathboundrelics:covetfang)item(oathboundrelics:ruinwake)item(oathboundrelics:heartseeker))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 2.60d
-			y: 15.56d
+			tasks: [{
+				id: "16A23AA6B68AFC5D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oathboundrelics:lethargic_greatsword)item(oathboundrelics:vanitys_edge)item(oathboundrelics:covetfang)item(oathboundrelics:ruinwake)item(oathboundrelics:heartseeker))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 20.55d
+			y: 1.75d
 		}
 		{
-			dependencies: [
-				"303827E41D43C783"
-			]
+			dependencies: ["303827E41D43C783"]
 			icon: {
 				id: "oathboundrelics:heartseeker"
 			}
 			id: "7B00AA7EFADA07BD"
 			optional: true
-			rewards: [
-				{
-					id: "61E5D31E8F2BF399"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					advancement: "oathboundrelics:all_five_sins"
-					criterion: ""
-					id: "32700F6974006397"
-					type: "advancement"
-				}
-			]
-			x: 3.90d
-			y: 15.56d
+			rewards: [{
+				id: "61E5D31E8F2BF399"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "oathboundrelics:all_five_sins"
+				criterion: ""
+				id: "32700F6974006397"
+				type: "advancement"
+			}]
+			x: 21.85d
+			y: 1.75d
 		}
 		{
 			dependencies: [
@@ -1505,7 +1309,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:nether_star"
+				id: "minecraft:diamond_block"
 			}
 			id: "6C5E377F12809CFE"
 			min_required_dependencies: 12
@@ -1517,9 +1321,10 @@
 					xp_levels: 20
 				}
 				{
+					count: 12
 					id: "6CB23C7BDD738B43"
 					item: {
-						count: 12
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
@@ -1533,9 +1338,10 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "6C2B9C2D95527AF5"
 					item: {
-						count: 2
+						count: 1
 						id: "apotheosis:godforged_pearl"
 					}
 					type: "item"
@@ -1557,20 +1363,19 @@
 			]
 			shape: "octagon"
 			size: 1.6d
-			tasks: [
-				{
-					id: "6C39FA01955394EB"
-					type: "checkmark"
-				}
-			]
-			x: 0.00d
-			y: 21.26d
+			tasks: [{
+				id: "6C39FA01955394EB"
+				type: "checkmark"
+			}]
+			x: 17.95d
+			y: 7.45d
 		}
 		{
 			icon: {
 				id: "soulscraft_tarnished_legacy:erdtree_crest"
 			}
 			id: "66B81C131C2424FE"
+			progression_mode: "linear"
 			rewards: [
 				{
 					id: "1EC695A26444B525"
@@ -1585,20 +1390,15 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "69D27FFC582241B0"
-					type: "checkmark"
-				}
-			]
-			x: -5.20d
-			y: 25.76d
-			progression_mode: "linear"
+			tasks: [{
+				id: "69D27FFC582241B0"
+				type: "checkmark"
+			}]
+			x: 0.65d
+			y: 15.92d
 		}
 		{
-			dependencies: [
-				"66B81C131C2424FE"
-			]
+			dependencies: ["66B81C131C2424FE"]
 			icon: {
 				id: "soulscraft_tarnished_legacy:night_cavalry_insignia"
 			}
@@ -1615,9 +1415,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B1EF67E63EF897A"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -1625,83 +1426,51 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "67511042A8B4C6E8"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:night_cavalry_insignia)item(soulscraft_tarnished_legacy:soul_in_a_bottle)item(soulscraft_tarnished_legacy:erdtree_crest)item(soulscraft_tarnished_legacy:crucible_scale)item(soulscraft_tarnished_legacy:royal_wolf_shard)item(soulscraft_tarnished_legacy:unalloyed_needle)item(soulscraft_tarnished_legacy:black_knife_print)item(soulscraft_tarnished_legacy:fallingstar_remnant)item(soulscraft_tarnished_legacy:destined_death_fragment))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -3.90d
-			y: 25.76d
+			tasks: [{
+				id: "67511042A8B4C6E8"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:night_cavalry_insignia)item(soulscraft_tarnished_legacy:soul_in_a_bottle)item(soulscraft_tarnished_legacy:erdtree_crest)item(soulscraft_tarnished_legacy:crucible_scale)item(soulscraft_tarnished_legacy:royal_wolf_shard)item(soulscraft_tarnished_legacy:unalloyed_needle)item(soulscraft_tarnished_legacy:black_knife_print)item(soulscraft_tarnished_legacy:fallingstar_remnant)item(soulscraft_tarnished_legacy:destined_death_fragment))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.95d
+			y: 15.92d
 		}
 		{
-			dependencies: [
-				"6C951736BA86F96E"
-			]
+			dependencies: ["6C951736BA86F96E"]
 			icon: {
 				id: "soulscraft_tarnished_legacy:night_rider_chestplate"
 			}
 			id: "611138D5FE7F2329"
-			rewards: [
-				{
-					id: "4F3CD18B7258DCDB"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4507FAC8D2842174"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:night_rider_chestplate))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -3.90d
-			y: 24.56d
+			rewards: [{
+				id: "4F3CD18B7258DCDB"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4507FAC8D2842174"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:night_rider_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.95d
+			y: 14.72d
 		}
 		{
-			dependencies: [
-				"6C951736BA86F96E"
-			]
+			dependencies: ["6C951736BA86F96E"]
 			icon: {
 				id: "soulscraft_tarnished_legacy:ronin_chestplate"
 			}
 			id: "6CB6F9C73A4C8C99"
-			rewards: [
-				{
-					id: "650AC92625555869"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "2FE6FF2113F60810"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:ronin_chestplate))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -3.90d
-			y: 26.96d
+			rewards: [{
+				id: "650AC92625555869"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2FE6FF2113F60810"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:ronin_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.95d
+			y: 17.12d
 		}
 		{
 			dependencies: [
@@ -1713,64 +1482,40 @@
 			}
 			id: "79F498BA7377C2B7"
 			min_required_dependencies: 1
-			rewards: [
-				{
-					id: "3BE866B1AF66E9DC"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "656628AE126A1F25"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:tree_sentinel_chestplate))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -1.30d
-			y: 24.56d
+			rewards: [{
+				id: "3BE866B1AF66E9DC"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "656628AE126A1F25"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:tree_sentinel_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.55d
+			y: 14.72d
 		}
 		{
-			dependencies: [
-				"79F498BA7377C2B7"
-			]
+			dependencies: ["79F498BA7377C2B7"]
 			icon: {
 				id: "soulscraft_tarnished_legacy:tree_sentinel_shield"
 			}
 			id: "323EA3F3172D5A15"
-			rewards: [
-				{
-					id: "66B0AA87F8627CB7"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4790E0088D46CDC4"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:tree_sentinel_shield)item(soulscraft_tarnished_legacy:crucible_shield))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: -1.30d
-			y: 26.96d
+			rewards: [{
+				id: "66B0AA87F8627CB7"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4790E0088D46CDC4"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:tree_sentinel_shield)item(soulscraft_tarnished_legacy:crucible_shield))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.55d
+			y: 17.12d
 		}
 		{
-			dependencies: [
-				"79F498BA7377C2B7"
-			]
+			dependencies: ["79F498BA7377C2B7"]
 			icon: {
 				id: "soulscraft_tarnished_legacy:crucible_knight_chestplate"
 			}
@@ -1787,9 +1532,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B7CE5251C704D03"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -1797,83 +1543,51 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "263CC51973C371B4"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:crucible_knight_chestplate)item(soulscraft_tarnished_legacy:crucible_knight_variant_chestplate))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 0.00d
-			y: 25.76d
+			tasks: [{
+				id: "263CC51973C371B4"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:crucible_knight_chestplate)item(soulscraft_tarnished_legacy:crucible_knight_variant_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.85d
+			y: 15.92d
 		}
 		{
-			dependencies: [
-				"56659EAA2F457581"
-			]
+			dependencies: ["56659EAA2F457581"]
 			icon: {
 				id: "soulscraft_tarnished_legacy:blaidd_chestplate"
 			}
 			id: "3EBE02B5BBC3E9FB"
-			rewards: [
-				{
-					id: "11163D796747B889"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "68A8E33A4A746E48"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:blaidd_chestplate))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 1.30d
-			y: 24.56d
+			rewards: [{
+				id: "11163D796747B889"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "68A8E33A4A746E48"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:blaidd_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.15d
+			y: 14.72d
 		}
 		{
-			dependencies: [
-				"56659EAA2F457581"
-			]
+			dependencies: ["56659EAA2F457581"]
 			icon: {
 				id: "soulscraft_tarnished_legacy:malenia_chestplate"
 			}
 			id: "227A1CE36922603B"
-			rewards: [
-				{
-					id: "48FB2EDBD74275C1"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "3A0B2BDF28E0FD4A"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:malenia_chestplate))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 1.30d
-			y: 26.96d
+			rewards: [{
+				id: "48FB2EDBD74275C1"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3A0B2BDF28E0FD4A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:malenia_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.15d
+			y: 17.12d
 		}
 		{
 			dependencies: [
@@ -1885,64 +1599,40 @@
 			}
 			id: "5798B68E3AC6DB10"
 			min_required_dependencies: 1
-			rewards: [
-				{
-					id: "3AA4D00C52734413"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "62ABAB0501977754"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:black_knife_chestplate))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 2.60d
-			y: 25.76d
+			rewards: [{
+				id: "3AA4D00C52734413"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "62ABAB0501977754"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:black_knife_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.45d
+			y: 15.92d
 		}
 		{
-			dependencies: [
-				"227A1CE36922603B"
-			]
+			dependencies: ["227A1CE36922603B"]
 			icon: {
 				id: "soulscraft_tarnished_legacy:nagakiba"
 			}
 			id: "58F54DFFD6BC067D"
-			rewards: [
-				{
-					id: "462B135703A809C0"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "34E9AF76F7AB4127"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:nagakiba)item(soulscraft_tarnished_legacy:beasthunter_saif)item(soulscraft_tarnished_legacy:hand_of_malenia))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 3.90d
-			y: 26.96d
+			rewards: [{
+				id: "462B135703A809C0"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "34E9AF76F7AB4127"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:nagakiba)item(soulscraft_tarnished_legacy:beasthunter_saif)item(soulscraft_tarnished_legacy:hand_of_malenia))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 17.12d
 		}
 		{
-			dependencies: [
-				"5798B68E3AC6DB10"
-			]
+			dependencies: ["5798B68E3AC6DB10"]
 			icon: {
 				id: "soulscraft_tarnished_legacy:radahn_chestplate"
 			}
@@ -1959,9 +1649,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B5EB84F48D6B8E2"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -1969,26 +1660,16 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "24219499EB273C84"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:radahn_chestplate))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 3.90d
-			y: 24.56d
+			tasks: [{
+				id: "24219499EB273C84"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:radahn_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 14.72d
 		}
 		{
-			dependencies: [
-				"5AE3A99069B0696B"
-			]
+			dependencies: ["5AE3A99069B0696B"]
 			icon: {
 				id: "soulscraft_tarnished_legacy:maliketh_black_blade"
 			}
@@ -2015,21 +1696,13 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "5F386875E802E9CB"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:maliketh_chestplate)item(soulscraft_tarnished_legacy:maliketh_black_blade))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 5.20d
-			y: 25.76d
+			tasks: [{
+				id: "5F386875E802E9CB"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:maliketh_chestplate)item(soulscraft_tarnished_legacy:maliketh_black_blade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 11.05d
+			y: 15.92d
 		}
 		{
 			dependencies: [
@@ -2049,7 +1722,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:nether_star"
+				id: "minecraft:diamond_block"
 			}
 			id: "6CABF23FCA61866B"
 			min_required_dependencies: 12
@@ -2061,9 +1734,10 @@
 					xp_levels: 20
 				}
 				{
+					count: 12
 					id: "6CA65322E34978E0"
 					item: {
-						count: 12
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
@@ -2077,9 +1751,10 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "6CDAB9F439FCF358"
 					item: {
-						count: 2
+						count: 1
 						id: "apotheosis:godforged_pearl"
 					}
 					type: "item"
@@ -2101,14 +1776,37 @@
 			]
 			shape: "octagon"
 			size: 1.6d
-			tasks: [
-				{
-					id: "6CB446567FDEFEF4"
-					type: "checkmark"
-				}
+			tasks: [{
+				id: "6CB446567FDEFEF4"
+				type: "checkmark"
+			}]
+			x: 5.85d
+			y: 19.22d
+		}
+		{
+			dependencies: [
+				"6CA29EF56003A918"
+				"6C5E377F12809CFE"
+				"6CABF23FCA61866B"
 			]
-			x: 0.00d
-			y: 29.06d
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "2E82A8450949DD8F"
+			rewards: [{
+				id: "71D1A33B2EC18D66"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "542B5F0D7FE4ED06"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 0.5d
 		}
 	]
 }

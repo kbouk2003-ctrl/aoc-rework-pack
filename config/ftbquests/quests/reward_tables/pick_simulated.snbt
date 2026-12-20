@@ -1,28 +1,10 @@
 {
 	id: "6CA9CF535347D324"
 	loot_size: 1
-	order_index: 39
+	order_index: 25
 	rewards: [
-		{
-			id: "6C4547AEE8DE58B7"
-			item: {
-				count: 1
-				id: "create:linked_controller"
-			}
-		}
-		{
-			id: "6CB4618C64A34F00"
-			item: {
-				count: 1
-				id: "artifacts:bunny_hoppers"
-			}
-		}
-		{
-			id: "6C38B3EAA64B806D"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:magnet_upgrade"
-			}
-		}
+		{ id: "6C4547AEE8DE58B7", item: { count: 1, id: "create:linked_controller" } }
+		{ id: "6CB4618C64A34F00", item: { count: 1, id: "artifacts:bunny_hoppers" } }
+		{ id: "6C38B3EAA64B806D", item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" } }
 	]
 }

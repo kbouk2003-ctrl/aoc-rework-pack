@@ -1,28 +1,10 @@
 {
 	id: "6CC6B1FF12032C6A"
 	loot_size: 1
-	order_index: 52
+	order_index: 38
 	rewards: [
-		{
-			id: "6CD5573879AE5C42"
-			item: {
-				count: 1
-				id: "irons_spellbooks:upgrade_orb"
-			}
-		}
-		{
-			id: "6C2915DE32060CDC"
-			item: {
-				count: 1
-				id: "irons_spellbooks:cooldown_ring"
-			}
-		}
-		{
-			id: "6CEE147C6A23EBDD"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:stack_upgrade_tier_3"
-			}
-		}
+		{ id: "6CD5573879AE5C42", item: { count: 1, id: "irons_spellbooks:upgrade_orb" } }
+		{ id: "6C2915DE32060CDC", item: { count: 1, id: "irons_spellbooks:cooldown_ring" } }
+		{ id: "6CEE147C6A23EBDD", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_3" } }
 	]
 }

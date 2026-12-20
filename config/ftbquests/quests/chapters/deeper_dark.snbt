@@ -7,18 +7,16 @@
 		id: "deeperdarker:heart_of_the_deep"
 	}
 	id: "7FDD26C3D92D100D"
-	images: [
-		{
-			height: 2.92d
-			id: "6B795F1FD8128176"
-			image: "kubejs:textures/quest/deeper_dark_end.png"
-			order: -1
-			rotation: 0.0d
-			width: 5.13d
-			x: 0.00d
-			y: 10.35d
-		}
-	]
+	images: [{
+		height: 2.92d
+		id: "6B795F1FD8128176"
+		image: "kubejs:textures/quest/deeper_dark_end.png"
+		order: -1
+		rotation: 0.0d
+		width: 5.13d
+		x: 0.0d
+		y: 10.35d
+	}]
 	order_index: 5
 	quest_links: [ ]
 	quests: [
@@ -27,6 +25,7 @@
 				id: "minecraft:sculk_catalyst"
 			}
 			id: "1CB25F685C1633AF"
+			progression_mode: "linear"
 			rewards: [
 				{
 					id: "67CBFF1360B074D3"
@@ -41,96 +40,67 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "4449BA7F436A0992"
-					type: "checkmark"
-				}
-			]
-			x: 0.00d
-			y: -8.40d
-			progression_mode: "linear"
+			tasks: [{
+				id: "4449BA7F436A0992"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -8.4d
 		}
 		{
-			dependencies: [
-				"1CB25F685C1633AF"
-			]
+			dependencies: ["1CB25F685C1633AF"]
 			icon: {
 				id: "minecraft:sculk_shrieker"
 			}
 			id: "32106553A5DFDB67"
-			rewards: [
-				{
-					id: "5668547DD465D51B"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "7866F66022418378"
-					structure: "minecraft:ancient_city"
-					type: "structure"
-				}
-			]
-			x: 0.00d
-			y: -7.00d
+			rewards: [{
+				id: "5668547DD465D51B"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7866F66022418378"
+				structure: "minecraft:ancient_city"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: -7.0d
 		}
 		{
-			dependencies: [
-				"1CB25F685C1633AF"
-			]
+			dependencies: ["1CB25F685C1633AF"]
 			id: "1C3EC2C15DAAA28F"
-			rewards: [
-				{
-					id: "4D7B11DC805E1DF6"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 2L
-					id: "4F04DAF87770A500"
-					item: {
-						count: 1
-						id: "kaleidoscope_sculk:echo_seed"
-					}
-					type: "item"
-				}
-			]
-			x: -3.20d
-			y: -7.00d
+			rewards: [{
+				id: "4D7B11DC805E1DF6"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "4F04DAF87770A500"
+				item: { count: 1, id: "kaleidoscope_sculk:echo_seed" }
+				type: "item"
+			}]
+			x: -3.2d
+			y: -7.0d
 		}
 		{
-			dependencies: [
-				"1C3EC2C15DAAA28F"
-			]
+			dependencies: ["1C3EC2C15DAAA28F"]
 			id: "50CFDB8E23B0346E"
-			rewards: [
-				{
-					id: "375C670EF1598357"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "74F9006417A30643"
-					item: {
-						count: 1
-						id: "kaleidoscope_sculk:boil_sculk_pinapple"
-					}
-					type: "item"
-				}
-			]
-			x: -1.60d
-			y: -7.00d
+			rewards: [{
+				id: "375C670EF1598357"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "74F9006417A30643"
+				item: { count: 1, id: "kaleidoscope_sculk:boil_sculk_pinapple" }
+				type: "item"
+			}]
+			x: -1.6d
+			y: -7.0d
 		}
 		{
-			dependencies: [
-				"32106553A5DFDB67"
-			]
+			dependencies: ["32106553A5DFDB67"]
 			icon: {
 				id: "minecraft:echo_shard"
 			}
@@ -157,21 +127,17 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					entity: "minecraft:warden"
-					id: "2BE150B0518BF09B"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 0.00d
-			y: -5.60d
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "2BE150B0518BF09B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -5.6d
 		}
 		{
-			dependencies: [
-				"1CF461E339C58514"
-			]
+			dependencies: ["1CF461E339C58514"]
 			id: "3F4F20914451A724"
 			rewards: [
 				{
@@ -185,9 +151,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B9A26C21C0E1749"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -195,48 +162,32 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "10CEE84D781D975F"
-					item: {
-						count: 1
-						id: "deeperdarker:heart_of_the_deep"
-					}
-					type: "item"
-				}
-			]
-			x: 0.00d
-			y: -4.20d
+			tasks: [{
+				id: "10CEE84D781D975F"
+				item: { count: 1, id: "deeperdarker:heart_of_the_deep" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.2d
 		}
 		{
-			dependencies: [
-				"1CF461E339C58514"
-			]
+			dependencies: ["1CF461E339C58514"]
 			id: "4AB2835050268925"
-			rewards: [
-				{
-					id: "3BB6089F81F7FDE2"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1153BDD281F49A6C"
-					item: {
-						count: 1
-						id: "deeperdarker:reinforced_echo_shard"
-					}
-					type: "item"
-				}
-			]
-			x: 1.60d
-			y: -5.60d
+			rewards: [{
+				id: "3BB6089F81F7FDE2"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1153BDD281F49A6C"
+				item: { count: 1, id: "deeperdarker:reinforced_echo_shard" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: -5.6d
 		}
 		{
-			dependencies: [
-				"3F4F20914451A724"
-			]
+			dependencies: ["3F4F20914451A724"]
 			id: "465C1EF7C6DF3224"
 			rewards: [
 				{
@@ -250,9 +201,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6BA7DF410369588C"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -260,27 +212,21 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "17CDC90120DDA0C3"
-					item: {
-						count: 1
-						id: "deeperdarker:sonorous_staff"
-					}
-					type: "item"
-				}
-			]
-			x: -3.20d
-			y: -4.20d
+			tasks: [{
+				id: "17CDC90120DDA0C3"
+				item: { count: 1, id: "deeperdarker:sonorous_staff" }
+				type: "item"
+			}]
+			x: -3.2d
+			y: -4.2d
 		}
 		{
-			dependencies: [
-				"3F4F20914451A724"
-			]
+			dependencies: ["3F4F20914451A724"]
 			icon: {
 				id: "minecraft:reinforced_deepslate"
 			}
 			id: "5553CB39B925BA11"
+			progression_mode: "linear"
 			rewards: [
 				{
 					id: "64616AE9ACB31FE3"
@@ -295,20 +241,15 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "16592853599B00F9"
-					type: "checkmark"
-				}
-			]
-			x: 0.00d
-			y: -2.80d
-			progression_mode: "linear"
+			tasks: [{
+				id: "16592853599B00F9"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.8d
 		}
 		{
-			dependencies: [
-				"5553CB39B925BA11"
-			]
+			dependencies: ["5553CB39B925BA11"]
 			icon: {
 				id: "minecraft:reinforced_deepslate"
 			}
@@ -335,198 +276,143 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					dimension: "deeperdarker:otherside"
-					id: "3F0C6C69C7D5C218"
-					type: "dimension"
-				}
-			]
-			x: 0.00d
-			y: -1.40d
+			tasks: [{
+				dimension: "deeperdarker:otherside"
+				id: "3F0C6C69C7D5C218"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: -1.4d
 		}
 		{
-			dependencies: [
-				"726975922336CB9B"
-			]
+			dependencies: ["726975922336CB9B"]
 			icon: {
 				id: "deeperdarker:sculk_jaw"
 			}
 			id: "4CD27564537349B7"
-			rewards: [
-				{
-					id: "61514B79105DF41C"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "293E094811B9F2FE"
-					type: "checkmark"
-				}
-			]
-			x: 1.60d
-			y: -1.40d
 			progression_mode: "linear"
+			rewards: [{
+				id: "61514B79105DF41C"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "293E094811B9F2FE"
+				type: "checkmark"
+			}]
+			x: 1.6d
+			y: -1.4d
 		}
 		{
-			dependencies: [
-				"726975922336CB9B"
-			]
+			dependencies: ["726975922336CB9B"]
 			id: "6E04136A1EFE667C"
-			rewards: [
-				{
-					id: "51E384A90B91A557"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "19892C0E0FFACBF1"
-					item: {
-						count: 1
-						id: "deeperdarker:gleam_gel"
-					}
-					type: "item"
-				}
-			]
-			x: -3.20d
-			y: -1.40d
+			rewards: [{
+				id: "51E384A90B91A557"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "19892C0E0FFACBF1"
+				item: { count: 1, id: "deeperdarker:gleam_gel" }
+				type: "item"
+			}]
+			x: -3.2d
+			y: -1.4d
 		}
 		{
-			dependencies: [
-				"6E04136A1EFE667C"
-			]
+			dependencies: ["6E04136A1EFE667C"]
 			icon: {
 				id: "deeperdarker:sculk_snapper_spawn_egg"
 			}
 			id: "1226FEADD26F4412"
-			rewards: [
-				{
-					id: "695D1CDE6AF56A44"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "6FC73277DE56299D"
-					type: "checkmark"
-				}
-			]
-			x: -4.80d
-			y: 0.00d
 			progression_mode: "linear"
+			rewards: [{
+				id: "695D1CDE6AF56A44"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6FC73277DE56299D"
+				type: "checkmark"
+			}]
+			x: -4.8d
+			y: 0.0d
 		}
 		{
-			dependencies: [
-				"726975922336CB9B"
-			]
+			dependencies: ["726975922336CB9B"]
 			icon: {
 				id: "deeperdarker:echo_sapling"
 			}
 			id: "6CDCF04CA91D676E"
-			rewards: [
-				{
-					id: "3237BC5321AA3DB6"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					biome: "deeperdarker:echoing_forest"
-					id: "5D04EE358FBA9F46"
-					type: "biome"
-				}
-			]
-			x: -3.20d
-			y: 1.40d
+			rewards: [{
+				id: "3237BC5321AA3DB6"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				biome: "deeperdarker:echoing_forest"
+				id: "5D04EE358FBA9F46"
+				type: "biome"
+			}]
+			x: -3.2d
+			y: 1.4d
 		}
 		{
-			dependencies: [
-				"6CDCF04CA91D676E"
-			]
+			dependencies: ["6CDCF04CA91D676E"]
 			id: "7FEAD0EC3C40F3AF"
-			rewards: [
-				{
-					id: "37AF51DD207A23A1"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 6L
-					id: "7BCE1FEF417082DD"
-					item: {
-						count: 1
-						id: "deeperdarker:sculk_bone"
-					}
-					type: "item"
-				}
-			]
-			x: -4.80d
-			y: 2.80d
+			rewards: [{
+				id: "37AF51DD207A23A1"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				count: 6L
+				id: "7BCE1FEF417082DD"
+				item: { count: 1, id: "deeperdarker:sculk_bone" }
+				type: "item"
+			}]
+			x: -4.8d
+			y: 2.8d
 		}
 		{
-			dependencies: [
-				"726975922336CB9B"
-			]
+			dependencies: ["726975922336CB9B"]
 			icon: {
 				id: "deeperdarker:blooming_moss_block"
 			}
 			id: "5D0687F29811C312"
-			rewards: [
-				{
-					id: "3C80477887EB5750"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					biome: "deeperdarker:blooming_caverns"
-					id: "6BA563B9A1589970"
-					type: "biome"
-				}
-			]
-			x: 3.20d
-			y: 1.40d
+			rewards: [{
+				id: "3C80477887EB5750"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				biome: "deeperdarker:blooming_caverns"
+				id: "6BA563B9A1589970"
+				type: "biome"
+			}]
+			x: 3.2d
+			y: 1.4d
 		}
 		{
-			dependencies: [
-				"5D0687F29811C312"
-			]
+			dependencies: ["5D0687F29811C312"]
 			id: "3BE032526A0407AA"
-			rewards: [
-				{
-					id: "2B6CCAA26A3CE496"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "3D7E9D83B2BC90F4"
-					item: {
-						count: 1
-						id: "deeperdarker:resonarium"
-					}
-					type: "item"
-				}
-			]
-			x: 4.80d
-			y: 0.00d
+			rewards: [{
+				id: "2B6CCAA26A3CE496"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "3D7E9D83B2BC90F4"
+				item: { count: 1, id: "deeperdarker:resonarium" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 0.0d
 		}
 		{
-			dependencies: [
-				"3BE032526A0407AA"
-			]
+			dependencies: ["3BE032526A0407AA"]
 			icon: {
 				id: "deeperdarker:resonarium_chestplate"
 			}
@@ -543,9 +429,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6BC8184CCB346F25"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -553,26 +440,16 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "48F986490ED6204B"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(deeperdarker:resonarium_chestplate)item(deeperdarker:resonarium_helmet)item(deeperdarker:resonarium_leggings)item(deeperdarker:resonarium_boots)item(deeperdarker:resonarium_pickaxe)item(deeperdarker:resonarium_sword))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
-			x: 4.80d
-			y: 2.80d
+			tasks: [{
+				id: "48F986490ED6204B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(deeperdarker:resonarium_chestplate)item(deeperdarker:resonarium_helmet)item(deeperdarker:resonarium_leggings)item(deeperdarker:resonarium_boots)item(deeperdarker:resonarium_pickaxe)item(deeperdarker:resonarium_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 2.8d
 		}
 		{
-			dependencies: [
-				"726975922336CB9B"
-			]
+			dependencies: ["726975922336CB9B"]
 			icon: {
 				id: "deeperdarker:sculk_stone"
 			}
@@ -589,9 +466,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6BC07F21EF6ADA3B"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -599,40 +477,32 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					biome: "deeperdarker:deeplands"
-					id: "7A67742521880F05"
-					type: "biome"
-				}
-			]
-			x: -1.60d
-			y: 2.80d
+			tasks: [{
+				biome: "deeperdarker:deeplands"
+				id: "7A67742521880F05"
+				type: "biome"
+			}]
+			x: -1.6d
+			y: 2.8d
 		}
 		{
-			dependencies: [
-				"726975922336CB9B"
-			]
+			dependencies: ["726975922336CB9B"]
 			icon: {
 				id: "deeperdarker:gloomslate"
 			}
 			id: "722EF9F3C838B62C"
-			rewards: [
-				{
-					id: "10E22DDE39EAA694"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					biome: "deeperdarker:overcast_columns"
-					id: "3F81BC779DBB1EE3"
-					type: "biome"
-				}
-			]
-			x: 1.60d
-			y: 2.80d
+			rewards: [{
+				id: "10E22DDE39EAA694"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				biome: "deeperdarker:overcast_columns"
+				id: "3F81BC779DBB1EE3"
+				type: "biome"
+			}]
+			x: 1.6d
+			y: 2.8d
 		}
 		{
 			dependencies: [
@@ -658,9 +528,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B7A3CE5F3958B0D"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -668,46 +539,33 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					advancement: "deeperdarker:main/explore_otherside"
-					criterion: ""
-					id: "5993D4665011DE5A"
-					type: "advancement"
-				}
-			]
-			x: 1.60d
-			y: 4.20d
+			tasks: [{
+				advancement: "deeperdarker:main/explore_otherside"
+				criterion: ""
+				id: "5993D4665011DE5A"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 4.2d
 		}
 		{
-			dependencies: [
-				"7B63B9BF23791A80"
-			]
+			dependencies: ["7B63B9BF23791A80"]
 			id: "279E8ACBCB11D505"
-			rewards: [
-				{
-					id: "71B0A77961F73C66"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "409BFFC8DF3877F4"
-					item: {
-						count: 1
-						id: "deeperdarker:ancient_compass"
-					}
-					type: "item"
-				}
-			]
-			x: -1.60d
-			y: 4.20d
+			rewards: [{
+				id: "71B0A77961F73C66"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "409BFFC8DF3877F4"
+				item: { count: 1, id: "deeperdarker:ancient_compass" }
+				type: "item"
+			}]
+			x: -1.6d
+			y: 4.2d
 		}
 		{
-			dependencies: [
-				"279E8ACBCB11D505"
-			]
+			dependencies: ["279E8ACBCB11D505"]
 			icon: {
 				id: "deeperdarker:cut_sculk_stone"
 			}
@@ -734,72 +592,53 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					advancement: "deeperdarker:main/find_ancient_temple"
-					criterion: ""
-					id: "3A7B48C31817EF39"
-					type: "advancement"
-				}
-			]
-			x: -1.60d
-			y: 5.60d
+			tasks: [{
+				advancement: "deeperdarker:main/find_ancient_temple"
+				criterion: ""
+				id: "3A7B48C31817EF39"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 5.6d
 		}
 		{
-			dependencies: [
-				"5185D03241905E2B"
-			]
+			dependencies: ["5185D03241905E2B"]
 			icon: {
 				id: "deeperdarker:ancient_vase"
 			}
 			id: "56146070A390FB59"
-			rewards: [
-				{
-					id: "73000F1633A364C5"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "25208F0981A31799"
-					type: "checkmark"
-				}
-			]
-			x: -3.20d
-			y: 5.60d
 			progression_mode: "linear"
+			rewards: [{
+				id: "73000F1633A364C5"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "25208F0981A31799"
+				type: "checkmark"
+			}]
+			x: -3.2d
+			y: 5.6d
 		}
 		{
-			dependencies: [
-				"56146070A390FB59"
-			]
+			dependencies: ["56146070A390FB59"]
 			id: "414A3683B11045F0"
-			rewards: [
-				{
-					id: "14201128A6CE7FC5"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 2L
-					id: "40886E652FAFD652"
-					item: {
-						count: 1
-						id: "deeperdarker:soul_crystal"
-					}
-					type: "item"
-				}
-			]
-			x: -3.20d
-			y: 7.00d
+			rewards: [{
+				id: "14201128A6CE7FC5"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "40886E652FAFD652"
+				item: { count: 1, id: "deeperdarker:soul_crystal" }
+				type: "item"
+			}]
+			x: -3.2d
+			y: 7.0d
 		}
 		{
-			dependencies: [
-				"414A3683B11045F0"
-			]
+			dependencies: ["414A3683B11045F0"]
 			id: "2B6C36580CA49A6D"
 			rewards: [
 				{
@@ -813,9 +652,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6BEA7F970EAD7DD2"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -823,23 +663,16 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "423FC6F05E7D0B95"
-					item: {
-						count: 1
-						id: "deeperdarker:soul_elytra"
-					}
-					type: "item"
-				}
-			]
-			x: -4.80d
-			y: 7.00d
+			tasks: [{
+				id: "423FC6F05E7D0B95"
+				item: { count: 1, id: "deeperdarker:soul_elytra" }
+				type: "item"
+			}]
+			x: -4.8d
+			y: 7.0d
 		}
 		{
-			dependencies: [
-				"5185D03241905E2B"
-			]
+			dependencies: ["5185D03241905E2B"]
 			id: "67ED04AAA9849CE1"
 			rewards: [
 				{
@@ -853,9 +686,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6BC181248D49AF39"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -863,43 +697,29 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "79DA5E3237808BC5"
-					item: {
-						count: 1
-						id: "deeperdarker:sculk_transmitter"
-					}
-					type: "item"
-				}
-			]
-			x: 0.00d
-			y: 7.00d
+			tasks: [{
+				id: "79DA5E3237808BC5"
+				item: { count: 1, id: "deeperdarker:sculk_transmitter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.0d
 		}
 		{
-			dependencies: [
-				"32106553A5DFDB67"
-			]
+			dependencies: ["32106553A5DFDB67"]
 			id: "6F7E4A3DFFA3DF19"
-			rewards: [
-				{
-					id: "4F7F13FDB7A11B4C"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4B731C36EBDB2A9E"
-					item: {
-						count: 1
-						id: "deeperdarker:warden_upgrade_smithing_template"
-					}
-					type: "item"
-				}
-			]
-			x: 1.60d
-			y: -7.00d
+			rewards: [{
+				id: "4F7F13FDB7A11B4C"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4B731C36EBDB2A9E"
+				item: { count: 1, id: "deeperdarker:warden_upgrade_smithing_template" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -933,16 +753,14 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					advancement: "deeperdarker:main/warden_armor"
-					criterion: ""
-					id: "7D9E7F25FD2082EE"
-					type: "advancement"
-				}
-			]
-			x: 0.00d
-			y: 8.40d
+			tasks: [{
+				advancement: "deeperdarker:main/warden_armor"
+				criterion: ""
+				id: "7D9E7F25FD2082EE"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 8.4d
 		}
 		{
 			dependencies: [
@@ -990,25 +808,28 @@
 					xp_levels: 12
 				}
 				{
+					count: 4
 					id: "6C918F6FE3BBEF06"
 					item: {
-						count: 4
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6C01E354C517E16F"
 					item: {
-						count: 3
+						count: 1
 						id: "apotheosis:arcane_sands"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "6CE6E2C66F01E817"
 					item: {
-						count: 2
+						count: 1
 						id: "minecraft:echo_shard"
 					}
 					type: "item"
@@ -1016,14 +837,12 @@
 			]
 			shape: "octagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "6CB2FF8ED52D9551"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "6CB2FF8ED52D9551"
+				type: "checkmark"
+			}]
 			x: -0.95d
-			y: 10.50d
+			y: 10.5d
 		}
 		{
 			dependencies: [
@@ -1059,7 +878,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:nether_star"
+				id: "minecraft:diamond_block"
 			}
 			id: "6CF54665E7D49399"
 			min_required_dependencies: 27
@@ -1071,17 +890,19 @@
 					xp_levels: 15
 				}
 				{
+					count: 10
 					id: "6CA069024C355189"
 					item: {
-						count: 10
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "6CB2784D244E904E"
 					item: {
-						count: 2
+						count: 1
 						id: "apotheosis:godforged_pearl"
 					}
 					type: "item"
@@ -1103,14 +924,33 @@
 			]
 			shape: "octagon"
 			size: 1.6d
-			tasks: [
-				{
-					id: "6C4FBC78A7F1714A"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "6C4FBC78A7F1714A"
+				type: "checkmark"
+			}]
 			x: 0.95d
-			y: 10.50d
+			y: 10.5d
+		}
+		{
+			dependencies: ["6CF54665E7D49399"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "5F0F114F6E5E3215"
+			rewards: [{
+				id: "35915FD85035E546"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "7FB55883783D3D8D"
+				type: "checkmark"
+			}]
+			x: -7.8d
+			y: -8.4d
 		}
 	]
 }

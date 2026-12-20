@@ -12,65 +12,73 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [
-				"22E2E4CAE2E08266"
-			]
+			dependencies: ["22E2E4CAE2E08266"]
 			hide_dependency_lines: true
 			id: "2D658F9FFFC81681"
-			rewards: [
-				{
-					id: "1097BF0B6431B304"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "1097BF0B6431B304"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			tasks: [
 				{
 					count: 16L
 					id: "6C2597DABD0AC697"
-					item: {
-						count: 1
-						id: "netherexp:soul_slate"
-					}
+					item: { count: 1, id: "netherexp:soul_slate" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "45318B7E36CDEDC7"
-					item: {
-						count: 1
-						id: "netherexp:fossil_fuel"
-					}
+					item: { count: 1, id: "netherexp:fossil_fuel" }
 					type: "item"
 				}
 			]
-			x: 6.40d
-			y: -3.40d
+			x: 6.4d
+			y: -3.4d
 		}
 		{
-			dependencies: [
-				"2D658F9FFFC81681"
-			]
+			dependencies: ["2D658F9FFFC81681"]
 			icon: {
 				id: "netherexp:black_ice"
 			}
 			id: "34252ADBC8AECA04"
-			rewards: [
-				{
-					id: "1BD4FD89E1840239"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
+			rewards: [{
+				id: "1BD4FD89E1840239"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				biome: "netherexp:black_ice_glaciers"
+				id: "2F0AAF2ABC609F89"
+				type: "biome"
+			}]
+			x: 7.7d
+			y: -3.4d
+		}
+		{
+			dependencies: [
+				"2D658F9FFFC81681"
+				"34252ADBC8AECA04"
 			]
-			tasks: [
-				{
-					biome: "netherexp:black_ice_glaciers"
-					id: "2F0AAF2ABC609F89"
-					type: "biome"
-				}
-			]
-			x: 7.70d
-			y: -3.40d
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "6619E262CF18882E"
+			rewards: [{
+				id: "17F70F931C241D42"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "715FF120C415B0D9"
+				type: "checkmark"
+			}]
+			x: 3.4d
+			y: -3.4d
 		}
 	]
 }

@@ -1,28 +1,10 @@
 {
 	id: "6CF0073E44CE1176"
 	loot_size: 1
-	order_index: 77
+	order_index: 64
 	rewards: [
-		{
-			id: "6CEAB89327855031"
-			item: {
-				count: 1
-				id: "create:wand_of_symmetry"
-			}
-		}
-		{
-			id: "6C4D40402B7BFFF8"
-			item: {
-				count: 1
-				id: "create:extendo_grip"
-			}
-		}
-		{
-			id: "6C2ADD6A84EBDD2E"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:advanced_refill_upgrade"
-			}
-		}
+		{ id: "6CEAB89327855031", item: { count: 1, id: "create:wand_of_symmetry" } }
+		{ id: "6C4D40402B7BFFF8", item: { count: 1, id: "create:extendo_grip" } }
+		{ id: "6C2ADD6A84EBDD2E", item: { count: 1, id: "sophisticatedbackpacks:advanced_refill_upgrade" } }
 	]
 }

@@ -9,41 +9,287 @@
 	id: "6CFBB87ED662277F"
 	images: [ ]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "59AC470C00000001"
+			linked_quest: "50D9453706C43110"
+			shape: "gear"
+			size: 0.86d
+			x: -2.25d
+			y: -1.35d
+		}
+		{
+			id: "59AC470C00000002"
+			linked_quest: "54089363C5200EED"
+			shape: "gear"
+			size: 0.68d
+			x: -3.9d
+			y: -1.35d
+		}
+		{
+			id: "59AC470C00000003"
+			linked_quest: "1E1D9A1F991AE6BA"
+			shape: "diamond"
+			size: 0.86d
+			x: 2.25d
+			y: -1.35d
+		}
+		{
+			id: "59AC470C00000004"
+			linked_quest: "79038CAD48F25991"
+			shape: "diamond"
+			size: 0.68d
+			x: 3.9d
+			y: -1.35d
+		}
+		{
+			id: "59AC470C00000005"
+			linked_quest: "78C1A683DC873461"
+			shape: "pentagon"
+			size: 0.86d
+			x: -2.25d
+			y: 1.35d
+		}
+		{
+			id: "59AC470C00000006"
+			linked_quest: "70A34CEE7940B19A"
+			shape: "pentagon"
+			size: 0.68d
+			x: -3.9d
+			y: 1.35d
+		}
+		{
+			id: "59AC470C00000007"
+			linked_quest: "27C0286426454603"
+			shape: "circle"
+			size: 0.86d
+			x: 2.25d
+			y: 1.35d
+		}
+		{
+			id: "59AC470C00000008"
+			linked_quest: "758B4E5E3A25D5FA"
+			shape: "circle"
+			size: 0.68d
+			x: 3.9d
+			y: 1.35d
+		}
+		{
+			id: "59AC470C00000009"
+			linked_quest: "4CFC45FB5261927D"
+			shape: "gear"
+			size: 0.66d
+			x: -5.275d
+			y: -1.35d
+		}
+		{
+			id: "59AC470C0000000A"
+			linked_quest: "0FCA9B992F6FC084"
+			shape: "gear"
+			size: 0.725d
+			x: -5.95d
+			y: -2.875d
+		}
+		{
+			id: "59AC470C0000000B"
+			linked_quest: "697A75979171E953"
+			shape: "gear"
+			size: 0.56d
+			x: -5.95d
+			y: -4.12d
+		}
+		{
+			id: "59AC470C0000000C"
+			linked_quest: "590BEA63A109055A"
+			shape: "gear"
+			size: 0.725d
+			x: -3.2d
+			y: -2.875d
+		}
+		{
+			id: "59AC470C0000000D"
+			linked_quest: "2B44436B29916B6B"
+			shape: "gear"
+			size: 0.56d
+			x: -3.2d
+			y: -4.12d
+		}
+		{
+			id: "59AC470C0000000E"
+			linked_quest: "3D47712009E910D3"
+			shape: "diamond"
+			size: 0.725d
+			x: 3.2d
+			y: -2.875d
+		}
+		{
+			id: "59AC470C0000000F"
+			linked_quest: "3C791B7AEB776A05"
+			shape: "diamond"
+			size: 0.56d
+			x: 3.2d
+			y: -4.12d
+		}
+		{
+			id: "59AC470C00000010"
+			linked_quest: "5220B1E293FD36D1"
+			shape: "diamond"
+			size: 0.725d
+			x: 5.95d
+			y: -2.875d
+		}
+		{
+			id: "59AC470C00000011"
+			linked_quest: "39F681AE689F487D"
+			shape: "diamond"
+			size: 0.56d
+			x: 5.95d
+			y: -4.12d
+		}
+		{
+			id: "59AC470C00000012"
+			linked_quest: "4024D62A6C096BE5"
+			shape: "pentagon"
+			size: 0.725d
+			x: -5.95d
+			y: 2.85d
+		}
+		{
+			id: "59AC470C00000013"
+			linked_quest: "1530A5BFAEE97EC5"
+			shape: "pentagon"
+			size: 0.56d
+			x: -5.95d
+			y: 4.095d
+		}
+		{
+			id: "59AC470C00000014"
+			linked_quest: "38D6DE63325E6413"
+			shape: "pentagon"
+			size: 0.725d
+			x: -3.2d
+			y: 2.85d
+		}
+		{
+			id: "59AC470C00000015"
+			linked_quest: "22E2E4CAE2E08266"
+			shape: "pentagon"
+			size: 0.56d
+			x: -3.2d
+			y: 4.095d
+		}
+		{
+			id: "59AC470C00000016"
+			linked_quest: "7DF43C3B7EC4DCEB"
+			shape: "circle"
+			size: 0.725d
+			x: 3.2d
+			y: 2.85d
+		}
+		{
+			id: "59AC470C00000017"
+			linked_quest: "7758A35F7D22E0D7"
+			shape: "circle"
+			size: 0.56d
+			x: 3.2d
+			y: 4.095d
+		}
+		{
+			id: "59AC470C00000018"
+			linked_quest: "3B286A2EDF02A87D"
+			shape: "circle"
+			size: 0.725d
+			x: 5.95d
+			y: 2.85d
+		}
+		{
+			id: "59AC470C00000019"
+			linked_quest: "22FDBBD35DD48545"
+			shape: "circle"
+			size: 0.56d
+			x: 5.95d
+			y: 4.095d
+		}
+		{
+			id: "59AC470C0000001A"
+			linked_quest: "39788E00C780C660"
+			shape: "rsquare"
+			size: 0.74d
+			x: -1.325d
+			y: 2.85d
+		}
+		{
+			id: "59AC470C0000001B"
+			linked_quest: "4D9B72A89A37F41F"
+			shape: "rsquare"
+			size: 0.57d
+			x: -1.325d
+			y: 4.095d
+		}
+		{
+			id: "59AC470C0000001C"
+			linked_quest: "596C7E0902D9CEA2"
+			shape: "rsquare"
+			size: 0.74d
+			x: 0.0d
+			y: 2.85d
+		}
+		{
+			id: "59AC470C0000001D"
+			linked_quest: "3068EAB387B8E012"
+			shape: "rsquare"
+			size: 0.57d
+			x: 0.0d
+			y: 4.095d
+		}
+		{
+			id: "59AC470C0000001E"
+			linked_quest: "30283541435B3BDF"
+			shape: "rsquare"
+			size: 0.74d
+			x: 1.325d
+			y: 2.85d
+		}
+		{
+			id: "59AC470C0000001F"
+			linked_quest: "2D5125F1DDD2258F"
+			shape: "rsquare"
+			size: 0.57d
+			x: 1.325d
+			y: 4.095d
+		}
+	]
 	quests: [
 		{
-			dependencies: [
-				"690432595BA4EA4C"
-			]
+			dependencies: ["690432595BA4EA4C"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:experience_bottle"
 			}
 			id: "7AA742F8751DD8FB"
-			rewards: [
-				{
-					id: "312B92394AE27A41"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "771BA2D042E8ABDC"
-					type: "checkmark"
-				}
-			]
-			x: 4.50d
-			y: -0.00d
 			progression_mode: "linear"
+			rewards: [{
+				id: "312B92394AE27A41"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 0.775d
+			tasks: [{
+				id: "771BA2D042E8ABDC"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.5d
 		}
 		{
-			dependencies: [
-				"6331383D407D9072"
-			]
+			dependencies: ["6331383D407D9072"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:compass"
 			}
 			id: "7A2B533C6FB786D6"
+			progression_mode: "linear"
 			rewards: [
 				{
 					id: "253AD36A59B83CF3"
@@ -57,16 +303,37 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.3d
-			tasks: [
-				{
-					id: "1769379255F7A732"
-					type: "checkmark"
-				}
+			size: 1.05d
+			tasks: [{
+				id: "1769379255F7A732"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7AA742F8751DD8FB"
+				"7A2B533C6FB786D6"
 			]
-			x: 0.00d
-			y: -2.20d
-			progression_mode: "linear"
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "2ADB5AE2511925B2"
+			rewards: [{
+				id: "20FD4F335B3E1BF8"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "octagon"
+			size: 0.89d
+			tasks: [{
+				id: "452C3FB536805CF6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.05d
 		}
 	]
 }

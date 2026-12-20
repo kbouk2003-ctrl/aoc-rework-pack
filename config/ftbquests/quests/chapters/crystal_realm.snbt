@@ -7,18 +7,16 @@
 		id: "crystal_chronicles:rainbow_bismuth_crystal"
 	}
 	id: "776B67C2BC2A1C4E"
-	images: [
-		{
-			height: 8.70d
-			id: "4DD7E49DE03FC364"
-			image: "kubejs:textures/quest/crystal_chronicles_0.png"
-			order: -1
-			rotation: 0.0d
-			width: 3.43d
-			x: 4.50d
-			y: -3.51d
-		}
-	]
+	images: [{
+		height: 8.7d
+		id: "4DD7E49DE03FC364"
+		image: "kubejs:textures/quest/crystal_chronicles_0.png"
+		order: -1
+		rotation: 0.0d
+		width: 3.43d
+		x: 4.5d
+		y: -3.51d
+	}]
 	order_index: 6
 	quest_links: [ ]
 	quests: [
@@ -40,9 +38,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B6C96208366768B"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -50,44 +49,33 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					count: 12L
-					id: "1C43E1356E9691B2"
-					item: {
-						count: 1
-						id: "crystal_chronicles:portal_frame_block"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 12L
+				id: "1C43E1356E9691B2"
+				item: { count: 1, id: "crystal_chronicles:portal_frame_block" }
+				type: "item"
+			}]
 			x: 0.75d
-			y: -3.30d
+			y: -3.3d
 		}
 		{
-			dependencies: [
-				"3F84281F47298C38"
-			]
+			dependencies: ["3F84281F47298C38"]
 			icon: {
 				id: "minecraft:red_bed"
 			}
 			id: "7E4B5F7E5F2760E8"
-			rewards: [
-				{
-					id: "2081B3F0069B54F3"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "3A1C15191610CECA"
-					type: "checkmark"
-				}
-			]
-			x: 0.75d
-			y: -1.90d
 			progression_mode: "linear"
+			rewards: [{
+				id: "2081B3F0069B54F3"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3A1C15191610CECA"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: -1.9d
 		}
 		{
 			dependencies: [
@@ -120,166 +108,122 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					dimension: "crystal_chronicles:alpha"
-					id: "6E9E3C2022E7A2B3"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "crystal_chronicles:alpha"
+				id: "6E9E3C2022E7A2B3"
+				type: "dimension"
+			}]
 			x: 2.25d
-			y: -3.30d
+			y: -3.3d
 		}
 		{
-			dependencies: [
-				"3E43845815CA684C"
-			]
+			dependencies: ["3E43845815CA684C"]
 			icon: {
 				id: "crystal_chronicles:eye_block"
 			}
 			id: "6F1D55D3EC2C959D"
-			rewards: [
-				{
-					id: "666FB6B167C2659C"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					biome: "crystal_chronicles:flesh"
-					id: "42DA3EEDAD6BB279"
-					type: "biome"
-				}
-			]
+			rewards: [{
+				id: "666FB6B167C2659C"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				biome: "crystal_chronicles:flesh"
+				id: "42DA3EEDAD6BB279"
+				type: "biome"
+			}]
 			x: 3.75d
-			y: -6.10d
+			y: -6.1d
 		}
 		{
-			dependencies: [
-				"6F1D55D3EC2C959D"
-			]
+			dependencies: ["6F1D55D3EC2C959D"]
 			id: "24FE8512ABBC007D"
-			rewards: [
-				{
-					id: "1D013DA30B86204A"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "2DDC0034E63A31DB"
-					item: {
-						count: 1
-						id: "crystal_chronicles:player_sensor"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "1D013DA30B86204A"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2DDC0034E63A31DB"
+				item: { count: 1, id: "crystal_chronicles:player_sensor" }
+				type: "item"
+			}]
 			x: 5.25d
-			y: -6.10d
+			y: -6.1d
 		}
 		{
-			dependencies: [
-				"3E43845815CA684C"
-			]
+			dependencies: ["3E43845815CA684C"]
 			icon: {
 				id: "crystal_chronicles:holy_marble"
 			}
 			id: "33BDE101966C20F2"
-			rewards: [
-				{
-					id: "5714CD27079B05D9"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					biome: "crystal_chronicles:heavenly"
-					id: "2A5BC8236B02FD98"
-					type: "biome"
-				}
-			]
+			rewards: [{
+				id: "5714CD27079B05D9"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				biome: "crystal_chronicles:heavenly"
+				id: "2A5BC8236B02FD98"
+				type: "biome"
+			}]
 			x: 3.75d
-			y: -4.70d
+			y: -4.7d
 		}
 		{
-			dependencies: [
-				"3E43845815CA684C"
-			]
+			dependencies: ["3E43845815CA684C"]
 			icon: {
 				id: "crystal_chronicles:charged_thunderstone"
 			}
 			id: "7015F2CDC0CD0351"
-			rewards: [
-				{
-					id: "7BC7031411EF6E43"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					biome: "crystal_chronicles:thunder"
-					id: "65DDC0FB82135FFC"
-					type: "biome"
-				}
-			]
+			rewards: [{
+				id: "7BC7031411EF6E43"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				biome: "crystal_chronicles:thunder"
+				id: "65DDC0FB82135FFC"
+				type: "biome"
+			}]
 			x: 3.75d
-			y: -1.90d
+			y: -1.9d
 		}
 		{
-			dependencies: [
-				"3E43845815CA684C"
-			]
+			dependencies: ["3E43845815CA684C"]
 			icon: {
 				id: "crystal_chronicles:pumice"
 			}
 			id: "2B26145577D1CF7C"
-			rewards: [
-				{
-					id: "48FCFD5F828E7C73"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					biome: "crystal_chronicles:volcanic"
-					id: "6CA99B4547CF1F9C"
-					type: "biome"
-				}
-			]
+			rewards: [{
+				id: "48FCFD5F828E7C73"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				biome: "crystal_chronicles:volcanic"
+				id: "6CA99B4547CF1F9C"
+				type: "biome"
+			}]
 			x: 3.75d
-			y: -0.50d
+			y: -0.5d
 		}
 		{
-			dependencies: [
-				"2B26145577D1CF7C"
-			]
+			dependencies: ["2B26145577D1CF7C"]
 			id: "65A0E49613500648"
-			rewards: [
-				{
-					id: "331C31015572FB1C"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "6F42F13CD328CB5F"
-					item: {
-						count: 1
-						id: "crystal_chronicles:pyrite_chunk"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "331C31015572FB1C"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6F42F13CD328CB5F"
+				item: { count: 1, id: "crystal_chronicles:pyrite_chunk" }
+				type: "item"
+			}]
 			x: 5.25d
-			y: -0.50d
+			y: -0.5d
 		}
 		{
 			dependencies: [
@@ -292,7 +236,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:gold_block"
+				id: "minecraft:diamond_block"
 			}
 			id: "6C25CFDC7CBAFFBB"
 			progression_mode: "linear"
@@ -303,9 +247,10 @@
 					xp_levels: 20
 				}
 				{
+					count: 6
 					id: "6C10152F41089C62"
 					item: {
-						count: 6
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
@@ -329,14 +274,33 @@
 			]
 			shape: "octagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "6C563BB471383DDA"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "6C563BB471383DDA"
+				type: "checkmark"
+			}]
 			x: 5.17d
 			y: -1.78d
+		}
+		{
+			dependencies: ["6C25CFDC7CBAFFBB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "6931653233F498F4"
+			rewards: [{
+				id: "68439907E20FE63B"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "5E3D40E79CE0F882"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: -6.1d
 		}
 	]
 }

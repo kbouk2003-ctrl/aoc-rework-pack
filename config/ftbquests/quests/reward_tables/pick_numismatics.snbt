@@ -1,28 +1,10 @@
 {
 	id: "6CFAD7F20456B6F7"
 	loot_size: 1
-	order_index: 78
+	order_index: 65
 	rewards: [
-		{
-			id: "6CD4395BE4BEE83B"
-			item: {
-				count: 1
-				id: "artifacts:villager_hat"
-			}
-		}
-		{
-			id: "6CEB2494D2A1FF74"
-			item: {
-				count: 1
-				id: "numismatics:crown"
-			}
-		}
-		{
-			id: "6C717FCFC31C7712"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:magnet_upgrade"
-			}
-		}
+		{ id: "6CD4395BE4BEE83B", item: { count: 1, id: "artifacts:villager_hat" } }
+		{ id: "6CEB2494D2A1FF74", item: { count: 1, id: "numismatics:crown" } }
+		{ id: "6C717FCFC31C7712", item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" } }
 	]
 }

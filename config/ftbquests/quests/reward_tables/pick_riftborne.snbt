@@ -1,28 +1,10 @@
 {
 	id: "6CE6D151A90E82CD"
 	loot_size: 1
-	order_index: 75
+	order_index: 62
 	rewards: [
-		{
-			id: "6C7EEF1BDB601E12"
-			item: {
-				count: 1
-				id: "artifacts:crystal_heart"
-			}
-		}
-		{
-			id: "6C9C5A0362920CE4"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:stack_upgrade_tier_3"
-			}
-		}
-		{
-			id: "6C31B691D814A648"
-			item: {
-				count: 1
-				id: "artifacts:power_glove"
-			}
-		}
+		{ id: "6C7EEF1BDB601E12", item: { count: 1, id: "artifacts:crystal_heart" } }
+		{ id: "6C9C5A0362920CE4", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_3" } }
+		{ id: "6C31B691D814A648", item: { count: 1, id: "artifacts:power_glove" } }
 	]
 }

@@ -1,28 +1,10 @@
 {
 	id: "6C0FEBD53234B349"
 	loot_size: 1
-	order_index: 60
+	order_index: 47
 	rewards: [
-		{
-			id: "6C68744DD0009172"
-			item: {
-				count: 1
-				id: "artifacts:rooted_boots"
-			}
-		}
-		{
-			id: "6CCC1308365757A4"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:stack_upgrade_tier_2"
-			}
-		}
-		{
-			id: "6C8B0013EAC7EDA8"
-			item: {
-				count: 1
-				id: "artifacts:eternal_steak"
-			}
-		}
+		{ id: "6C68744DD0009172", item: { count: 1, id: "artifacts:rooted_boots" } }
+		{ id: "6CCC1308365757A4", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" } }
+		{ id: "6C8B0013EAC7EDA8", item: { count: 1, id: "artifacts:eternal_steak" } }
 	]
 }

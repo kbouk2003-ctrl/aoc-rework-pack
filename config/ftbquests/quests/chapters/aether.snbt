@@ -15,7 +15,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 10.14d
-			x: -5.80d
+			x: -5.8d
 			y: -0.21d
 		}
 		{
@@ -25,8 +25,18 @@
 			order: -1
 			rotation: 0.0d
 			width: 3.97d
-			x: 0.00d
+			x: 0.0d
 			y: 5.85d
+		}
+		{
+			height: 3.38d
+			id: "4E0A264C4CB2EE00"
+			image: "kubejs:textures/quest/img_aether_banner.png"
+			order: -1
+			rotation: 0.0d
+			width: 12.0d
+			x: -6.21d
+			y: -7.67d
 		}
 	]
 	order_index: 1
@@ -37,6 +47,7 @@
 				id: "minecraft:glowstone"
 			}
 			id: "70C7D853BB0E0997"
+			progression_mode: "linear"
 			rewards: [
 				{
 					id: "7FC598DF93C5C69E"
@@ -51,20 +62,15 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "627BADEE02C7FBA0"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "627BADEE02C7FBA0"
+				type: "checkmark"
+			}]
 			x: -9.42d
 			y: -1.08d
-			progression_mode: "linear"
 		}
 		{
-			dependencies: [
-				"70C7D853BB0E0997"
-			]
+			dependencies: ["70C7D853BB0E0997"]
 			icon: {
 				id: "aether:aether_grass_block"
 			}
@@ -81,9 +87,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B87E0017044F6EF"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -91,151 +98,106 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					advancement: "aether:enter_aether"
-					criterion: ""
-					id: "20E412B69307B808"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "aether:enter_aether"
+				criterion: ""
+				id: "20E412B69307B808"
+				type: "advancement"
+			}]
 			x: -7.97d
 			y: -1.08d
 		}
 		{
-			dependencies: [
-				"73C184BECE9C6CC0"
-			]
+			dependencies: ["73C184BECE9C6CC0"]
 			id: "123ADFD1CADBA148"
-			rewards: [
-				{
-					id: "3E65F560932B9C39"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "4E5EF7D9385E33A4"
-					item: {
-						count: 1
-						id: "aether:book_of_lore"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "3E65F560932B9C39"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4E5EF7D9385E33A4"
+				item: { count: 1, id: "aether:book_of_lore" }
+				type: "item"
+			}]
 			x: -6.52d
 			y: 1.08d
 		}
 		{
-			dependencies: [
-				"73C184BECE9C6CC0"
-			]
+			dependencies: ["73C184BECE9C6CC0"]
 			icon: {
 				id: "aether:phyg_spawn_egg"
 			}
 			id: "2EA31651732E4ABD"
-			rewards: [
-				{
-					id: "76C7C41CD7BDB4F1"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "574510935FC4C57C"
-					observe_type: 5
-					timer: 0L
-					to_observe: "aether:phyg"
-					type: "observation"
-				}
-			]
+			rewards: [{
+				id: "76C7C41CD7BDB4F1"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "574510935FC4C57C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "aether:phyg"
+				type: "observation"
+			}]
 			x: -9.42d
 			y: 1.08d
 		}
 		{
-			dependencies: [
-				"73C184BECE9C6CC0"
-			]
+			dependencies: ["73C184BECE9C6CC0"]
 			id: "655FDEB8184A0CD4"
-			rewards: [
-				{
-					id: "24B30E9069514BA2"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 2L
-					id: "6771DD0863B95631"
-					item: {
-						count: 1
-						id: "aether:cold_parachute"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "24B30E9069514BA2"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				count: 2L
+				id: "6771DD0863B95631"
+				item: { count: 1, id: "aether:cold_parachute" }
+				type: "item"
+			}]
 			x: -7.97d
 			y: 1.08d
 		}
 		{
-			dependencies: [
-				"73C184BECE9C6CC0"
-			]
+			dependencies: ["73C184BECE9C6CC0"]
 			id: "7069BE529CD4228E"
-			rewards: [
-				{
-					id: "1F3CA2B4595F2E80"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 8L
-					id: "7D5E9AD34EFE0262"
-					item: {
-						count: 1
-						id: "aether:ambrosium_shard"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "1F3CA2B4595F2E80"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "7D5E9AD34EFE0262"
+				item: { count: 1, id: "aether:ambrosium_shard" }
+				type: "item"
+			}]
 			x: -6.52d
 			y: -1.08d
 		}
 		{
-			dependencies: [
-				"7069BE529CD4228E"
-			]
+			dependencies: ["7069BE529CD4228E"]
 			id: "670D899C3A00238B"
-			rewards: [
-				{
-					id: "5432369BE6C9290B"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "16616EA1E539A111"
-					item: {
-						count: 1
-						id: "aether:zanite_gemstone"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "5432369BE6C9290B"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "16616EA1E539A111"
+				item: { count: 1, id: "aether:zanite_gemstone" }
+				type: "item"
+			}]
 			x: -5.08d
 			y: -1.08d
 		}
 		{
-			dependencies: [
-				"7069BE529CD4228E"
-			]
+			dependencies: ["7069BE529CD4228E"]
 			id: "7816E069CB896CCE"
 			rewards: [
 				{
@@ -249,9 +211,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B99FE03F12BF0C9"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -259,16 +222,11 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "7E905D92F96DD8D6"
-					item: {
-						count: 1
-						id: "aether:altar"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7E905D92F96DD8D6"
+				item: { count: 1, id: "aether:altar" }
+				type: "item"
+			}]
 			x: -6.52d
 			y: -2.43d
 		}
@@ -290,9 +248,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B651A254DDE74E8"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -300,79 +259,51 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "4C85F10C47030D79"
-					item: {
-						count: 1
-						id: "aether:enchanted_gravitite"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4C85F10C47030D79"
+				item: { count: 1, id: "aether:enchanted_gravitite" }
+				type: "item"
+			}]
 			x: -5.08d
 			y: -2.43d
 		}
 		{
-			dependencies: [
-				"7816E069CB896CCE"
-			]
+			dependencies: ["7816E069CB896CCE"]
 			id: "7DC8098AB354A0BD"
-			rewards: [
-				{
-					id: "1E71A3519DB77976"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "6F124D8AB1E217D6"
-					item: {
-						count: 1
-						id: "aether:incubator"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "1E71A3519DB77976"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6F124D8AB1E217D6"
+				item: { count: 1, id: "aether:incubator" }
+				type: "item"
+			}]
 			x: -7.97d
 			y: -2.43d
 		}
 		{
-			dependencies: [
-				"7DC8098AB354A0BD"
-			]
+			dependencies: ["7DC8098AB354A0BD"]
 			icon: {
 				id: "aether:blue_moa_egg"
 			}
 			id: "70C48DB158C36BD1"
-			rewards: [
-				{
-					id: "5DF190CEC8F2FA90"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "5DD1E4722367410C"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(aether:blue_moa_egg)item(aether:white_moa_egg)item(aether:black_moa_egg))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "5DF190CEC8F2FA90"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5DD1E4722367410C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(aether:blue_moa_egg)item(aether:white_moa_egg)item(aether:black_moa_egg))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: -9.42d
 			y: -2.43d
 		}
 		{
-			dependencies: [
-				"70C48DB158C36BD1"
-			]
+			dependencies: ["70C48DB158C36BD1"]
 			icon: {
 				id: "aether:blue_moa_egg"
 			}
@@ -389,9 +320,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B6C089FFE194FCF"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -399,46 +331,33 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					advancement: "aether:incubate_moa"
-					criterion: ""
-					id: "28409E845080222C"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "aether:incubate_moa"
+				criterion: ""
+				id: "28409E845080222C"
+				type: "advancement"
+			}]
 			x: -7.97d
 			y: -3.78d
 		}
 		{
-			dependencies: [
-				"6F5B79C7119F1382"
-			]
+			dependencies: ["6F5B79C7119F1382"]
 			id: "3E215DD35875C704"
-			rewards: [
-				{
-					id: "1EEA7D3DCA4FD076"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "257221774BBE290F"
-					item: {
-						count: 1
-						id: "deep_aether:moa_fodder"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "1EEA7D3DCA4FD076"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "257221774BBE290F"
+				item: { count: 1, id: "deep_aether:moa_fodder" }
+				type: "item"
+			}]
 			x: -6.52d
 			y: -3.78d
 		}
 		{
-			dependencies: [
-				"670D899C3A00238B"
-			]
+			dependencies: ["670D899C3A00238B"]
 			icon: {
 				id: "aether:bronze_dungeon_key"
 			}
@@ -455,9 +374,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B868AF88162B045"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -465,14 +385,12 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					advancement: "aether:bronze_dungeon"
-					criterion: ""
-					id: "296503B5FC12BA00"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "aether:bronze_dungeon"
+				criterion: ""
+				id: "296503B5FC12BA00"
+				type: "advancement"
+			}]
 			x: -3.63d
 			y: -1.08d
 		}
@@ -497,9 +415,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B689A6624096652"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -507,21 +426,17 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					advancement: "aether:silver_dungeon"
-					criterion: ""
-					id: "1F0B7763C0168367"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "aether:silver_dungeon"
+				criterion: ""
+				id: "1F0B7763C0168367"
+				type: "advancement"
+			}]
 			x: -2.17d
 			y: -2.43d
 		}
 		{
-			dependencies: [
-				"413E8CCED8D28D15"
-			]
+			dependencies: ["413E8CCED8D28D15"]
 			icon: {
 				id: "aether:gold_dungeon_key"
 			}
@@ -548,21 +463,17 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					advancement: "aether:gold_dungeon"
-					criterion: ""
-					id: "4D660F202E99D775"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "aether:gold_dungeon"
+				criterion: ""
+				id: "4D660F202E99D775"
+				type: "advancement"
+			}]
 			x: -3.63d
 			y: -3.78d
 		}
 		{
-			dependencies: [
-				"73C184BECE9C6CC0"
-			]
+			dependencies: ["73C184BECE9C6CC0"]
 			icon: {
 				id: "deep_aether:aercloud_grass_block"
 			}
@@ -579,9 +490,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6BA6729F79F9206B"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -589,99 +501,72 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					advancement: "deep_aether:explore_aether"
-					criterion: ""
-					id: "796195C4AE09C11C"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "deep_aether:explore_aether"
+				criterion: ""
+				id: "796195C4AE09C11C"
+				type: "advancement"
+			}]
 			x: -5.08d
 			y: 1.08d
 		}
 		{
-			dependencies: [
-				"1C4E8C8BB94A96ED"
-			]
+			dependencies: ["1C4E8C8BB94A96ED"]
 			id: "77A7F2D1CC8AAE5D"
-			rewards: [
-				{
-					id: "3F475A3856401C8A"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "5AB6C4188BC30A32"
-					item: {
-						count: 1
-						id: "deep_aether:skyjade"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "3F475A3856401C8A"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				count: 4L
+				id: "5AB6C4188BC30A32"
+				item: { count: 1, id: "deep_aether:skyjade" }
+				type: "item"
+			}]
 			x: -6.52d
 			y: 2.43d
 		}
 		{
-			dependencies: [
-				"77A7F2D1CC8AAE5D"
-			]
+			dependencies: ["77A7F2D1CC8AAE5D"]
 			id: "29A0059D0E9B3D06"
-			rewards: [
-				{
-					id: "2C5D8095688F0FB7"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "6E7C895392BF331B"
-					item: {
-						count: 1
-						id: "deep_aether:combiner"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "2C5D8095688F0FB7"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6E7C895392BF331B"
+				item: { count: 1, id: "deep_aether:combiner" }
+				type: "item"
+			}]
 			x: -5.08d
 			y: 2.43d
 		}
 		{
-			dependencies: [
-				"1C4E8C8BB94A96ED"
-			]
+			dependencies: ["1C4E8C8BB94A96ED"]
 			icon: {
 				id: "deep_aether:quail_spawn_egg"
 			}
 			id: "27F8EA1D334C241D"
-			rewards: [
-				{
-					id: "7012946F216B04E4"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1721F88FA610DBCB"
-					observe_type: 5
-					timer: 0L
-					to_observe: "deep_aether:quail"
-					type: "observation"
-				}
-			]
+			rewards: [{
+				id: "7012946F216B04E4"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1721F88FA610DBCB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "deep_aether:quail"
+				type: "observation"
+			}]
 			x: -3.63d
 			y: 2.43d
 		}
 		{
-			dependencies: [
-				"29A0059D0E9B3D06"
-			]
+			dependencies: ["29A0059D0E9B3D06"]
 			icon: {
 				id: "deep_aether:brass_dungeon_key"
 			}
@@ -698,9 +583,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B8456794414208A"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -708,14 +594,12 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					advancement: "deep_aether:brass_dungeon"
-					criterion: ""
-					id: "1F632D28957438B0"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "deep_aether:brass_dungeon"
+				criterion: ""
+				id: "1F632D28957438B0"
+				type: "advancement"
+			}]
 			x: -5.08d
 			y: 3.78d
 		}
@@ -745,7 +629,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:gold_block"
+				id: "minecraft:diamond_block"
 			}
 			id: "6CDB43151A7F7957"
 			min_required_dependencies: 18
@@ -757,25 +641,28 @@
 					xp_levels: 9
 				}
 				{
+					count: 3
 					id: "6CC4608BCBF24DD0"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6C2E1F52B7722851"
 					item: {
-						count: 3
+						count: 1
 						id: "apotheosis:luminous_crystal_shard"
 					}
 					type: "item"
 				}
 				{
+					count: 4
 					id: "6C427B2F6E060A6C"
 					item: {
-						count: 4
+						count: 1
 						id: "minecraft:golden_apple"
 					}
 					type: "item"
@@ -783,14 +670,12 @@
 			]
 			shape: "octagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "6C689E42D9311F58"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "6C689E42D9311F58"
+				type: "checkmark"
+			}]
 			x: -2.25d
-			y: 3.70d
+			y: 3.7d
 		}
 		{
 			dependencies: [
@@ -839,7 +724,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:nether_star"
+				id: "minecraft:diamond_block"
 			}
 			id: "6CDCA5C414E5B2F8"
 			min_required_dependencies: 38
@@ -851,25 +736,28 @@
 					xp_levels: 12
 				}
 				{
+					count: 8
 					id: "6CEE0A7371EB46BF"
 					item: {
-						count: 8
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6C5E5DF483F2231F"
 					item: {
-						count: 3
+						count: 1
 						id: "apotheosis:arcane_sands"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "6C8119C257032B73"
 					item: {
-						count: 2
+						count: 1
 						id: "minecraft:echo_shard"
 					}
 					type: "item"
@@ -883,14 +771,36 @@
 			]
 			shape: "octagon"
 			size: 1.6d
-			tasks: [
-				{
-					id: "6C9C602DB67A0332"
-					type: "checkmark"
-				}
+			tasks: [{
+				id: "6C9C602DB67A0332"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"6CDB43151A7F7957"
+				"6CDCA5C414E5B2F8"
 			]
-			x: 0.00d
-			y: 6.00d
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "4A96B64558D5FBCF"
+			rewards: [{
+				id: "5DB540C9B916735A"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "25EF62735FD73AEE"
+				type: "checkmark"
+			}]
+			x: -12.42d
+			y: -3.78d
 		}
 	]
 }

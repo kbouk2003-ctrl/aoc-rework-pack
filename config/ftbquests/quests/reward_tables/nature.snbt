@@ -3,15 +3,78 @@
 	loot_size: 1
 	order_index: 4
 	rewards: [
-		{ count: 16, id: "6B99D14313649C9E", item: { count: 1, id: "minecraft:bone_meal" } }
-		{ count: 8, id: "6B29D21DC326E865", item: { count: 1, id: "minecraft:honeycomb" } }
-		{ count: 4, id: "6B2C8F08410E686D", item: { count: 1, id: "minecraft:honey_bottle" } }
-		{ count: 4, id: "6BC762446015D7B0", item: { count: 1, id: "minecraft:golden_carrot" } }
-		{ count: 2, id: "6B9F27443D4AB34E", item: { count: 1, id: "minecraft:lead" } }
-		{ count: 1, id: "6B84E2DFE499E484", item: { count: 1, id: "minecraft:name_tag" } }
-		{ count: 24, id: "6BBCA7A4C9455A1F", item: { count: 1, id: "minecraft:clay_ball" } }
-		{ count: 4, id: "6BF4384F538693A8", item: { count: 1, id: "farmersdelight:rich_soil" } }
-		{ count: 8, id: "6BD4CC1FAA141D4C", item: { count: 1, id: "tide:bait" } }
-		{ count: 2, id: "6B647D6D4EB615F3", item: { count: 1, id: "productivebees:honey_treat" } }
+		{
+			count: 16
+			id: "6B99D14313649C9E"
+			item: {
+				count: 1
+				id: "minecraft:bone_meal"
+			}
+		}
+		{
+			count: 8
+			id: "6B29D21DC326E865"
+			item: {
+				count: 1
+				id: "minecraft:honeycomb"
+			}
+		}
+		{
+			count: 4
+			id: "6B2C8F08410E686D"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+		}
+		{
+			count: 4
+			id: "6BC762446015D7B0"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+		}
+		{
+			count: 2
+			id: "6B9F27443D4AB34E"
+			item: {
+				count: 1
+				id: "minecraft:lead"
+			}
+		}
+		{ id: "6B84E2DFE499E484", item: { count: 1, id: "minecraft:name_tag" } }
+		{
+			count: 24
+			id: "6BBCA7A4C9455A1F"
+			item: {
+				count: 1
+				id: "minecraft:clay_ball"
+			}
+		}
+		{
+			count: 4
+			id: "6BF4384F538693A8"
+			item: {
+				count: 1
+				id: "farmersdelight:rich_soil"
+			}
+		}
+		{
+			count: 8
+			id: "6BD4CC1FAA141D4C"
+			item: {
+				count: 1
+				id: "tide:bait"
+			}
+		}
+		{
+			count: 2
+			id: "6B647D6D4EB615F3"
+			item: {
+				count: 1
+				id: "productivebees:honey_treat"
+			}
+		}
 	]
 }

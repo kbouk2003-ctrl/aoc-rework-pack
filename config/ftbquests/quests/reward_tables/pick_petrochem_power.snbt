@@ -1,28 +1,10 @@
 {
 	id: "6CA741C95917A7D9"
 	loot_size: 1
-	order_index: 30
+	order_index: 16
 	rewards: [
-		{
-			id: "6C986965D9DF0A92"
-			item: {
-				count: 1
-				id: "artifacts:fire_gauntlet"
-			}
-		}
-		{
-			id: "6CEC716B65E50C67"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:stack_upgrade_tier_2"
-			}
-		}
-		{
-			id: "6CD7EADA1B907333"
-			item: {
-				count: 1
-				id: "sophisticatedstorage:stack_upgrade_tier_3"
-			}
-		}
+		{ id: "6C986965D9DF0A92", item: { count: 1, id: "artifacts:fire_gauntlet" } }
+		{ id: "6CEC716B65E50C67", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" } }
+		{ id: "6CD7EADA1B907333", item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_3" } }
 	]
 }

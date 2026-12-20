@@ -1,28 +1,10 @@
 {
 	id: "6C03EE387DFE3B35"
 	loot_size: 1
-	order_index: 46
+	order_index: 32
 	rewards: [
-		{
-			id: "6C47BF7BF007605B"
-			item: {
-				count: 1
-				id: "artifacts:umbrella"
-			}
-		}
-		{
-			id: "6C8A3E3C4A3E4D06"
-			item: {
-				count: 1
-				id: "create:linked_controller"
-			}
-		}
-		{
-			id: "6C3F17BDCBDA30B5"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:stack_upgrade_tier_1"
-			}
-		}
+		{ id: "6C47BF7BF007605B", item: { count: 1, id: "artifacts:umbrella" } }
+		{ id: "6C8A3E3C4A3E4D06", item: { count: 1, id: "create:linked_controller" } }
+		{ id: "6C3F17BDCBDA30B5", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" } }
 	]
 }

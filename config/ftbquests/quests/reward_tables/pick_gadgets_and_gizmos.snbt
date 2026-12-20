@@ -1,28 +1,10 @@
 {
 	id: "6C3B706AC8658917"
 	loot_size: 1
-	order_index: 28
+	order_index: 14
 	rewards: [
-		{
-			id: "6C2628CEB9BF75BB"
-			item: {
-				count: 1
-				id: "create:extendo_grip"
-			}
-		}
-		{
-			id: "6CBE68E50A23E9E2"
-			item: {
-				count: 1
-				id: "artifacts:pocket_piston"
-			}
-		}
-		{
-			id: "6C26DD6A1511B79F"
-			item: {
-				count: 1
-				id: "artifacts:cloud_in_a_bottle"
-			}
-		}
+		{ id: "6C2628CEB9BF75BB", item: { count: 1, id: "create:extendo_grip" } }
+		{ id: "6CBE68E50A23E9E2", item: { count: 1, id: "artifacts:pocket_piston" } }
+		{ id: "6C26DD6A1511B79F", item: { count: 1, id: "artifacts:cloud_in_a_bottle" } }
 	]
 }

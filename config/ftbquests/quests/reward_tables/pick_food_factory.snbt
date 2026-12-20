@@ -1,28 +1,10 @@
 {
 	id: "6CF1A05A1F40EE6B"
 	loot_size: 1
-	order_index: 64
+	order_index: 51
 	rewards: [
-		{
-			id: "6CACF13DC2AC1510"
-			item: {
-				count: 1
-				id: "artifacts:onion_ring"
-			}
-		}
-		{
-			id: "6C931EF95FE93D28"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:feeding_upgrade"
-			}
-		}
-		{
-			id: "6C645E861382BAB1"
-			item: {
-				count: 1
-				id: "artifacts:kitty_slippers"
-			}
-		}
+		{ id: "6CACF13DC2AC1510", item: { count: 1, id: "artifacts:onion_ring" } }
+		{ id: "6C931EF95FE93D28", item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" } }
+		{ id: "6C645E861382BAB1", item: { count: 1, id: "artifacts:kitty_slippers" } }
 	]
 }

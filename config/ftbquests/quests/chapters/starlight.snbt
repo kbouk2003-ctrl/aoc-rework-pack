@@ -25,6 +25,7 @@
 				"2C47A036AF85B9DC"
 				"535D873834CB41E9"
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "eternal_starlight:chiseled_voidstone"
 			}
@@ -52,8 +53,8 @@
 				}
 				{
 					command: "/advancement grant @a only arcanecreation:starlight_access"
-					elevate_perms: true
 					id: "7293059997205543"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -61,20 +62,16 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "6CD2457DC7CB5235"
-					structure: "#eternal_starlight:portal_ruins"
-					type: "structure"
-				}
-			]
-			x: -2.40d
-			y: -0.70d
+			tasks: [{
+				id: "6CD2457DC7CB5235"
+				structure: "#eternal_starlight:portal_ruins"
+				type: "structure"
+			}]
+			x: -2.4d
+			y: -0.7d
 		}
 		{
-			dependencies: [
-				"695A2FF15AA71E50"
-			]
+			dependencies: ["695A2FF15AA71E50"]
 			id: "7DA4180E1CB23C41"
 			rewards: [
 				{
@@ -88,9 +85,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6B6F1D107200A6B3"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -98,51 +96,38 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					id: "4BCE9D0CA8F2DC78"
-					item: {
-						count: 1
-						id: "eternal_starlight:orb_of_prophecy"
-					}
-					type: "item"
-				}
-			]
-			x: -0.80d
-			y: -0.70d
+			tasks: [{
+				id: "4BCE9D0CA8F2DC78"
+				item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }
+				type: "item"
+			}]
+			x: -0.8d
+			y: -0.7d
 		}
 		{
-			dependencies: [
-				"695A2FF15AA71E50"
-			]
+			dependencies: ["695A2FF15AA71E50"]
 			hide_dependency_lines: true
 			icon: {
 				id: "eternal_starlight:book"
 			}
 			id: "6C2976FEA8E5599D"
 			optional: true
-			rewards: [
-				{
-					id: "27852CA0D23067AA"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					advancement: "eternal_starlight:challenge_gatekeeper"
-					criterion: ""
-					id: "4D68E200CCCD3FCC"
-					type: "advancement"
-				}
-			]
-			x: -0.80d
-			y: 0.70d
+			rewards: [{
+				id: "27852CA0D23067AA"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "eternal_starlight:challenge_gatekeeper"
+				criterion: ""
+				id: "4D68E200CCCD3FCC"
+				type: "advancement"
+			}]
+			x: -0.8d
+			y: 0.7d
 		}
 		{
-			dependencies: [
-				"7DA4180E1CB23C41"
-			]
+			dependencies: ["7DA4180E1CB23C41"]
 			icon: {
 				id: "eternal_starlight:chiseled_voidstone"
 			}
@@ -159,9 +144,10 @@
 					type: "random"
 				}
 				{
+					count: 3
 					id: "6BC00DCE5CD4DA28"
 					item: {
-						count: 3
+						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
@@ -169,46 +155,33 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [
-				{
-					advancement: "eternal_starlight:enter_starlight"
-					criterion: ""
-					id: "10E920105647653A"
-					type: "advancement"
-				}
-			]
-			x: 0.80d
-			y: -0.70d
+			tasks: [{
+				advancement: "eternal_starlight:enter_starlight"
+				criterion: ""
+				id: "10E920105647653A"
+				type: "advancement"
+			}]
+			x: 0.8d
+			y: -0.7d
 		}
 		{
-			dependencies: [
-				"1E9A82EC578E243A"
-			]
+			dependencies: ["1E9A82EC578E243A"]
 			id: "11F686528E90AB21"
-			rewards: [
-				{
-					id: "2B518EBA0B586E2D"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "53D3AF41937B8FD2"
-					item: {
-						count: 1
-						id: "eternal_starlight:deepsilver_ingot"
-					}
-					type: "item"
-				}
-			]
-			x: 0.80d
-			y: 0.70d
+			rewards: [{
+				id: "2B518EBA0B586E2D"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "53D3AF41937B8FD2"
+				item: { count: 1, id: "eternal_starlight:deepsilver_ingot" }
+				type: "item"
+			}]
+			x: 0.8d
+			y: 0.7d
 		}
 		{
-			dependencies: [
-				"1E9A82EC578E243A"
-			]
+			dependencies: ["1E9A82EC578E243A"]
 			icon: {
 				id: "irons_spellbooks:eldritch_manuscript"
 			}
@@ -235,16 +208,42 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					advancement: "aoc:npc/met_maelis"
-					criterion: ""
-					id: "2E8F8F98F9627B26"
-					type: "advancement"
-				}
+			tasks: [{
+				advancement: "aoc:npc/met_maelis"
+				criterion: ""
+				id: "2E8F8F98F9627B26"
+				type: "advancement"
+			}]
+			x: 2.4d
+			y: -0.7d
+		}
+		{
+			dependencies: [
+				"695A2FF15AA71E50"
+				"7DA4180E1CB23C41"
+				"6C2976FEA8E5599D"
+				"1E9A82EC578E243A"
+				"11F686528E90AB21"
+				"354F28D7F8C93B01"
 			]
-			x: 2.40d
-			y: -0.70d
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "400E26950E1DBD95"
+			rewards: [{
+				id: "737AA4B4F03B8333"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "28D854AE7A9AFC47"
+				type: "checkmark"
+			}]
+			x: -5.4d
+			y: -0.7d
 		}
 	]
 }

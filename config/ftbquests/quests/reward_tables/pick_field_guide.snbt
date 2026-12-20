@@ -1,28 +1,10 @@
 {
 	id: "6C28727952B83D04"
 	loot_size: 1
-	order_index: 55
+	order_index: 41
 	rewards: [
-		{
-			id: "6C782F5DD8F47AC7"
-			item: {
-				count: 1
-				id: "artifacts:plastic_drinking_hat"
-			}
-		}
-		{
-			id: "6C4FF9D3FE02CA63"
-			item: {
-				count: 1
-				id: "artifacts:kitty_slippers"
-			}
-		}
-		{
-			id: "6CC75F13E1F3C8A4"
-			item: {
-				count: 1
-				id: "artifacts:villager_hat"
-			}
-		}
+		{ id: "6C782F5DD8F47AC7", item: { count: 1, id: "artifacts:plastic_drinking_hat" } }
+		{ id: "6C4FF9D3FE02CA63", item: { count: 1, id: "artifacts:kitty_slippers" } }
+		{ id: "6CC75F13E1F3C8A4", item: { count: 1, id: "artifacts:villager_hat" } }
 	]
 }

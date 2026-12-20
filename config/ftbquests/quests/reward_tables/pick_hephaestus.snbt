@@ -1,28 +1,10 @@
 {
 	id: "6C6D115633FF7226"
 	loot_size: 1
-	order_index: 29
+	order_index: 15
 	rewards: [
-		{
-			id: "6C452350ACAF3A94"
-			item: {
-				count: 1
-				id: "artifacts:pickaxe_heater"
-			}
-		}
-		{
-			id: "6C004EE572968AF7"
-			item: {
-				count: 1
-				id: "artifacts:digging_claws"
-			}
-		}
-		{
-			id: "6CA7C66C5AC071C6"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:smelting_upgrade"
-			}
-		}
+		{ id: "6C452350ACAF3A94", item: { count: 1, id: "artifacts:pickaxe_heater" } }
+		{ id: "6C004EE572968AF7", item: { count: 1, id: "artifacts:digging_claws" } }
+		{ id: "6CA7C66C5AC071C6", item: { count: 1, id: "sophisticatedbackpacks:smelting_upgrade" } }
 	]
 }

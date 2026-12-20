@@ -1,28 +1,10 @@
 {
 	id: "6C8151A4E2B1C070"
 	loot_size: 1
-	order_index: 68
+	order_index: 55
 	rewards: [
-		{
-			id: "6C3CFD13569BF90B"
-			item: {
-				count: 1
-				id: "artifacts:cross_necklace"
-			}
-		}
-		{
-			id: "6C7B2EE3B94EC848"
-			item: {
-				count: 1
-				id: "artifacts:lucky_scarf"
-			}
-		}
-		{
-			id: "6CE42CA6EB7A9EAC"
-			item: {
-				count: 1
-				id: "artifacts:obsidian_skull"
-			}
-		}
+		{ id: "6C3CFD13569BF90B", item: { count: 1, id: "artifacts:cross_necklace" } }
+		{ id: "6C7B2EE3B94EC848", item: { count: 1, id: "artifacts:lucky_scarf" } }
+		{ id: "6CE42CA6EB7A9EAC", item: { count: 1, id: "artifacts:obsidian_skull" } }
 	]
 }

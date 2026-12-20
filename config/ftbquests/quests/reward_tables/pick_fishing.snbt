@@ -1,28 +1,10 @@
 {
 	id: "6C145263A8EE3A33"
 	loot_size: 1
-	order_index: 57
+	order_index: 44
 	rewards: [
-		{
-			id: "6C438D2EFEE7402C"
-			item: {
-				count: 1
-				id: "artifacts:anglers_hat"
-			}
-		}
-		{
-			id: "6C79A79CE4E4EB46"
-			item: {
-				count: 1
-				id: "artifacts:flippers"
-			}
-		}
-		{
-			id: "6C3312B3C690DB82"
-			item: {
-				count: 1
-				id: "artifacts:charm_of_sinking"
-			}
-		}
+		{ id: "6C438D2EFEE7402C", item: { count: 1, id: "artifacts:anglers_hat" } }
+		{ id: "6C79A79CE4E4EB46", item: { count: 1, id: "artifacts:flippers" } }
+		{ id: "6C3312B3C690DB82", item: { count: 1, id: "artifacts:charm_of_sinking" } }
 	]
 }

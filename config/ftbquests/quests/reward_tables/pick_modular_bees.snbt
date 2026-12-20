@@ -1,28 +1,10 @@
 {
 	id: "6CE900786D928E42"
 	loot_size: 1
-	order_index: 61
+	order_index: 48
 	rewards: [
-		{
-			id: "6C76773F0F405C5B"
-			item: {
-				count: 1
-				id: "artifacts:rooted_boots"
-			}
-		}
-		{
-			id: "6CD386E0FDAE94F6"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:stack_upgrade_tier_1"
-			}
-		}
-		{
-			id: "6C0998B7207F17C9"
-			item: {
-				count: 1
-				id: "sophisticatedstorage:stack_upgrade_tier_2"
-			}
-		}
+		{ id: "6C76773F0F405C5B", item: { count: 1, id: "artifacts:rooted_boots" } }
+		{ id: "6CD386E0FDAE94F6", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" } }
+		{ id: "6C0998B7207F17C9", item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_2" } }
 	]
 }

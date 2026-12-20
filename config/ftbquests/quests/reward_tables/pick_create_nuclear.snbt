@@ -1,28 +1,10 @@
 {
 	id: "6C855733F78C4454"
 	loot_size: 1
-	order_index: 34
+	order_index: 20
 	rewards: [
-		{
-			id: "6CA23F9D9C644D4A"
-			item: {
-				count: 1
-				id: "artifacts:antidote_vessel"
-			}
-		}
-		{
-			id: "6C1DED841712E748"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:stack_upgrade_tier_2"
-			}
-		}
-		{
-			id: "6CD7959AC35BFAF4"
-			item: {
-				count: 1
-				id: "irons_spellbooks:upgrade_orb"
-			}
-		}
+		{ id: "6CA23F9D9C644D4A", item: { count: 1, id: "artifacts:antidote_vessel" } }
+		{ id: "6C1DED841712E748", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" } }
+		{ id: "6CD7959AC35BFAF4", item: { count: 1, id: "irons_spellbooks:upgrade_orb" } }
 	]
 }

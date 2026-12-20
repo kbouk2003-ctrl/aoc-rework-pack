@@ -1,28 +1,10 @@
 {
 	id: "6C0CF68D9AF36C9C"
 	loot_size: 1
-	order_index: 63
+	order_index: 50
 	rewards: [
-		{
-			id: "6C2CB4E4AD9E3363"
-			item: {
-				count: 1
-				id: "artifacts:lucky_scarf"
-			}
-		}
-		{
-			id: "6CE86F7D1DA62A36"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:advanced_feeding_upgrade"
-			}
-		}
-		{
-			id: "6C92A0A78318BD58"
-			item: {
-				count: 1
-				id: "artifacts:onion_ring"
-			}
-		}
+		{ id: "6C2CB4E4AD9E3363", item: { count: 1, id: "artifacts:lucky_scarf" } }
+		{ id: "6CE86F7D1DA62A36", item: { count: 1, id: "sophisticatedbackpacks:advanced_feeding_upgrade" } }
+		{ id: "6C92A0A78318BD58", item: { count: 1, id: "artifacts:onion_ring" } }
 	]
 }

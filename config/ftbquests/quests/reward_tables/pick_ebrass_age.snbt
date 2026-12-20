@@ -1,28 +1,10 @@
 {
 	id: "6C5F83FCE0492BD8"
 	loot_size: 1
-	order_index: 24
+	order_index: 10
 	rewards: [
-		{
-			id: "6C545911E3549B5F"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:magnet_upgrade"
-			}
-		}
-		{
-			id: "6CC83DFA794A64FE"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:stack_upgrade_tier_1"
-			}
-		}
-		{
-			id: "6C0039378017C78C"
-			item: {
-				count: 1
-				id: "create:extendo_grip"
-			}
-		}
+		{ id: "6C545911E3549B5F", item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" } }
+		{ id: "6CC83DFA794A64FE", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" } }
+		{ id: "6C0039378017C78C", item: { count: 1, id: "create:extendo_grip" } }
 	]
 }

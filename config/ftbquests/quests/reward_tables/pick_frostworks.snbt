@@ -1,28 +1,10 @@
 {
 	id: "6CA158C470BA54E3"
 	loot_size: 1
-	order_index: 36
+	order_index: 22
 	rewards: [
-		{
-			id: "6CA35152D011CE1F"
-			item: {
-				count: 1
-				id: "artifacts:snowshoes"
-			}
-		}
-		{
-			id: "6C15ED0CB94B5328"
-			item: {
-				count: 1
-				id: "artifacts:steadfast_spikes"
-			}
-		}
-		{
-			id: "6C82B03B15CAEDA5"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:stack_upgrade_tier_2"
-			}
-		}
+		{ id: "6CA35152D011CE1F", item: { count: 1, id: "artifacts:snowshoes" } }
+		{ id: "6C15ED0CB94B5328", item: { count: 1, id: "artifacts:steadfast_spikes" } }
+		{ id: "6C82B03B15CAEDA5", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" } }
 	]
 }

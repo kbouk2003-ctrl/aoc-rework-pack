@@ -1,28 +1,10 @@
 {
 	id: "6CA6F6E3F7EEACAF"
 	loot_size: 1
-	order_index: 70
+	order_index: 57
 	rewards: [
-		{
-			id: "6C22892B8476EB2E"
-			item: {
-				count: 1
-				id: "soulscraft_tarnished_legacy:soul_in_a_bottle"
-			}
-		}
-		{
-			id: "6C00074961C67D3C"
-			item: {
-				count: 1
-				id: "artifacts:crystal_heart"
-			}
-		}
-		{
-			id: "6C203FFB1CDB6BBC"
-			item: {
-				count: 1
-				id: "apotheosis:potion_charm"
-			}
-		}
+		{ id: "6C22892B8476EB2E", item: { count: 1, id: "soulscraft_tarnished_legacy:soul_in_a_bottle" } }
+		{ id: "6C00074961C67D3C", item: { count: 1, id: "artifacts:crystal_heart" } }
+		{ id: "6C203FFB1CDB6BBC", item: { count: 1, id: "apotheosis:potion_charm" } }
 	]
 }

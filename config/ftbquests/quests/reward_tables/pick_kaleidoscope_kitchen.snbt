@@ -1,28 +1,10 @@
 {
 	id: "6C46CEB01B4B0F6A"
 	loot_size: 1
-	order_index: 58
+	order_index: 45
 	rewards: [
-		{
-			id: "6C42564E71A24CF2"
-			item: {
-				count: 1
-				id: "artifacts:antidote_vessel"
-			}
-		}
-		{
-			id: "6CBF56141FF4F702"
-			item: {
-				count: 1
-				id: "artifacts:onion_ring"
-			}
-		}
-		{
-			id: "6C1AAF2AA7D267A2"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:feeding_upgrade"
-			}
-		}
+		{ id: "6C42564E71A24CF2", item: { count: 1, id: "artifacts:antidote_vessel" } }
+		{ id: "6CBF56141FF4F702", item: { count: 1, id: "artifacts:onion_ring" } }
+		{ id: "6C1AAF2AA7D267A2", item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" } }
 	]
 }

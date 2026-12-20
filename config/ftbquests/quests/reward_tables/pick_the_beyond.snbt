@@ -1,28 +1,10 @@
 {
 	id: "6C59EF613F3F0166"
 	loot_size: 1
-	order_index: 74
+	order_index: 61
 	rewards: [
-		{
-			id: "6C9F12937F77722C"
-			item: {
-				count: 1
-				id: "artifacts:cloud_in_a_bottle"
-			}
-		}
-		{
-			id: "6CE87B5ABC818A21"
-			item: {
-				count: 1
-				id: "irons_spellbooks:upgrade_orb"
-			}
-		}
-		{
-			id: "6CF856934E40CF33"
-			item: {
-				count: 1
-				id: "artifacts:withered_bracelet"
-			}
-		}
+		{ id: "6C9F12937F77722C", item: { count: 1, id: "artifacts:cloud_in_a_bottle" } }
+		{ id: "6CE87B5ABC818A21", item: { count: 1, id: "irons_spellbooks:upgrade_orb" } }
+		{ id: "6CF856934E40CF33", item: { count: 1, id: "artifacts:withered_bracelet" } }
 	]
 }

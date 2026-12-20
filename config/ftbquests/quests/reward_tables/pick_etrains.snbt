@@ -1,28 +1,10 @@
 {
 	id: "6CF3558FFCCA56CC"
 	loot_size: 1
-	order_index: 40
+	order_index: 26
 	rewards: [
-		{
-			id: "6C71AA9CCA634322"
-			item: {
-				count: 1
-				id: "create:schematicannon"
-			}
-		}
-		{
-			id: "6C83CC39D646F4C1"
-			item: {
-				count: 1
-				id: "artifacts:running_shoes"
-			}
-		}
-		{
-			id: "6C0DFC5D7E6083F8"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:stack_upgrade_tier_2"
-			}
-		}
+		{ id: "6C71AA9CCA634322", item: { count: 1, id: "create:schematicannon" } }
+		{ id: "6C83CC39D646F4C1", item: { count: 1, id: "artifacts:running_shoes" } }
+		{ id: "6C0DFC5D7E6083F8", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" } }
 	]
 }

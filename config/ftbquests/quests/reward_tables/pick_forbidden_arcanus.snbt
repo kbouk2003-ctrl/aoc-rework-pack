@@ -1,28 +1,10 @@
 {
 	id: "6C02B4B5ECB21549"
 	loot_size: 1
-	order_index: 51
+	order_index: 37
 	rewards: [
-		{
-			id: "6CBFAE23C78BEEAA"
-			item: {
-				count: 1
-				id: "irons_spellbooks:cooldown_ring"
-			}
-		}
-		{
-			id: "6C5B4F3B77219682"
-			item: {
-				count: 1
-				id: "artifacts:lucky_scarf"
-			}
-		}
-		{
-			id: "6C130F682A137B32"
-			item: {
-				count: 1
-				id: "irons_spellbooks:upgrade_orb"
-			}
-		}
+		{ id: "6CBFAE23C78BEEAA", item: { count: 1, id: "irons_spellbooks:cooldown_ring" } }
+		{ id: "6C5B4F3B77219682", item: { count: 1, id: "artifacts:lucky_scarf" } }
+		{ id: "6C130F682A137B32", item: { count: 1, id: "irons_spellbooks:upgrade_orb" } }
 	]
 }
