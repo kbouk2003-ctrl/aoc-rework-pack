@@ -8,13 +8,13 @@
 	}
 	id: "1E277457E6BC233C"
 	images: [{
-		height: 4.78d
+		height: 2.391666d
 		id: "6BEDB25273C2A5C3"
 		image: "kubejs:textures/quest/hexerei_end.png"
 		order: -1
 		rotation: 0.0d
-		width: 17.73d
-		x: 15.43d
+		width: 8.866666d
+		x: 0.0d
 		y: 5.75d
 	}]
 	order_index: 3

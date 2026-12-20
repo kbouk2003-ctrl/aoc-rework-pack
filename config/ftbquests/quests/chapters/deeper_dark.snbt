@@ -9,22 +9,22 @@
 	id: "7FDD26C3D92D100D"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B795F1FD8128176"
 			image: "kubejs:textures/quest/deeper_dark_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
+			width: 5.13d
 			x: 0.0d
-			y: 14.81d
+			y: 10.35d
 		}
 		{
 			height: 5.82d
-			id: "55707A022756FF73"
+			id: "31F953574E25C8B3"
 			image: "kubejs:textures/quest/img_sculk_lake.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: -1.5d
 			y: -13.01d
 		}

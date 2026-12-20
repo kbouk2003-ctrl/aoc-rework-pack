@@ -9,74 +9,74 @@
 	id: "42A2A61E91FED9D3"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B6EA08D13586FCA"
 			image: "kubejs:textures/quest/transportation_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
+			width: 5.13d
 			x: 5.5d
-			y: 24.91d
+			y: 5.45d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BC4804599A7A321"
 			image: "kubejs:textures/quest/offroad_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 15.0d
-			y: 14.91d
+			y: 6.45d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BFE5D3ECD12A525"
 			image: "kubejs:textures/quest/6minecarts_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 23.75d
-			y: 9.91d
+			y: 5.45d
 		}
 		{
-			height: 10.88d
+			height: 5.44d
 			id: "3C7FF91225C64062"
 			image: "kubejs:textures/quest/travel_0.png"
 			order: -1
 			rotation: 0.0d
-			width: 19.22d
+			width: 9.61d
 			x: 4.8d
-			y: -21.41d
+			y: 12.63d
 		}
 		{
-			height: 7.6d
+			height: 3.8d
 			id: "59DB38E25469F00F"
 			image: "kubejs:textures/quest/travel_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 19.22d
+			width: 9.61d
 			x: 4.8d
-			y: -12.21d
+			y: 17.23d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B377A11ACDD993E"
 			image: "kubejs:textures/quest/travel_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 4.8d
-			y: -6.25d
+			y: 20.21d
 		}
 		{
 			height: 6.18d
-			id: "4058FC369F06372A"
+			id: "237F4DB69DFACE67"
 			image: "kubejs:textures/quest/img_tempad_shots.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 8.35d
-			y: -30.23d
+			y: -3.73d
 		}
 	]
 	order_index: 2

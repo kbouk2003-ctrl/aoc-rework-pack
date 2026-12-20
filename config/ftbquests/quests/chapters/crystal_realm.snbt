@@ -8,13 +8,13 @@
 	}
 	id: "776B67C2BC2A1C4E"
 	images: [{
-		height: 17.4d
+		height: 8.7d
 		id: "4DD7E49DE03FC364"
 		image: "kubejs:textures/quest/crystal_chronicles_0.png"
 		order: -1
 		rotation: 0.0d
-		width: 6.86d
-		x: 10.22d
+		width: 3.43d
+		x: 4.5d
 		y: -3.51d
 	}]
 	order_index: 6

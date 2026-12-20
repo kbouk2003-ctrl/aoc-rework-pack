@@ -9,44 +9,44 @@
 	id: "7FF2874A6AAD533C"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BE0E287361F2EA5"
 			image: "kubejs:textures/quest/enchantment_industry_7ff2874a6aad533c_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 3.5d
-			y: 13.46d
+			y: 8.0d
 		}
 		{
-			height: 19.5d
+			height: 9.75d
 			id: "6C692CCD73482179"
 			image: "kubejs:textures/quest/apotheosis_0.png"
 			order: -1
 			rotation: 0.0d
-			width: 13.86d
-			x: 7.56d
-			y: -19.83d
+			width: 6.93d
+			x: 10.25d
+			y: 5.05d
 		}
 		{
-			height: 19.5d
+			height: 9.75d
 			id: "36C7A781C9996762"
 			image: "kubejs:textures/quest/apotheosis_2.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.36d
-			x: 20.06d
-			y: -19.83d
+			width: 5.18d
+			x: 16.5d
+			y: 5.05d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B351AED88B68DF7"
 			image: "kubejs:textures/quest/apotheosis_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
-			x: 26.51d
-			y: -33.08d
+			width: 3.97d
+			x: 15.5d
+			y: -2.5d
 		}
 		{
 			height: 6.32d
@@ -54,49 +54,49 @@
 			image: "kubejs:textures/quest/img_apotheosis_pinnacle.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: 15.51d
-			y: -33.08d
+			width: 11d
+			x: 16.75d
+			y: -7.58d
 		}
 		{
 			height: 6.58d
-			id: "35F44386637A5F6B"
+			id: "66D6603293AB56D1"
 			image: "kubejs:textures/quest/img_cei_enchanter.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: -15.99d
-			y: -41.98d
+			width: 11d
+			x: -14.75d
+			y: -16.48d
 		}
 		{
 			height: 7.8d
-			id: "42BF95F3C07A430C"
+			id: "51210B8B8C6AF7F8"
 			image: "kubejs:textures/quest/img_cei_printer.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: -3.99d
-			y: -41.98d
+			width: 11d
+			x: -2.75d
+			y: -16.48d
 		}
 		{
-			height: 11.0d
-			id: "561BE312B89D2CD1"
+			height: 11d
+			id: "71F5962D98501B65"
 			image: "kubejs:textures/quest/img_cei_forger.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: 8.01d
-			y: -41.98d
+			width: 11d
+			x: 9.25d
+			y: -16.48d
 		}
 		{
-			height: 5.0d
-			id: "256730E9ADACC720"
+			height: 5d
+			id: "49A85742991CB323"
 			image: "kubejs:textures/quest/img_cei_grindstone.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: 20.01d
-			y: -41.98d
+			width: 11d
+			x: 21.25d
+			y: -16.48d
 		}
 	]
 	order_index: 7

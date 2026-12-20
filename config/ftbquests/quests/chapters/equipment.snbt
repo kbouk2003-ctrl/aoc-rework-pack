@@ -46,34 +46,34 @@
 	id: "339A8B404A357A40"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BF601C1186262FB"
 			image: "kubejs:textures/quest/relics_artifacts_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
-			x: 25.72d
+			width: 5.13d
+			x: 5.65d
 			y: 10.71d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B0005CD679F99AC"
 			image: "kubejs:textures/quest/oathbound_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 17.95d
-			y: 16.76d
+			y: 7.3d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B8333AF7536F764"
 			image: "kubejs:textures/quest/soulscraft_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 5.85d
-			y: 23.53d
+			y: 19.07d
 		}
 		{
 			height: 4.92d
@@ -81,7 +81,7 @@
 			image: "kubejs:textures/quest/img_relics_title.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.0d
+			width: 14d
 			x: 3.3d
 			y: -3.66d
 		}
@@ -91,7 +91,7 @@
 			image: "kubejs:textures/quest/img_artifice_title.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.0d
+			width: 14d
 			x: 4.4d
 			y: -9.68d
 		}
@@ -101,7 +101,7 @@
 			image: "kubejs:textures/quest/img_oathbound_relic.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 11.95d
 			y: -20.54d
 		}
@@ -111,7 +111,7 @@
 			image: "kubejs:textures/quest/img_oathbound_altar.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 23.95d
 			y: -20.54d
 		}

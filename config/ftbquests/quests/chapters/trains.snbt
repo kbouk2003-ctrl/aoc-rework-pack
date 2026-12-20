@@ -9,44 +9,44 @@
 	id: "360DE41615A7530C"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BCB326E7C19E4DA"
 			image: "kubejs:textures/quest/elocomotive_age_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 3.0d
-			y: 25.91d
+			y: 6.95d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BB382B2270921DF"
 			image: "kubejs:textures/quest/etrains_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
+			width: 5.13d
 			x: 14.0d
-			y: 16.41d
+			y: 5.45d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BA36098FE634EC1"
 			image: "kubejs:textures/quest/bits_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
+			width: 5.13d
 			x: 4.5d
-			y: 32.32d
+			y: 20.86d
 		}
 		{
-			height: 4.34d
+			height: 2.17d
 			id: "19DA3E41E964195F"
 			image: "kubejs:textures/quest/sea_and_sky_parts_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 17.36d
+			width: 8.68d
 			x: 15.34d
-			y: -7.58d
+			y: 11.5d
 		}
 		{
 			height: 6.18d
@@ -54,9 +54,9 @@
 			image: "kubejs:textures/quest/img_train_steam.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: -1.74d
-			y: -14.61d
+			y: -5.11d
 		}
 		{
 			height: 8.82d
@@ -64,9 +64,9 @@
 			image: "kubejs:textures/quest/img_train_green.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 10.26d
-			y: -14.61d
+			y: -5.11d
 		}
 		{
 			height: 5.5d
@@ -74,9 +74,9 @@
 			image: "kubejs:textures/quest/img_bnt_bogie.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 22.26d
-			y: -14.61d
+			y: -5.11d
 		}
 	]
 	order_index: 6

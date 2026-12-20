@@ -9,24 +9,24 @@
 	id: "101AD3797FD8468B"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B501F488D680FD0"
 			image: "kubejs:textures/quest/create_connected_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.7d
+			width: 7.35d
 			x: 19.4d
-			y: -6.46d
+			y: 6.5d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BF8D4C653ACD8DE"
 			image: "kubejs:textures/quest/fun_additions_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 11.0d
-			y: 17.46d
+			y: 12.5d
 		}
 		{
 			height: 1.0d
@@ -47,14 +47,14 @@
 			y: 5.0d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BA1CB69211C7855"
 			image: "kubejs:textures/quest/aquatic_ambitions_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
+			width: 5.13d
 			x: 26.5d
-			y: 20.91d
+			y: 13.45d
 		}
 		{
 			height: 5.44d
@@ -62,9 +62,9 @@
 			image: "kubejs:textures/quest/img_aquatic_title.png"
 			order: -1
 			rotation: 0.0d
-			width: 16.0d
+			width: 16d
 			x: 25.75d
-			y: -12.42d
+			y: -5.92d
 		}
 		{
 			height: 7.34d
@@ -72,9 +72,9 @@
 			image: "kubejs:textures/quest/img_bnb_chains.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: 15.0d
-			y: -19.33d
+			width: 11d
+			x: 15d
+			y: -12.83d
 		}
 	]
 	order_index: 2

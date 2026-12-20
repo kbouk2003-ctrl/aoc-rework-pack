@@ -9,14 +9,14 @@
 	id: "3039D96945883C2F"
 	images: [
 		{
-			height: 10.64d
+			height: 5.32d
 			id: "6B574DFE4D70B602"
 			image: "kubejs:textures/quest/other_worlds_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 23.66d
+			width: 11.83d
 			x: 5.08d
-			y: -5.94d
+			y: 2.22d
 		}
 		{
 			height: 5.82d
@@ -24,9 +24,9 @@
 			image: "kubejs:textures/quest/img_undergarden_shot.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: 2.06d
-			y: -14.54d
+			width: 11d
+			x: 3.57d
+			y: -4.03d
 		}
 		{
 			height: 3.78d
@@ -34,9 +34,9 @@
 			image: "kubejs:textures/quest/img_undergarden_title.png"
 			order: -1
 			rotation: 0.0d
-			width: 16.0d
-			x: 2.06d
-			y: -20.34d
+			width: 16d
+			x: 3.57d
+			y: -9.84d
 		}
 	]
 	order_index: 3

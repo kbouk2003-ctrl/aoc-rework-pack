@@ -17,14 +17,14 @@
 	id: "35D8F896AF6583C7"
 	images: [
 		{
-			height: 13.8d
+			height: 6.9d
 			id: "4E16EA2253BDD3D8"
 			image: "kubejs:textures/quest/irons_spells_0.png"
 			order: -1
 			rotation: 0.0d
-			width: 17.36d
+			width: 8.68d
 			x: -1.5d
-			y: -12.58d
+			y: -2.63d
 		}
 		{
 			height: 6.46d
@@ -32,9 +32,9 @@
 			image: "kubejs:textures/quest/img_spellbooks_title.png"
 			order: -1
 			rotation: 0.0d
-			width: 16.0d
+			width: 16d
 			x: -1.5d
-			y: -23.32d
+			y: -9.61d
 		}
 	]
 	order_index: 1

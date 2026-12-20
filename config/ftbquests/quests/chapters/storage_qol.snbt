@@ -9,22 +9,22 @@
 	id: "6BE1BA3E4F3F27B6"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B6D12E23D600E6E"
 			image: "kubejs:textures/quest/storage_qol_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 2.7d
-			y: 11.81d
+			y: 7.35d
 		}
 		{
 			height: 3.76d
-			id: "21DBCC493AD46281"
+			id: "26DD3329C3B081BE"
 			image: "kubejs:textures/quest/img_backpack_upgrades.png"
 			order: -1
 			rotation: 0.0d
-			width: 20.0d
+			width: 20d
 			x: 2.7d
 			y: -8.98d
 		}

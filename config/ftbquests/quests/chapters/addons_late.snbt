@@ -9,54 +9,54 @@
 	id: "3AAED5F441322A19"
 	images: [
 		{
-			height: 7.6d
+			height: 3.8d
 			id: "59655155C3269299"
 			image: "kubejs:textures/quest/crafted_beginning_0.png"
 			order: -1
 			rotation: 0.0d
-			width: 17.36d
-			x: 1.47d
-			y: 30.64d
+			width: 8.68d
+			x: 4.34d
+			y: 7.74d
 		}
 		{
-			height: 7.6d
+			height: 3.8d
 			id: "55A0299FCB1F4EE9"
 			image: "kubejs:textures/quest/crafted_beginning_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.36d
-			x: 16.47d
-			y: 30.64d
+			width: 5.18d
+			x: 11.84d
+			y: 7.74d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B63E52A07BD0F0D"
 			image: "kubejs:textures/quest/crafted_beginning_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
-			x: 16.79d
-			y: 37.16d
+			width: 3.97d
+			x: 12.0d
+			y: 11.0d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B48A4162DA1166D"
 			image: "kubejs:textures/quest/frostworks_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
-			x: 30.49d
+			width: 3.97d
+			x: 25.0d
 			y: 5.5d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B9AD2C3D6E4D438"
 			image: "kubejs:textures/quest/create_wizardry_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
-			x: 14.32d
-			y: -9.76d
+			width: 5.13d
+			x: 11.45d
+			y: 15.5d
 		}
 		{
 			height: 6.18d
@@ -64,9 +64,9 @@
 			image: "kubejs:textures/quest/img_frost_infuser.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 20.21d
-			y: -16.29d
+			y: -3.79d
 		}
 		{
 			height: 4.26d
@@ -74,9 +74,9 @@
 			image: "kubejs:textures/quest/img_frostworks_title.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.0d
+			width: 14d
 			x: 20.21d
-			y: -22.51d
+			y: -10.01d
 		}
 		{
 			height: 6.18d
@@ -84,9 +84,9 @@
 			image: "kubejs:textures/quest/img_crafted_beginning.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 7.35d
-			y: -16.64d
+			y: -6.64d
 		}
 		{
 			height: 6.64d
@@ -94,9 +94,9 @@
 			image: "kubejs:textures/quest/img_wizardry_mixing.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: 3.22d
-			y: -9.56d
+			width: 11d
+			x: 5.9d
+			y: -13.56d
 		}
 	]
 	order_index: 3

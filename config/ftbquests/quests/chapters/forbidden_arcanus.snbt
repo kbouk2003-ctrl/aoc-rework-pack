@@ -9,14 +9,14 @@
 	id: "6DE8A08318E965FC"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BF5254BE67EF05D"
 			image: "kubejs:textures/quest/forbidden_arcanus_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.7d
+			width: 7.35d
 			x: 0.0d
-			y: 10.61d
+			y: 6.15d
 		}
 		{
 			height: 5.82d
@@ -24,7 +24,7 @@
 			image: "kubejs:textures/quest/img_fa_ritual.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: -1.5d
 			y: -8.32d
 		}
@@ -34,7 +34,7 @@
 			image: "kubejs:textures/quest/img_fa_banner.png"
 			order: -1
 			rotation: 0.0d
-			width: 18.0d
+			width: 18d
 			x: -1.5d
 			y: -17.13d
 		}

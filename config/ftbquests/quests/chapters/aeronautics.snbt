@@ -9,94 +9,94 @@
 	id: "048AB9655BAEC29A"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B0F1D2992571DA8"
 			image: "kubejs:textures/quest/aeronautics_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
+			width: 5.13d
 			x: 5.25d
-			y: 27.91d
+			y: 10.95d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B6CB5E251E984D7"
 			image: "kubejs:textures/quest/simulated_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 16.25d
-			y: 28.91d
+			y: 8.95d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BB2EF4C1643DB43"
 			image: "kubejs:textures/quest/propulsion_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 25.0d
-			y: 25.41d
+			y: 11.45d
 		}
 		{
-			height: 13.76d
+			height: 6.88d
 			id: "7AA1C92EE655558A"
 			image: "kubejs:textures/quest/aeronautics_addons_0.png"
 			order: -1
 			rotation: 0.0d
-			width: 6.88d
-			x: -14.89d
-			y: 1.71d
+			width: 3.44d
+			x: 33.38d
+			y: 3.56d
 		}
 		{
-			height: 17.26d
+			height: 8.63d
 			id: "7AB085B84FBCF40B"
 			image: "kubejs:textures/quest/aeronautics_addons_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 6.88d
-			x: -7.79d
-			y: 3.21d
+			width: 3.44d
+			x: 36.93d
+			y: 4.31d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BCF1290F11A26BD"
 			image: "kubejs:textures/quest/aeronautics_addons_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
-			x: -13.51d
-			y: 13.33d
+			width: 3.97d
+			x: 34.07d
+			y: 9.37d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B060669CEE6D495"
 			image: "kubejs:textures/quest/gadgets_and_gizmos_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 4.0d
-			y: 34.32d
+			y: 22.86d
 		}
 		{
-			height: 10.88d
+			height: 5.44d
 			id: "5754009653824AEF"
 			image: "kubejs:textures/quest/sea_and_sky_parts_0.png"
 			order: -1
 			rotation: 0.0d
-			width: 27.86d
-			x: -32.07d
+			width: 13.93d
+			x: 17.4d
 			y: 17.63d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B83E0DA8EE79BB3"
 			image: "kubejs:textures/quest/sea_and_sky_parts_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 16.65d
-			y: 34.95d
+			y: 23.99d
 		}
 		{
 			height: 6.18d
@@ -104,9 +104,9 @@
 			image: "kubejs:textures/quest/img_aero_ships.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: -0.45d
-			y: -8.79d
+			y: -4.29d
 		}
 		{
 			height: 6.18d
@@ -114,9 +114,9 @@
 			image: "kubejs:textures/quest/img_aero_dock.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 11.55d
-			y: -8.79d
+			y: -4.29d
 		}
 		{
 			height: 4.12d
@@ -124,9 +124,9 @@
 			image: "kubejs:textures/quest/img_gg_triptych.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 23.55d
-			y: -8.79d
+			y: -4.29d
 		}
 		{
 			height: 4.12d
@@ -134,9 +134,9 @@
 			image: "kubejs:textures/quest/img_propulsion_craft.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 35.55d
-			y: -8.79d
+			y: -4.29d
 		}
 		{
 			height: 6.66d
@@ -144,9 +144,9 @@
 			image: "kubejs:textures/quest/img_gg_title.png"
 			order: -1
 			rotation: 0.0d
-			width: 16.0d
+			width: 16d
 			x: 17.55d
-			y: -16.21d
+			y: -11.71d
 		}
 	]
 	order_index: 4

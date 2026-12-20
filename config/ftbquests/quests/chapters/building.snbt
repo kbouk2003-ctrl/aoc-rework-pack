@@ -8,14 +8,14 @@
 	}
 	id: "419E6BA9EFC976CC"
 	images: [{
-		height: 5.84d
+		height: 2.92d
 		id: "6B1F8ACB43895678"
 		image: "kubejs:textures/quest/building_end.png"
 		order: -1
 		rotation: 0.0d
-		width: 14.7d
+		width: 7.35d
 		x: 0.0d
-		y: 12.71d
+		y: 8.25d
 	}]
 	order_index: 3
 	quest_links: [ ]

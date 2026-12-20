@@ -9,44 +9,44 @@
 	id: "6622A9945495623E"
 	images: [
 		{
-			height: 13.08d
+			height: 6.54d
 			id: "334D36252BE09226"
 			image: "kubejs:textures/quest/petrochem_power_0.png"
 			order: -1
 			rotation: 0.0d
-			width: 34.86d
+			width: 17.43d
 			x: 8.71d
-			y: -28.35d
+			y: 3.27d
 		}
 		{
-			height: 10.18d
+			height: 5.09d
 			id: "2EFA92A6C9E1DB1B"
 			image: "kubejs:textures/quest/petrochem_power_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 27.86d
-			x: 5.71d
-			y: -17.09d
+			width: 13.93d
+			x: 7.21d
+			y: 8.9d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B5E8AB600D5071B"
 			image: "kubejs:textures/quest/petrochem_power_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 8.71d
-			y: -10.03d
+			y: 12.43d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BEEAD4E7B7A05BE"
 			image: "kubejs:textures/quest/create_nuclear_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
+			width: 5.13d
 			x: 8.11d
-			y: 29.81d
+			y: 25.35d
 		}
 		{
 			height: 6.18d
@@ -54,9 +54,9 @@
 			image: "kubejs:textures/quest/img_petrochem_pumpjacks.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 8.71d
-			y: -38.19d
+			y: -6.69d
 		}
 		{
 			height: 6.18d
@@ -64,9 +64,9 @@
 			image: "kubejs:textures/quest/img_nuclear_reactor.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 2.11d
-			y: 36.41d
+			y: 30.2d
 		}
 		{
 			height: 6.18d
@@ -74,9 +74,9 @@
 			image: "kubejs:textures/quest/img_nuclear_workshop.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 14.11d
-			y: 36.41d
+			y: 30.2d
 		}
 	]
 	order_index: 5

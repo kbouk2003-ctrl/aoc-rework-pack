@@ -9,74 +9,74 @@
 	id: "54CFFEFFD996C521"
 	images: [
 		{
-			height: 10.64d
+			height: 5.32d
 			id: "3A87E7AED74564B1"
 			image: "kubejs:textures/quest/field_guide_0.png"
 			order: -1
 			rotation: 0.0d
-			width: 16.9d
-			x: 1.64d
-			y: -33.37d
+			width: 8.45d
+			x: 5.43d
+			y: 2.66d
 		}
 		{
-			height: 7.48d
+			height: 3.74d
 			id: "55F1DFF77C0DD82C"
 			image: "kubejs:textures/quest/field_guide_2.png"
 			order: -1
 			rotation: 0.0d
-			width: 6.74d
-			x: 8.89d
-			y: -22.31d
+			width: 3.37d
+			x: 9.05d
+			y: 8.19d
 		}
 		{
-			height: 10.64d
+			height: 5.32d
 			id: "570F145758DA2411"
 			image: "kubejs:textures/quest/field_guide_3.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.12d
-			x: -4.16d
-			y: -13.95d
+			width: 5.06d
+			x: 2.53d
+			y: 12.37d
 		}
 		{
-			height: 10.64d
+			height: 5.32d
 			id: "1314CCB3B152B0E5"
 			image: "kubejs:textures/quest/field_guide_4.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.12d
-			x: 7.45d
-			y: -13.95d
+			width: 5.06d
+			x: 8.33d
+			y: 12.37d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B4D5D286CBCB516"
 			image: "kubejs:textures/quest/field_guide_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
-			x: 1.67d
-			y: -4.23d
+			width: 3.97d
+			x: 5.44d
+			y: 17.23d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B38CF1A071DADC8"
 			image: "kubejs:textures/quest/bestiary_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.7d
+			width: 7.35d
 			x: 22.4d
-			y: 15.12d
+			y: 10.66d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BC4C6BE09FA7772"
 			image: "kubejs:textures/quest/fossils_dinosaurs_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 3.93d
-			y: 30.05d
+			y: 25.59d
 		}
 		{
 			height: 7.22d
@@ -84,9 +84,9 @@
 			image: "kubejs:textures/quest/img_fieldguide_title.png"
 			order: -1
 			rotation: 0.0d
-			width: 18.0d
-			x: 18.65d
-			y: -43.69d
+			width: 18d
+			x: 13.93d
+			y: -4.3d
 		}
 	]
 	order_index: 0

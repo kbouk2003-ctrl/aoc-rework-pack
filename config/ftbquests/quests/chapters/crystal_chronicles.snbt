@@ -9,24 +9,24 @@
 	id: "73987852DE1A47AF"
 	images: [
 		{
-			height: 10.88d
+			height: 5.44d
 			id: "1DD4560B35D3FB0B"
 			image: "kubejs:textures/quest/crystal_chronicles_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 17.36d
-			x: 14.02d
-			y: 2.02d
+			width: 8.68d
+			x: -0.5d
+			y: -1.31d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B4BB730F4B3FC15"
 			image: "kubejs:textures/quest/crystal_chronicles_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
-			x: 20.02d
-			y: -6.36d
+			width: 3.97d
+			x: 2.5d
+			y: -5.5d
 		}
 		{
 			height: 5.78d
@@ -34,9 +34,9 @@
 			image: "kubejs:textures/quest/img_crystal_portal.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: 1.48d
-			y: -13.84d
+			width: 11d
+			x: -12.77d
+			y: -10.68d
 		}
 		{
 			height: 5.78d
@@ -44,9 +44,9 @@
 			image: "kubejs:textures/quest/img_crystal_maze.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: 13.48d
-			y: -13.84d
+			width: 11d
+			x: -0.77d
+			y: -10.68d
 		}
 		{
 			height: 5.78d
@@ -54,9 +54,9 @@
 			image: "kubejs:textures/quest/img_crystal_cave.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: 25.48d
-			y: -13.84d
+			width: 11d
+			x: 11.23d
+			y: -10.68d
 		}
 	]
 	order_index: 6

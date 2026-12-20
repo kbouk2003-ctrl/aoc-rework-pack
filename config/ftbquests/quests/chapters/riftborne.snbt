@@ -9,14 +9,14 @@
 	id: "44FD3934E90E5AB1"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B73B2B14E9B816E"
 			image: "kubejs:textures/quest/riftborne_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
+			width: 5.13d
 			x: 6.48d
-			y: 9.65d
+			y: 5.19d
 		}
 		{
 			height: 9.16d
@@ -24,47 +24,47 @@
 			image: "kubejs:textures/quest/img_riftborne_banner.png"
 			order: -1
 			rotation: 0.0d
-			width: 20.0d
+			width: 20d
 			x: 4.98d
 			y: -9.52d
 		}
 		{
 			height: 6.16d
-			id: "17E9423179635F59"
+			id: "6AE6B839B723F846"
 			image: "kubejs:textures/quest/img_rift_nexus.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: -7.02d
 			y: -18.18d
 		}
 		{
 			height: 6.46d
-			id: "305A3CE9C617B9E8"
+			id: "383CE2D20211C4A9"
 			image: "kubejs:textures/quest/img_rift_cube.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 4.98d
 			y: -18.18d
 		}
 		{
 			height: 5.88d
-			id: "5ECFF0BF1231FCFE"
+			id: "6CC37CE6CA66B257"
 			image: "kubejs:textures/quest/img_rift_hall.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 16.98d
 			y: -18.18d
 		}
 		{
 			height: 6.16d
-			id: "6756F5A182F51F3C"
+			id: "758096FC43727D3F"
 			image: "kubejs:textures/quest/img_riftborne_title.png"
 			order: -1
 			rotation: 0.0d
-			width: 16.0d
+			width: 16d
 			x: 4.98d
 			y: -25.48d
 		}

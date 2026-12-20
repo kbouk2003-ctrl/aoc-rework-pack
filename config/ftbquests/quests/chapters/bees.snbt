@@ -9,34 +9,34 @@
 	id: "7AAE8A8FD9D47C6C"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B3051FC5DFF9F27"
 			image: "kubejs:textures/quest/productive_bees_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.7d
+			width: 7.35d
 			x: 11.21d
-			y: 27.42d
+			y: 15.46d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BCAC7B1C40B2C76"
 			image: "kubejs:textures/quest/modular_bees_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 29.02d
-			y: 12.96d
+			y: 8.5d
 		}
 		{
-			height: 10.64d
+			height: 5.32d
 			id: "6DB25FAFBC1E1D76"
 			image: "kubejs:textures/quest/field_guide_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.12d
+			width: 5.06d
 			x: 2.53d
-			y: -6.58d
+			y: 21.58d
 		}
 		{
 			height: 5.82d
@@ -44,7 +44,7 @@
 			image: "kubejs:textures/quest/img_bees_hives.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 14.79d
 			y: -3.56d
 		}
@@ -54,7 +54,7 @@
 			image: "kubejs:textures/quest/img_bees_modular.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 29.02d
 			y: -5.78d
 		}

@@ -9,24 +9,24 @@
 	id: "313654BF12C656FE"
 	images: [
 		{
-			height: 7.48d
+			height: 3.74d
 			id: "73E1D59755A3B55E"
 			image: "kubejs:textures/quest/other_worlds_2.png"
 			order: -1
 			rotation: 0.0d
-			width: 13.5d
-			x: 4.79d
-			y: -9.18d
+			width: 6.75d
+			x: 4.35d
+			y: -3.31d
 		}
 		{
 			height: 6.08d
-			id: "22107D4153A69588"
+			id: "5F7773C4834D110C"
 			image: "kubejs:textures/quest/img_skyreach_tower.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: 1.77d
-			y: -16.56d
+			width: 11d
+			x: 2.84d
+			y: -8.52d
 		}
 	]
 	order_index: 0

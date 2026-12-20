@@ -9,74 +9,74 @@
 	id: "4986DCB0058A519B"
 	images: [
 		{
-			height: 4.34d
+			height: 2.17d
 			id: "4C6A8D633F2DB77D"
 			image: "kubejs:textures/quest/numismatics_0.png"
 			order: -1
 			rotation: 0.0d
-			width: 25.76d
+			width: 12.88d
 			x: 6.44d
-			y: -22.67d
+			y: 1.08d
 		}
 		{
-			height: 7.84d
+			height: 3.92d
 			id: "5474BBC368E31093"
 			image: "kubejs:textures/quest/numismatics_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.1d
-			x: -1.56d
-			y: -15.17d
+			width: 3.55d
+			x: 2.44d
+			y: 4.83d
 		}
 		{
-			height: 14.84d
+			height: 7.42d
 			id: "2847BD471579F33F"
 			image: "kubejs:textures/quest/numismatics_2.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.1d
-			x: 4.84d
-			y: -12.17d
+			width: 3.55d
+			x: 5.64d
+			y: 6.33d
 		}
 		{
-			height: 14.84d
+			height: 7.42d
 			id: "40238567E1C844FB"
 			image: "kubejs:textures/quest/numismatics_3.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.1d
-			x: 14.44d
-			y: -12.17d
+			width: 3.55d
+			x: 10.44d
+			y: 6.33d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B7FD12A4356E330"
 			image: "kubejs:textures/quest/numismatics_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
-			x: 7.92d
-			y: -3.09d
+			width: 3.97d
+			x: 7.18d
+			y: 10.87d
 		}
 		{
 			height: 3.24d
-			id: "6582EDE4628D9A39"
+			id: "78F54EAA657D3A12"
 			image: "kubejs:textures/quest/img_num_machines.png"
 			order: -1
 			rotation: 0.0d
-			width: 18.0d
-			x: 8.42d
-			y: -27.85d
+			width: 18d
+			x: 7.43d
+			y: -2.82d
 		}
 		{
 			height: 2.38d
-			id: "774B523A646A8D00"
+			id: "455A5A3ED13FCC9D"
 			image: "kubejs:textures/quest/img_num_coins.png"
 			order: -1
 			rotation: 0.0d
-			width: 16.0d
-			x: 8.42d
-			y: -31.41d
+			width: 16d
+			x: 7.43d
+			y: -6.38d
 		}
 	]
 	order_index: 4

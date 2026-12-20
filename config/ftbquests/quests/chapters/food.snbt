@@ -9,24 +9,24 @@
 	id: "3445EBA03BDDEAC7"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B27ED68DD00FC8D"
 			image: "kubejs:textures/quest/kaleidoscope_kitchen_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.7d
+			width: 7.35d
 			x: 6.25d
-			y: 28.86d
+			y: 10.9d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BAE75378641BB6B"
 			image: "kubejs:textures/quest/kaleidoscope_tavern_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.7d
+			width: 7.35d
 			x: 21.55d
-			y: 25.46d
+			y: 10.0d
 		}
 		{
 			height: 1.0d
@@ -56,24 +56,24 @@
 			y: 1.5d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B48049B06EFC3BF"
 			image: "kubejs:textures/quest/e_central_kitchen_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
+			width: 3.97d
 			x: 35.85d
-			y: 14.91d
+			y: 10.45d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B14AD65271495D8"
 			image: "kubejs:textures/quest/kitchen_additions_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
+			width: 5.13d
 			x: 2.56d
-			y: 35.21d
+			y: 24.25d
 		}
 		{
 			height: 5.0d
@@ -85,22 +85,22 @@
 			y: 16.86d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BBB47F101CEEBAE"
 			image: "kubejs:textures/quest/food_factory_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
+			width: 5.13d
 			x: 17.09d
-			y: 35.27d
+			y: 20.81d
 		}
 		{
 			height: 3.28d
-			id: "4B361408F2901ACB"
+			id: "6BB6D630B4CBECC0"
 			image: "kubejs:textures/quest/img_fd_title.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.0d
+			width: 14d
 			x: 18.05d
 			y: -2.34d
 		}

@@ -9,14 +9,14 @@
 	id: "20A0FFB93BF1CA65"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BF9B7367BC375F2"
 			image: "kubejs:textures/quest/cataclysm_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.7d
+			width: 7.35d
 			x: 0.0d
-			y: 13.01d
+			y: 8.55d
 		}
 		{
 			height: 5.06d
@@ -24,7 +24,7 @@
 			image: "kubejs:textures/quest/img_cataclysm_boss.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: -1.5d
 			y: -10.32d
 		}
@@ -34,7 +34,7 @@
 			image: "kubejs:textures/quest/img_cataclysm_title.png"
 			order: -1
 			rotation: 0.0d
-			width: 18.0d
+			width: 18d
 			x: -1.5d
 			y: -16.26d
 		}

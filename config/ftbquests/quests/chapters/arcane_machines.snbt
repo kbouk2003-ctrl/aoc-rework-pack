@@ -9,74 +9,74 @@
 	id: "4290E6CDBECA259C"
 	images: [
 		{
-			height: 7.6d
+			height: 3.8d
 			id: "12238ADDF3BB40D0"
 			image: "kubejs:textures/quest/arcane_machines_0.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.56d
-			x: -9.67d
-			y: -38.79d
+			width: 7.28d
+			x: -4.8d
+			y: -5.06d
 		}
 		{
-			height: 7.6d
+			height: 3.8d
 			id: "7BC374E5C179AED3"
 			image: "kubejs:textures/quest/arcane_machines_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.56d
-			x: 6.33d
-			y: -38.79d
+			width: 7.28d
+			x: 3.2d
+			y: -5.06d
 		}
 		{
-			height: 7.6d
+			height: 3.8d
 			id: "5F08CDD46CDC3533"
 			image: "kubejs:textures/quest/arcane_machines_2.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.56d
-			x: -9.67d
-			y: -30.49d
+			width: 7.28d
+			x: -4.8d
+			y: -0.91d
 		}
 		{
-			height: 7.6d
+			height: 3.8d
 			id: "59AE55C2692D570C"
 			image: "kubejs:textures/quest/arcane_machines_3.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.56d
-			x: -9.67d
-			y: -22.19d
+			width: 7.28d
+			x: -4.8d
+			y: 3.24d
 		}
 		{
-			height: 10.88d
+			height: 5.44d
 			id: "4A6B5D83C08FB28F"
 			image: "kubejs:textures/quest/arcane_machines_4.png"
 			order: -1
 			rotation: 0.0d
-			width: 18.3d
-			x: 7.93d
-			y: -20.8d
+			width: 9.15d
+			x: 4.0d
+			y: 3.94d
 		}
 		{
-			height: 4.34d
+			height: 2.17d
 			id: "7DFBED2C08DE56CC"
 			image: "kubejs:textures/quest/arcane_machines_5.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.56d
-			x: -9.67d
-			y: -12.5d
+			width: 7.28d
+			x: -4.8d
+			y: 8.09d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B21A1720957C252"
 			image: "kubejs:textures/quest/arcane_machines_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
-			x: 3.93d
-			y: -30.67d
+			width: 3.97d
+			x: 2.0d
+			y: -1.0d
 		}
 	]
 	order_index: 5

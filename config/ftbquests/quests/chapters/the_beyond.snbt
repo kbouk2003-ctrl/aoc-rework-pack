@@ -9,42 +9,42 @@
 	id: "1D72BF35AEEDB2EF"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BEEF0AD49420A0C"
 			image: "kubejs:textures/quest/the_beyond_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
+			width: 5.13d
 			x: 0.0d
-			y: 10.61d
+			y: 6.15d
 		}
 		{
 			height: 5.78d
-			id: "6AE326B399B3CBAC"
+			id: "113022E079C5957A"
 			image: "kubejs:textures/quest/img_beyond_art1.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: -13.5d
 			y: -8.96d
 		}
 		{
 			height: 5.8d
-			id: "5BE1D2E705A78E74"
+			id: "3F8EA643B2734923"
 			image: "kubejs:textures/quest/img_beyond_art2.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: -1.5d
 			y: -8.96d
 		}
 		{
 			height: 6.14d
-			id: "6A01236D09942CA8"
+			id: "3B5A4D5478FE392F"
 			image: "kubejs:textures/quest/img_beyond_art3.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 10.5d
 			y: -8.96d
 		}

@@ -17,24 +17,24 @@
 	id: "1DDC1ED9FD684C23"
 	images: [
 		{
-			height: 10.64d
+			height: 5.32d
 			id: "557E6DF5C644D0C8"
 			image: "kubejs:textures/quest/irons_spells_2.png"
 			order: -1
 			rotation: 0.0d
-			width: 38.36d
-			x: 0.38d
-			y: -5.27d
+			width: 19.18d
+			x: 0.0d
+			y: 2.89d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6BE3DE4577245F2A"
 			image: "kubejs:textures/quest/irons_spells_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
-			x: 21.38d
-			y: -7.05d
+			width: 3.97d
+			x: 10.5d
+			y: 2.0d
 		}
 		{
 			height: 6.18d
@@ -42,9 +42,9 @@
 			image: "kubejs:textures/quest/img_irons_scroll_forge.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: -20.62d
-			y: -14.05d
+			width: 11d
+			x: -19.5d
+			y: -3.54d
 		}
 		{
 			height: 6.18d
@@ -52,9 +52,9 @@
 			image: "kubejs:textures/quest/img_irons_inscription.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: -8.62d
-			y: -14.05d
+			width: 11d
+			x: -7.5d
+			y: -3.54d
 		}
 		{
 			height: 6.18d
@@ -62,9 +62,9 @@
 			image: "kubejs:textures/quest/img_irons_flamebearer.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: 3.38d
-			y: -14.05d
+			width: 11d
+			x: 4.5d
+			y: -3.54d
 		}
 		{
 			height: 6.18d
@@ -72,9 +72,9 @@
 			image: "kubejs:textures/quest/img_irons_void.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
-			x: 15.38d
-			y: -14.05d
+			width: 11d
+			x: 16.5d
+			y: -3.54d
 		}
 		{
 			height: 5.88d
@@ -82,9 +82,9 @@
 			image: "kubejs:textures/quest/img_irons_title.png"
 			order: -1
 			rotation: 0.0d
-			width: 18.0d
-			x: -2.62d
-			y: -21.07d
+			width: 18d
+			x: -1.5d
+			y: -10.56d
 		}
 	]
 	order_index: 0

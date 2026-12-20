@@ -9,24 +9,24 @@
 	id: "74314F2EB040DF92"
 	images: [
 		{
-			height: 21.96d
+			height: 10.98d
 			id: "26AAFC603B0C97B2"
 			image: "kubejs:textures/quest/other_worlds_0.png"
 			order: -1
 			rotation: 0.0d
-			width: 20.28d
-			x: -6.49d
-			y: 25.94d
+			width: 10.14d
+			x: -5.8d
+			y: -0.21d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B71E81AC028E449"
 			image: "kubejs:textures/quest/other_worlds_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
-			x: 5.11d
-			y: 38.06d
+			width: 3.97d
+			x: 0.0d
+			y: 5.85d
 		}
 		{
 			height: 6.76d
@@ -34,9 +34,9 @@
 			image: "kubejs:textures/quest/img_aether_banner.png"
 			order: -1
 			rotation: 0.0d
-			width: 24.0d
-			x: -7.31d
-			y: 11.02d
+			width: 24d
+			x: -6.21d
+			y: -9.36d
 		}
 	]
 	order_index: 1

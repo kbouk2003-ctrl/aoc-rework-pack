@@ -9,84 +9,84 @@
 	id: "50CE8E96837056E2"
 	images: [
 		{
-			height: 13.8d
+			height: 6.9d
 			id: "1BB532F53C27D5FA"
 			image: "kubejs:textures/quest/irons_spells_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.36d
-			x: -31.0d
-			y: 1.34d
+			width: 5.18d
+			x: 4.501904761904775d
+			y: 2.0542857142857187d
 		}
 		{
-			height: 7.84d
+			height: 3.92d
 			id: "45A5B627CEA2CC73"
 			image: "kubejs:textures/quest/summoner_0.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.82d
-			x: -19.7d
-			y: 3.89d
+			width: 5.41d
+			x: 10.15d
+			y: 3.33d
 		}
 		{
-			height: 4.34d
+			height: 2.17d
 			id: "21BB55E3F9386EE5"
 			image: "kubejs:textures/quest/summoner_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 18.3d
-			x: -16.6d
-			y: -2.77d
+			width: 9.15d
+			x: 11.7d
+			y: 0.0d
 		}
 		{
-			height: 4.34d
+			height: 2.17d
 			id: "1FD6AC90C47B6B51"
 			image: "kubejs:textures/quest/summoner_2.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.82d
-			x: -19.7d
-			y: 11.39d
+			width: 5.41d
+			x: 10.15d
+			y: 7.08d
 		}
 		{
-			height: 4.34d
+			height: 2.17d
 			id: "7FFCDA7416D10168"
 			image: "kubejs:textures/quest/summoner_3.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.82d
-			x: -19.7d
-			y: 17.41d
+			width: 5.41d
+			x: 10.15d
+			y: 10.09d
 		}
 		{
-			height: 4.34d
+			height: 2.17d
 			id: "3BDE86F02D70308F"
 			image: "kubejs:textures/quest/summoner_4.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.56d
-			x: -5.28d
-			y: 5.39d
+			width: 7.28d
+			x: 17.36d
+			y: 4.08d
 		}
 		{
-			height: 4.34d
+			height: 2.17d
 			id: "7B22A986D89D8BF9"
 			image: "kubejs:textures/quest/summoner_5.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.82d
-			x: -6.9d
-			y: 11.39d
+			width: 5.41d
+			x: 16.55d
+			y: 7.08d
 		}
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B08E818C2B1CFD7"
 			image: "kubejs:textures/quest/summoner_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.94d
-			x: -2.14d
-			y: -2.12d
+			width: 3.97d
+			x: 18.928095238095253d
+			y: 0.3266666666666538d
 		}
 		{
 			height: 8.34d
@@ -94,19 +94,19 @@
 			image: "kubejs:textures/quest/img_familiars_title.png"
 			order: -1
 			rotation: 0.0d
-			width: 14.0d
-			x: -30.5d
-			y: -9.87d
+			width: 14d
+			x: 0.82d
+			y: -6.13d
 		}
 		{
-			height: 8.03d
-			id: "4160B90481574FD3"
+			height: 8.02d
+			id: "6C2725944E040883"
 			image: "kubejs:textures/quest/img_summoners_covenant.png"
 			order: -1
 			rotation: 0.0d
 			width: 16d
-			x: 12.12d
-			y: -8.71d
+			x: 15.56d
+			y: -14.45d
 		}
 	]
 	order_index: 2

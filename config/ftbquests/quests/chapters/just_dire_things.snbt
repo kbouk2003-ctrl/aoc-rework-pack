@@ -9,32 +9,32 @@
 	id: "6626E3F046DE9BAF"
 	images: [
 		{
-			height: 5.84d
+			height: 2.92d
 			id: "6B04B1FFFACED509"
 			image: "kubejs:textures/quest/just_dire_things_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.26d
+			width: 5.13d
 			x: 9.31d
-			y: 9.89d
+			y: 5.43d
 		}
 		{
 			height: 5.42d
-			id: "75DD69CB5FFB22E2"
+			id: "70E104B531938404"
 			image: "kubejs:textures/quest/img_jdt_goo_tiers.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 1.81d
 			y: -8.6d
 		}
 		{
 			height: 7.84d
-			id: "786199B5E3E08195"
+			id: "1388D56D08A91F39"
 			image: "kubejs:textures/quest/img_jdt_goo_crater.png"
 			order: -1
 			rotation: 0.0d
-			width: 11.0d
+			width: 11d
 			x: 13.81d
 			y: -8.6d
 		}
