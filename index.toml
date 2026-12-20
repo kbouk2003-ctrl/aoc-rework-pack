@@ -6589,14 +6589,6 @@ file = "config/voxy-config.json"
 hash = "7a1ebd21af5540cd6428bea8a5367d66afd31c04db1933769bb2e992c31ddb89"
 
 [[files]]
-file = "config/vss-client-config.json"
-hash = "a060a1c5effb7a6fa31003e214b78a5cd00cb0fdf77123817c26eff564ba0e79"
-
-[[files]]
-file = "config/vss-server-config.json"
-hash = "5f629a92f47c523c6a5d8643055534b3ffd60fa0e7cfa881fa08928009b9cd1a"
-
-[[files]]
 file = "config/watut-client.toml"
 hash = "cc750724e261c94be36d2cea4a5e4f9466192e9ff7cf01546cb1efcea918282b"
 
@@ -9601,11 +9593,6 @@ metafile = true
 [[files]]
 file = "mods/voxy-0-2-16-beta-1-21-11.pw.toml"
 hash = "0f5e9317c4c8bc500b0064e6356ef9790ce4968358a6156d4568db39edf6eef7"
-metafile = true
-
-[[files]]
-file = "mods/voxy-server-side-forge-neoforge.pw.toml"
-hash = "366b2677f1ccfae06ad5bfe2f923d6174a70cf4881cbf62f9ec6889aaed83569"
 metafile = true
 
 [[files]]
