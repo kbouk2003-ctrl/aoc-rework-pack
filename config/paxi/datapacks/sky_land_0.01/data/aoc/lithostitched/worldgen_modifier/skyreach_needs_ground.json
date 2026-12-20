@@ -1,0 +1,20 @@
+{
+  "type": "lithostitched:set_structure_spawn_condition",
+  "structures": {
+    "type": "lithostitched:regex",
+    "pattern": "^(?!mss:|cataclysm:acropolis$|integrated_villages:airship_village$).*"
+  },
+  "append": true,
+  "spawn_condition": {
+    "type": "lithostitched:any_of",
+    "conditions": [
+      { "type": "lithostitched:not", "condition": { "type": "lithostitched:in_biome", "biomes": "#aoc:needs_ground" } },
+      {
+        "type": "lithostitched:height_filter",
+        "range_type": "absolute",
+        "heightmap": "WORLD_SURFACE_WG",
+        "permitted_range": { "min_inclusive": 0, "max_inclusive": 1000 }
+      }
+    ]
+  }
+}

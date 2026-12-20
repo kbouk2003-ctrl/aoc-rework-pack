@@ -1,0 +1,8 @@
+{
+  "values": [
+    "#aoc:is_skyreach",
+    { "id": "aeroscapes:voidsea", "required": false },
+    { "id": "aeroscapes:void_shores", "required": false },
+    { "id": "aeroscapes:deep_voidsea", "required": false }
+  ]
+}

@@ -9,74 +9,74 @@
 	id: "6622A9945495623E"
 	images: [
 		{
-			height: 6.54d
+			height: 13.08d
 			id: "334D36252BE09226"
 			image: "kubejs:textures/quest/petrochem_power_0.png"
 			order: -1
 			rotation: 0.0d
-			width: 17.43d
+			width: 34.86d
 			x: 8.71d
-			y: 3.27d
+			y: -28.35d
 		}
 		{
-			height: 5.09d
+			height: 10.18d
 			id: "2EFA92A6C9E1DB1B"
 			image: "kubejs:textures/quest/petrochem_power_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 13.93d
-			x: 7.21d
-			y: 8.9d
+			width: 27.86d
+			x: 5.71d
+			y: -17.09d
 		}
 		{
-			height: 2.92d
+			height: 5.84d
 			id: "6B5E8AB600D5071B"
 			image: "kubejs:textures/quest/petrochem_power_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 3.97d
+			width: 7.94d
 			x: 8.71d
-			y: 12.43d
+			y: -10.03d
 		}
 		{
-			height: 2.92d
+			height: 5.84d
 			id: "6BEEAD4E7B7A05BE"
 			image: "kubejs:textures/quest/create_nuclear_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 5.13d
+			width: 10.26d
 			x: 8.11d
-			y: 25.35d
+			y: 29.81d
 		}
 		{
-			height: 3.09d
+			height: 6.18d
 			id: "2797313E1267942F"
 			image: "kubejs:textures/quest/img_petrochem_pumpjacks.png"
 			order: -1
 			rotation: 0.0d
-			width: 5.5d
+			width: 11.0d
 			x: 8.71d
-			y: -5.15d
+			y: -38.19d
 		}
 		{
-			height: 3.09d
+			height: 6.18d
 			id: "6436364094F3900C"
 			image: "kubejs:textures/quest/img_nuclear_reactor.png"
 			order: -1
 			rotation: 0.0d
-			width: 5.5d
-			x: 5.11d
-			y: 28.65d
+			width: 11.0d
+			x: 2.11d
+			y: 36.41d
 		}
 		{
-			height: 3.09d
+			height: 6.18d
 			id: "39FA73E2C55B0649"
 			image: "kubejs:textures/quest/img_nuclear_workshop.png"
 			order: -1
 			rotation: 0.0d
-			width: 5.5d
-			x: 11.11d
-			y: 28.65d
+			width: 11.0d
+			x: 14.11d
+			y: 36.41d
 		}
 	]
 	order_index: 5
@@ -102,15 +102,19 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [{
-				id: "6B828DFB195BB728"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6B828DFB195BB728"
+					type: "checkmark"
+				}
+			]
 			x: 1.96d
 			y: 2.85d
 		}
 		{
-			dependencies: ["7E275F9628D5F72D"]
+			dependencies: [
+				"7E275F9628D5F72D"
+			]
 			icon: {
 				id: "petrochem:steel_ingot"
 			}
@@ -138,137 +142,213 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				count: 16L
-				id: "70CF2BD1D9D0F9F1"
-				item: { components: { "ftbfiltersystem:filter": "or(item(petrochem:steel_ingot)item(petrochem:steel_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 16L
+					id: "70CF2BD1D9D0F9F1"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(petrochem:steel_ingot)item(petrochem:steel_ingot))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
 			x: 3.46d
 			y: 2.85d
 		}
 		{
-			dependencies: ["641D1CF03147BE2F"]
+			dependencies: [
+				"641D1CF03147BE2F"
+			]
 			id: "2891D0D2113AD689"
-			rewards: [{
-				id: "253F15D8B837133F"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 16L
-				id: "34EFDEA100F6E14F"
-				item: { count: 1, id: "petrochem:steel_sheet" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "253F15D8B837133F"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "34EFDEA100F6E14F"
+					item: {
+						count: 1
+						id: "petrochem:steel_sheet"
+					}
+					type: "item"
+				}
+			]
 			x: 4.96d
 			y: 2.85d
 		}
 		{
-			dependencies: ["641D1CF03147BE2F"]
+			dependencies: [
+				"641D1CF03147BE2F"
+			]
 			id: "63F33F1E185FFF5A"
-			rewards: [{
-				id: "36BF00C4792C9FC9"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 4L
-				id: "24017D4B6B7B1CE9"
-				item: { count: 1, id: "petrochem:tin_nugget" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "36BF00C4792C9FC9"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "24017D4B6B7B1CE9"
+					item: {
+						count: 1
+						id: "petrochem:tin_nugget"
+					}
+					type: "item"
+				}
+			]
 			x: 3.46d
 			y: 1.6d
 		}
 		{
-			dependencies: ["63F33F1E185FFF5A"]
+			dependencies: [
+				"63F33F1E185FFF5A"
+			]
 			icon: {
 				id: "petrochem:bronze_ingot"
 			}
 			id: "352244AB3946B58F"
-			rewards: [{
-				id: "27713746663434D5"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 8L
-				id: "4601BE28946CAA51"
-				item: { components: { "ftbfiltersystem:filter": "or(item(petrochem:bronze_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "27713746663434D5"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4601BE28946CAA51"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(petrochem:bronze_ingot))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
 			x: 4.96d
 			y: 1.6d
 		}
 		{
-			dependencies: ["2891D0D2113AD689"]
+			dependencies: [
+				"2891D0D2113AD689"
+			]
 			id: "518F1C968D50036E"
-			rewards: [{
-				id: "383B73944AEA087F"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 16L
-				id: "27B21A7A9836FAC0"
-				item: { count: 1, id: "petrochem:steel_fluid_pipe" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "383B73944AEA087F"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "27B21A7A9836FAC0"
+					item: {
+						count: 1
+						id: "petrochem:steel_fluid_pipe"
+					}
+					type: "item"
+				}
+			]
 			x: 6.46d
 			y: 2.85d
 		}
 		{
-			dependencies: ["518F1C968D50036E"]
+			dependencies: [
+				"518F1C968D50036E"
+			]
 			id: "2745CD9BEF6A078E"
-			rewards: [{
-				id: "244DC24FCBD45340"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 8L
-				id: "41CF5545016B5FEF"
-				item: { count: 1, id: "petrochem:steel_fluid_tank" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "244DC24FCBD45340"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "41CF5545016B5FEF"
+					item: {
+						count: 1
+						id: "petrochem:steel_fluid_tank"
+					}
+					type: "item"
+				}
+			]
 			x: 7.96d
 			y: 2.85d
 		}
 		{
-			dependencies: ["518F1C968D50036E"]
+			dependencies: [
+				"518F1C968D50036E"
+			]
 			id: "40EDA8E7C6C155FA"
-			rewards: [{
-				id: "6AB99EF48EB75B07"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "1878EB662F5290AB"
-				item: { count: 1, id: "petrochem:pumpjack_arm" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "6AB99EF48EB75B07"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1878EB662F5290AB"
+					item: {
+						count: 1
+						id: "petrochem:pumpjack_arm"
+					}
+					type: "item"
+				}
+			]
 			x: 6.46d
 			y: 4.1d
 		}
 		{
-			dependencies: ["40EDA8E7C6C155FA"]
+			dependencies: [
+				"40EDA8E7C6C155FA"
+			]
 			id: "64BA0B0A434988F9"
-			rewards: [{
-				id: "6706F54EFE43D537"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "33C46B6DECB560E9"
-				item: { count: 1, id: "petrochem:pumpjack_crank" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "6706F54EFE43D537"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "33C46B6DECB560E9"
+					item: {
+						count: 1
+						id: "petrochem:pumpjack_crank"
+					}
+					type: "item"
+				}
+			]
 			x: 7.96d
 			y: 4.1d
 		}
 		{
-			dependencies: ["64BA0B0A434988F9"]
+			dependencies: [
+				"64BA0B0A434988F9"
+			]
 			id: "5031AEBD25BCED8C"
 			rewards: [
 				{
@@ -292,16 +372,23 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [{
-				id: "786C0B4A997A6503"
-				item: { count: 1, id: "petrochem:pumpjack_well" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "786C0B4A997A6503"
+					item: {
+						count: 1
+						id: "petrochem:pumpjack_well"
+					}
+					type: "item"
+				}
+			]
 			x: 9.46d
 			y: 4.1d
 		}
 		{
-			dependencies: ["5031AEBD25BCED8C"]
+			dependencies: [
+				"5031AEBD25BCED8C"
+			]
 			id: "24AE60B065B35A6C"
 			rewards: [
 				{
@@ -326,11 +413,16 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "286D93E80CA8AC29"
-				item: { count: 1, id: "petrochem:electrolyzer" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "286D93E80CA8AC29"
+					item: {
+						count: 1
+						id: "petrochem:electrolyzer"
+					}
+					type: "item"
+				}
+			]
 			x: 10.96d
 			y: 5.35d
 		}
@@ -366,13 +458,19 @@
 			tasks: [
 				{
 					id: "24E6DEE8CC3E9541"
-					item: { count: 1, id: "petrochem:distillation_controller" }
+					item: {
+						count: 1
+						id: "petrochem:distillation_controller"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "5B4237CCEB0D56EB"
-					item: { count: 1, id: "petrochem:distillation_output" }
+					item: {
+						count: 1
+						id: "petrochem:distillation_output"
+					}
 					type: "item"
 				}
 			]
@@ -385,37 +483,55 @@
 				"50DDB50B0BC994BA"
 			]
 			id: "556659BF556F2A4D"
-			rewards: [{
-				id: "13CED10D127B9C20"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "7AF4A34488423B98"
-				item: { count: 1, id: "petrochem:oil_bucket" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "13CED10D127B9C20"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7AF4A34488423B98"
+					item: {
+						count: 1
+						id: "petrochem:oil_bucket"
+					}
+					type: "item"
+				}
+			]
 			x: 10.96d
 			y: 4.1d
 		}
 		{
-			dependencies: ["556659BF556F2A4D"]
+			dependencies: [
+				"556659BF556F2A4D"
+			]
 			id: "4E3397917038984C"
-			rewards: [{
-				id: "4FE570E53B55575D"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "14E8E1FD27184674"
-				item: { count: 1, id: "petrochem:lpg_bucket" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "4FE570E53B55575D"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "14E8E1FD27184674"
+					item: {
+						count: 1
+						id: "petrochem:lpg_bucket"
+					}
+					type: "item"
+				}
+			]
 			x: 12.46d
 			y: 4.1d
 		}
 		{
-			dependencies: ["556659BF556F2A4D"]
+			dependencies: [
+				"556659BF556F2A4D"
+			]
 			id: "47C196089CCBF73C"
 			rewards: [
 				{
@@ -440,16 +556,23 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "3E19C28161EB93B9"
-				item: { count: 1, id: "petrochem:diesel_bucket" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "3E19C28161EB93B9"
+					item: {
+						count: 1
+						id: "petrochem:diesel_bucket"
+					}
+					type: "item"
+				}
+			]
 			x: 10.96d
 			y: 2.85d
 		}
 		{
-			dependencies: ["47C196089CCBF73C"]
+			dependencies: [
+				"47C196089CCBF73C"
+			]
 			id: "54353EECFD8E383B"
 			rewards: [
 				{
@@ -474,28 +597,42 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "5D24185E4E650ECF"
-				item: { count: 1, id: "petrochem:fuel_oil_bucket" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "5D24185E4E650ECF"
+					item: {
+						count: 1
+						id: "petrochem:fuel_oil_bucket"
+					}
+					type: "item"
+				}
+			]
 			x: 10.96d
 			y: 1.6d
 		}
 		{
-			dependencies: ["54353EECFD8E383B"]
+			dependencies: [
+				"54353EECFD8E383B"
+			]
 			id: "62043097E28B3717"
-			rewards: [{
-				id: "4CBA49A83785AA73"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 4L
-				id: "493EF5FAFFE44FC5"
-				item: { count: 1, id: "petrochem:petroleum_coke" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "4CBA49A83785AA73"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "493EF5FAFFE44FC5"
+					item: {
+						count: 1
+						id: "petrochem:petroleum_coke"
+					}
+					type: "item"
+				}
+			]
 			x: 12.46d
 			y: 1.6d
 		}
@@ -528,49 +665,74 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "708397DC07343F22"
-				item: { count: 1, id: "petrochem:lubricant_bucket" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "708397DC07343F22"
+					item: {
+						count: 1
+						id: "petrochem:lubricant_bucket"
+					}
+					type: "item"
+				}
+			]
 			x: 13.96d
 			y: 2.85d
 		}
 		{
-			dependencies: ["61109137A4993109"]
+			dependencies: [
+				"61109137A4993109"
+			]
 			id: "1B237E95E5FED1CC"
-			rewards: [{
-				id: "75CE98502C355D1C"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 8L
-				id: "325684B3933D9F6A"
-				item: { count: 1, id: "petrochem:asphalt" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "75CE98502C355D1C"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "325684B3933D9F6A"
+					item: {
+						count: 1
+						id: "petrochem:asphalt"
+					}
+					type: "item"
+				}
+			]
 			x: 13.96d
 			y: 1.6d
 		}
 		{
-			dependencies: ["54353EECFD8E383B"]
+			dependencies: [
+				"54353EECFD8E383B"
+			]
 			id: "72CAA6B372B25DE3"
-			rewards: [{
-				id: "2DB7F8049A784D87"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "4F8801F508163256"
-				item: { count: 1, id: "petrochem:gasoline_bucket" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "2DB7F8049A784D87"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4F8801F508163256"
+					item: {
+						count: 1
+						id: "petrochem:gasoline_bucket"
+					}
+					type: "item"
+				}
+			]
 			x: 12.46d
 			y: 2.85d
 		}
 		{
-			dependencies: ["61109137A4993109"]
+			dependencies: [
+				"61109137A4993109"
+			]
 			id: "6018F24E399AF1A8"
 			rewards: [
 				{
@@ -595,16 +757,23 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "322A23214C3B854E"
-				item: { count: 1, id: "petrochem:small_engine" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "322A23214C3B854E"
+					item: {
+						count: 1
+						id: "petrochem:small_engine"
+					}
+					type: "item"
+				}
+			]
 			x: 13.96d
 			y: 5.35d
 		}
 		{
-			dependencies: ["6018F24E399AF1A8"]
+			dependencies: [
+				"6018F24E399AF1A8"
+			]
 			id: "20E754851FA2B5AF"
 			rewards: [
 				{
@@ -629,43 +798,66 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "233A10528438B505"
-				item: { count: 1, id: "petrochem:medium_engine" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "233A10528438B505"
+					item: {
+						count: 1
+						id: "petrochem:medium_engine"
+					}
+					type: "item"
+				}
+			]
 			x: 15.46d
 			y: 5.35d
 		}
 		{
-			dependencies: ["556659BF556F2A4D"]
+			dependencies: [
+				"556659BF556F2A4D"
+			]
 			id: "13F1057344BD0F45"
-			rewards: [{
-				id: "42407F56D1C58C9F"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "3AF18AC84F779502"
-				item: { count: 1, id: "petrochem:plastic_bucket" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "42407F56D1C58C9F"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3AF18AC84F779502"
+					item: {
+						count: 1
+						id: "petrochem:plastic_bucket"
+					}
+					type: "item"
+				}
+			]
 			x: 12.46d
 			y: 5.35d
 		}
 		{
-			dependencies: ["61109137A4993109"]
+			dependencies: [
+				"61109137A4993109"
+			]
 			id: "21F45F80DAEAEE37"
-			rewards: [{
-				id: "6C46D2F691C36A8C"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "664D851D363735E4"
-				item: { count: 1, id: "petrochem:flarestack" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "6C46D2F691C36A8C"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "664D851D363735E4"
+					item: {
+						count: 1
+						id: "petrochem:flarestack"
+					}
+					type: "item"
+				}
+			]
 			x: 15.46d
 			y: 2.85d
 		}
@@ -689,15 +881,19 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [{
-				id: "6CA990651C8C3DDC"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6CA990651C8C3DDC"
+					type: "checkmark"
+				}
+			]
 			x: 1.96d
 			y: 7.86d
 		}
 		{
-			dependencies: ["1AC00B5668704E2E"]
+			dependencies: [
+				"1AC00B5668704E2E"
+			]
 			id: "17BC57F87DE6848E"
 			rewards: [
 				{
@@ -722,39 +918,57 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "421A3C8AB72B9CD4"
-				item: { count: 1, id: "createaddition:rolling_mill" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "421A3C8AB72B9CD4"
+					item: {
+						count: 1
+						id: "createaddition:rolling_mill"
+					}
+					type: "item"
+				}
+			]
 			x: 3.46d
 			y: 7.86d
 		}
 		{
-			dependencies: ["17BC57F87DE6848E"]
+			dependencies: [
+				"17BC57F87DE6848E"
+			]
 			id: "5AD1167837201FAD"
-			rewards: [{
-				id: "66EC9C16AC0A81D3"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "66EC9C16AC0A81D3"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					count: 4L
 					id: "756B1B5E9FCB95D8"
-					item: { count: 1, id: "createaddition:copper_rod" }
+					item: {
+						count: 1
+						id: "createaddition:copper_rod"
+					}
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "7BB4D878519A6B5F"
-					item: { count: 1, id: "createaddition:copper_wire" }
+					item: {
+						count: 1
+						id: "createaddition:copper_wire"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "1F7FAB7100E10350"
-					item: { count: 1, id: "createaddition:iron_rod" }
+					item: {
+						count: 1
+						id: "createaddition:iron_rod"
+					}
 					type: "item"
 				}
 			]
@@ -762,24 +976,35 @@
 			y: 7.86d
 		}
 		{
-			dependencies: ["5AD1167837201FAD"]
+			dependencies: [
+				"5AD1167837201FAD"
+			]
 			id: "631777523FD9EFF6"
-			rewards: [{
-				id: "1B8B15B626DF6FD8"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 4L
-				id: "6D82546EEC6704EA"
-				item: { count: 1, id: "createaddition:copper_spool" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "1B8B15B626DF6FD8"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6D82546EEC6704EA"
+					item: {
+						count: 1
+						id: "createaddition:copper_spool"
+					}
+					type: "item"
+				}
+			]
 			x: 6.46d
 			y: 7.86d
 		}
 		{
-			dependencies: ["631777523FD9EFF6"]
+			dependencies: [
+				"631777523FD9EFF6"
+			]
 			id: "7B0DF44AE9F175A8"
 			rewards: [
 				{
@@ -804,34 +1029,50 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				count: 6L
-				id: "411158407327C1EA"
-				item: { count: 1, id: "createaddition:connector" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 6L
+					id: "411158407327C1EA"
+					item: {
+						count: 1
+						id: "createaddition:connector"
+					}
+					type: "item"
+				}
+			]
 			x: 7.96d
 			y: 7.86d
 		}
 		{
-			dependencies: ["7B0DF44AE9F175A8"]
+			dependencies: [
+				"7B0DF44AE9F175A8"
+			]
 			id: "7E580A28E4220978"
-			rewards: [{
-				id: "19D698BC84ADBD4E"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 4L
-				id: "239BC328D393A934"
-				item: { count: 1, id: "createaddition:large_connector" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "19D698BC84ADBD4E"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "239BC328D393A934"
+					item: {
+						count: 1
+						id: "createaddition:large_connector"
+					}
+					type: "item"
+				}
+			]
 			x: 7.96d
 			y: 9.11d
 		}
 		{
-			dependencies: ["7B0DF44AE9F175A8"]
+			dependencies: [
+				"7B0DF44AE9F175A8"
+			]
 			id: "575367011C0AA475"
 			rewards: [
 				{
@@ -855,16 +1096,23 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [{
-				id: "5D6C33691DBEC6CF"
-				item: { count: 1, id: "createaddition:alternator" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "5D6C33691DBEC6CF"
+					item: {
+						count: 1
+						id: "createaddition:alternator"
+					}
+					type: "item"
+				}
+			]
 			x: 9.46d
 			y: 7.86d
 		}
 		{
-			dependencies: ["575367011C0AA475"]
+			dependencies: [
+				"575367011C0AA475"
+			]
 			id: "27C5B84A37EB3818"
 			rewards: [
 				{
@@ -889,33 +1137,49 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "372A12CA7DDC9953"
-				item: { count: 1, id: "petrochem:turbine" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "372A12CA7DDC9953"
+					item: {
+						count: 1
+						id: "petrochem:turbine"
+					}
+					type: "item"
+				}
+			]
 			x: 10.96d
 			y: 7.86d
 		}
 		{
-			dependencies: ["631777523FD9EFF6"]
+			dependencies: [
+				"631777523FD9EFF6"
+			]
 			id: "1532195622011121"
-			rewards: [{
-				id: "7EB4A94D6E1A5A77"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 2L
-				id: "488753005F096560"
-				item: { count: 1, id: "createaddition:capacitor" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "7EB4A94D6E1A5A77"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "488753005F096560"
+					item: {
+						count: 1
+						id: "createaddition:capacitor"
+					}
+					type: "item"
+				}
+			]
 			x: 6.46d
 			y: 9.11d
 		}
 		{
-			dependencies: ["575367011C0AA475"]
+			dependencies: [
+				"575367011C0AA475"
+			]
 			id: "132113FEF9CE7232"
 			rewards: [
 				{
@@ -940,16 +1204,23 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "1A64F8E6179BB385"
-				item: { count: 1, id: "createaddition:electric_motor" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1A64F8E6179BB385"
+					item: {
+						count: 1
+						id: "createaddition:electric_motor"
+					}
+					type: "item"
+				}
+			]
 			x: 9.46d
 			y: 9.11d
 		}
 		{
-			dependencies: ["132113FEF9CE7232"]
+			dependencies: [
+				"132113FEF9CE7232"
+			]
 			id: "510939D39C20480A"
 			rewards: [
 				{
@@ -974,108 +1245,167 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "3A8E37552088D814"
-				item: { count: 1, id: "createaddition:modular_accumulator" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "3A8E37552088D814"
+					item: {
+						count: 1
+						id: "createaddition:modular_accumulator"
+					}
+					type: "item"
+				}
+			]
 			x: 10.96d
 			y: 9.11d
 		}
 		{
-			dependencies: ["2AC7863FA0DE97D4"]
+			dependencies: [
+				"2AC7863FA0DE97D4"
+			]
 			id: "44DDD1FE98E7C62A"
-			rewards: [{
-				id: "56460037C1D2A4A7"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "31FEC73C01BD3E66"
-				item: { count: 1, id: "createaddition:tesla_coil" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "56460037C1D2A4A7"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "31FEC73C01BD3E66"
+					item: {
+						count: 1
+						id: "createaddition:tesla_coil"
+					}
+					type: "item"
+				}
+			]
 			x: 9.46d
 			y: 10.36d
 		}
 		{
-			dependencies: ["44DDD1FE98E7C62A"]
+			dependencies: [
+				"44DDD1FE98E7C62A"
+			]
 			id: "723B54598F3CCF8F"
-			rewards: [{
-				id: "724FABA950A55E5C"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 4L
-				id: "1DF70D565F23F392"
-				item: { count: 1, id: "createaddition:electrum_ingot" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "724FABA950A55E5C"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1DF70D565F23F392"
+					item: {
+						count: 1
+						id: "createaddition:electrum_ingot"
+					}
+					type: "item"
+				}
+			]
 			x: 10.96d
 			y: 10.36d
 		}
 		{
-			dependencies: ["7E580A28E4220978"]
+			dependencies: [
+				"7E580A28E4220978"
+			]
 			id: "2AC7863FA0DE97D4"
-			rewards: [{
-				id: "65D9086B30EAE827"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "45B8E503C826C3AA"
-				item: { count: 1, id: "createaddition:redstone_relay" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "65D9086B30EAE827"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "45B8E503C826C3AA"
+					item: {
+						count: 1
+						id: "createaddition:redstone_relay"
+					}
+					type: "item"
+				}
+			]
 			x: 7.96d
 			y: 10.36d
 		}
 		{
-			dependencies: ["1532195622011121"]
+			dependencies: [
+				"1532195622011121"
+			]
 			id: "6D7F4366544EB4DD"
-			rewards: [{
-				id: "6AFD487A63F4CB9D"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "22651294DB1C3F10"
-				item: { count: 1, id: "createaddition:small_light_connector" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "6AFD487A63F4CB9D"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "22651294DB1C3F10"
+					item: {
+						count: 1
+						id: "createaddition:small_light_connector"
+					}
+					type: "item"
+				}
+			]
 			x: 6.46d
 			y: 10.36d
 		}
 		{
-			dependencies: ["723B54598F3CCF8F"]
+			dependencies: [
+				"723B54598F3CCF8F"
+			]
 			id: "150E534F6980621D"
-			rewards: [{
-				id: "11487448B6124F06"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "6CDAF5B4DC5F137D"
-				item: { count: 1, id: "createaddition:portable_energy_interface" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "11487448B6124F06"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6CDAF5B4DC5F137D"
+					item: {
+						count: 1
+						id: "createaddition:portable_energy_interface"
+					}
+					type: "item"
+				}
+			]
 			x: 12.46d
 			y: 10.36d
 		}
 		{
-			dependencies: ["17BC57F87DE6848E"]
+			dependencies: [
+				"17BC57F87DE6848E"
+			]
 			id: "244BA10F545E230D"
-			rewards: [{
-				id: "2A846DB0734206B7"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "656BFCADF78CC890"
-				item: { count: 1, id: "createaddition:straw" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "2A846DB0734206B7"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "656BFCADF78CC890"
+					item: {
+						count: 1
+						id: "createaddition:straw"
+					}
+					type: "item"
+				}
+			]
 			x: 3.46d
 			y: 10.36d
 		}
@@ -1149,10 +1479,12 @@
 			]
 			shape: "octagon"
 			size: 1.3d
-			tasks: [{
-				id: "6C3B8882BFF05D22"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6C3B8882BFF05D22"
+					type: "checkmark"
+				}
+			]
 			x: 15.38d
 			y: 4.07d
 		}
@@ -1219,10 +1551,12 @@
 			]
 			shape: "octagon"
 			size: 1.3d
-			tasks: [{
-				id: "6C3D9A9283A8751A"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6C3D9A9283A8751A"
+					type: "checkmark"
+				}
+			]
 			x: 12.38d
 			y: 9.08d
 		}
@@ -1319,10 +1653,12 @@
 			]
 			shape: "octagon"
 			size: 1.6d
-			tasks: [{
-				id: "6C44EA7C6DA03C93"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6C44EA7C6DA03C93"
+					type: "checkmark"
+				}
+			]
 			x: 8.71d
 			y: 12.58d
 		}
@@ -1360,50 +1696,74 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "6502621AF17AC164"
-				item: { count: 1, id: "createnuclear:raw_uranium" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6502621AF17AC164"
+					item: {
+						count: 1
+						id: "createnuclear:raw_uranium"
+					}
+					type: "item"
+				}
+			]
 			x: 0.55d
 			y: 19.92d
 		}
 		{
-			dependencies: ["159CDB4C3D9EC20C"]
+			dependencies: [
+				"159CDB4C3D9EC20C"
+			]
 			hide_dependency_lines: true
 			id: "57473503FCD3E466"
-			rewards: [{
-				id: "1DD6B6E949B3BA0D"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 4L
-				id: "455138B4E97C0C93"
-				item: { count: 1, id: "createnuclear:uranium_powder" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "1DD6B6E949B3BA0D"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "455138B4E97C0C93"
+					item: {
+						count: 1
+						id: "createnuclear:uranium_powder"
+					}
+					type: "item"
+				}
+			]
 			x: 2.71d
 			y: 17.04d
 		}
 		{
-			dependencies: ["159CDB4C3D9EC20C"]
+			dependencies: [
+				"159CDB4C3D9EC20C"
+			]
 			hide_dependency_lines: true
 			id: "40A4A7914E2394B8"
-			rewards: [{
-				id: "60A128D22500738D"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "60A128D22500738D"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "63B91276BD399DD7"
-					item: { count: 1, id: "createnuclear:raw_lead" }
+					item: {
+						count: 1
+						id: "createnuclear:raw_lead"
+					}
 					type: "item"
 				}
 				{
 					id: "4E0D296DEACD7E02"
-					item: { count: 1, id: "createnuclear:lead_ingot" }
+					item: {
+						count: 1
+						id: "createnuclear:lead_ingot"
+					}
 					type: "item"
 				}
 			]
@@ -1411,7 +1771,9 @@
 			y: 19.92d
 		}
 		{
-			dependencies: ["40A4A7914E2394B8"]
+			dependencies: [
+				"40A4A7914E2394B8"
+			]
 			id: "59B08375072097FB"
 			rewards: [
 				{
@@ -1445,51 +1807,79 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "5426CB5C91D26C9E"
-				item: { components: { "ftbfiltersystem:filter": "or(item(createnuclear:default_anti_radiation_helmet)item(createnuclear:default_anti_radiation_chestplate)item(createnuclear:default_anti_radiation_leggings)item(createnuclear:default_anti_radiation_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "5426CB5C91D26C9E"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(createnuclear:default_anti_radiation_helmet)item(createnuclear:default_anti_radiation_chestplate)item(createnuclear:default_anti_radiation_leggings)item(createnuclear:default_anti_radiation_boots))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
 			x: 4.06d
 			y: 19.32d
 		}
 		{
-			dependencies: ["40A4A7914E2394B8"]
+			dependencies: [
+				"40A4A7914E2394B8"
+			]
 			id: "7D70EDF96835FDB9"
-			rewards: [{
-				id: "329CB6AFCC968FCA"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 8L
-				id: "7F16A5C349EB8812"
-				item: { count: 1, id: "createnuclear:reinforced_glass" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "329CB6AFCC968FCA"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7F16A5C349EB8812"
+					item: {
+						count: 1
+						id: "createnuclear:reinforced_glass"
+					}
+					type: "item"
+				}
+			]
 			x: 4.06d
 			y: 20.52d
 		}
 		{
-			dependencies: ["159CDB4C3D9EC20C"]
+			dependencies: [
+				"159CDB4C3D9EC20C"
+			]
 			hide_dependency_lines: true
 			id: "6F037EB3488A783E"
-			rewards: [{
-				id: "2BD1DFF81F9BE0A9"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 8L
-				id: "65CA96C03D9F2EA0"
-				item: { count: 1, id: "createnuclear:coal_dust" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "2BD1DFF81F9BE0A9"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "65CA96C03D9F2EA0"
+					item: {
+						count: 1
+						id: "createnuclear:coal_dust"
+					}
+					type: "item"
+				}
+			]
 			x: 8.92d
 			y: 18.84d
 		}
 		{
-			dependencies: ["6F037EB3488A783E"]
+			dependencies: [
+				"6F037EB3488A783E"
+			]
 			id: "64270596AD65C1E2"
 			rewards: [
 				{
@@ -1507,49 +1897,73 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				count: 8L
-				id: "77BB6A0C4450728D"
-				item: { count: 1, id: "petrochem:steel_ingot" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 8L
+					id: "77BB6A0C4450728D"
+					item: {
+						count: 1
+						id: "petrochem:steel_ingot"
+					}
+					type: "item"
+				}
+			]
 			x: 10.27d
 			y: 17.64d
 		}
 		{
-			dependencies: ["6F037EB3488A783E"]
+			dependencies: [
+				"6F037EB3488A783E"
+			]
 			id: "11754104B301F59E"
-			rewards: [{
-				id: "1F43EC7C17EF8590"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 4L
-				id: "4DE78FDF257498D5"
-				item: { count: 1, id: "createnuclear:graphene" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "1F43EC7C17EF8590"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4DE78FDF257498D5"
+					item: {
+						count: 1
+						id: "createnuclear:graphene"
+					}
+					type: "item"
+				}
+			]
 			x: 10.27d
 			y: 20.04d
 		}
 		{
-			dependencies: ["57473503FCD3E466"]
+			dependencies: [
+				"57473503FCD3E466"
+			]
 			id: "5F8CBC3CA31E8AB1"
-			rewards: [{
-				id: "1483D98D4F3FF7DD"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "1483D98D4F3FF7DD"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "6A119E4468A0A303"
-					item: { count: 1, id: "createnuclear:yellowcake" }
+					item: {
+						count: 1
+						id: "createnuclear:yellowcake"
+					}
 					type: "item"
 				}
 				{
 					id: "339C2E1D35839CC4"
-					item: { count: 1, id: "createnuclear:enriched_yellowcake" }
+					item: {
+						count: 1
+						id: "createnuclear:enriched_yellowcake"
+					}
 					type: "item"
 				}
 			]
@@ -1557,56 +1971,84 @@
 			y: 16.44d
 		}
 		{
-			dependencies: ["57473503FCD3E466"]
+			dependencies: [
+				"57473503FCD3E466"
+			]
 			id: "41CCB51DB9A9E9EA"
-			rewards: [{
-				id: "40031BF9DF54BAA9"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "4C3240ED23BB8D0F"
-				item: { count: 1, id: "createnuclear:enriching_campfire" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "40031BF9DF54BAA9"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4C3240ED23BB8D0F"
+					item: {
+						count: 1
+						id: "createnuclear:enriching_campfire"
+					}
+					type: "item"
+				}
+			]
 			x: 4.06d
 			y: 17.64d
 		}
 		{
-			dependencies: ["159CDB4C3D9EC20C"]
+			dependencies: [
+				"159CDB4C3D9EC20C"
+			]
 			hide_dependency_lines: true
 			id: "4CEDC7DDF4C8FF1B"
-			rewards: [{
-				id: "6E350B0E9394D807"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 4L
-				id: "6238CB856ED9AEB0"
-				item: { count: 1, id: "createnuclear:nitrate" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "6E350B0E9394D807"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6238CB856ED9AEB0"
+					item: {
+						count: 1
+						id: "createnuclear:nitrate"
+					}
+					type: "item"
+				}
+			]
 			x: 8.92d
 			y: 21.72d
 		}
 		{
-			dependencies: ["4CEDC7DDF4C8FF1B"]
+			dependencies: [
+				"4CEDC7DDF4C8FF1B"
+			]
 			id: "4A33B09D920E8014"
-			rewards: [{
-				id: "509F663C8F529898"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "509F663C8F529898"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "2DE6E05B8FC85F94"
-					item: { count: 1, id: "createnuclear:nitrogen_concentrate" }
+					item: {
+						count: 1
+						id: "createnuclear:nitrogen_concentrate"
+					}
 					type: "item"
 				}
 				{
 					id: "465F93E2D2E687CF"
-					item: { count: 1, id: "createnuclear:cooled_nitrogen_concentrate" }
+					item: {
+						count: 1
+						id: "createnuclear:cooled_nitrogen_concentrate"
+					}
 					type: "item"
 				}
 			]
@@ -1614,7 +2056,9 @@
 			y: 21.72d
 		}
 		{
-			dependencies: ["4A33B09D920E8014"]
+			dependencies: [
+				"4A33B09D920E8014"
+			]
 			id: "205A6546613934ED"
 			rewards: [
 				{
@@ -1647,16 +2091,23 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "4886EA52967E1E6D"
-				item: { count: 1, id: "createnuclear:nitrogen_bucket" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4886EA52967E1E6D"
+					item: {
+						count: 1
+						id: "createnuclear:nitrogen_bucket"
+					}
+					type: "item"
+				}
+			]
 			x: 11.62d
 			y: 21.72d
 		}
 		{
-			dependencies: ["5F8CBC3CA31E8AB1"]
+			dependencies: [
+				"5F8CBC3CA31E8AB1"
+			]
 			hide_dependency_lines: true
 			id: "694C01A21F8B0B65"
 			rewards: [
@@ -1694,12 +2145,18 @@
 			tasks: [
 				{
 					id: "35E4F5301209F1EE"
-					item: { count: 1, id: "createnuclear:uranium_rod" }
+					item: {
+						count: 1
+						id: "createnuclear:uranium_rod"
+					}
 					type: "item"
 				}
 				{
 					id: "125E0565DEC06FB8"
-					item: { count: 1, id: "createnuclear:graphite_rod" }
+					item: {
+						count: 1
+						id: "createnuclear:graphite_rod"
+					}
 					type: "item"
 				}
 			]
@@ -1707,23 +2164,33 @@
 			y: 16.44d
 		}
 		{
-			dependencies: ["159CDB4C3D9EC20C"]
+			dependencies: [
+				"159CDB4C3D9EC20C"
+			]
 			hide_dependency_lines: true
 			id: "5E65865C791DC3EA"
-			rewards: [{
-				id: "35D253D2C67A13FA"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "35D253D2C67A13FA"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "3329725E8D356459"
-					item: { count: 1, id: "createnuclear:raw_thorium" }
+					item: {
+						count: 1
+						id: "createnuclear:raw_thorium"
+					}
 					type: "item"
 				}
 				{
 					id: "77840F851638502A"
-					item: { count: 1, id: "createnuclear:thorium_dust" }
+					item: {
+						count: 1
+						id: "createnuclear:thorium_dust"
+					}
 					type: "item"
 				}
 			]
@@ -1731,27 +2198,40 @@
 			y: 23.4d
 		}
 		{
-			dependencies: ["694C01A21F8B0B65"]
+			dependencies: [
+				"694C01A21F8B0B65"
+			]
 			id: "2E47C72CFFC89F4F"
-			rewards: [{
-				id: "190B37C285BEC6A9"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "190B37C285BEC6A9"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "6CDF2F928740434E"
-					item: { count: 1, id: "createnuclear:thorium_bucket" }
+					item: {
+						count: 1
+						id: "createnuclear:thorium_bucket"
+					}
 					type: "item"
 				}
 				{
 					id: "30E56F651C2A7270"
-					item: { count: 1, id: "createnuclear:thorium_ingot" }
+					item: {
+						count: 1
+						id: "createnuclear:thorium_ingot"
+					}
 					type: "item"
 				}
 				{
 					id: "7759111E81561921"
-					item: { count: 1, id: "createnuclear:thorium_rod" }
+					item: {
+						count: 1
+						id: "createnuclear:thorium_rod"
+					}
 					type: "item"
 				}
 			]
@@ -1759,7 +2239,9 @@
 			y: 16.44d
 		}
 		{
-			dependencies: ["64270596AD65C1E2"]
+			dependencies: [
+				"64270596AD65C1E2"
+			]
 			id: "14DBA6F6DFD13E92"
 			rewards: [
 				{
@@ -1781,13 +2263,19 @@
 				{
 					count: 16L
 					id: "4B007ECFA970D243"
-					item: { count: 1, id: "createnuclear:reactor_casing" }
+					item: {
+						count: 1
+						id: "createnuclear:reactor_casing"
+					}
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "68322CC249C00FB5"
-					item: { count: 1, id: "createnuclear:reactor_frame" }
+					item: {
+						count: 1
+						id: "createnuclear:reactor_frame"
+					}
 					type: "item"
 				}
 			]
@@ -1795,7 +2283,9 @@
 			y: 17.64d
 		}
 		{
-			dependencies: ["14DBA6F6DFD13E92"]
+			dependencies: [
+				"14DBA6F6DFD13E92"
+			]
 			id: "340A317C76DEE79A"
 			rewards: [
 				{
@@ -1832,17 +2322,26 @@
 			tasks: [
 				{
 					id: "5E5881071EC1F4BB"
-					item: { count: 1, id: "createnuclear:reactor_controller" }
+					item: {
+						count: 1
+						id: "createnuclear:reactor_controller"
+					}
 					type: "item"
 				}
 				{
 					id: "1EE252CCE0DDD65B"
-					item: { count: 1, id: "createnuclear:reactor_core" }
+					item: {
+						count: 1
+						id: "createnuclear:reactor_core"
+					}
 					type: "item"
 				}
 				{
 					id: "3ED9CBA6930E2AE0"
-					item: { count: 1, id: "createnuclear:reactor_cooler" }
+					item: {
+						count: 1
+						id: "createnuclear:reactor_cooler"
+					}
 					type: "item"
 				}
 			]
@@ -1850,44 +2349,66 @@
 			y: 17.64d
 		}
 		{
-			dependencies: ["340A317C76DEE79A"]
+			dependencies: [
+				"340A317C76DEE79A"
+			]
 			id: "4E148D954DE3AF01"
-			rewards: [{
-				id: "24594370F0FBE54A"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "5C71459DB2FF9488"
-				item: { count: 1, id: "createnuclear:reactor_blueprint_item" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "24594370F0FBE54A"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5C71459DB2FF9488"
+					item: {
+						count: 1
+						id: "createnuclear:reactor_blueprint_item"
+					}
+					type: "item"
+				}
+			]
 			x: 14.32d
 			y: 16.44d
 		}
 		{
-			dependencies: ["340A317C76DEE79A"]
+			dependencies: [
+				"340A317C76DEE79A"
+			]
 			hide_dependency_lines: true
 			id: "55F858B3FBD8456E"
-			rewards: [{
-				id: "157B939D7FEE468B"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "157B939D7FEE468B"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "4888513C49CE6AFF"
-					item: { count: 1, id: "createnuclear:reactor_rod_input" }
+					item: {
+						count: 1
+						id: "createnuclear:reactor_rod_input"
+					}
 					type: "item"
 				}
 				{
 					id: "3788D1C7AF04D313"
-					item: { count: 1, id: "createnuclear:reactor_fluid_input" }
+					item: {
+						count: 1
+						id: "createnuclear:reactor_fluid_input"
+					}
 					type: "item"
 				}
 				{
 					id: "456E78DEBA5EA413"
-					item: { count: 1, id: "createnuclear:reactor_output" }
+					item: {
+						count: 1
+						id: "createnuclear:reactor_output"
+					}
 					type: "item"
 				}
 			]
@@ -1895,18 +2416,27 @@
 			y: 17.64d
 		}
 		{
-			dependencies: ["340A317C76DEE79A"]
+			dependencies: [
+				"340A317C76DEE79A"
+			]
 			id: "26E98AB955905859"
-			rewards: [{
-				id: "76F15387CDA70888"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "46F2C15662FD24B7"
-				item: { count: 1, id: "createnuclear:reactor_alarm" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "76F15387CDA70888"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "46F2C15662FD24B7"
+					item: {
+						count: 1
+						id: "createnuclear:reactor_alarm"
+					}
+					type: "item"
+				}
+			]
 			x: 14.32d
 			y: 18.84d
 		}
@@ -1953,10 +2483,12 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [{
-				id: "3F0F06A6876429FA"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "3F0F06A6876429FA"
+					type: "checkmark"
+				}
+			]
 			x: 15.67d
 			y: 17.64d
 		}
@@ -2028,10 +2560,12 @@
 			]
 			shape: "octagon"
 			size: 1.3d
-			tasks: [{
-				id: "6C600D714F473D77"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6C600D714F473D77"
+					type: "checkmark"
+				}
+			]
 			x: 7.16d
 			y: 25.5d
 		}
@@ -2109,35 +2643,50 @@
 			]
 			shape: "octagon"
 			size: 1.6d
-			tasks: [{
-				id: "6C7D9597822D0376"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6C7D9597822D0376"
+					type: "checkmark"
+				}
+			]
 			x: 9.06d
 			y: 25.5d
 		}
 		{
-			dependencies: ["496C2FD7E9BB6971"]
+			dependencies: [
+				"496C2FD7E9BB6971"
+			]
 			id: "709E90DDEFB25E66"
-			rewards: [{
-				id: "6B977FCA3CDAF7C1"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
+			rewards: [
+				{
+					id: "6B977FCA3CDAF7C1"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
 			tasks: [
 				{
 					id: "4F54EB251026E4D2"
-					item: { count: 1, id: "createthrusters:industrial_motor" }
+					item: {
+						count: 1
+						id: "createthrusters:industrial_motor"
+					}
 					type: "item"
 				}
 				{
 					id: "340FE627B95CCA2E"
-					item: { count: 1, id: "createthrusters:alternator" }
+					item: {
+						count: 1
+						id: "createthrusters:alternator"
+					}
 					type: "item"
 				}
 				{
 					id: "5C47263EB5A47442"
-					item: { count: 1, id: "createthrusters:andesite_cable" }
+					item: {
+						count: 1
+						id: "createthrusters:andesite_cable"
+					}
 					type: "item"
 				}
 			]
@@ -2156,17 +2705,21 @@
 				id: "minecraft:beacon"
 			}
 			id: "2380598068D6B24B"
-			rewards: [{
-				id: "7EEEB36D79718652"
-				type: "xp_levels"
-				xp_levels: 10
-			}]
+			rewards: [
+				{
+					id: "7EEEB36D79718652"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
 			shape: "octagon"
 			size: 2.0d
-			tasks: [{
-				id: "5C7761ED3E9264C0"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5C7761ED3E9264C0"
+					type: "checkmark"
+				}
+			]
 			x: -2.5d
 			y: 0.5d
 		}

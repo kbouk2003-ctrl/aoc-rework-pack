@@ -9,49 +9,49 @@
 	id: "4BEEBF8E4354D56B"
 	images: [
 		{
-			height: 2.92d
+			height: 5.84d
 			id: "6B6C717BE5264A80"
 			image: "kubejs:textures/quest/hephaestus_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.35d
+			width: 14.7d
 			x: 10.4d
-			y: 9.45d
+			y: 14.41d
 		}
 		{
-			height: 3.7d
+			height: 7.4d
 			id: "68DA06D98BAC5E4E"
 			image: "kubejs:textures/quest/hephaestus_title.png"
 			rotation: 0.0d
-			width: 12.0d
-			x: 12.4d
-			y: -6.7d
+			width: 24.0d
+			x: 14.73d
+			y: -13.73d
 		}
 		{
-			height: 3.0d
+			height: 6.0d
 			id: "6A7DBAEECBA2849F"
 			image: "kubejs:textures/quest/hephaestus_forge.png"
 			rotation: 0.0d
-			width: 4.5d
-			x: 4.0d
-			y: -2.0d
+			width: 9.0d
+			x: -2.07d
+			y: -4.32d
 		}
 		{
-			height: 4.45d
+			height: 8.9d
 			id: "6D658BFCC9946FC9"
 			image: "kubejs:textures/quest/hephaestus_build.png"
 			rotation: 0.0d
-			width: 9.0d
-			x: 11.2d
-			y: -2.4d
+			width: 18.0d
+			x: 12.33d
+			y: -5.12d
 		}
 		{
-			height: 4.43d
+			height: 8.86d
 			id: "693A682063C6042A"
 			image: "kubejs:textures/quest/hephaestus_upgrade.png"
 			rotation: 0.0d
-			width: 9.0d
-			x: 25.7d
+			width: 18.0d
+			x: 30.7d
 			y: 2.4d
 		}
 	]

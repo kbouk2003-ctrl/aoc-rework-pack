@@ -9,42 +9,42 @@
 	id: "5DCD8A027DDCC18B"
 	images: [
 		{
-			height: 2.0d
+			height: 4.0d
 			id: "618C55DF7BC26ACF"
 			image: "kubejs:textures/quest/logo.png"
 			rotation: 0.0d
-			width: 4.528301886792453d
+			width: 9.06d
 			x: 0.0d
-			y: 0.86d
+			y: -0.64d
 		}
 		{
-			height: 2.92d
+			height: 5.84d
 			id: "6B78D68C52CB4675"
 			image: "kubejs:textures/quest/eandesite_age_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.35d
+			width: 14.7d
 			x: -12.0d
-			y: 20.450000000000003d
+			y: 24.91d
 		}
 		{
-			height: 2.92d
+			height: 5.84d
 			id: "6B5E3EF67B47D325"
 			image: "kubejs:textures/quest/ecopper_age_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 3.97d
+			width: 7.94d
 			x: 12.0d
-			y: 4.5d
+			y: 0.04d
 		}
 		{
-			height: 2.92d
+			height: 5.84d
 			id: "6BF4BCE4B1D40091"
 			image: "kubejs:textures/quest/ebrass_age_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.35d
-			x: 11.9d
+			width: 14.7d
+			x: 22.58d
 			y: 19.0d
 		}
 		{

@@ -9,54 +9,54 @@
 	id: "73987852DE1A47AF"
 	images: [
 		{
-			height: 5.44d
+			height: 10.88d
 			id: "1DD4560B35D3FB0B"
 			image: "kubejs:textures/quest/crystal_chronicles_1.png"
 			order: -1
 			rotation: 0.0d
-			width: 8.68d
-			x: -0.5d
-			y: -1.31d
+			width: 17.36d
+			x: 14.02d
+			y: 2.02d
 		}
 		{
-			height: 2.92d
+			height: 5.84d
 			id: "6B4BB730F4B3FC15"
 			image: "kubejs:textures/quest/crystal_chronicles_end.png"
 			order: -1
 			rotation: 0.0d
-			width: 3.97d
-			x: 2.5d
-			y: -5.5d
+			width: 7.94d
+			x: 20.02d
+			y: -6.36d
 		}
 		{
-			height: 2.89d
+			height: 5.78d
 			id: "443029F7C14A99C6"
 			image: "kubejs:textures/quest/img_crystal_portal.png"
 			order: -1
 			rotation: 0.0d
-			width: 5.5d
-			x: -6.77d
-			y: -9.24d
+			width: 11.0d
+			x: 1.48d
+			y: -13.84d
 		}
 		{
-			height: 2.89d
+			height: 5.78d
 			id: "2716E9FFF19B079B"
 			image: "kubejs:textures/quest/img_crystal_maze.png"
 			order: -1
 			rotation: 0.0d
-			width: 5.5d
-			x: -0.77d
-			y: -9.24d
+			width: 11.0d
+			x: 13.48d
+			y: -13.84d
 		}
 		{
-			height: 2.89d
+			height: 5.78d
 			id: "4A4F943184C43EC2"
 			image: "kubejs:textures/quest/img_crystal_cave.png"
 			order: -1
 			rotation: 0.0d
-			width: 5.5d
-			x: 5.23d
-			y: -9.24d
+			width: 11.0d
+			x: 25.48d
+			y: -13.84d
 		}
 	]
 	order_index: 6
@@ -82,15 +82,19 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [{
-				id: "764F5C2271633893"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "764F5C2271633893"
+					type: "checkmark"
+				}
+			]
 			x: -5.27000000000001d
 			y: -4.6351190476190425d
 		}
 		{
-			dependencies: ["11487475F7E96572"]
+			dependencies: [
+				"11487475F7E96572"
+			]
 			icon: {
 				id: "crystal_chronicles:rainbow_bismuth"
 			}
@@ -118,16 +122,26 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "392859129FAB60BD"
-				item: { components: { "ftbfiltersystem:filter": "or(item(crystal_chronicles:rainbow_bismuth)item(crystal_chronicles:rainbow_bismuth_crystal)item(crystal_chronicles:bismite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "392859129FAB60BD"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(crystal_chronicles:rainbow_bismuth)item(crystal_chronicles:rainbow_bismuth_crystal)item(crystal_chronicles:bismite))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
 			x: -3.75d
 			y: -4.7d
 		}
 		{
-			dependencies: ["70C43FB2066903BF"]
+			dependencies: [
+				"70C43FB2066903BF"
+			]
 			id: "748354915005C380"
 			rewards: [
 				{
@@ -152,69 +166,106 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				count: 4L
-				id: "3809C6A9DF230E12"
-				item: { count: 1, id: "crystal_chronicles:rainbow_bismuth_crystal" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 4L
+					id: "3809C6A9DF230E12"
+					item: {
+						count: 1
+						id: "crystal_chronicles:rainbow_bismuth_crystal"
+					}
+					type: "item"
+				}
+			]
 			x: -2.25d
 			y: -4.7d
 		}
 		{
-			dependencies: ["748354915005C380"]
+			dependencies: [
+				"748354915005C380"
+			]
 			icon: {
 				id: "crystal_chronicles:cyan_bismuth"
 			}
 			id: "3F9C6E6FD43ADBA0"
-			rewards: [{
-				id: "6004BA386974EBE6"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "730FBA94712055EB"
-				item: { components: { "ftbfiltersystem:filter": "or(item(crystal_chronicles:cyan_bismuth)item(crystal_chronicles:purple_bismuth)item(crystal_chronicles:violet_bismuth)item(crystal_chronicles:yellow_bismuth))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "6004BA386974EBE6"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "730FBA94712055EB"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(crystal_chronicles:cyan_bismuth)item(crystal_chronicles:purple_bismuth)item(crystal_chronicles:violet_bismuth)item(crystal_chronicles:yellow_bismuth))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
 			x: -3.7461904761904847d
 			y: -6.111309523809524d
 		}
 		{
-			dependencies: ["748354915005C380"]
+			dependencies: [
+				"748354915005C380"
+			]
 			id: "50ACDE93B075370C"
-			rewards: [{
-				id: "6E8021918D0BDB58"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				count: 4L
-				id: "312030DBFA19331B"
-				item: { count: 1, id: "crystal_chronicles:bismuth_candy" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "6E8021918D0BDB58"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "312030DBFA19331B"
+					item: {
+						count: 1
+						id: "crystal_chronicles:bismuth_candy"
+					}
+					type: "item"
+				}
+			]
 			x: -2.2223809523809592d
 			y: -6.111309523809524d
 		}
 		{
-			dependencies: ["748354915005C380"]
+			dependencies: [
+				"748354915005C380"
+			]
 			id: "548776C370315EB2"
-			rewards: [{
-				id: "33545AD770EEBBA4"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "4C437DB9767CB0FC"
-				item: { count: 1, id: "crystal_chronicles:bismuth_chisel" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "33545AD770EEBBA4"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4C437DB9767CB0FC"
+					item: {
+						count: 1
+						id: "crystal_chronicles:bismuth_chisel"
+					}
+					type: "item"
+				}
+			]
 			x: -0.7461904761904847d
 			y: -6.111309523809524d
 		}
 		{
-			dependencies: ["11487475F7E96572"]
+			dependencies: [
+				"11487475F7E96572"
+			]
 			icon: {
 				id: "irons_spellbooks:cinderous_soulcaller"
 			}
@@ -241,17 +292,21 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [{
-				entity: "irons_spellbooks:fire_boss"
-				id: "6107E9B9BE4AA35F"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [
+				{
+					entity: "irons_spellbooks:fire_boss"
+					id: "6107E9B9BE4AA35F"
+					type: "kill"
+					value: 1L
+				}
+			]
 			x: -5.270000000000017d
 			y: -1.063690476190466d
 		}
 		{
-			dependencies: ["11BAC1E5EE6790E9"]
+			dependencies: [
+				"11BAC1E5EE6790E9"
+			]
 			id: "4FC8AE865222D9B5"
 			rewards: [
 				{
@@ -276,17 +331,24 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				count: 3L
-				id: "65D1CC4CDAB61120"
-				item: { count: 1, id: "irons_spellbooks:pyrium_ingot" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 3L
+					id: "65D1CC4CDAB61120"
+					item: {
+						count: 1
+						id: "irons_spellbooks:pyrium_ingot"
+					}
+					type: "item"
+				}
+			]
 			x: -7.031904761904769d
 			y: -2.4446428571428527d
 		}
 		{
-			dependencies: ["748354915005C380"]
+			dependencies: [
+				"748354915005C380"
+			]
 			id: "3F84281F47298C38"
 			rewards: [
 				{
@@ -314,12 +376,18 @@
 			tasks: [
 				{
 					id: "7804AE5A267765D6"
-					item: { count: 1, id: "irons_spellbooks:legendary_ink" }
+					item: {
+						count: 1
+						id: "irons_spellbooks:legendary_ink"
+					}
 					type: "item"
 				}
 				{
 					id: "5F1F3C8F589EF9DE"
-					item: { count: 1, id: "crystal_chronicles:rainbow_bismuth_crystal" }
+					item: {
+						count: 1
+						id: "crystal_chronicles:rainbow_bismuth_crystal"
+					}
 					type: "item"
 				}
 			]
@@ -327,7 +395,9 @@
 			y: -4.6827380952380935d
 		}
 		{
-			dependencies: ["11BAC1E5EE6790E9"]
+			dependencies: [
+				"11BAC1E5EE6790E9"
+			]
 			id: "503605210C7E3510"
 			rewards: [
 				{
@@ -352,16 +422,23 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "419A515022818C5D"
-				item: { count: 1, id: "irons_spellbooks:divine_soulshard" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "419A515022818C5D"
+					item: {
+						count: 1
+						id: "irons_spellbooks:divine_soulshard"
+					}
+					type: "item"
+				}
+			]
 			x: -3.5d
 			y: -1.1d
 		}
 		{
-			dependencies: ["503605210C7E3510"]
+			dependencies: [
+				"503605210C7E3510"
+			]
 			icon: {
 				id: "crystal_chronicles:divinite_shard"
 			}
@@ -388,185 +465,351 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [{
-				id: "49A115A2D10E4A86"
-				item: { components: { "ftbfiltersystem:filter": "or(item(crystal_chronicles:volcanite_shard)item(crystal_chronicles:ice_shard)item(crystal_chronicles:voltite_shard)item(crystal_chronicles:divinite_shard)item(crystal_chronicles:voidstone_shard)item(crystal_chronicles:hemalite_shard)item(crystal_chronicles:avaricite_shard)item(crystal_chronicles:floralite_shard))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "49A115A2D10E4A86"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(crystal_chronicles:volcanite_shard)item(crystal_chronicles:ice_shard)item(crystal_chronicles:voltite_shard)item(crystal_chronicles:divinite_shard)item(crystal_chronicles:voidstone_shard)item(crystal_chronicles:hemalite_shard)item(crystal_chronicles:avaricite_shard)item(crystal_chronicles:floralite_shard))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
 			x: -0.5d
 			y: -1.1d
 		}
 		{
-			dependencies: ["4C4E358E39929B22"]
+			dependencies: [
+				"4C4E358E39929B22"
+			]
 			id: "1C05BA3022F7B48A"
-			rewards: [{
-				id: "475EC1AE41E98A8E"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "3F3546E52236149C"
-				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "crystal_chronicles:holy_knight_chestplate" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "475EC1AE41E98A8E"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3F3546E52236149C"
+					item: {
+						components: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+						count: 1
+						id: "crystal_chronicles:holy_knight_chestplate"
+					}
+					type: "item"
+				}
+			]
 			x: -3.5d
 			y: -2.5d
 		}
 		{
-			dependencies: ["4C4E358E39929B22"]
+			dependencies: [
+				"4C4E358E39929B22"
+			]
 			id: "290238DB1C5171AB"
-			rewards: [{
-				id: "4BAA5D2F5239093B"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "4AE1377BEC4CF30C"
-				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "crystal_chronicles:ice_knight_chestplate" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "4BAA5D2F5239093B"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4AE1377BEC4CF30C"
+					item: {
+						components: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+						count: 1
+						id: "crystal_chronicles:ice_knight_chestplate"
+					}
+					type: "item"
+				}
+			]
 			x: -2.0d
 			y: -2.5d
 		}
 		{
-			dependencies: ["4C4E358E39929B22"]
+			dependencies: [
+				"4C4E358E39929B22"
+			]
 			id: "3AD0CC298DEC684E"
-			rewards: [{
-				id: "36EA72C0F409A82C"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "65829B1AAE834088"
-				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "crystal_chronicles:fire_knight_chestplate" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "36EA72C0F409A82C"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "65829B1AAE834088"
+					item: {
+						components: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+						count: 1
+						id: "crystal_chronicles:fire_knight_chestplate"
+					}
+					type: "item"
+				}
+			]
 			x: 1.0d
 			y: -2.5d
 		}
 		{
-			dependencies: ["4C4E358E39929B22"]
+			dependencies: [
+				"4C4E358E39929B22"
+			]
 			id: "3B3B64957D8F1421"
-			rewards: [{
-				id: "27842719BB57A213"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "60F1E1E1D4792BA0"
-				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "crystal_chronicles:lightning_knight_chestplate" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "27842719BB57A213"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "60F1E1E1D4792BA0"
+					item: {
+						components: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+						count: 1
+						id: "crystal_chronicles:lightning_knight_chestplate"
+					}
+					type: "item"
+				}
+			]
 			x: 2.5d
 			y: -2.5d
 		}
 		{
-			dependencies: ["4C4E358E39929B22"]
+			dependencies: [
+				"4C4E358E39929B22"
+			]
 			id: "4593A5ADFC674017"
-			rewards: [{
-				id: "4C0BBD7DF56B5640"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "72267D01951F0F60"
-				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "crystal_chronicles:blood_knight_chestplate" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "4C0BBD7DF56B5640"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "72267D01951F0F60"
+					item: {
+						components: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+						count: 1
+						id: "crystal_chronicles:blood_knight_chestplate"
+					}
+					type: "item"
+				}
+			]
 			x: -3.5d
 			y: 0.30000000000000027d
 		}
 		{
-			dependencies: ["4C4E358E39929B22"]
+			dependencies: [
+				"4C4E358E39929B22"
+			]
 			id: "648AE8CFC34FB35E"
-			rewards: [{
-				id: "703F6EB2A5F7BD58"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "641CACF608F87A24"
-				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "crystal_chronicles:ender_mage_chestplate" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "703F6EB2A5F7BD58"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "641CACF608F87A24"
+					item: {
+						components: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+						count: 1
+						id: "crystal_chronicles:ender_mage_chestplate"
+					}
+					type: "item"
+				}
+			]
 			x: -2.0d
 			y: 0.30000000000000027d
 		}
 		{
-			dependencies: ["4C4E358E39929B22"]
+			dependencies: [
+				"4C4E358E39929B22"
+			]
 			id: "6EC57EA87C7D4ED5"
-			rewards: [{
-				id: "3CC57AA03DF6CC0F"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "561F4E892BA4D326"
-				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "crystal_chronicles:nature_knight_chestplate" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "3CC57AA03DF6CC0F"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "561F4E892BA4D326"
+					item: {
+						components: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+						count: 1
+						id: "crystal_chronicles:nature_knight_chestplate"
+					}
+					type: "item"
+				}
+			]
 			x: 1.0d
 			y: 0.30000000000000027d
 		}
 		{
-			dependencies: ["4C4E358E39929B22"]
+			dependencies: [
+				"4C4E358E39929B22"
+			]
 			id: "39AB033E487E14BE"
-			rewards: [{
-				id: "279FFCD88930D199"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "6801FF3C5B266AB2"
-				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "crystal_chronicles:evocation_knight_chestplate" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "279FFCD88930D199"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6801FF3C5B266AB2"
+					item: {
+						components: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+						count: 1
+						id: "crystal_chronicles:evocation_knight_chestplate"
+					}
+					type: "item"
+				}
+			]
 			x: 2.5d
 			y: 0.30000000000000027d
 		}
 		{
-			dependencies: ["4C4E358E39929B22"]
+			dependencies: [
+				"4C4E358E39929B22"
+			]
 			id: "29CF4193C2DD3697"
-			rewards: [{
-				id: "1FF5D4B19C5C93DD"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "5A7D5E4C56342474"
-				item: { count: 1, id: "crystal_chronicles:holy_shield" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "1FF5D4B19C5C93DD"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5A7D5E4C56342474"
+					item: {
+						count: 1
+						id: "crystal_chronicles:holy_shield"
+					}
+					type: "item"
+				}
+			]
 			x: -0.5d
 			y: -2.5d
 		}
 		{
-			dependencies: ["4C4E358E39929B22"]
+			dependencies: [
+				"4C4E358E39929B22"
+			]
 			id: "2B273415B7D85433"
-			rewards: [{
-				id: "63FEAEDF5E3D5EA9"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "29FFEA7B9F3C8F46"
-				item: { count: 1, id: "irons_spellbooks:weapon_parts" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "63FEAEDF5E3D5EA9"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "29FFEA7B9F3C8F46"
+					item: {
+						count: 1
+						id: "irons_spellbooks:weapon_parts"
+					}
+					type: "item"
+				}
+			]
 			x: 1.0d
 			y: -1.1d
 		}
 		{
-			dependencies: ["2B273415B7D85433"]
+			dependencies: [
+				"2B273415B7D85433"
+			]
 			icon: {
 				components: {
 					"irons_spellbooks:spell_container": {
-						data: [{
-							id: "irons_spellbooks:frostwave"
-							index: 0
-							level: 8
-							locked: 1b
-						}]
+						data: [
+							{
+								id: "irons_spellbooks:frostwave"
+								index: 0
+								level: 8
+								locked: 1b
+							}
+						]
 						maxSpells: 1
 						mustEquip: 0b
 						spellWheel: 1b
@@ -598,16 +841,26 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "7FB9E6EF54E91971"
-				item: { components: { "ftbfiltersystem:filter": "or(item(crystal_chronicles:holy_sword)item(crystal_chronicles:ice_hammer)item(crystal_chronicles:fire_chakram)item(crystal_chronicles:nature_spear)item(crystal_chronicles:ender_staff)item(crystal_chronicles:ender_sickle)item(crystal_chronicles:blood_scythe)item(crystal_chronicles:lightning_bident)item(crystal_chronicles:lightning_staff)item(crystal_chronicles:evocation_twinblade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "7FB9E6EF54E91971"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(crystal_chronicles:holy_sword)item(crystal_chronicles:ice_hammer)item(crystal_chronicles:fire_chakram)item(crystal_chronicles:nature_spear)item(crystal_chronicles:ender_staff)item(crystal_chronicles:ender_sickle)item(crystal_chronicles:blood_scythe)item(crystal_chronicles:lightning_bident)item(crystal_chronicles:lightning_staff)item(crystal_chronicles:evocation_twinblade))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
 			x: 2.5d
 			y: -1.1d
 		}
 		{
-			dependencies: ["4C4E358E39929B22"]
+			dependencies: [
+				"4C4E358E39929B22"
+			]
 			id: "70967E3C162C911C"
 			rewards: [
 				{
@@ -632,16 +885,31 @@
 			]
 			shape: "gear"
 			size: 1.1d
-			tasks: [{
-				id: "2708D51BF6EFCD8B"
-				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "crystal_chronicles:prismatic_knight_chestplate" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2708D51BF6EFCD8B"
+					item: {
+						components: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+						count: 1
+						id: "crystal_chronicles:prismatic_knight_chestplate"
+					}
+					type: "item"
+				}
+			]
 			x: -0.5d
 			y: 0.30000000000000027d
 		}
 		{
-			dependencies: ["70967E3C162C911C"]
+			dependencies: [
+				"70967E3C162C911C"
+			]
 			icon: {
 				id: "crystal_chronicles:prismatic_knight_helmet"
 			}
@@ -671,22 +939,42 @@
 			tasks: [
 				{
 					id: "36ABE2F324F9808F"
-					item: { count: 1, id: "crystal_chronicles:prismatic_knight_helmet" }
+					item: {
+						count: 1
+						id: "crystal_chronicles:prismatic_knight_helmet"
+					}
 					type: "item"
 				}
 				{
 					id: "43D26B9AF9FB344B"
-					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "crystal_chronicles:prismatic_knight_chestplate" }
+					item: {
+						components: {
+							"irons_spellbooks:spell_container": {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+						count: 1
+						id: "crystal_chronicles:prismatic_knight_chestplate"
+					}
 					type: "item"
 				}
 				{
 					id: "14110AEAA029536B"
-					item: { count: 1, id: "crystal_chronicles:prismatic_knight_leggings" }
+					item: {
+						count: 1
+						id: "crystal_chronicles:prismatic_knight_leggings"
+					}
 					type: "item"
 				}
 				{
 					id: "2F25B09831CD226E"
-					item: { count: 1, id: "crystal_chronicles:prismatic_knight_boots" }
+					item: {
+						count: 1
+						id: "crystal_chronicles:prismatic_knight_boots"
+					}
 					type: "item"
 				}
 			]
@@ -694,18 +982,27 @@
 			y: 1.6999999999999993d
 		}
 		{
-			dependencies: ["1FA1F4323EE7D856"]
+			dependencies: [
+				"1FA1F4323EE7D856"
+			]
 			id: "144B9A7FA9B3105C"
-			rewards: [{
-				id: "665E7264EA0C86C5"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			tasks: [{
-				id: "17E55BB42CB201CD"
-				item: { count: 1, id: "crystal_chronicles:diffraction_ring" }
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "665E7264EA0C86C5"
+					table_id: 5001068052608706388L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "17E55BB42CB201CD"
+					item: {
+						count: 1
+						id: "crystal_chronicles:diffraction_ring"
+					}
+					type: "item"
+				}
+			]
 			x: 1.0d
 			y: 1.6999999999999993d
 		}
@@ -767,10 +1064,12 @@
 			]
 			shape: "octagon"
 			size: 1.3d
-			tasks: [{
-				id: "6CABBBD61BD10763"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6CABBBD61BD10763"
+					type: "checkmark"
+				}
+			]
 			x: 3.9699999999999998d
 			y: -1.31d
 		}
@@ -858,10 +1157,12 @@
 			]
 			shape: "octagon"
 			size: 1.6d
-			tasks: [{
-				id: "6CF730BA139E53B1"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "6CF730BA139E53B1"
+					type: "checkmark"
+				}
+			]
 			x: 2.5d
 			y: -5.350000000000001d
 		}
@@ -875,17 +1176,21 @@
 				id: "minecraft:beacon"
 			}
 			id: "168ACB4046A50AA3"
-			rewards: [{
-				id: "30AA567BF5AD08D0"
-				type: "xp_levels"
-				xp_levels: 10
-			}]
+			rewards: [
+				{
+					id: "30AA567BF5AD08D0"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
 			shape: "octagon"
 			size: 2.0d
-			tasks: [{
-				id: "14138DC4F404DA2A"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "14138DC4F404DA2A"
+					type: "checkmark"
+				}
+			]
 			x: -8.0d
 			y: -6.0d
 		}
