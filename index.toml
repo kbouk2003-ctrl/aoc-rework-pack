@@ -109,6 +109,10 @@ file = "config/almostunified/unification/materials.json"
 hash = "beab52c83caa332428d62caaea6406b4e392787eff12c8b22fdea64a4dedbcc7"
 
 [[files]]
+file = "config/alshanex_familiars-server.toml"
+hash = "8801bed51c189402e7c43061e8bc63c77d7118912ddb36082e0f8f605149a4bb"
+
+[[files]]
 file = "config/amendments-client.toml"
 hash = "9b3f246f479c2419a427c8add493912fc7cb936b010b982bc55140075720251a"
 
@@ -561,6 +565,10 @@ file = "config/crittersandcompanions-common.json5"
 hash = "6c71ae8e49bbd1da8e98d86e218db5479e62a540cf44c4df49426e4d2b690209"
 
 [[files]]
+file = "config/crittersncrawlers-common.toml"
+hash = "1247efbb92c903e0cc63b0ba6c0f90abf0cec870014840a969a94bc2b1fbd644"
+
+[[files]]
 file = "config/cumulus_menus-client.toml"
 hash = "798e55489cc228f277fc40c4f4cc45139866d123b3b4b69566d70ad037988602"
 
@@ -1006,7 +1014,7 @@ hash = "76caae1be86e09160d1e4234bc78f5658e009151b26555256ac712b262d802d6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/equipment.snbt"
-hash = "38ac061a23c0a2fb477454e032211219782c05fc158dceb6ed67b9efc7f26d65"
+hash = "24bb9534fd0a68ae1af09722a612a9c1f072128061720cce74acfdb9d68d55fc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
@@ -1074,7 +1082,7 @@ hash = "2ea20bda879ba6a3e17e8f70c5830ce6268e96cc7931920628ffe94a11d0cda7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/summoning.snbt"
-hash = "be483bb49be49047282ca67737ac606e73ef1f06946ed76dc93cbe08ca29c72c"
+hash = "f69f52cfec2401fa56a4f73826d58aaf791dbbc40df500e5d9e57dda8a7b5358"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tech_overview.snbt"
@@ -1106,7 +1114,7 @@ hash = "6b47478d923be2262f3332b5e41d64911b0241e4edbcac5d5613b6f3f1fc6664"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "dd22676ba77c35d9d5c6adee984d295a4169d5746ea898cd89a44bea1dbcfb10"
+hash = "12f344699e67e5a063fcd2abaa40d1ded777eea4543e6bf9460f3b6788d33871"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
@@ -1895,6 +1903,10 @@ hash = "bfa343775801d4708d39e86b5fa4893a18185f190f2799a8b6ad828e96027073"
 [[files]]
 file = "config/nowheel.json"
 hash = "804a6ac8ecdd21bf40d1b91ad050891f284a580cddc703c2553f3e28824c2a68"
+
+[[files]]
+file = "config/oathboundrelics-server.toml"
+hash = "5851abc4223e8867241a40546815f9f611148f825992c6bab98a91536eb58654"
 
 [[files]]
 file = "config/offroad-server.toml"
@@ -3585,6 +3597,10 @@ file = "config/paxi/datapacks/apotheosis_balance/pack.mcmeta"
 hash = "320cb977f9e799dc8e9894f962698f2bfda9d76196fafa19c7a2b6d83a534eda"
 
 [[files]]
+file = "config/paxi/datapacks/balance_fixes/data/aeroscapes/worldgen/placed_feature/ores/ore_aerolite.json"
+hash = "3e99716dc540740e5a13eb45fa13c6fbf31b9facccefdb97d9096f5b3e686373"
+
+[[files]]
 file = "config/paxi/datapacks/balance_fixes/data/aoc/loot_modifiers/oathbound_is_armory.json"
 hash = "54384eb4cabebf5e048091bce2b379af759a6b6b7725387f2b213439361fece0"
 
@@ -3675,6 +3691,10 @@ hash = "f410902ff132a923c745e778b527aa231245f8772a7fad0fb3cb0b1a7f076016"
 [[files]]
 file = "config/paxi/datapacks/balance_fixes/data/neoforge/loot_modifiers/global_loot_modifiers.json"
 hash = "ba1d1de9a4940e0f2da15648e63cc7732c45c360cc2f2b81d89a937259081d86"
+
+[[files]]
+file = "config/paxi/datapacks/balance_fixes/data/oathboundrelics/advancement/grant_book_on_first_join.json"
+hash = "a7a615e00f0146265ca53a880a59931bb4c03b78b4a2f3998d937ee21e185ab6"
 
 [[files]]
 file = "config/paxi/datapacks/balance_fixes/data/oathboundrelics/loot_table/inject/chests/ancient_city_relics.json"
@@ -5085,6 +5105,10 @@ file = "config/paxi/datapacks/sky_land_0.01/data/aoc/dimension_type/skyreach.jso
 hash = "851272c37682f95c666476064f83ccad86e9e6864cdae96521d730664a599c40"
 
 [[files]]
+file = "config/paxi/datapacks/sky_land_0.01/data/aoc/lithostitched/worldgen_modifier/no_underground_in_skyreach.json"
+hash = "4d3ce765f053d779e360c78113db06cfaae415d0942f367d07f6cb8fd164bd21"
+
+[[files]]
 file = "config/paxi/datapacks/sky_land_0.01/data/aoc/tags/worldgen/biome/is_skyreach.json"
 hash = "6ed0a1e1ef9347a86f37b86b61e9f03d82b5437f3ed8515037b71132d37f0742"
 
@@ -5282,7 +5306,7 @@ hash = "fd3da8a54a69a8fcfc5009b27fa046323a5e8130022f083cfabbf0ef22075cdc"
 
 [[files]]
 file = "config/paxi/datapacks/sky_land_0.01/data/aoc/worldgen/density_function/skyreach/continents.json"
-hash = "2265b969ac6c189a1ce47fafd9aef22b7e78b22b086d702d384337e3c90b220d"
+hash = "0ab0835ff17c28e9b4f07e3b85f60ad4bbba34af1c8f740a179f9c1a2529e9ce"
 
 [[files]]
 file = "config/paxi/datapacks/sky_land_0.01/data/aoc/worldgen/density_function/skyreach/depth.json"
@@ -5377,10 +5401,6 @@ file = "config/paxi/datapacks/sky_land_0.01/data/minecraft/tags/worldgen/biome/h
 hash = "01842c686edcf31661a7e08c6aa8d787e099389af2e655e97ce675259ed5053e"
 
 [[files]]
-file = "config/paxi/datapacks/sky_land_0.01/data/minecraft/tags/worldgen/biome/has_structure/ancient_city.json"
-hash = "5ae14ed0bd57a3851fc82d168c0f3d6a79c16a9a7b6524a93d3cf3c4f7729366"
-
-[[files]]
 file = "config/paxi/datapacks/sky_land_0.01/data/minecraft/tags/worldgen/biome/has_structure/desert_pyramid.json"
 hash = "a151d969869814153c5701e5644cbeae50f7f25a6cd62d63baf48278741948a1"
 
@@ -5391,10 +5411,6 @@ hash = "b4fc939995867043e194fb9ea86cfb445d668af55abbbf303bd88b3d7db8e005"
 [[files]]
 file = "config/paxi/datapacks/sky_land_0.01/data/minecraft/tags/worldgen/biome/has_structure/jungle_temple.json"
 hash = "f353790c4e619df3da799ac89d4f3df1e8f1d835ee285f89f44c6afad9b091a5"
-
-[[files]]
-file = "config/paxi/datapacks/sky_land_0.01/data/minecraft/tags/worldgen/biome/has_structure/mineshaft.json"
-hash = "aebb273dc2388880ef1aace1b51212601aaa7eba2e2fb09200ffdd1b7afc1392"
 
 [[files]]
 file = "config/paxi/datapacks/sky_land_0.01/data/minecraft/tags/worldgen/biome/has_structure/pillager_outpost.json"
@@ -5419,14 +5435,6 @@ hash = "01842c686edcf31661a7e08c6aa8d787e099389af2e655e97ce675259ed5053e"
 [[files]]
 file = "config/paxi/datapacks/sky_land_0.01/data/minecraft/tags/worldgen/biome/has_structure/swamp_hut.json"
 hash = "6c317d145fb4fe0c1a5ef53799e790f6f75ca76c259a5e126faff2e54d65311f"
-
-[[files]]
-file = "config/paxi/datapacks/sky_land_0.01/data/minecraft/tags/worldgen/biome/has_structure/trail_ruins.json"
-hash = "77b2dea7f9f0d5de39f6278f2f3784fac2587ca2ae595e59481cad5abd2d8aed"
-
-[[files]]
-file = "config/paxi/datapacks/sky_land_0.01/data/minecraft/tags/worldgen/biome/has_structure/trial_chambers.json"
-hash = "78e55ecd6b291150350f3a8aa3ce301239e1d2a4ccff9e27da3a18c660368fc9"
 
 [[files]]
 file = "config/paxi/datapacks/sky_land_0.01/data/minecraft/tags/worldgen/biome/has_structure/village_desert.json"
@@ -5798,7 +5806,7 @@ hash = "20363ca462bdcc8f7cbe90497e0b59fb3ef5bf578c89737e2bae552a5db69ad1"
 
 [[files]]
 file = "config/paxi/datapacks/structure_spacing/data/cataclysm/tags/worldgen/biome/has_structure/acropolis_biomes.json"
-hash = "87c862a83d2a70933d6c8a8f1c98c662d72bcef98a8c5db0095fe2014405398f"
+hash = "767bb0bdbea264bac765cfed0011816c8e264d0f290a93ee6e9e907b018d195a"
 
 [[files]]
 file = "config/paxi/datapacks/structure_spacing/data/cataclysm/tags/worldgen/biome/has_structure/cursed_pyramid_biomes.json"
@@ -5814,7 +5822,7 @@ hash = "7eecc487c97a5b0f2181e25730f417b0e5c68d185f83dae1795c475af8b949f5"
 
 [[files]]
 file = "config/paxi/datapacks/structure_spacing/data/cataclysm/worldgen/structure_set/acropolis.json"
-hash = "bc8eda44765f1cbbb8a4e854605f4f7b4caad4a0ebc13e4fa29c558f9ae6540c"
+hash = "bd30975369580b04f2d4466d1543e36ed1f92a64e01f0b56945551069f84f25a"
 
 [[files]]
 file = "config/paxi/datapacks/structure_spacing/data/cataclysm/worldgen/structure_set/amethyst_nest.json"
@@ -6521,6 +6529,10 @@ file = "config/terralith.json"
 hash = "eadc7fad5ce55fbcec25df521820d36c222d5b12f17006ed9fea34ebeb6fd01d"
 
 [[files]]
+file = "config/tide/tide_server.json"
+hash = "21637d8c2986c8e786ef18c1cf974f1406127cdf0860122174b2d12dccdee1bf"
+
+[[files]]
 file = "config/toastcontrol-client.toml"
 hash = "633a90a36cf0947b199e9a6737c19982d8130820a18b69aa0d16240b584ec001"
 
@@ -6574,7 +6586,7 @@ hash = "a060a1c5effb7a6fa31003e214b78a5cd00cb0fdf77123817c26eff564ba0e79"
 
 [[files]]
 file = "config/vss-server-config.json"
-hash = "0a00b71a0901e7bf57287e44384db2a6915783f20b2a24753bd2e665a35b84cd"
+hash = "5f629a92f47c523c6a5d8643055534b3ffd60fa0e7cfa881fa08928009b9cd1a"
 
 [[files]]
 file = "config/watut-client.toml"
@@ -7173,6 +7185,10 @@ file = "kubejs/server_scripts/new_mods.js"
 hash = "f1f8e79e58eb362e635c548237adf24a31f35e989ada273a9e83cee71cf880f8"
 
 [[files]]
+file = "kubejs/server_scripts/no_join_books.js"
+hash = "6e9fc68549ab72bd2cbe114998865e6bc9efe61c5921704dd61b00a01723cab8"
+
+[[files]]
 file = "kubejs/server_scripts/pentagram.js"
 hash = "d5d96a51f3aea6b154cf12cbc24cbc566041b6eec73bd324637f10b8c7b3349d"
 
@@ -7186,7 +7202,7 @@ hash = "a3c868e8da8a940a290a386fc6b43b1021b45b74b50d99081f36dfa7177f5341"
 
 [[files]]
 file = "kubejs/server_scripts/sky_travel.js"
-hash = "e3ea9fb450f538e2b3e076428c02cb1d48cac1be45de13c5fb913429aa4c3391"
+hash = "c25bd1ac2872defc40919c20e20d1e2b8a95c88ffca9395a76220d490b21a884"
 
 [[files]]
 file = "kubejs/server_scripts/smeltery.js"
@@ -7332,8 +7348,8 @@ hash = "3a04f27e80cec45873e7befbb3a250c5d89122fc83cc41fb8dd90a28624cf05a"
 metafile = true
 
 [[files]]
-file = "mods/arcanecreation-1.15.1.jar"
-hash = "ca09dd324215746ef934fa5783ec904b34d68775ee2c0102e8e8622d23636609"
+file = "mods/arcanecreation-1.15.2.jar"
+hash = "072e5d5f59f99eaeb8353fa1c2b5bbac3bab25b9fd4b70385e5923ca92c11074"
 
 [[files]]
 file = "mods/architectury-13-0-11-neoforge.pw.toml"

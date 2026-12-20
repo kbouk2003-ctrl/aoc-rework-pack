@@ -452,6 +452,15 @@
 					table_id: 7755382165031054329L
 					type: "random"
 				}
+				{
+					id: "3A0D5B7E91C4F26A"
+					item: {
+						count: 1
+						id: "alshanex_familiars:familiar_guide"
+					}
+					team_reward: false
+					type: "item"
+				}
 			]
 			shape: "hexagon"
 			size: 1.3d

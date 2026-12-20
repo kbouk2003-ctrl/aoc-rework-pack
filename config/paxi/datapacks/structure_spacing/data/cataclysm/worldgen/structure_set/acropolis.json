@@ -1,22 +1,11 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "cataclysm"
-    }
-  ],
-  "structures": [
-    {
-      "structure": "cataclysm:acropolis",
-      "weight": 1
-    }
-  ],
+  "neoforge:conditions": [{ "type": "neoforge:mod_loaded", "modid": "cataclysm" }],
+  "structures": [{ "structure": "cataclysm:acropolis", "weight": 1 }],
   "placement": {
-    "type": "minecraft:concentric_rings",
+    "type": "cataclysm:cataclysm_random_spread",
     "salt": 913530101,
-    "distance": 120,
-    "spread": 8,
-    "count": 16,
-    "preferred_biomes": "#cataclysm:has_structure/acropolis_biomes"
+    "spacing": 80,
+    "separation": 50,
+    "min_distance_from_world_origin": 5000
   }
 }

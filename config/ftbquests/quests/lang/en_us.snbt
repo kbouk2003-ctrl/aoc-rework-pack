@@ -4315,7 +4315,7 @@
 	quest.1AFCF7B16BE6EBDC.title: "&bSkyreach"
 	quest.1AFCF7B16BE6EBDC.quest_subtitle: "A world of floating islands"
 	quest.1AFCF7B16BE6EBDC.quest_desc: [
-		"Fly above &eheight 335&r in the Overworld. You arrive under Skyreach at the same spot, with your ship and everyone on it."
+		"Fly above &eheight 500&r in the Overworld. You arrive under Skyreach at the same spot, with your ship and everyone on it."
 		"You come out below the islands, so keep climbing. Bring enough fuel for both ways."
 		"&cIf you fall out of the bottom, you drop back into the Overworld from high up.&r"
 	]
@@ -7268,10 +7268,10 @@
 		"Miss it and the fish is gone. Be quick, the bar closes after 4 seconds."
 	]
 	quest.3E1C4771945628D2.title: "&eFishing Journal"
-	quest.3E1C4771945628D2.quest_subtitle: "You got one when you joined the world"
+	quest.3E1C4771945628D2.quest_subtitle: "Craft one: any fish and a book"
 	quest.3E1C4771945628D2.quest_desc: [
 		"It lists every fish. A fish you have not caught shows hints: where, how deep, what time and what weather."
-		"Lost it? Craft any fish from this chapter with a book."
+		"Craft it from a book and any fish from this chapter."
 	]
 	quest.7717E60AB3C9DF61.title: "&6Fish Satchel"
 	quest.7717E60AB3C9DF61.quest_subtitle: "Keeps your pockets free"
@@ -8021,7 +8021,8 @@
 		"Old relics hide in temples, fortresses, bastions, strongholds, trial chambers, ancient cities and End cities."
 		"Some work for anyone. The strongest only wake for someone who wears the &5Oathbound Relic&r and carries the &5Brand&r."
 		"Here the Brand is the mark of the rift. It gives blessings and curses, and it stays until a &eRite of Severance&r takes it away."
-		"The &eOathbound Codex&r explains every relic. You get it the first time you join."
+		"The &eOathbound Codex&r explains every relic."
+		"&aReward:&r the &eOathbound Codex&r and the &5Oathbound Relic&r itself. Keep it in your bag until you have read &eBear the Oath&r."
 	]
 	quest.333D7491DB987599.title: "&eYour First Relic"
 	quest.333D7491DB987599.quest_subtitle: "About half of those chests hold one"
@@ -8244,9 +8245,9 @@
 		"He drops the &dGauntlet of Guard&r."
 	]
 	quest.26E6FECFA03A8549.title: "&bAcropolis"
-	quest.26E6FECFA03A8549.quest_subtitle: "Floating high above warm oceans: use the Eye of Storm"
+	quest.26E6FECFA03A8549.quest_subtitle: "Floating in Skyreach, far from the middle: use the Eye of Storm"
 	quest.26E6FECFA03A8549.quest_desc: [
-		"It hangs in the sky at about height 200. &eAn airship is a good way up.&r"
+		"It hangs in &bSkyreach&r at about height 200, at least 5000 blocks from the middle of the world. &eAn airship is the way there.&r"
 		"The eye needs 2 diamonds, prismarine, a lightning rod and a water bucket."
 		"The Clawdian on the way (225 health) blocks hits from the front with his claws. Walk around him. He drops &bLacrima&r."
 	]
@@ -8627,7 +8628,7 @@
 	quest.55ED1F85A62DEFA8.quest_desc: [
 		"Floating islands high above the Overworld, for &elarge flying airships&r."
 		""
-		"Fly your airship above &eheight 335&r. The ship and everyone on it arrive under the islands, at the same spot."
+		"Fly your airship above &eheight 500&r. The ship and everyone on it arrive under the islands, at the same spot."
 		"A plane works too. To go home, fly down out of the bottom."
 		""
 		"Come as soon as you have a ship, with fuel for a long trip."
@@ -10631,6 +10632,8 @@
 		"&eTop:&r minion staffs. &eBottom:&r sentries and whips. &eRight:&r armor and curios that give more slots."
 		""
 		"From tier 2 on, each staff needs a material of its tier, like other strong gear."
+		""
+		"&aReward:&r the &eFamiliar Guide&r, a book about familiars. The &eCovenant Codex&r for staffs is crafted (next quest)."
 	]
 	quest.5A8587C3AE8435E5.title: "&eCovenant Codex"
 	quest.5A8587C3AE8435E5.quest_subtitle: "The summoner guide book"

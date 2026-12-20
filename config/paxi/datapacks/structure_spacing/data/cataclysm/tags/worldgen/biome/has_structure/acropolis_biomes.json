@@ -1,36 +1,44 @@
 {
- "values": [
-  {
-   "id": "minecraft:lukewarm_ocean",
-   "required": false
-  },
-  {
-   "id": "minecraft:deep_lukewarm_ocean",
-   "required": false
-  },
-  {
-   "id": "hybrid_aquatic:coral_reef",
-   "required": false
-  },
-  {
-   "id": "hybrid_aquatic:seagrass_bed",
-   "required": false
-  },
-  {
-   "id": "hybrid_aquatic:deep_warm_ocean",
-   "required": false
-  },
-  {
-   "id": "hybrid_aquatic:deep_coral_reef",
-   "required": false
-  },
-  {
-   "id": "hybrid_aquatic:tropical_deep_coral_reef",
-   "required": false
-  },
-  {
-   "id": "terralith:deep_warm_ocean",
-   "required": false
-  }
- ]
+  "replace": true,
+  "values": [
+    "aoc:sky_badlands",
+    "aoc:sky_bamboo_jungle",
+    "aoc:sky_birch_forest",
+    "aoc:sky_cherry_grove",
+    "aoc:sky_dark_forest",
+    "aoc:sky_deep_dark",
+    "aoc:sky_desert",
+    "aoc:sky_dripstone_caves",
+    "aoc:sky_flower_forest",
+    "aoc:sky_forest",
+    "aoc:sky_frozen_peaks",
+    "aoc:sky_grove",
+    "aoc:sky_ice_spikes",
+    "aoc:sky_jagged_peaks",
+    "aoc:sky_jungle",
+    "aoc:sky_lush_caves",
+    "aoc:sky_mangrove_swamp",
+    "aoc:sky_meadow",
+    "aoc:sky_mushroom_fields",
+    "aoc:sky_old_growth_birch_forest",
+    "aoc:sky_old_growth_pine_taiga",
+    "aoc:sky_old_growth_spruce_taiga",
+    "aoc:sky_plains",
+    "aoc:sky_savanna",
+    "aoc:sky_savanna_plateau",
+    "aoc:sky_snowy_plains",
+    "aoc:sky_snowy_slopes",
+    "aoc:sky_snowy_taiga",
+    "aoc:sky_sparse_jungle",
+    "aoc:sky_stony_peaks",
+    "aoc:sky_stony_shore",
+    "aoc:sky_sunflower_plains",
+    "aoc:sky_swamp",
+    "aoc:sky_taiga",
+    "aoc:sky_windswept_forest",
+    "aoc:sky_windswept_gravelly_hills",
+    "aoc:sky_windswept_hills",
+    "aoc:sky_windswept_savanna",
+    "aoc:sky_wooded_badlands"
+  ]
 }

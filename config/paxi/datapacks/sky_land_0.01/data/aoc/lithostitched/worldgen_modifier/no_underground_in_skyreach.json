@@ -1,0 +1,16 @@
+{
+  "type": "lithostitched:set_structure_spawn_condition",
+  "structures": [
+    "minecraft:ancient_city",
+    "minecraft:mineshaft",
+    "minecraft:mineshaft_mesa",
+    "minecraft:stronghold",
+    "integrated_stronghold:stronghold",
+    "minecraft:trial_chambers",
+    "minecraft:trail_ruins"
+  ],
+  "spawn_condition": {
+    "type": "lithostitched:not",
+    "condition": { "type": "lithostitched:in_biome", "biomes": "#aoc:is_skyreach" }
+  }
+}

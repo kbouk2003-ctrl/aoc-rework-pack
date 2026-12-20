@@ -4,11 +4,12 @@
   if (!Platform.isLoaded('dimensional_sable')) { console.error('AOC sky travel is OFF: Dimensional Sable (from Create: Riftborne) is missing'); return }
   let $Warper = Java.loadClass('dev.egg.dimensionalsable.SubLevelWarper'), $V3d = Java.loadClass('org.joml.Vector3d')
   let $Trip = Java.loadClass('net.minecraft.world.level.portal.DimensionTransition'), $Vec3 = Java.loadClass('net.minecraft.world.phys.Vec3')
-  // All heights are for the bottom of the ship or the player's feet. Nothing can be built at either arrival height, so nobody arrives inside a block.
+  // All heights are for the bottom of the ship or the player's feet. Lithosphere raises the Overworld top to 511, so the way up sits
+  // above every mountain (Kole, Dec 19). Nothing can be built at the Skyreach arrival height; the Overworld one is open sky above the terrain.
   // ponytail: ships over 35 blocks tall could touch a low island on arrival. Void damage starts at -128, so there is little room to go lower.
   let LINKS = [
-    { from: 'minecraft:overworld', to: 'aoc:skyreach', out: y => y > 335, arrive: -100 },
-    { from: 'aoc:skyreach', to: 'minecraft:overworld', out: y => y < -118, arrive: 321 }
+    { from: 'minecraft:overworld', to: 'aoc:skyreach', out: y => y > 500, arrive: -100 },
+    { from: 'aoc:skyreach', to: 'minecraft:overworld', out: y => y < -118, arrive: 490 }
   ]
   // Sable's own helpers name client classes, so scripts cannot see them on a server. These methods it adds to worlds and entities work.
   let aboard = (p, boxes) => p.sable$getTrackingSubLevel() != null || p.isPassenger() && Math.abs(p.getRootVehicle().x) > 1e7 || // a seat on a ship is far outside the world
@@ -48,7 +49,7 @@
         if (!l.out(p.y) || p.isSpectator() || aboard(p, boxes)) return
         let ride = p.getRootVehicle() // a plane or a mount comes along
         ride.changeDimension(new $Trip(there, new $Vec3(ride.x, l.arrive, ride.z), ride.getDeltaMovement(), ride.yaw, ride.pitch, $Trip.DO_NOTHING))
-        if (l.arrive > 0 && ride == p) { let n = p.username; server.scheduleInTicks(2, () => server.runCommandSilent(`effect give ${n} minecraft:slow_falling 60 0 true`)); landing[n] = 1 } // a 250 block fall would kill them
+        if (l.arrive > 0 && ride == p) { let n = p.username; server.scheduleInTicks(2, () => server.runCommandSilent(`effect give ${n} minecraft:slow_falling 120 0 true`)); landing[n] = 1 } // a 400 block fall would kill them; landing clears it
       })
     })
   })

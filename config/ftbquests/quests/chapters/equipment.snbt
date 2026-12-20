@@ -1002,6 +1002,27 @@
 					table_id: 7711731715021256556L
 					type: "random"
 				}
+				{
+					id: "3A0D5B7E91C4F268"
+					item: {
+						count: 1
+						id: "oathboundrelics:oathbound_relic"
+					}
+					team_reward: false
+					type: "item"
+				}
+				{
+					id: "3A0D5B7E91C4F269"
+					item: {
+						components: {
+							"patchouli:book": "oathboundrelics:oathbound_codex"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					team_reward: false
+					type: "item"
+				}
 			]
 			shape: "hexagon"
 			size: 1.3d
