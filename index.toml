@@ -9660,7 +9660,7 @@ metafile = true
 
 [[files]]
 file = "mods/summoner-0.1.0.jar"
-hash = "907419f746cf8455e38205e4e3385c5e582d225e17a75fe35c0db62351fb169e"
+hash = "d1c848f6abee30f3f294055236261621aaa2f444fa6073471f8ed32fb7abaa02"
 
 [[files]]
 file = "mods/supplementaries-1-21-1-4-1-2-neoforge.pw.toml"
