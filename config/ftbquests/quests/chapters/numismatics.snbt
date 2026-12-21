@@ -322,39 +322,39 @@
 		}
 		{
 			click_action: "none:"
+			height: 2.24d
 			id: "6ACB210000000086"
 			image: "#4D2918"
-			height: 2.24d
+			order: -9
+			position_locked: 1b
+			rotation: 45.0d
 			width: 2.24d
 			x: 11.9808d
-			y: -14d
-			rotation: 45d
-			position_locked: 1b
-			order: -9
+			y: -14.0d
 		}
 		{
 			click_action: "none:"
+			height: 2.02d
 			id: "6ACB210000000087"
 			image: "#FFCB51"
-			height: 2.02d
+			order: -8
+			position_locked: 1b
+			rotation: 45.0d
 			width: 2.02d
 			x: 11.9808d
-			y: -14d
-			rotation: 45d
-			position_locked: 1b
-			order: -8
+			y: -14.0d
 		}
 		{
 			click_action: "none:"
+			height: 1.79d
 			id: "6ACB210000000088"
 			image: "#30201C"
-			height: 1.79d
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
 			width: 1.79d
 			x: 11.9808d
-			y: -14d
-			rotation: 45d
-			position_locked: 1b
-			order: -7
+			y: -14.0d
 		}
 	]
 	order_index: 4
@@ -364,6 +364,7 @@
 			icon: {
 				id: "numismatics:cog"
 			}
+			icon_scale: 2.0d
 			id: "30283541435B3BDF"
 			progression_mode: "linear"
 			rewards: [
@@ -380,278 +381,195 @@
 			]
 			shape: "hexagon"
 			size: 1.94d
-			tasks: [
-				{
-					id: "66DAB077899C55F8"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:wheat"
-					}
-					count: 8L
-				}
-			]
+			tasks: [{
+				count: 8L
+				id: "66DAB077899C55F8"
+				item: { count: 1, id: "minecraft:wheat" }
+				type: "item"
+			}]
 			x: -18.0d
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"30283541435B3BDF"
-			]
+			dependencies: ["30283541435B3BDF"]
 			id: "2D5125F1DDD2258F"
-			rewards: [
-				{
-					id: "1A8546A4EF993917"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "1A8546A4EF993917"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "1F1C517E65FB3C94"
-					item: {
-						count: 1
-						id: "numismatics:spur"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "1F1C517E65FB3C94"
+				item: { count: 1, id: "numismatics:spur" }
+				type: "item"
+			}]
 			x: -15.0d
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"2D5125F1DDD2258F"
-			]
+			dependencies: ["2D5125F1DDD2258F"]
+			icon_scale: 2.0d
 			id: "6F648F511C5EE2F5"
-			rewards: [
-				{
-					id: "57BFB4A75B1605D2"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "57BFB4A75B1605D2"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.45d
-			tasks: [
-				{
-					id: "357576236A6FFA95"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "357576236A6FFA95"
+				item: { count: 1, id: "numismatics:bevel" }
+				type: "item"
+			}]
 			x: -12.0d
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"6F648F511C5EE2F5"
-			]
+			dependencies: ["6F648F511C5EE2F5"]
 			id: "439D032657572FC6"
-			rewards: [
-				{
-					id: "4AFF6805559B4471"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "4AFF6805559B4471"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "11B02B50FF570B89"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "11B02B50FF570B89"
+				item: { count: 1, id: "numismatics:sprocket" }
+				type: "item"
+			}]
 			x: -9.0d
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"439D032657572FC6"
-			]
+			dependencies: ["439D032657572FC6"]
+			icon_scale: 2.0d
 			id: "709B5F7583A7EE8E"
-			rewards: [
-				{
-					id: "73776EAA837A10D6"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "73776EAA837A10D6"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.45d
-			tasks: [
-				{
-					id: "1307E51EB0AA0537"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "1307E51EB0AA0537"
+				item: { count: 1, id: "numismatics:cog" }
+				type: "item"
+			}]
 			x: -6.0d
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"709B5F7583A7EE8E"
-			]
+			dependencies: ["709B5F7583A7EE8E"]
 			id: "7A15E3DB108BF0B3"
-			rewards: [
-				{
-					id: "113D8F6CEEBCA773"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "113D8F6CEEBCA773"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "5BD6D305D937E313"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "5BD6D305D937E313"
+				item: { count: 1, id: "numismatics:crown" }
+				type: "item"
+			}]
 			x: -3.0d
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"7A15E3DB108BF0B3"
-			]
+			dependencies: ["7A15E3DB108BF0B3"]
 			id: "44DCE4BA80D43D86"
-			rewards: [
-				{
-					id: "734EBE0D037F16C1"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "734EBE0D037F16C1"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "49FA23A68793AAB4"
-					item: {
-						count: 1
-						id: "numismatics:sun"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "49FA23A68793AAB4"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"6F648F511C5EE2F5"
-			]
+			dependencies: ["6F648F511C5EE2F5"]
 			icon: {
 				id: "minecraft:villager_spawn_egg"
 			}
 			id: "5DAEDEB4DB461A13"
 			progression_mode: "linear"
-			rewards: [
-				{
-					id: "7E6EE6AB402B2E22"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "7E6EE6AB402B2E22"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "30F79CC07E4A1910"
-					type: "advancement"
-					advancement: "minecraft:adventure/trade"
-					criterion: ""
-				}
-			]
+			tasks: [{
+				advancement: "minecraft:adventure/trade"
+				criterion: ""
+				id: "30F79CC07E4A1910"
+				type: "advancement"
+			}]
 			x: -12.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"5DAEDEB4DB461A13"
-			]
+			dependencies: ["5DAEDEB4DB461A13"]
 			icon: {
 				id: "minecraft:wheat"
 			}
 			id: "58480388A3AF044C"
 			progression_mode: "linear"
-			rewards: [
-				{
-					id: "57CC34DDE622C2DE"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "57CC34DDE622C2DE"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "22888CBFD0D2002C"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:wheat"
-					}
-					count: 16L
-				}
-			]
+			tasks: [{
+				count: 16L
+				id: "22888CBFD0D2002C"
+				item: { count: 1, id: "minecraft:wheat" }
+				type: "item"
+			}]
 			x: -15.0d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"58480388A3AF044C"
-			]
+			dependencies: ["58480388A3AF044C"]
 			icon: {
 				id: "minecraft:writable_book"
 			}
 			id: "1952517A96524FFD"
 			progression_mode: "linear"
-			rewards: [
-				{
-					id: "3757620E5A58F09F"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "3757620E5A58F09F"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "2815AEF980232A93"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:writable_book"
-					}
-				}
-			]
+			tasks: [{
+				id: "2815AEF980232A93"
+				item: { count: 1, id: "minecraft:writable_book" }
+				type: "item"
+			}]
 			x: -18.0d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"709B5F7583A7EE8E"
-			]
+			dependencies: ["709B5F7583A7EE8E"]
 			icon: {
 				id: "numismatics:bank_terminal"
 			}
@@ -671,23 +589,16 @@
 			]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "45FAD902DB6483C6"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:gold_ingot"
-					}
-				}
-			]
+			tasks: [{
+				id: "45FAD902DB6483C6"
+				item: { count: 1, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
 			x: -4.0d
 			y: -8.0d
 		}
 		{
-			dependencies: [
-				"412783CCCFE15995"
-			]
+			dependencies: ["412783CCCFE15995"]
 			id: "1CBBAE83EFD94395"
 			rewards: [
 				{
@@ -712,135 +623,92 @@
 			]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "3B5F9AFD34E57061"
-					item: {
-						count: 1
-						id: "numismatics:bank_terminal"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "3B5F9AFD34E57061"
+				item: { count: 1, id: "numismatics:bank_terminal" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: -8.0d
 		}
 		{
-			dependencies: [
-				"1CBBAE83EFD94395"
-			]
+			dependencies: ["1CBBAE83EFD94395"]
 			id: "47FD383ECA5902DD"
-			rewards: [
-				{
-					id: "69ACFF58DDE30DF6"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "69ACFF58DDE30DF6"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "34AC226707A2EE20"
-					item: {
-						count: 1
-						id: "numismatics:white_card"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "34AC226707A2EE20"
+				item: { count: 1, id: "numismatics:white_card" }
+				type: "item"
+			}]
 			x: 4.0d
 			y: -8.0d
 		}
 		{
-			dependencies: [
-				"47FD383ECA5902DD"
-			]
+			dependencies: ["47FD383ECA5902DD"]
 			id: "7CF39ABE7F3A9595"
-			rewards: [
-				{
-					id: "6CA57382CE036755"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "6CA57382CE036755"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "48028768D007D988"
-					item: {
-						count: 1
-						id: "numismatics:banking_guide"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "48028768D007D988"
+				item: { count: 1, id: "numismatics:banking_guide" }
+				type: "item"
+			}]
 			x: 7.0d
 			y: -6.0d
 		}
 		{
-			dependencies: [
-				"7CF39ABE7F3A9595"
-			]
+			dependencies: ["7CF39ABE7F3A9595"]
 			icon: {
 				id: "numismatics:banking_guide"
 			}
 			id: "5FD43EB9D925CA53"
 			progression_mode: "linear"
-			rewards: [
-				{
-					id: "61B7D53DF826BF3B"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "61B7D53DF826BF3B"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "4F097C051F785CA4"
-					type: "item"
-					item: {
-						count: 1
-						id: "numismatics:banking_guide"
-					}
-				}
-			]
+			tasks: [{
+				id: "4F097C051F785CA4"
+				item: { count: 1, id: "numismatics:banking_guide" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: -6.0d
 		}
 		{
-			dependencies: [
-				"5FD43EB9D925CA53"
-			]
+			dependencies: ["5FD43EB9D925CA53"]
 			id: "43B7B6719FA45299"
-			rewards: [
-				{
-					id: "3CDAE3030721A7DD"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "3CDAE3030721A7DD"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "4B4CFAAF027CE102"
-					item: {
-						count: 1
-						id: "numismatics:white_id_card"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4B4CFAAF027CE102"
+				item: { count: 1, id: "numismatics:white_id_card" }
+				type: "item"
+			}]
 			x: 13.0d
 			y: -3.0d
 		}
 		{
-			dependencies: [
-				"709B5F7583A7EE8E"
-			]
+			dependencies: ["709B5F7583A7EE8E"]
 			hide_dependency_lines: true
 			id: "1BADFA6BE4B6EA97"
 			rewards: [
@@ -866,177 +734,123 @@
 			]
 			shape: "hexagon"
 			size: 1.94d
-			tasks: [
-				{
-					id: "48F336DCC1CC45F5"
-					item: {
-						count: 1
-						id: "numismatics:vendor"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "48F336DCC1CC45F5"
+				item: { count: 1, id: "numismatics:vendor" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"1BADFA6BE4B6EA97"
-			]
+			dependencies: ["1BADFA6BE4B6EA97"]
 			icon: {
 				id: "numismatics:crown"
 			}
 			id: "539332B84DBE325D"
 			progression_mode: "linear"
-			rewards: [
-				{
-					id: "626A7606FE558D1B"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "626A7606FE558D1B"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "1A38146A3CE49739"
-					type: "item"
-					item: {
-						count: 1
-						id: "numismatics:vendor"
-					}
-				}
-			]
+			tasks: [{
+				id: "1A38146A3CE49739"
+				item: { count: 1, id: "numismatics:vendor" }
+				type: "item"
+			}]
 			x: -4.0d
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"539332B84DBE325D"
-			]
+			dependencies: ["539332B84DBE325D"]
 			icon: {
 				id: "create:chute"
 			}
 			id: "2E3D84795C4E133F"
 			progression_mode: "linear"
-			rewards: [
-				{
-					id: "42989BDD2068E035"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "42989BDD2068E035"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "1431509902D8F193"
-					type: "item"
-					item: {
-						count: 1
-						id: "create:chute"
-					}
-				}
-			]
+			tasks: [{
+				id: "1431509902D8F193"
+				item: { count: 1, id: "create:chute" }
+				type: "item"
+			}]
 			x: -7.0d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"1BADFA6BE4B6EA97"
-			]
+			dependencies: ["1BADFA6BE4B6EA97"]
 			icon: {
 				id: "minecraft:oak_sign"
 			}
+			icon_scale: 2.0d
 			id: "3FE9072724146BAB"
 			progression_mode: "linear"
-			rewards: [
-				{
-					id: "422D74271510B417"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "422D74271510B417"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.45d
-			tasks: [
-				{
-					id: "65390AF1C5D53198"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:lantern"
-					}
-					count: 2L
-				}
-			]
+			tasks: [{
+				count: 2L
+				id: "65390AF1C5D53198"
+				item: { count: 1, id: "minecraft:lantern" }
+				type: "item"
+			}]
 			x: 4.0d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"3FE9072724146BAB"
-			]
+			dependencies: ["3FE9072724146BAB"]
 			icon: {
 				id: "numismatics:brass_depositor"
 			}
 			id: "7E7F041B68945122"
-			rewards: [
-				{
-					id: "1DAE03C7A0C0CA46"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "1DAE03C7A0C0CA46"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "2C43C0A0A15D5AF5"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(numismatics:andesite_depositor)item(numismatics:brass_depositor))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "2C43C0A0A15D5AF5"
+				item: { components: { "ftbfiltersystem:filter": "or(item(numismatics:andesite_depositor)item(numismatics:brass_depositor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 7.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"3FE9072724146BAB"
-			]
+			dependencies: ["3FE9072724146BAB"]
 			id: "4E16C29FFBD5E4E3"
-			rewards: [
-				{
-					id: "5928ECE3F042CD35"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "5928ECE3F042CD35"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "6386BC67948F8E6B"
-					item: {
-						count: 1
-						id: "numismatics:salepoint"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "6386BC67948F8E6B"
+				item: { count: 1, id: "numismatics:salepoint" }
+				type: "item"
+			}]
 			x: 7.0d
 			y: 5.0d
 		}
 		{
-			dependencies: [
-				"4E16C29FFBD5E4E3"
-			]
+			dependencies: ["4E16C29FFBD5E4E3"]
 			id: "13859FBCDC7F5F99"
 			rewards: [
 				{
@@ -1061,16 +875,11 @@
 			]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "3ADBCACFAC3D3663"
-					item: {
-						count: 1
-						id: "stockmarket:market_terminal"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "3ADBCACFAC3D3663"
+				item: { count: 1, id: "stockmarket:market_terminal" }
+				type: "item"
+			}]
 			x: 11.0d
 			y: 5.0d
 		}
@@ -1126,17 +935,12 @@
 			]
 			shape: "diamond"
 			size: 1.52d
-			tasks: [
-				{
-					id: "6C30D18437BBBDA0"
-					type: "item"
-					item: {
-						count: 1
-						id: "numismatics:spur"
-					}
-					count: 4L
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "6C30D18437BBBDA0"
+				item: { count: 1, id: "numismatics:spur" }
+				type: "item"
+			}]
 			x: 4.0d
 			y: -4.0d
 		}
@@ -1188,17 +992,12 @@
 			]
 			shape: "diamond"
 			size: 1.52d
-			tasks: [
-				{
-					id: "6C9AD6359799E41D"
-					type: "item"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					count: 2L
-				}
-			]
+			tasks: [{
+				count: 2L
+				id: "6C9AD6359799E41D"
+				item: { count: 1, id: "numismatics:bevel" }
+				type: "item"
+			}]
 			x: -18.0d
 			y: 7.0d
 		}
@@ -1253,16 +1052,11 @@
 			]
 			shape: "diamond"
 			size: 1.52d
-			tasks: [
-				{
-					id: "6CF62D34BDA1056D"
-					type: "item"
-					item: {
-						count: 1
-						id: "numismatics:bank_terminal"
-					}
-				}
-			]
+			tasks: [{
+				id: "6CF62D34BDA1056D"
+				item: { count: 1, id: "numismatics:bank_terminal" }
+				type: "item"
+			}]
 			x: 17.0d
 			y: -3.0d
 		}
@@ -1318,17 +1112,12 @@
 			]
 			shape: "diamond"
 			size: 1.52d
-			tasks: [
-				{
-					id: "6C45651CA34E122F"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:chest"
-					}
-					count: 2L
-				}
-			]
+			tasks: [{
+				count: 2L
+				id: "6C45651CA34E122F"
+				item: { count: 1, id: "minecraft:chest" }
+				type: "item"
+			}]
 			x: 15.0d
 			y: 5.0d
 		}
@@ -1407,79 +1196,56 @@
 			]
 			shape: "diamond"
 			size: 1.52d
-			tasks: [
-				{
-					id: "6C03E5DD25D6CF73"
-					type: "item"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-				}
-			]
+			tasks: [{
+				id: "6C03E5DD25D6CF73"
+				item: { count: 1, id: "numismatics:cog" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 10.0d
 		}
 		{
-			dependencies: [
-				"220D03EF87821AB8"
-			]
+			dependencies: ["220D03EF87821AB8"]
 			id: "2C770179FF6B1F73"
-			rewards: [
-				{
-					id: "3CA4E126998F92EC"
-					type: "xp"
-					xp: 100
-				}
-			]
+			rewards: [{
+				id: "3CA4E126998F92EC"
+				type: "xp"
+				xp: 100
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "4F66B5AC2BDD1582"
-					item: {
-						count: 1
-						id: "trading_floor:trading_depot"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4F66B5AC2BDD1582"
+				item: { count: 1, id: "trading_floor:trading_depot" }
+				type: "item"
+			}]
 			x: -11.0d
 			y: 10.0d
 		}
 		{
-			dependencies: [
-				"326BB81BA22F0E4E"
-			]
+			dependencies: ["326BB81BA22F0E4E"]
 			icon: {
 				id: "create:electron_tube"
 			}
+			icon_scale: 2.0d
 			id: "220D03EF87821AB8"
-			rewards: [
-				{
-					id: "6B08B3306248D340"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "6B08B3306248D340"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.94d
 			tasks: [
 				{
 					id: "25D4923AEC30798D"
-					item: {
-						count: 1
-						id: "create:depot"
-					}
+					item: { count: 1, id: "create:depot" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "5903862DF6D39AC8"
-					item: {
-						count: 1
-						id: "create:electron_tube"
-					}
+					item: { count: 1, id: "create:electron_tube" }
 					type: "item"
 				}
 			]
@@ -1499,28 +1265,21 @@
 				id: "minecraft:beacon"
 			}
 			id: "251245DA8098F988"
-			rewards: [
-				{
-					id: "274ED95111FB5C2D"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-			]
+			rewards: [{
+				id: "274ED95111FB5C2D"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
 			shape: "octagon"
 			size: 1.65d
-			tasks: [
-				{
-					id: "68201D2438BC1E89"
-					type: "item"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					count: 2L
-				}
-			]
+			tasks: [{
+				count: 2L
+				id: "68201D2438BC1E89"
+				item: { count: 1, id: "numismatics:cog" }
+				type: "item"
+			}]
 			x: 11.9808d
-			y: -14d
+			y: -14.0d
 		}
 	]
 }

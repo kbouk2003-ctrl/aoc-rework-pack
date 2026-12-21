@@ -1,45 +1,45 @@
 {
-	chapter.048AB9655BAEC29A.title: " &7T2-3&r &bCreate Aeronautics"
-	chapter.101AD3797FD8468B.title: " &7T2&r &6Create Addons: Connected Parts"
-	chapter.1DDC1ED9FD684C23.title: " &7T2-6&r &dWizardry and Spells"
-	chapter.1E277457E6BC233C.title: " &7T1-5&r &aHexerei"
-	chapter.20A0FFB93BF1CA65.title: " &7T4-6&r &cL_Ender's Cataclysm"
-	chapter.28C3720BB895E67E.title: " &7T1-5&r &9Gone Fishing"
+	chapter.048AB9655BAEC29A.title: " &bCreate Aeronautics"
+	chapter.101AD3797FD8468B.title: " &6Connected Parts"
+	chapter.1DDC1ED9FD684C23.title: " &dWizardry and Spells"
+	chapter.1E277457E6BC233C.title: " &aHexerei"
+	chapter.20A0FFB93BF1CA65.title: " &cL_Ender's Cataclysm"
+	chapter.28C3720BB895E67E.title: " &9Gone Fishing"
 	chapter.2F0E0EA36055F538.title: " &6Tech Overview"
-	chapter.3018828FFE182A48.title: " &7T4-5&r &5The End"
-	chapter.3039D96945883C2F.title: " &7T4&r &2The Undergarden"
-	chapter.305ABEF04E94F90C.title: " &7T5-6&r &dApplied Energistics"
-	chapter.313654BF12C656FE.title: " &7T2&r &fSkyreach"
-	chapter.339A8B404A357A40.title: " &7T2-6&r &cArmory and Relics"
-	chapter.3445EBA03BDDEAC7.title: " &7T1-4&r &aFood and Drink"
-	chapter.35D8F896AF6583C7.title: " &7T2-6&r &dSpell Schools"
-	chapter.360DE41615A7530C.title: " &7T1-3&r &6Rail and Freight"
-	chapter.3AAED5F441322A19.title: " &7T3-6&r &6Create Addons: Mid and Late"
+	chapter.3018828FFE182A48.title: " &5The End"
+	chapter.3039D96945883C2F.title: " &2The Undergarden"
+	chapter.305ABEF04E94F90C.title: " &dApplied Energistics"
+	chapter.313654BF12C656FE.title: " &fSkyreach"
+	chapter.339A8B404A357A40.title: " &cArmory and Relics"
+	chapter.3445EBA03BDDEAC7.title: " &aFood and Drink"
+	chapter.35D8F896AF6583C7.title: " &dSpell Schools"
+	chapter.360DE41615A7530C.title: " &6Rail and Freight"
+	chapter.3AAED5F441322A19.title: " &6Create Addons"
 	chapter.3E34934F09B08365.title: " &6Main Progression"
-	chapter.419E6BA9EFC976CC.title: " &7T1+&r &aBuild Something Nice"
-	chapter.4290E6CDBECA259C.title: " &7T2-6&r &dArcane Machines"
-	chapter.42A2A61E91FED9D3.title: " &7T1-5&r &bTransportation"
-	chapter.44FD3934E90E5AB1.title: " &7T5-6&r &5The Rift"
-	chapter.4986DCB0058A519B.title: " &7T1+&r &6Trade and Shops"
-	chapter.4BEEBF8E4354D56B.title: " &7T1-3&r &6Create Addons: Metalworking"
-	chapter.50CE8E96837056E2.title: " &7T1-6&r &3Summoning"
+	chapter.419E6BA9EFC976CC.title: " &aBuild Something Nice"
+	chapter.4290E6CDBECA259C.title: " &dArcane Machines"
+	chapter.42A2A61E91FED9D3.title: " &bTransportation"
+	chapter.44FD3934E90E5AB1.title: " &5The Rift"
+	chapter.4986DCB0058A519B.title: " &6Trade and Shops"
+	chapter.4BEEBF8E4354D56B.title: " &6Forge and Temper"
+	chapter.50CE8E96837056E2.title: " &3Summoning"
 	chapter.5215BB93D925F3FA.title: " &dArcane Overview"
-	chapter.54CFFEFFD996C521.title: " &7T1-3&r &aCollections"
-	chapter.5DCD8A027DDCC18B.title: " &7T1-3&r &eCreate"
-	chapter.6622A9945495623E.title: " &7T3-4&r &6Power"
+	chapter.54CFFEFFD996C521.title: " &aCollections"
+	chapter.5DCD8A027DDCC18B.title: " &eCreate"
+	chapter.6622A9945495623E.title: " &6Power"
 	chapter.6626E3F046DE9BAF.title: " &bJust Dire Things"
 	chapter.68EAC271DD0DA72C.title: " &cAdventurer Overview"
-	chapter.69377A7E2741029D.title: " &7T5&r &bThe Starlight"
+	chapter.69377A7E2741029D.title: "&bEternal Starlight"
 	chapter.6BE1BA3E4F3F27B6.title: " &eStorage &7\\& &fComfort"
 	chapter.6CFBB87ED662277F.title: " &ePlaystyles and Classes"
-	chapter.6DE8A08318E965FC.title: " &7T2-6&r &dForbidden and Arcanus"
-	chapter.6F48D8F074EB8F16.title: " &7T2&r &cThe Nether"
-	chapter.73987852DE1A47AF.title: " &7T6&r &dElemental Knights"
-	chapter.74314F2EB040DF92.title: " &7T2-3&r &bThe Aether"
-	chapter.776B67C2BC2A1C4E.title: " &7T6&r &dThe Crystal Realm"
-	chapter.7AAE8A8FD9D47C6C.title: " &7T2-5&r &eBees and Breeding"
-	chapter.7FDD26C3D92D100D.title: " &7T4-5&r &3Deeper and Darker"
-	chapter.7FF2874A6AAD533C.title: " &7T2-6&r &dEnchanting, Reforging and Gems"
+	chapter.6DE8A08318E965FC.title: " &dForbidden and Arcanus"
+	chapter.6F48D8F074EB8F16.title: " &cThe Nether"
+	chapter.73987852DE1A47AF.title: " &dElemental Knights"
+	chapter.74314F2EB040DF92.title: " &bThe Aether"
+	chapter.776B67C2BC2A1C4E.title: " &dThe Crystal Realm"
+	chapter.7AAE8A8FD9D47C6C.title: " &eBees and Breeding"
+	chapter.7FDD26C3D92D100D.title: " &3Deeper and Darker"
+	chapter.7FF2874A6AAD533C.title: " &dEnchanting, Reforging and Gems"
 	chapter_group.0ED9F00893D42C69.title: "&7&l&nServices and Records"
 	chapter_group.24D8C97C99F7384D.title: "&a&l&nStory and Playstyles"
 	chapter_group.2E7DE7DF3538D0B0.title: "&2&l&nField Guides and Hunts"
@@ -131,7 +131,7 @@
 		"Check the heat symbol in JEI first. A fuel that lasts longer may still leave the basin one heat level short."
 		"Kindling and stick bundles are cheap and short. Briquettes and coke last longer. A Blaze Core can be refilled and keeps a burner superheated."
 		""
-		"&eRequirement&r  Carry 8 × Coal"
+		"&eRequirement&r  Carry 8 Coal"
 	]
 	quest.04CEE0CA932DF671.quest_subtitle: "New fuels for Blaze Burners, some of them renewable"
 	quest.04CEE0CA932DF671.title: "&2Blaze Burner Fuels"
@@ -256,7 +256,7 @@
 		"A belt or tread runs around flanged cogwheels."
 		"On a ship or vehicle the track grips the ground and drives over bumps."
 		""
-		"&eRequirement&r  Carry 2 × Andesite Alloy"
+		"&eRequirement&r  Carry 2 x Andesite Alloy"
 	]
 	quest.0DC56A3D98A90CE8.quest_subtitle: "Tank tracks that really drive"
 	quest.0DC56A3D98A90CE8.title: "Welcome to &6&lCreate: Bits 'n' Tracks&r!"
@@ -306,7 +306,7 @@
 		"&eMiddle:&r machines and controls. &eLeft:&r ropes and handles. &eBelow:&r redstone parts and glue."
 		"Next: the &eAeronautics&r chapter makes it fly."
 		""
-		"&eRequirement&r  Carry 2 × Shaft"
+		"&eRequirement&r  Carry 2 x Shaft"
 	]
 	quest.0FCA9B992F6FC084.quest_subtitle: "The parts that turn blocks into moving ships"
 	quest.0FCA9B992F6FC084.title: "&eSimulated"
@@ -402,7 +402,7 @@
 		""
 		"For tiers 2 and 3. Learn your first spell in the Iron's Spells chapter before you start."
 		""
-		"&eRequirement&r  Carry 4 × Lapis Lazuli"
+		"&eRequirement&r  Carry 4 x Lapis Lazuli"
 	]
 	quest.10D0A856DE397055.quest_subtitle: "Mana in pipes, spells from a burner"
 	quest.10D0A856DE397055.title: "&dMachines That Use Magic"
@@ -449,7 +449,7 @@
 		""
 		"You should know spells, runes and the Scroll Forge from the Iron's Spells chapter."
 		""
-		"&eRequirement&r  Carry 8 × End Stone"
+		"&eRequirement&r  Carry 8 x End Stone"
 	]
 	quest.11487475F7E96572.quest_subtitle: "A new world and eight sets of armor"
 	quest.11487475F7E96572.title: "&dCrystals and Knights"
@@ -506,10 +506,11 @@
 	]
 	quest.11EAA6665DE956FF.quest_subtitle: "&6Chutes&r are used to transfer items between inventories vertically, either with gravity downwards or Encased Fan airflow upwards"
 	quest.11F686528E90AB21.quest_desc: [
-		"Mine deepsilver ore in the Starlight and smelt it."
+		"Mine and smelt deepsilver in Eternal Starlight. Keep an ingot for the receiver."
+		"&5Maelis&r  &oHold one end. If the wire hums, we can hear what the tower hears.&r"
 	]
-	quest.11F686528E90AB21.quest_subtitle: "The everyday metal of the Starlight"
-	quest.11F686528E90AB21.title: "&bDeepsilver"
+	quest.11F686528E90AB21.quest_subtitle: "Smelt a Deepsilver Ingot"
+	quest.11F686528E90AB21.title: "&bA Coil of Deepsilver"
 	quest.11FA20EAAFA68E3A.quest_desc: [
 		"Crafting table: chiseled tuff with an iron sheet on each side."
 		"Take a few with you to a &eTrial Chamber&r."
@@ -555,7 +556,7 @@
 		"&aExploring:&r Skyreach by airship, and the Nether."
 		"&cFights:&r an Elder Guardian, your first Apothic Invader."
 		""
-		"&eRequirement&r  Carry 3 × Redstone"
+		"&eRequirement&r  Carry 3 x Redstone"
 	]
 	quest.12B240296AE21A35.quest_subtitle: "Machines work alone, a first small airship"
 	quest.12B240296AE21A35.title: "&e2: Brass and Runes"
@@ -579,7 +580,7 @@
 		""
 		"The start fits tier 2. The armor at the end needs dragon scales from the End."
 		""
-		"&eRequirement&r  Carry 2 × Obsidian"
+		"&eRequirement&r  Carry 2 x Obsidian"
 	]
 	quest.12EA6ABE05FAB303.quest_subtitle: "Build a ritual forge and make it stronger"
 	quest.12EA6ABE05FAB303.title: "&dCrystals, Souls and a Forge"
@@ -633,7 +634,7 @@
 		""
 		"Press &bA&r over an item to pin it on the left. Press &bA&r again to remove it."
 		""
-		"&eRequirement&r  Carry 1 × Wooden Pickaxe"
+		"&eRequirement&r  Carry 1 x Wooden Pickaxe"
 	]
 	quest.139DAA6E8CF4267A.quest_subtitle: "Find any item and its recipe"
 	quest.139DAA6E8CF4267A.title: "&bJust Enough Items (JEI)"
@@ -666,7 +667,7 @@
 		"&7Leave Orrin&r where he is. He keeps talking on the radio."
 		"Maelis: &oWithout me, the lock stays half made. Choose.&r"
 		""
-		"&eRequirement&r  Carry 1 × Lectern"
+		"&eRequirement&r  Carry 1 x Lectern"
 	]
 	quest.13F2A922E6DA0A38.quest_subtitle: "Only one ending can be finished"
 	quest.13F2A922E6DA0A38.title: "&eThe Choice"
@@ -747,7 +748,7 @@
 		"Use the six tiers as a guide. The Starlight rings need a briefing first."
 		"Each box tells you where most players are by then, in tech, magic and exploring, and which bosses fit."
 		""
-		"&eRequirement&r  Carry 3 × Ladder"
+		"&eRequirement&r  Carry 3 x Ladder"
 	]
 	quest.14A0C3BC89F99D43.quest_subtitle: "A quick tour. The next chapter has more"
 	quest.14A0C3BC89F99D43.title: "&6The Six Tiers"
@@ -802,7 +803,7 @@
 		"Bosses heal when you leave them alone. Finish the fight once you start it."
 		"A shield helps, but some of them break through it. Bring food, healing potions and a friend."
 		""
-		"&eRequirement&r  Carry 1 × Shield"
+		"&eRequirement&r  Carry 1 x Shield"
 	]
 	quest.1530A5BFAEE97EC5.quest_subtitle: "Read this before your first fight"
 	quest.1530A5BFAEE97EC5.title: "&eHow These Bosses Work"
@@ -1064,7 +1065,7 @@
 		"Bees only work when the right flower is near their hive."
 		"The full guide is in the &eProductive Bees&r chapter. These quests get you started."
 		""
-		"&eRequirement&r  Carry 1 × Honeycomb"
+		"&eRequirement&r  Carry 1 x Honeycomb"
 	]
 	quest.1929E9D904319109.quest_subtitle: "From one wild nest to a full apiary"
 	quest.1929E9D904319109.title: "&6Bees"
@@ -1072,7 +1073,7 @@
 		"If a friend already makes it, buy it from them. Both of you win."
 		"Strong items are cheapest with materials from &etwo paths&r. So steel, plastic, deorum and mithril sell well, and so do finds from other worlds."
 		""
-		"&eRequirement&r  Carry 1 × Writable Book"
+		"&eRequirement&r  Carry 1 x Writable Book"
 	]
 	quest.1952517A96524FFD.quest_subtitle: "Buy from your friends first"
 	quest.1952517A96524FFD.title: "&eHelp Each Other"
@@ -1198,7 +1199,7 @@
 		""
 		"&eRow 1:&r parts and wires. &eRow 2:&r storage and motors. &eRow 3:&r extras."
 		""
-		"&eRequirement&r  Carry 3 × Copper Ingot"
+		"&eRequirement&r  Carry 3 x Copper Ingot"
 	]
 	quest.1AC00B5668704E2E.quest_subtitle: "Create: Crafts and Additions. Wires only"
 	quest.1AC00B5668704E2E.title: "&eElectricity"
@@ -1328,7 +1329,7 @@
 		"Hit and run. It is much stronger than it looks."
 		"Collect salvage from affix gear to record your progress."
 		""
-		"&eRequirement&r  Carry 2 × Mysterious Scrap Metal"
+		"&eRequirement&r  Carry 2 x Mysterious Scrap Metal"
 	]
 	quest.1BE93348E072824D.quest_subtitle: "Mini bosses with a beam of light"
 	quest.1BE93348E072824D.title: "&cApothic Invaders"
@@ -1395,7 +1396,7 @@
 	quest.1C901D6957027EB8.quest_desc: [
 		"Cut, mix, water and raise chickens with Create machines. Pick any branch, the order does not matter."
 		""
-		"&eRequirement&r  Carry 3 × Andesite Alloy"
+		"&eRequirement&r  Carry 3 x Andesite Alloy"
 	]
 	quest.1C901D6957027EB8.quest_subtitle: "Welcome to Create: Kitchen! It includes three different types of mods designed to help you automate food production, cooking, and farming"
 	quest.1C901D6957027EB8.title: "&eWelcome to Create Kitchen"
@@ -1443,7 +1444,7 @@
 		""
 		"&cThere is no cheap teleport.&r Every item that opens a door takes tier 5 or 6 materials."
 		""
-		"&eRequirement&r  Carry 1 × Leather Boots"
+		"&eRequirement&r  Carry 1 x Leather Boots"
 	]
 	quest.1CC8D18836A97ED4.quest_subtitle: "Please read this one"
 	quest.1CC8D18836A97ED4.title: "&3How Travel Works"
@@ -1538,7 +1539,7 @@
 		"Zoom in with a &eSpyglass&r and keep the animal in view until the scan finishes. A &eLens&r works up close, too."
 		"Start with whichever section matches the biome you're in."
 		""
-		"&eRequirement&r  Carry 2 × Copper Ingot"
+		"&eRequirement&r  Carry 2 x Copper Ingot"
 	]
 	quest.1DF94D340DBB5C04.quest_subtitle: "Find every animal in the world. Each section below is one mod"
 	quest.1DF94D340DBB5C04.title: "&2Field Guide"
@@ -1613,10 +1614,10 @@
 	quest.1E9A1E30B1B49EAD.quest_subtitle: "Even the End has its own bugs"
 	quest.1E9A1E30B1B49EAD.title: "Chorus Beetle"
 	quest.1E9A82EC578E243A.quest_desc: [
-		"Corvane: &oShe said \"touch nothing interesting\". I think that meant me too.&r"
-		"This visit counts for &eContact with Orrin&r."
+		"Enter Eternal Starlight. This visit counts toward Contact with Orrin."
+		"&dCorvane&r  &oShe keeps the receiver on all night. There are voices under the static, and she knows one of them.&r"
 	]
-	quest.1E9A82EC578E243A.quest_subtitle: "Enter the Starlight"
+	quest.1E9A82EC578E243A.quest_subtitle: "Pass the trial and step through a lit ring"
 	quest.1E9A82EC578E243A.title: "&bThrough the Ring"
 	quest.1EA22BE33D0D0184.quest_desc: [
 		"Crafting table, in one line: sheet, dried kelp, sheet. That makes four."
@@ -1628,7 +1629,7 @@
 	quest.1EB0E47EF79CEF7F.quest_desc: [
 		"Complete the task below to open this section."
 		""
-		"&eRequirement&r  Carry 1 × Lily Pad"
+		"&eRequirement&r  Carry 1 x Lily Pad"
 	]
 	quest.1EB0E47EF79CEF7F.quest_subtitle: "A few creatures from smaller mods"
 	quest.1EB0E47EF79CEF7F.title: "&6Odd Ones Out"
@@ -1652,7 +1653,7 @@
 		"Open the gateway and pull him through."
 		"Orrin: &oWell. It's smaller than I remembered. Who moved my workshop?&r"
 		""
-		"&eRequirement&r  Carry 1 × Ender Eye"
+		"&eRequirement&r  Carry 1 x Ender Eye"
 	]
 	quest.1F0CC82E408C6E1B.quest_subtitle: "The end of the story"
 	quest.1F0CC82E408C6E1B.title: "&6Orrin Comes Home"
@@ -1665,7 +1666,7 @@
 	quest.1F330B29A3BBC473.quest_desc: [
 		"Visit the nine biomes in the Field Atlas. Use &aNature's Compass&r to find the ones you missed."
 		""
-		"&eRequirement&r  Carry 1 × Naturescompass"
+		"&eRequirement&r  Carry 1 x Naturescompass"
 	]
 	quest.1F330B29A3BBC473.quest_subtitle: "You've seen the best of Terralith"
 	quest.1F330B29A3BBC473.title: "&aWorld Traveler"
@@ -1738,7 +1739,7 @@
 	quest.1FEE0FF49A961204.quest_desc: [
 		"Choose the trellis as the place to take from. The arm only picks grapes that are ripe."
 		""
-		"&eRequirement&r  Carry 1 × Mechanical Arm"
+		"&eRequirement&r  Carry 1 x Mechanical Arm"
 	]
 	quest.1FEE0FF49A961204.quest_subtitle: "A Mechanical Arm picks ripe grapes"
 	quest.1FEE0FF49A961204.title: "&6Grape Robot"
@@ -1780,7 +1781,7 @@
 		"- Lay carpet on stairs and slabs."
 		"- Hang a tool on a tripwire hook, or an item on a hanging sign."
 		""
-		"&eRequirement&r  Carry 2 × Lantern"
+		"&eRequirement&r  Carry 2 x Lantern"
 	]
 	quest.20372CE1114CFEDE.quest_subtitle: "Normal blocks can do more here"
 	quest.20372CE1114CFEDE.title: "&eSmall Tricks"
@@ -2190,7 +2191,7 @@
 		"&eA normal day in tier 4:&r a tower splits oil into fuel and plastic, and you make End Alloy and Chorium for new machines."
 		"You fly with a jetpack. Your gear gets permanent magic upgrades, and you search the Deep Dark or visit the End."
 		""
-		"&eRequirement&r  Carry 1 × Blaze Rod"
+		"&eRequirement&r  Carry 1 x Blaze Rod"
 	]
 	quest.24AECFF51C593718.quest_subtitle: "Where you are: oil, jetpacks and lasting upgrades"
 	quest.24AECFF51C593718.title: "&9Tier 4: Oil and Alchemy"
@@ -2267,7 +2268,7 @@
 	quest.25B0E3DC2762B231.quest_desc: [
 		"Seven extra tasks for people who love trains. You do not need them for anything else."
 		""
-		"&eRequirement&r  Carry 8 × Track"
+		"&eRequirement&r  Carry 8 x Track"
 	]
 	quest.25B0E3DC2762B231.title: "&bChallenges"
 	quest.25B5219E96ECA224.quest_desc: [
@@ -2314,7 +2315,7 @@
 		"This is the safe setting for a base or a ship with a crew."
 		"Some spells do not work in it, for example teleport and healing. It tells you when you try."
 		""
-		"&eRequirement&r  Carry 1 × Wrench"
+		"&eRequirement&r  Carry 1 x Wrench"
 	]
 	quest.2646C416D0C73D7A.quest_subtitle: "Make the Blaze Caster wait for redstone"
 	quest.2646C416D0C73D7A.title: "&cFire on Command"
@@ -2462,7 +2463,7 @@
 		"Every rail has its own job. Collect four rails to get started."
 		"All of them come in large batches, so one craft goes a long way."
 		""
-		"&eRequirement&r  Carry 4 × Rail"
+		"&eRequirement&r  Carry 4 x Rail"
 	]
 	quest.281D6BAA6A343E88.title: "&aRails"
 	quest.28736DC9BC382DF0.quest_desc: [
@@ -2533,7 +2534,7 @@
 		""
 		"Move slowly. Early morning light is best for photos."
 		""
-		"&eRequirement&r  Carry 1 × Feather"
+		"&eRequirement&r  Carry 1 x Feather"
 	]
 	quest.2944BF3CBEA3FAD8.quest_subtitle: "Where to look"
 	quest.2944BF3CBEA3FAD8.title: "&eBirds"
@@ -2658,7 +2659,7 @@
 	quest.2A5F7D2C0DD5B62A.quest_desc: [
 		"Look for an &6Owl Post Office&r in forests. Courier Letters, Packages and Depots handle deliveries."
 		""
-		"&eRequirement&r  Carry 1 × Courier Letter"
+		"&eRequirement&r  Carry 1 x Courier Letter"
 	]
 	quest.2A5F7D2C0DD5B62A.quest_subtitle: "Tame an owl with raw cod or salmon. Owls deliver letters and packages"
 	quest.2A5F7D2C0DD5B62A.title: "Owl Post"
@@ -2767,7 +2768,7 @@
 		"Look for an enchanted book with &dRefined Brew&r at the enchanting table, from villagers or in loot."
 		"Right-click a barrel that is brewing and the drink goes up one level. Then wait 2 minutes."
 		""
-		"&eRequirement&r  Carry 1 × Enchanted Book"
+		"&eRequirement&r  Carry 1 x Enchanted Book"
 	]
 	quest.2B8802329850E345.quest_subtitle: "A book that skips the waiting"
 	quest.2B8802329850E345.title: "&dRefined Brew"
@@ -2853,7 +2854,7 @@
 		"See the &eAeronautics&r chapter."
 		"Always land near your marker and take spare fuel."
 		""
-		"&eRequirement&r  Carry 1 × Propeller"
+		"&eRequirement&r  Carry 1 x Propeller"
 	]
 	quest.2C16948E158AC282.quest_subtitle: "Go anywhere, carry anything"
 	quest.2C16948E158AC282.title: "&bYour First Airship"
@@ -2868,7 +2869,7 @@
 		"&bFortune&r: 3 diamonds. &aLooting&r: 4 emeralds. &fSharpness&r: 2 diamonds. &6Flame&r: 8 blaze rods."
 		"Books for Efficiency, Unbreaking, Mending, Fortune or Sharpness do nothing here. Use the tab."
 		""
-		"&eRequirement&r  Carry 1 × Redstone Block"
+		"&eRequirement&r  Carry 1 x Redstone Block"
 	]
 	quest.2C54E2BF0474989E.quest_subtitle: "Upgrades in the Modify tab"
 	quest.2C54E2BF0474989E.title: "&eModifiers"
@@ -2964,7 +2965,7 @@
 		"&eA normal day in tier 2:&r belts and funnels sort your items into an Item Vault. You wear wizard robes or your first full set of special gear."
 		"Your first airship takes you to far villages and up to Skyreach, and you visit the Nether."
 		""
-		"&eRequirement&r  Carry 1 × Iron Pickaxe"
+		"&eRequirement&r  Carry 1 x Iron Pickaxe"
 	]
 	quest.2D807798021167E1.quest_subtitle: "Where you are: machines work alone and you fly a small ship"
 	quest.2D807798021167E1.title: "&eTier 2: Brass and Runes"
@@ -3045,7 +3046,7 @@
 		"Your minions attack the mob you marked first. Then the mob you last whipped, then the mob that hurt you, then the nearest monster."
 		"Sneak and right-click the air to clear the mark. Do it again to send that staff's minions away."
 		""
-		"&eRequirement&r  Carry 1 × Wren Staff"
+		"&eRequirement&r  Carry 1 x Wren Staff"
 	]
 	quest.2E1E7B7E3AA78820.quest_subtitle: "Sneak and right-click a mob"
 	quest.2E1E7B7E3AA78820.title: "&eChoose the Target"
@@ -3060,7 +3061,7 @@
 	quest.2E3D84795C4E133F.quest_desc: [
 		"The Vendor has its own storage. Fill it by hand or put a hopper or chute on it."
 		""
-		"&eRequirement&r  Carry 1 × Chute"
+		"&eRequirement&r  Carry 1 x Chute"
 	]
 	quest.2E3D84795C4E133F.quest_subtitle: "Feed the Vendor from your factory"
 	quest.2E3D84795C4E133F.title: "&eKeep It Full"
@@ -3198,7 +3199,7 @@
 		""
 		"Click coins in the bank screen to change big ones into small ones."
 		""
-		"&eRequirement&r  Carry 8 × Wheat"
+		"&eRequirement&r  Carry 8 x Wheat"
 	]
 	quest.30283541435B3BDF.quest_subtitle: "Coins everyone in the world can use"
 	quest.30283541435B3BDF.title: "&6Money"
@@ -3394,7 +3395,7 @@
 	quest.326BB81BA22F0E4E.quest_desc: [
 		"Small extras from many Create addons. Take what you like. The order is free."
 		""
-		"&eRequirement&r  Carry 1 × Cogwheel"
+		"&eRequirement&r  Carry 1 x Cogwheel"
 	]
 	quest.326BB81BA22F0E4E.title: "&d&lWelcome to the Fun Section"
 	quest.327CFD39C1BA9A33.quest_desc: [
@@ -3421,7 +3422,7 @@
 		"You turn the radio down. The world stays as it is."
 		"Orrin: &oFair. I'd have said the same. Keep the lights on for me.&r"
 		""
-		"&eRequirement&r  Carry 1 × Bell and tick the box to confirm."
+		"&eRequirement&r  Carry 1 x Bell and tick the box to confirm."
 	]
 	quest.32BC5F7E065376C8.quest_subtitle: "Bring a bell and confirm only if you want to leave Orrin behind."
 	quest.32BC5F7E065376C8.title: "&7Leave Him There"
@@ -3586,7 +3587,7 @@
 		"&cAdventure:&r a hall full of trophies."
 		"Light a beacon in the middle and invite the whole server."
 		""
-		"&eRequirement&r  Carry 1 × Beacon"
+		"&eRequirement&r  Carry 1 x Beacon"
 	]
 	quest.35064538AD0BC051.quest_subtitle: "An idea for a big project"
 	quest.35064538AD0BC051.title: "&ePaths Meet: The Sky Capital"
@@ -3611,7 +3612,7 @@
 		""
 		"Invite your friends and give them a tour."
 		""
-		"&eRequirement&r  Carry 1 × Flowering Azalea"
+		"&eRequirement&r  Carry 1 x Flowering Azalea"
 	]
 	quest.3528528174F448C7.quest_subtitle: "Build your own nature reserve"
 	quest.3528528174F448C7.title: "&aA Place for Everything"
@@ -3625,6 +3626,7 @@
 		"Claim the &eTier 5 trophy&r. Ask Corvane &eWhere is she?&r for the tower coordinates. If he says to ask later, the tower still needs to be placed."
 		"Maelis is on the top floor. Bring scaffolding, armor and a Potion of Slow Falling. Seekers can knock you off."
 		"Maelis: &oYou climbed. Corvane talks too much. Sit.&r"
+		"&5Maelis&r  &oThree sounds keep drowning out Orrin. Ice breaking, a hammer striking iron, and a choir that never draws breath. I have to stay here and hold the signal. Will you silence them for me?&r"
 	]
 	quest.354F28D7F8C93B01.quest_subtitle: "Climb her tower and meet her"
 	quest.354F28D7F8C93B01.title: "&5Maelis"
@@ -3812,7 +3814,7 @@
 	quest.37F26FBD5919A349.quest_desc: [
 		"&eA normal day in tier 3:&r a steam engine or a generator powers the factory and a train brings the ore. You cast from a good book and make your spells stronger. You raid dungeons in the Aether and the Deep Aether in good armor."
 		""
-		"&eRequirement&r  Carry 4 × Gold Ingot"
+		"&eRequirement&r  Carry 4 x Gold Ingot"
 	]
 	quest.37F26FBD5919A349.quest_subtitle: "Where you are: a real factory, trains, strong spells"
 	quest.37F26FBD5919A349.title: "&6Tier 3: Heat and Steel"
@@ -3886,7 +3888,7 @@
 	quest.38D6DE63325E6413.quest_desc: [
 		"Hop on an airship and go see it. Each biome and structure here gives a small reward when you find it."
 		""
-		"&eRequirement&r  Carry 1 × Compass"
+		"&eRequirement&r  Carry 1 x Compass"
 	]
 	quest.38D6DE63325E6413.quest_subtitle: "Many new biomes and huge mountains"
 	quest.38D6DE63325E6413.title: "&aA Bigger World"
@@ -3905,7 +3907,7 @@
 		"Pump it out with &dArcane Pipes&r. Normal pipes leak."
 		"Create machines use it for inks, Arcane Ingots and more. See &eCreate: Wizardry&r."
 		""
-		"&eRequirement&r  Carry 1 × Mana Bucket"
+		"&eRequirement&r  Carry 1 x Mana Bucket"
 	]
 	quest.38EC2BF2AF483237.quest_subtitle: "Without draining your own mana"
 	quest.38EC2BF2AF483237.title: "&dLiquid Mana"
@@ -3946,7 +3948,7 @@
 		"The goal at the right end is a full table you sit down to eat. The stations fit &etier 1&r, the other worlds come later."
 		"Most kitchen blocks have a &ePonder&r scene that shows each step."
 		""
-		"&eRequirement&r  Carry 1 × Bowl"
+		"&eRequirement&r  Carry 1 x Bowl"
 	]
 	quest.39788E00C780C660.quest_subtitle: "You cook in the world, not in a menu"
 	quest.39788E00C780C660.title: "&6A Kitchen by Hand"
@@ -3978,7 +3980,7 @@
 		"&e3.&r Place an eligible block next to it and wait."
 		"Each goo tier converts a stronger block: iron, then gold, diamond and netherite."
 		""
-		"&eRequirement&r  Carry 1 × Slime Ball"
+		"&eRequirement&r  Carry 1 x Slime Ball"
 	]
 	quest.39AD1C9AF86DF37F.quest_subtitle: "Everything in Just Dire Things comes from &6Goo&r turning blocks into new materials"
 	quest.39AD1C9AF86DF37F.title: "&bGoo Science"
@@ -4021,7 +4023,7 @@
 		"Sweets made with Create machines. Many give a short effect when you eat them."
 		"Build a heated mixer, a press and a Spout first. With those you can make almost everything here."
 		""
-		"&eRequirement&r  Carry 4 × Sugar"
+		"&eRequirement&r  Carry 4 x Sugar"
 	]
 	quest.3A575A5853D61529.title: "Confectionery"
 	quest.3A863B431D35CEBE.quest_desc: [
@@ -4088,7 +4090,7 @@
 		"&e4.&r craft broom brushes and your first &6Broom&r."
 		"The &6Book of Shadows&r on an altar explains every item in detail."
 		""
-		"&eRequirement&r  Carry 1 × Glass Bottle"
+		"&eRequirement&r  Carry 1 x Glass Bottle"
 	]
 	quest.3B286A2EDF02A87D.quest_subtitle: "Herbs, cauldrons, candles, brooms and familiars. Start here"
 	quest.3B286A2EDF02A87D.title: "&2The Witching World"
@@ -4191,7 +4193,7 @@
 		"&6The lower edge&r: the big smeltery, brass, steel and hotter fuel."
 		"&bThe upper edge&r: tools made of parts, with modifiers and levels. It starts as soon as you can cast."
 		""
-		"&eRequirement&r  Carry 8 × Clay Ball"
+		"&eRequirement&r  Carry 8 x Clay Ball"
 	]
 	quest.3D3B2B0536CC75DA.quest_subtitle: "Melt metal, cast it, and build your own tools"
 	quest.3D3B2B0536CC75DA.title: "&6Hephaestus"
@@ -4203,7 +4205,7 @@
 		""
 		"Spells use &bmana&r, the blue bar. It refills by itself."
 		""
-		"&eRequirement&r  Carry 3 × Paper"
+		"&eRequirement&r  Carry 3 x Paper"
 	]
 	quest.3D47712009E910D3.quest_subtitle: "Your first spell in four steps"
 	quest.3D47712009E910D3.title: "&dWizard in Training"
@@ -4310,7 +4312,7 @@
 		"Most animals follow the food they like. Check the page in your Field Guide."
 		"&cCareful:&r bears, lions, tigers, hippos, snakes and crocodiles fight back."
 		""
-		"&eRequirement&r  Carry 4 × Wheat"
+		"&eRequirement&r  Carry 4 x Wheat"
 	]
 	quest.3E737C0A4698AF23.quest_subtitle: "Watch first, feed later"
 	quest.3E737C0A4698AF23.title: "&aAnimals"
@@ -4415,11 +4417,11 @@
 		"Build it next to a station, a landing pad or a gateway."
 		"Start with three or four items. Put up signs with your name and prices."
 		""
-		"&eRequirement&r  Carry 2 × Lantern"
+		"&eRequirement&r  Carry 2 x Lantern"
 	]
 	quest.3FE9072724146BAB.quest_subtitle: "A place people like to visit"
 	quest.3FE9072724146BAB.title: "&aOpen a Shop"
-	quest.400E26950E1DBD95.quest_subtitle: "Every section of this page"
+	quest.400E26950E1DBD95.quest_subtitle: "Clear all four encounters for Maelis"
 	quest.400E26950E1DBD95.title: "&6&lPage Complete"
 	quest.4024D62A6C096BE5.quest_desc: [
 		"&eThe eight bosses are spread over tiers 4, 5 and 6.&r You never need one to move up, but their metals count as finds and save you work."
@@ -4427,7 +4429,7 @@
 		"Above the middle is the End, below it the Nether. The other arms are in the Overworld."
 		"The bottom left shows what boss drops do for the rest of the pack."
 		""
-		"&eRequirement&r  Carry 1 × Diamond Sword"
+		"&eRequirement&r  Carry 1 x Diamond Sword"
 	]
 	quest.4024D62A6C096BE5.quest_subtitle: "Eight bosses in eight big structures"
 	quest.4024D62A6C096BE5.title: "&cL_Ender's Cataclysm"
@@ -4469,7 +4471,7 @@
 		"&aExploring:&r the Aether and the Deep Aether."
 		"&cFights:&r the Slider, the Eye of the Storm, the Blood Matriarch, the Valkyrie Queen."
 		""
-		"&eRequirement&r  Carry 3 × Gold Ingot"
+		"&eRequirement&r  Carry 3 x Gold Ingot"
 	]
 	quest.40DB730C00E23CED.quest_subtitle: "A real factory, trains, strong spells"
 	quest.40DB730C00E23CED.title: "&63: Heat and Steel"
@@ -4511,13 +4513,13 @@
 	quest.412783CCCFE15995.quest_desc: [
 		"Coins in your pocket can be lost. Coins in the bank cannot."
 		""
-		"&eRequirement&r  Carry 1 × Gold Ingot"
+		"&eRequirement&r  Carry 1 x Gold Ingot"
 	]
 	quest.412783CCCFE15995.quest_subtitle: "Every player already has an account"
 	quest.412783CCCFE15995.title: "&6The Bank"
 	quest.413AC217E9D8CC9F.quest_desc: [
 		"&eMixer:&r a basin over a Blaze Burner. You need the Nether for that."
-		"&eSmeltery:&r runs on lava, so it works before the Nether. The &eHephaestus Forge and Tools&r chapter shows every step."
+		"&eSmeltery:&r runs on lava, so it works before the Nether. The &eForge and Temper&r chapter shows every step."
 		"&eCauldron:&r a Mixing Cauldron with heat under it. 4 copper and 4 zinc make 6 brass."
 	]
 	quest.413AC217E9D8CC9F.quest_subtitle: "Copper and zinc, melted together"
@@ -4633,7 +4635,7 @@
 		"Start in tier 3. A block of 4 Airtight Sheets is a tier 3 tech material. They are made from Sturdy Sheets. The &cAirtight Suit&r is tier 6."
 		"Hold &eW&r over a machine here to see how it works."
 		""
-		"&eRequirement&r  Carry 4 × Copper Ingot"
+		"&eRequirement&r  Carry 4 x Copper Ingot"
 	]
 	quest.42713A47E59267FB.quest_subtitle: "Pump it, press it, make power with it"
 	quest.42713A47E59267FB.title: "&bAir Is a Resource"
@@ -4740,7 +4742,7 @@
 		"It works for Scylla, the Ancient Remnant, the Harbinger, the Monstrosity and the Ender Guardian."
 		"For Ignis and the Leviathan, put a new offering on the altar. Maledictus' tombstone recharges in 20 minutes."
 		""
-		"&eRequirement&r  Carry 1 × Storm Eye"
+		"&eRequirement&r  Carry 1 x Storm Eye"
 	]
 	quest.445F9EEA8040E159.quest_subtitle: "You do not need a new structure"
 	quest.445F9EEA8040E159.title: "&aFight a Boss Again"
@@ -4760,7 +4762,7 @@
 	quest.4487E5A470B5E765.quest_desc: [
 		"Each branch is optional. Start with whatever you are building next."
 		""
-		"&eRequirement&r  Carry 1 × Levitite"
+		"&eRequirement&r  Carry 1 x Levitite"
 	]
 	quest.4487E5A470B5E765.quest_subtitle: "Addons that give your ships and vehicles better controls, new movement and new tools"
 	quest.4487E5A470B5E765.title: "&bBeyond the Basics"
@@ -4802,7 +4804,7 @@
 		"The same gem gets stronger with each step of purity."
 		"You raise purity on a Gem Cutting Table. Keep spare copies of your favourites."
 		""
-		"&eRequirement&r  Carry 1 × Gem Dust"
+		"&eRequirement&r  Carry 1 x Gem Dust"
 	]
 	quest.451510D771B99D98.quest_subtitle: "Cracked, Chipped, Flawed, Normal, Flawless, Perfect"
 	quest.451510D771B99D98.title: "&dGem Purity"
@@ -4894,7 +4896,7 @@
 		"&aExploring:&r the Deeper Dark, the Otherside and the outer End. At the end, the Starlight ring opens."
 		"&cFights:&r the Harbinger, the Ender Guardian, the Leviathan."
 		""
-		"&eRequirement&r  Carry 1 × Diamond"
+		"&eRequirement&r  Carry 1 x Diamond"
 	]
 	quest.462EEEF55EF0143D.quest_subtitle: "The whole base on one screen"
 	quest.462EEEF55EF0143D.title: "&35: Networks"
@@ -5033,7 +5035,7 @@
 		"You put a Conduit in a cage and blow air through it. This is called &bchanneling&r, and it makes prismarine, shells and more."
 		"You need one Conduit to start."
 		""
-		"&eRequirement&r  Carry 4 × Kelp"
+		"&eRequirement&r  Carry 4 x Kelp"
 	]
 	quest.47B63CD140F2910E.quest_subtitle: "Create Aquatic Ambitions is a Create add-on that introduces new machines, processes, and production lines inspired by the ocean. Harness the power of the conduit to transform byproducts into valuable resources and building blocks - and make more materials renewable in the process!"
 	quest.47B63CD140F2910E.title: "&bWelcome to Aquatic Ambitions"
@@ -5073,7 +5075,7 @@
 		"It is called the &6Chronicle of Shadows&r. Search for it in the item list on the right of your inventory."
 		"It explains every rarity, gem and boss."
 		""
-		"&eRequirement&r  Carry 1 × Book"
+		"&eRequirement&r  Carry 1 x Book"
 	]
 	quest.486749DDA1F0EBB4.quest_subtitle: "The mod has its own full guide book"
 	quest.486749DDA1F0EBB4.title: "&6The Chronicle"
@@ -5138,7 +5140,7 @@
 		"It keeps its level, its path and its modifiers."
 		"Keep a Netherite Ingot in your inventory for the upgrade."
 		""
-		"&eRequirement&r  Carry 1 × Netherite Ingot"
+		"&eRequirement&r  Carry 1 x Netherite Ingot"
 	]
 	quest.4906607E50D6F360.quest_subtitle: "A netherite head on a tool you raised yourself"
 	quest.4906607E50D6F360.title: "&6Your Masterpiece"
@@ -5217,7 +5219,7 @@
 		"&aExploring:&r caves, villages and small dungeons on foot."
 		"&cFights:&r a Royal Zombie at night, the Archevoker in his fort."
 		""
-		"&eRequirement&r  Carry 1 × Iron Ingot"
+		"&eRequirement&r  Carry 1 x Iron Ingot"
 	]
 	quest.49904F1D9D12E21A.quest_subtitle: "A small base, iron tools, a few chests"
 	quest.49904F1D9D12E21A.title: "&a1: First Machines"
@@ -5273,7 +5275,7 @@
 		"Wandering traders sometimes sell one."
 		"Each player gets their own chest loot."
 		""
-		"&eRequirement&r  Carry 1 × Chest"
+		"&eRequirement&r  Carry 1 x Chest"
 	]
 	quest.4A0B48E56EA3C163.quest_subtitle: "Good places for affix items"
 	quest.4A0B48E56EA3C163.title: "&cWhere to Look"
@@ -5332,9 +5334,9 @@
 	quest.4AC9EC7CF07E4510.quest_subtitle: "More mithril from every ore"
 	quest.4AC9EC7CF07E4510.title: "&bCrushed Mithril"
 	quest.4B1454E58FCD5DCA.quest_desc: [
-		"&eThis fits tier 5.&r Beat the dragon and go through a small gateway first."
-		"&eLeft:&r pearls and lanterns. &eRight:&r Enadrakes, metal and magnets."
-		"&eDown the middle:&r the road to the bottom of the End, where the Nomads walk."
+		"Start here when you enter the End. Follow the upper paths to the outer islands, chorus gardens and End Cities."
+		"The left path leads to pearls and lanterns. Look right for Enadrakes, metal and magnets."
+		"Follow the path below the ring to meet the Nomads on the floor of the End."
 		"Press &eM&r for your map. It helps you find islands again."
 		""
 		"&eRequirement&r  Earn the advancement shown in Tasks."
@@ -5361,7 +5363,7 @@
 		"&eBrass side:&r smarter machines. &eAndesite side:&r clutches and gearboxes. &eFan Catalysts:&r washing and smelting in one block."
 		"Pick what you need. Nothing here has to be done in order."
 		""
-		"&eRequirement&r  Carry 1 × Andesite Alloy"
+		"&eRequirement&r  Carry 1 x Andesite Alloy"
 	]
 	quest.4B3DE2788D5D543C.quest_subtitle: "A collection of quality of life blocks to enhance your contraptions"
 	quest.4B3DE2788D5D543C.title: "&l&dConnected"
@@ -5413,7 +5415,7 @@
 		"&bThe line&r (right, going down): caves, then lava, then the void. At the hook waits the finished journal."
 		"&3Below the rod&r: the Ice Maze, a frozen ocean with pirates and a ghost captain. Go there with good gear, about tier 3."
 		""
-		"&eRequirement&r  Carry 1 × Fishing Rod"
+		"&eRequirement&r  Carry 1 x Fishing Rod"
 	]
 	quest.4BAB110F1924AD1D.quest_subtitle: "Fish live in water, in lava and even in the void"
 	quest.4BAB110F1924AD1D.title: "&9Gone Fishing"
@@ -5694,7 +5696,7 @@
 		"You make cold gas, build a closed cold room and cool it. Machines inside may turn faster than Create normally allows."
 		"The path: &eCompressor&r, &eCryogenic Infuser&r, &eCold Iron Sheets&r, then walls and a vent."
 		""
-		"&eRequirement&r  Carry 4 × Snowball"
+		"&eRequirement&r  Carry 4 x Snowball"
 	]
 	quest.4F12514EC6E1165E.quest_subtitle: "256 RPM is Create's limit. Unless you keep it cold"
 	quest.4F12514EC6E1165E.title: "Welcome to &b&lCreate: Frostworks&r!"
@@ -5710,7 +5712,7 @@
 		"Each ore gives 5 XP, each log 3, other blocks 2. Weapons learn from hits and kills."
 		"At level &e10&r, &e20&r and &e30&r you get one more place for a modifier. Level 30 is the last one."
 		""
-		"&eRequirement&r  Carry 16 × Coal"
+		"&eRequirement&r  Carry 16 x Coal"
 	]
 	quest.4F217B5552B4D55D.quest_subtitle: "The more you use one, the better it gets"
 	quest.4F217B5552B4D55D.title: "&aTools Level Up"
@@ -5910,7 +5912,7 @@
 		""
 		"The accelerator takes any power. It does not have to come from the reactor."
 		""
-		"&eRequirement&r  Carry 1 × Chest"
+		"&eRequirement&r  Carry 1 x Chest"
 	]
 	quest.517BD46A7AF5F34B.quest_subtitle: "It works the same for every machine"
 	quest.517BD46A7AF5F34B.title: "&eHow to Build Them"
@@ -6019,7 +6021,7 @@
 		""
 		"&cFamiliars cannot go through portals.&r Send them away first."
 		""
-		"&eRequirement&r  Carry 3 × Bone"
+		"&eRequirement&r  Carry 3 x Bone"
 	]
 	quest.5220B1E293FD36D1.quest_subtitle: "Small wizard friends who fight next to you"
 	quest.5220B1E293FD36D1.title: "&aFamiliars"
@@ -6067,7 +6069,7 @@
 		""
 		"These chapters show what exists and a rough order. The rest is up to you."
 		""
-		"&eRequirement&r  Carry 4 × Andesite"
+		"&eRequirement&r  Carry 4 x Andesite"
 	]
 	quest.52E043CA3F3DADF1.quest_subtitle: "&6Machines&r, &5magic&r, &cbosses&r, &2nature&r and &dother worlds&r. Pick a path, or mix them"
 	quest.52E043CA3F3DADF1.title: "Welcome to &b&lArcane Creation&r!"
@@ -6145,7 +6147,7 @@
 		"3. Set the price in coins."
 		"4. Add a bank card so the money goes to your account."
 		""
-		"&eRequirement&r  Carry 1 × Vendor"
+		"&eRequirement&r  Carry 1 x Vendor"
 	]
 	quest.539332B84DBE325D.quest_subtitle: "Sneak and right-click your Vendor"
 	quest.539332B84DBE325D.title: "&eSet It Up"
@@ -6243,7 +6245,7 @@
 		"Here experience is a liquid. Store it in tanks and use it to enchant with machines."
 		"Start by collecting experience."
 		""
-		"&eRequirement&r  Carry 3 × Lapis Lazuli"
+		"&eRequirement&r  Carry 3 x Lapis Lazuli"
 	]
 	quest.54F157D3C8CB7557.quest_subtitle: "This Create add-on offers more tools and methods to handle enchantments, as well as experience storage."
 	quest.54F157D3C8CB7557.title: "&6Welcome to Enchantment Industry."
@@ -6353,7 +6355,7 @@
 		""
 		"Come as soon as you have a ship, with fuel for a long trip."
 		""
-		"&eRequirement&r  Carry 4 × White Wool"
+		"&eRequirement&r  Carry 4 x White Wool"
 	]
 	quest.55ED1F85A62DEFA8.quest_subtitle: "From tier 2. The world above the world"
 	quest.55ED1F85A62DEFA8.title: "&fSkyreach"
@@ -6548,7 +6550,7 @@
 		"Good starters: wheat, honey, cooked food, andesite alloy, glass."
 		"Automate it with Create, then sell it every day."
 		""
-		"&eRequirement&r  Carry 16 × Wheat"
+		"&eRequirement&r  Carry 16 x Wheat"
 	]
 	quest.58480388A3AF044C.quest_subtitle: "Pick one thing and make a lot of it"
 	quest.58480388A3AF044C.title: "&aYour First Income"
@@ -6565,7 +6567,7 @@
 	quest.588126E989FE5DAD.quest_desc: [
 		"Two mods share this chapter: &6Unusual Prehistory&r and &bPelagic Prehistory&r (sea life)."
 		""
-		"&eRequirement&r  Carry 1 × Iron Pickaxe"
+		"&eRequirement&r  Carry 1 x Iron Pickaxe"
 	]
 	quest.588126E989FE5DAD.quest_subtitle: "Dig up fossils and revive ancient creatures"
 	quest.588126E989FE5DAD.title: "&6Prehistoric Life"
@@ -6620,7 +6622,7 @@
 		"AE2 has its own full guide. Hold the guide key (&eG&r) over any AE2 item to open its page."
 		"Only the &6Inscriber&r has a pack recipe. It takes tier 4 materials. Everything after it is normal AE2."
 		""
-		"&eRequirement&r  Carry 1 × Certus Quartz Crystal"
+		"&eRequirement&r  Carry 1 x Certus Quartz Crystal"
 	]
 	quest.590BEA63A109055A.quest_subtitle: "Every item you own on one screen"
 	quest.590BEA63A109055A.title: "&dDigital Storage"
@@ -6650,7 +6652,7 @@
 		"You can start as soon as you find a village."
 		"See &eTrade and Shops&r."
 		""
-		"&eRequirement&r  Carry 1 × Spur"
+		"&eRequirement&r  Carry 1 x Spur"
 	]
 	quest.595370F4A4A888AE.quest_subtitle: "Sell what you have too much of"
 	quest.595370F4A4A888AE.title: "&6Coins and Shops"
@@ -6666,7 +6668,7 @@
 		""
 		"Most of it is wood and stone, so you can start on day one."
 		""
-		"&eRequirement&r  Carry 8 × Stone Bricks"
+		"&eRequirement&r  Carry 8 x Stone Bricks"
 	]
 	quest.596C7E0902D9CEA2.quest_subtitle: "What the pack has for builders"
 	quest.596C7E0902D9CEA2.title: "&aMake It Look Good"
@@ -6773,7 +6775,7 @@
 		"Pick one house, station or workshop and finish it completely: walls, light, furniture and a garden."
 		"Then mark it on your map and invite someone."
 		""
-		"&eRequirement&r  Carry 2 × Painting"
+		"&eRequirement&r  Carry 2 x Painting"
 	]
 	quest.5A6F60DA6B28828D.quest_subtitle: "Finish one building and show it"
 	quest.5A6F60DA6B28828D.title: "&aOpen House"
@@ -6837,7 +6839,7 @@
 	quest.5BA43F969FD2E888.quest_desc: [
 		"Find the Mage Tower, Fortified Village, Spire, Old Manor, Fire Tower and Graveyard. The Ancient Gateway counts toward &eFinished: Landmarks&r separately."
 		""
-		"&eRequirement&r  Carry 8 × Mossy Cobblestone"
+		"&eRequirement&r  Carry 8 x Mossy Cobblestone"
 	]
 	quest.5BA43F969FD2E888.quest_subtitle: "You've explored the new structures of the world"
 	quest.5BA43F969FD2E888.title: "&6Ruin Raider"
@@ -6852,7 +6854,7 @@
 		"The &eOathbound Codex&r explains every relic."
 		"&aReward:&r the &eOathbound Codex&r and the &5Oathbound Relic&r itself. Keep it in your bag until you have read &eBear the Oath&r."
 		""
-		"&eRequirement&r  Carry 2 × Gold Ingot"
+		"&eRequirement&r  Carry 2 x Gold Ingot"
 	]
 	quest.5BDDFBCFC6F02BCA.quest_subtitle: "Cursed relics, the Brand and five sin weapons"
 	quest.5BDDFBCFC6F02BCA.title: "&5Oathbound Relics"
@@ -6860,7 +6862,7 @@
 		"Stoves, woks, stockpots, steamers, boards, tables and chairs still work on a moving Create contraption."
 		"Build one into your next train."
 		""
-		"&eRequirement&r  Carry 1 × Kitchen Shelf"
+		"&eRequirement&r  Carry 1 x Kitchen Shelf"
 	]
 	quest.5BE402AA25E86533.quest_subtitle: "Cook on a moving train or machine"
 	quest.5BE402AA25E86533.title: "&bKitchen on Board"
@@ -6872,7 +6874,7 @@
 		""
 		"&eStellarite burns better:&r one piece gives 2,500,000 FE and 8,000 mB in 50 seconds. That is more than the crystals you need to make it in the Particle Accelerator. Keep enough for the Dark Star Forge."
 		""
-		"&eRequirement&r  Carry 4 × Arcane Crystal"
+		"&eRequirement&r  Carry 4 x Arcane Crystal"
 	]
 	quest.5BF79E4A43E39DA2.quest_subtitle: "1,000 FE every tick"
 	quest.5BF79E4A43E39DA2.title: "&6Burn Crystals"
@@ -7000,7 +7002,7 @@
 	quest.5D5319A32EBA94AE.title: "&dUpgrade Orb"
 	quest.5D68D4365CC32F0E.quest_desc: [
 		"The Mana Siphon takes mana from you and turns it into a liquid."
-		"A Spout full of mana makes Arcane Ingots without essence. See &eCreate Addons: Mid and Late&r."
+		"A Spout full of mana makes Arcane Ingots without essence. See &eCreate Addons&r."
 	]
 	quest.5D68D4365CC32F0E.quest_subtitle: "Magic that flows through pipes"
 	quest.5D68D4365CC32F0E.title: "&dLiquid Mana"
@@ -7018,7 +7020,7 @@
 		"2. Mark both ends on your map."
 		"3. Build a small camp or a train station next to a useful one."
 		""
-		"&eRequirement&r  Carry 2 × Ender Pearl"
+		"&eRequirement&r  Carry 2 x Ender Pearl"
 	]
 	quest.5D9CD4A0BBF5F9DD.quest_subtitle: "Old stone portals you can see through"
 	quest.5D9CD4A0BBF5F9DD.title: "&dGateways"
@@ -7161,7 +7163,7 @@
 		"At the root: the Doll Machine, just for fun."
 		"An old drink gives a long buff. A young one makes you sick."
 		""
-		"&eRequirement&r  Carry 3 × Glass Bottle"
+		"&eRequirement&r  Carry 3 x Glass Bottle"
 	]
 	quest.5F5C3890021C01B8.quest_subtitle: "Grow grapes, press them, and let time do the rest"
 	quest.5F5C3890021C01B8.title: "&dThe Tavern"
@@ -7170,7 +7172,7 @@
 		"The hexagon under &eMeet&r shows what different routes can make together. The reward panel counts completed quests across each tier."
 		"You can explore ahead. Claim &eThe Briefing at the Ring&r before entering the Starlight."
 		""
-		"&eRequirement&r  Carry 1 × Crafting Table"
+		"&eRequirement&r  Carry 1 x Crafting Table"
 	]
 	quest.5F88A279B93F729A.quest_subtitle: "Where you are: a small base, iron tools, a few chests"
 	quest.5F88A279B93F729A.title: "&aTier 1: First Machines"
@@ -7197,7 +7199,7 @@
 		"3. Add your friends to the trust list."
 		"Good for a company or a town fund."
 		""
-		"&eRequirement&r  Carry 1 × Banking Guide"
+		"&eRequirement&r  Carry 1 x Banking Guide"
 	]
 	quest.5FD43EB9D925CA53.quest_subtitle: "A shared account for a team"
 	quest.5FD43EB9D925CA53.title: "&cBlaze Banker"
@@ -7358,7 +7360,7 @@
 	quest.6239C90AF4C261E8.quest_desc: [
 		"Collect the matching comb from an advanced hive. JEI shows every breeding pair: look up the bee or its comb."
 		""
-		"&eRequirement&r  Collect Skeletal Honeycomb  •  Collect Zombie Honeycomb"
+		"&eRequirement&r  Collect Skeletal Honeycomb  |  Collect Zombie Honeycomb"
 	]
 	quest.6239C90AF4C261E8.quest_subtitle: "They move into an empty advanced hive left in the dark"
 	quest.6239C90AF4C261E8.title: "Skeletal Bee \\& ZomBee"
@@ -7419,7 +7421,7 @@
 		"Claim &eThe Briefing at the Ring&r before entering &bThe Starlight&r."
 		"Carry four torches to begin."
 		""
-		"&eRequirement&r  Carry 4 × Torch"
+		"&eRequirement&r  Carry 4 x Torch"
 	]
 	quest.6331383D407D9072.quest_subtitle: "Read this first. It takes one minute"
 	quest.6331383D407D9072.title: "&6Welcome"
@@ -7504,7 +7506,7 @@
 		""
 		"&aReward:&r the &eFamiliar Guide&r, a book about familiars. The &eCovenant Codex&r for staffs is crafted (next quest)."
 		""
-		"&eRequirement&r  Carry 1 × Bone"
+		"&eRequirement&r  Carry 1 x Bone"
 	]
 	quest.63F7D4E3EB8F57DC.quest_subtitle: "Fight with a crowd, not a sword"
 	quest.63F7D4E3EB8F57DC.title: "&dSummoner"
@@ -7539,7 +7541,7 @@
 		"Start with &eHaven&r on this row. Higher world tiers bring tougher fights and better loot."
 		"Open &dEnchanting, Reforging and Gems&r to improve a piece you want to keep."
 		""
-		"&eRequirement&r  Carry 1 × Iron Sword"
+		"&eRequirement&r  Carry 1 x Iron Sword"
 	]
 	quest.6428A94CAD009D46.quest_subtitle: "Follow World tiers from left to right"
 	quest.6428A94CAD009D46.title: "&cGear That Matters"
@@ -7723,7 +7725,7 @@
 		"Put in a &enew part&r instead and the tool gets that part. You get the old one back. Level and upgrades stay."
 		"&cAn anvil does not repair these tools."
 		""
-		"&eRequirement&r  Carry 3 × Iron Ingot"
+		"&eRequirement&r  Carry 3 x Iron Ingot"
 	]
 	quest.667CEEBAE837E4B0.quest_subtitle: "Your tool never disappears"
 	quest.667CEEBAE837E4B0.title: "&aRepair and Swap"
@@ -7739,7 +7741,7 @@
 		"A relic is not used up at once. It lasts for several pieces of the same set."
 		"Each set also needs a material from the dimension its tier opens, and the chestplate costs tier materials. Without the full set there is no set bonus."
 		""
-		"&eRequirement&r  Carry 1 × Iron Chestplate"
+		"&eRequirement&r  Carry 1 x Iron Chestplate"
 	]
 	quest.66B81C131C2424FE.quest_subtitle: "Ten armor sets, each from a relic you find"
 	quest.66B81C131C2424FE.title: "&6Tarnished Legacy"
@@ -7842,7 +7844,7 @@
 		""
 		"Sails are tier 2, trains tier 3, flight computers tier 4."
 		""
-		"&eRequirement&r  Carry 2 × Cogwheel"
+		"&eRequirement&r  Carry 2 x Cogwheel"
 	]
 	quest.68734C0A9E45A2E0.quest_subtitle: "Small add-ons for things that move"
 	quest.68734C0A9E45A2E0.title: "&bParts You May Have Missed"
@@ -7850,7 +7852,7 @@
 		"Casting with full slots sends your oldest minion away. Take armor off and extra minions leave too."
 		"Minions never hit you, villagers or pets. They follow you to other worlds."
 		""
-		"&eRequirement&r  Carry 1 × Wren Staff  •  Carry 8 × Bone"
+		"&eRequirement&r  Carry 1 x Wren Staff  |  Carry 8 x Bone"
 	]
 	quest.687868A6896D4C9A.quest_subtitle: "The oldest minion leaves"
 	quest.687868A6896D4C9A.title: "&eFull Slots"
@@ -7874,7 +7876,7 @@
 		"&aExploring:&r the Undergarden, the Deep Dark and the End."
 		"&cFights:&r Scylla, Maledictus, the Forgotten Guardian, the Wither, the Ender Dragon."
 		""
-		"&eRequirement&r  Carry 4 × Obsidian"
+		"&eRequirement&r  Carry 4 x Obsidian"
 	]
 	quest.68C9B2211DA2049E.quest_subtitle: "Oil, jetpacks and lasting upgrades"
 	quest.68C9B2211DA2049E.title: "&94: Oil and Alchemy"
@@ -7886,7 +7888,7 @@
 		"&eU&r shows all of them."
 		"3. Mark every gateway, village and dungeon you find. You will want them later."
 		""
-		"&eRequirement&r  Carry 1 × Paper"
+		"&eRequirement&r  Carry 1 x Paper"
 	]
 	quest.690432595BA4EA4C.quest_subtitle: "Your map. Markers are how you find home again"
 	quest.690432595BA4EA4C.title: "&6Ember's Atlas"
@@ -7917,12 +7919,10 @@
 	quest.69519BFDAAA790DE.quest_subtitle: "Set up a Blaze Burner, Mechanical Mixer, and Basin to create potions. Place a Mechanical Pipe near the Basin to drain the potions into a Fluid Tank."
 	quest.69519BFDAAA790DE.title: "&aSet up &6Mechanical Mixer &awith a &6Blaze burner"
 	quest.695A2FF15AA71E50.quest_desc: [
-		"Finish &eany one&r tier 5 quest in The Six Tiers. Then find a &bPortal Ruin&r: a ring of dark stone on the Overworld surface, in plains, forests, jungles, deserts or cold land."
-		"Wren: &oStone rings. I map them, I don't go in. You're ready now, so listen.&r"
-		"&oWake it with an Orb of Prophecy. Maelis is past it. Go.&r"
-		"Claiming this opens the rings for &eeveryone&r in this world."
+		"Finish any one Tier 5 quest in The Six Tiers. Look for a dark stone ring on the Overworld surface. Claim the reward here to open the rings for everyone in this world."
+		"&bWren&r  &oMaelis sent a rubbing of this very ring. See the four cuts in the stone? The first belongs to its keeper. Ask him to test you.&r"
 	]
-	quest.695A2FF15AA71E50.quest_subtitle: "Any one tier 5 result, then visit a Portal Ruin"
+	quest.695A2FF15AA71E50.quest_subtitle: "Find a Portal Ruin after any Tier 5 result"
 	quest.695A2FF15AA71E50.title: "&bThe Briefing at the Ring"
 	quest.69618C56FA59D2EC.quest_desc: [
 		"Walk until the compass spins. The meteorite may be buried under your feet."
@@ -7985,7 +7985,7 @@
 		"Serve dishes soon after cooking. Soups and cold plates count as old here and can spoil the score."
 		"You get better at cooking each time you cook."
 		""
-		"&eRequirement&r  Carry 1 × Dongpo Pork"
+		"&eRequirement&r  Carry 1 x Dongpo Pork"
 	]
 	quest.69DAC94A136688A6.quest_subtitle: "Sit down to a table full of different dishes"
 	quest.69DAC94A136688A6.title: "&6The Great Spread"
@@ -8034,7 +8034,7 @@
 	quest.6A4CB4700F0082C6.quest_desc: [
 		"You have the basics. Open &eStart&r just below the tutorial, then choose a route in the middle of this page."
 		""
-		"&eRequirement&r  Carry 1 × Stone Pickaxe"
+		"&eRequirement&r  Carry 1 x Stone Pickaxe"
 	]
 	quest.6A4CB4700F0082C6.quest_subtitle: "You are ready"
 	quest.6A52090D6BC064D7.quest_desc: [
@@ -8046,7 +8046,7 @@
 		""
 		"If no new quests appear, rejoin your world."
 		""
-		"&eRequirement&r  Carry 2 × Stick"
+		"&eRequirement&r  Carry 2 x Stick"
 	]
 	quest.6A52090D6BC064D7.quest_subtitle: "Gather two sticks to start the tutorial."
 	quest.6A52090D6BC064D7.title: "Welcome to &b&lArcane Creation&r!"
@@ -8144,7 +8144,7 @@
 	quest.6B6570C59F9A51CB.quest_desc: [
 		"Weather tolerance works the same way: leave bees leashed out in rain. Keep honey treats ready, they can take damage while adapting."
 		""
-		"&eRequirement&r  Carry 1 × Lead"
+		"&eRequirement&r  Carry 1 x Lead"
 	]
 	quest.6B6570C59F9A51CB.quest_subtitle: "Leash a bee outside at night and it may become Nocturnal. Leash a nocturnal bee by day for Metaturnal (works all day)"
 	quest.6B6570C59F9A51CB.title: "Night Shift"
@@ -8195,7 +8195,7 @@
 		"&7- Dark Nether Star   - Rare Materials   - Omega Stack Upgrade"
 		"&7- What a Star Is For"
 		""
-		"&eRequirement&r  Carry 12 × Obsidian"
+		"&eRequirement&r  Carry 12 x Obsidian"
 	]
 	quest.6C0040BE66F29F6F.quest_subtitle: "The reward for this section"
 	quest.6C0040BE66F29F6F.title: "&6Finished: Dark Star Forge"
@@ -8211,7 +8211,7 @@
 	quest.6C0646DBFB1F3CF5.quest_desc: [
 		"&eFinish 11 of these 32 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 1 × Iron Block"
+		"&eRequirement&r  Carry 1 x Iron Block"
 	]
 	quest.6C0646DBFB1F3CF5.quest_subtitle: "Any 11 quests of this chapter"
 	quest.6C0646DBFB1F3CF5.title: "&6One Third Done"
@@ -8221,7 +8221,7 @@
 		"&7- Spire Core   - Storm Spire   - Lightning in a Bottle"
 		"&7- Lightning Runes   - Lightning at Work"
 		""
-		"&eRequirement&r  Carry 1 × Lightning Rod"
+		"&eRequirement&r  Carry 1 x Lightning Rod"
 	]
 	quest.6C0970907A2918FC.quest_subtitle: "The reward for this section"
 	quest.6C0970907A2918FC.title: "&6Finished: Storm Spire"
@@ -8235,7 +8235,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 6 × Powered Rail"
+		"&eRequirement&r  Carry 6 x Powered Rail"
 	]
 	quest.6C0A1EE498C12304.quest_subtitle: "Nearly every quest of this section"
 	quest.6C0A1EE498C12304.title: "&bSection Complete"
@@ -8244,7 +8244,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 16 × Arcane Crystal"
+		"&eRequirement&r  Carry 16 x Arcane Crystal"
 	]
 	quest.6C0B937A122E8C3C.quest_subtitle: "Nearly every quest of this section"
 	quest.6C0B937A122E8C3C.title: "&bSection Complete"
@@ -8254,7 +8254,7 @@
 		"&7- Two Obelisks   - Reactor Core   - Arcane Reactor"
 		"&7- Burn Crystals   - Liquid Mana"
 		""
-		"&eRequirement&r  Carry 1 × Redstone Block"
+		"&eRequirement&r  Carry 1 x Redstone Block"
 	]
 	quest.6C0DC01BC2D83CA2.quest_subtitle: "The reward for this section"
 	quest.6C0DC01BC2D83CA2.title: "&6Finished: Arcane Reactor"
@@ -8263,7 +8263,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 3 × Barrel"
+		"&eRequirement&r  Carry 3 x Barrel"
 	]
 	quest.6C0E2E48E3E1E09C.quest_subtitle: "Nearly every quest of this section"
 	quest.6C0E2E48E3E1E09C.title: "&bSection Complete"
@@ -8274,7 +8274,7 @@
 		"&7- Fortified Village   - The Spire   - Old Manor"
 		"&7- Fire Tower   - Graveyard   - Ancient Gateway"
 		""
-		"&eRequirement&r  Carry 1 × Compass"
+		"&eRequirement&r  Carry 1 x Compass"
 	]
 	quest.6C11BB131CDCFD2C.quest_subtitle: "The reward for this section"
 	quest.6C11BB131CDCFD2C.title: "&6Finished: Landmarks"
@@ -8283,7 +8283,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Enchanting Table"
+		"&eRequirement&r  Carry 1 x Enchanting Table"
 	]
 	quest.6C129C878AFA21A0.quest_subtitle: "Nearly every quest of this section"
 	quest.6C129C878AFA21A0.title: "&bSection Complete"
@@ -8292,7 +8292,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Iron Block"
+		"&eRequirement&r  Carry 1 x Iron Block"
 	]
 	quest.6C1A8A548EB1C66D.quest_subtitle: "Nearly every quest of this section"
 	quest.6C1A8A548EB1C66D.title: "&bSection Complete"
@@ -8301,7 +8301,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 12 × Obsidian"
+		"&eRequirement&r  Carry 12 x Obsidian"
 	]
 	quest.6C1E582C694FF0E4.quest_subtitle: "Nearly every quest of this section"
 	quest.6C1E582C694FF0E4.title: "&bSection Complete"
@@ -8310,7 +8310,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Cartography Table"
+		"&eRequirement&r  Carry 1 x Cartography Table"
 	]
 	quest.6C201E3A54AF0883.quest_subtitle: "Complete 26 of the 28 listed quests"
 	quest.6C201E3A54AF0883.title: "&bSection Complete"
@@ -8320,7 +8320,7 @@
 		"&7- Pentagram Core   - The Sunken Star   - Only From the Star"
 		"&7- Awaken a Weapon"
 		""
-		"&eRequirement&r  Carry 4 × Crying Obsidian"
+		"&eRequirement&r  Carry 4 x Crying Obsidian"
 	]
 	quest.6C2124B888F69F5D.quest_subtitle: "The reward for this section"
 	quest.6C2124B888F69F5D.title: "&6Finished: Eldritch Pentagram"
@@ -8331,7 +8331,7 @@
 		"&7- 4: Oil and Alchemy   - 5: Networks   - 6: Mastery"
 		"&7- Field Guide   - Coins and Shops"
 		""
-		"&eRequirement&r  Carry 3 × Book"
+		"&eRequirement&r  Carry 3 x Book"
 	]
 	quest.6C21A3CD8ABB9EBE.quest_subtitle: "Read the six regional guides, Field Guide and Coins and Shops"
 	quest.6C21A3CD8ABB9EBE.title: "&6Finished: Where to go when"
@@ -8341,19 +8341,20 @@
 		"&7- The Flesh   - Player Sensor   - The Heavens"
 		"&7- The Storm   - The Volcano   - Fool's Gold"
 		""
-		"&eRequirement&r  Carry 1 × Ender Chest"
+		"&eRequirement&r  Carry 1 x Ender Chest"
 	]
 	quest.6C25CFDC7CBAFFBB.quest_subtitle: "The reward for this section"
 	quest.6C25CFDC7CBAFFBB.title: "&6Finished: New world"
 	quest.6C2976FEA8E5599D.quest_desc: [
-		"He guards the ring and yields when he loses. You never need to fight him: he also trades."
+		"Challenge the Gatekeeper and fight until he yields. Look for the advancement &bDuke it out!&r. Trading alone will not earn it."
+		"&5Maelis&r  &oI once stood where you stand. He let me through with one heart left. Please leave that detail out when you tell Corvane.&r"
 	]
-	quest.6C2976FEA8E5599D.quest_subtitle: "Fight: 175 health, at the ruin"
-	quest.6C2976FEA8E5599D.title: "&cThe Gatekeeper"
+	quest.6C2976FEA8E5599D.quest_subtitle: "Pass his trial at a Portal Ruin"
+	quest.6C2976FEA8E5599D.title: "&bThe Gatekeeper"
 	quest.6C29B14BC6FE0354.quest_desc: [
 		"&eFinish 12 of these 24 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 6 × Cogwheel"
+		"&eRequirement&r  Carry 6 x Cogwheel"
 	]
 	quest.6C29B14BC6FE0354.quest_subtitle: "Any 12 quests of this chapter"
 	quest.6C29B14BC6FE0354.title: "&6Halfway"
@@ -8362,7 +8363,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 4 × Diamond"
+		"&eRequirement&r  Carry 4 x Diamond"
 	]
 	quest.6C2E09C465563CD4.quest_subtitle: "Nearly every quest of this section"
 	quest.6C2E09C465563CD4.title: "&bSection Complete"
@@ -8371,14 +8372,14 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 4 × Diamond"
+		"&eRequirement&r  Carry 4 x Diamond"
 	]
 	quest.6C309A5666ABE04A.quest_subtitle: "Nearly every quest of this section"
 	quest.6C309A5666ABE04A.title: "&bSection Complete"
 	quest.6C30EC00BAB56986.quest_desc: [
 		"&eFinish 12 of these 36 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 12 × Paper"
+		"&eRequirement&r  Carry 12 x Paper"
 	]
 	quest.6C30EC00BAB56986.quest_subtitle: "Any 12 quests of this chapter"
 	quest.6C30EC00BAB56986.title: "&6One Third Done"
@@ -8387,7 +8388,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 4 × Honey Block"
+		"&eRequirement&r  Carry 4 x Honey Block"
 	]
 	quest.6C355366AC24B18B.quest_subtitle: "Nearly every quest of this section"
 	quest.6C355366AC24B18B.title: "&bSection Complete"
@@ -8398,7 +8399,7 @@
 		"&7- Open a Shop   - Depositor   - Salepoint"
 		"&7- Market Terminal"
 		""
-		"&eRequirement&r  Carry 2 × Chest"
+		"&eRequirement&r  Carry 2 x Chest"
 	]
 	quest.6C36944CBE5A7BAF.quest_subtitle: "The reward for this section"
 	quest.6C36944CBE5A7BAF.title: "&6Finished: Shops"
@@ -8407,14 +8408,14 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Copper Block"
+		"&eRequirement&r  Carry 1 x Copper Block"
 	]
 	quest.6C3AC619F557E901.quest_subtitle: "Nearly every quest of this section"
 	quest.6C3AC619F557E901.title: "&bSection Complete"
 	quest.6C3C751FA84915C3.quest_desc: [
 		"&eFinish 12 of these 13 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 4 × Gem Dust"
+		"&eRequirement&r  Carry 4 x Gem Dust"
 	]
 	quest.6C3C751FA84915C3.quest_subtitle: "The reward for this section"
 	quest.6C3C751FA84915C3.title: "&6Finished: Gems and affixes"
@@ -8423,7 +8424,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 3 × Andesite Casing"
+		"&eRequirement&r  Carry 3 x Andesite Casing"
 	]
 	quest.6C3CA81111E9F1B7.quest_subtitle: "Nearly every quest of this section"
 	quest.6C3CA81111E9F1B7.title: "&bSection Complete"
@@ -8434,21 +8435,21 @@
 		"&7- Sprocket   - Cog   - Crown"
 		"&7- Sun"
 		""
-		"&eRequirement&r  Carry 4 × Spur"
+		"&eRequirement&r  Carry 4 x Spur"
 	]
 	quest.6C41385F9B9FDBC1.quest_subtitle: "The reward for this section"
 	quest.6C41385F9B9FDBC1.title: "&6Finished: Coins"
 	quest.6C429234E2A746AC.quest_desc: [
 		"&eFinish 22 of these 33 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 8 × Salmon"
+		"&eRequirement&r  Carry 8 x Salmon"
 	]
 	quest.6C429234E2A746AC.quest_subtitle: "Any 22 quests of this chapter"
 	quest.6C429234E2A746AC.title: "&6Two Thirds Done"
 	quest.6C43C336B7141817.quest_desc: [
 		"&eFinish 11 of these 34 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 4 × Arcane Crystal"
+		"&eRequirement&r  Carry 4 x Arcane Crystal"
 	]
 	quest.6C43C336B7141817.quest_subtitle: "Any 11 quests of this chapter"
 	quest.6C43C336B7141817.title: "&6One Third Done"
@@ -8458,7 +8459,7 @@
 		"&7- Skyreach   - Arrive in Skyreach   - Aerolite"
 		"&7- The Void Sea   - Selenite   - A Base in the Sky"
 		""
-		"&eRequirement&r  Carry 16 × Scaffolding"
+		"&eRequirement&r  Carry 16 x Scaffolding"
 	]
 	quest.6C45FC73CDE008D2.quest_subtitle: "The reward for this section"
 	quest.6C45FC73CDE008D2.title: "&6Finished: Skyreach"
@@ -8467,7 +8468,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 8 × Shaft"
+		"&eRequirement&r  Carry 8 x Shaft"
 	]
 	quest.6C46D007BCA8D7C1.quest_subtitle: "Nearly every quest of this section"
 	quest.6C46D007BCA8D7C1.title: "&bSection Complete"
@@ -8475,14 +8476,14 @@
 		"&eFinish 9 of these 12 quests.&r Leave out the ones you do not like."
 		"Fights marked as optional do not count."
 		""
-		"&eRequirement&r  Carry 1 × Diamond Block"
+		"&eRequirement&r  Carry 1 x Diamond Block"
 	]
 	quest.6C478EF6C1363BBF.quest_subtitle: "Tier 5  /  Complete 9 of 12 listed quests"
 	quest.6C478EF6C1363BBF.title: "&6Finished: Tier 5, Networks"
 	quest.6C488A79F89BC1EC.quest_desc: [
 		"&eFinish 12 of these 36 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 16 × Glass"
+		"&eRequirement&r  Carry 16 x Glass"
 	]
 	quest.6C488A79F89BC1EC.quest_subtitle: "Any 12 quests of this chapter"
 	quest.6C488A79F89BC1EC.title: "&6One Third Done"
@@ -8491,7 +8492,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 8 × Bread"
+		"&eRequirement&r  Carry 8 x Bread"
 	]
 	quest.6C4AFEDD217F65C9.quest_subtitle: "Nearly every quest of this section"
 	quest.6C4AFEDD217F65C9.title: "&bSection Complete"
@@ -8500,7 +8501,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Field Guide"
+		"&eRequirement&r  Carry 1 x Field Guide"
 	]
 	quest.6C4BC203435E9C08.quest_subtitle: "Nearly every quest of this section"
 	quest.6C4BC203435E9C08.title: "&bSection Complete"
@@ -8509,7 +8510,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Cog"
+		"&eRequirement&r  Carry 1 x Cog"
 	]
 	quest.6C4BC754D09B8491.quest_subtitle: "Nearly every quest of this section"
 	quest.6C4BC754D09B8491.title: "&bSection Complete"
@@ -8520,7 +8521,7 @@
 		"&7- The Summoner   - Familiar Bed   - Familiar House"
 		"&7- Pandora's Box   - The Origin Island   - Familiar Egg"
 		""
-		"&eRequirement&r  Carry 2 × Lead"
+		"&eRequirement&r  Carry 2 x Lead"
 	]
 	quest.6C4BF350FD5BA4B0.quest_subtitle: "The reward for this section"
 	quest.6C4BF350FD5BA4B0.title: "&6Finished: Familiars"
@@ -8529,7 +8530,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Cake"
+		"&eRequirement&r  Carry 1 x Cake"
 	]
 	quest.6C4CAA61D903013B.quest_subtitle: "Nearly every quest of this section"
 	quest.6C4CAA61D903013B.title: "&bSection Complete"
@@ -8538,14 +8539,14 @@
 		""
 		"&7- Whips   - Whips With Effects   - Star Whips"
 		""
-		"&eRequirement&r  Carry 4 × Leather"
+		"&eRequirement&r  Carry 4 x Leather"
 	]
 	quest.6C4E46D61C153B4F.quest_subtitle: "The reward for this section"
 	quest.6C4E46D61C153B4F.title: "&6Finished: Whips"
 	quest.6C4E5C5ED39DFF53.quest_desc: [
 		"&eFinish 11 of these 33 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 4 × Cod"
+		"&eRequirement&r  Carry 4 x Cod"
 	]
 	quest.6C4E5C5ED39DFF53.quest_subtitle: "Any 11 quests of this chapter"
 	quest.6C4E5C5ED39DFF53.title: "&6One Third Done"
@@ -8553,7 +8554,7 @@
 		"&eFinish 9 of these 12 quests.&r Leave out the ones you do not like."
 		"Fights marked as optional do not count."
 		""
-		"&eRequirement&r  Carry 1 × Redstone Block"
+		"&eRequirement&r  Carry 1 x Redstone Block"
 	]
 	quest.6C4F8D811D192B09.quest_subtitle: "Tier 2  /  Complete 9 of 12 listed quests"
 	quest.6C4F8D811D192B09.title: "&6Finished: Tier 2, Brass and runes"
@@ -8562,7 +8563,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 6 × Bookshelf"
+		"&eRequirement&r  Carry 6 x Bookshelf"
 	]
 	quest.6C505A87D41D31B0.quest_subtitle: "Nearly every quest of this section"
 	quest.6C505A87D41D31B0.title: "&bSection Complete"
@@ -8574,7 +8575,7 @@
 		"&7- Blood   - Evocation   - Nature"
 		"&7- Eldritch"
 		""
-		"&eRequirement&r  Carry 8 × Arcane Essence"
+		"&eRequirement&r  Carry 8 x Arcane Essence"
 	]
 	quest.6C50DCD1B688D311.quest_subtitle: "The reward for this section"
 	quest.6C50DCD1B688D311.title: "&6Finished: Schools of magic"
@@ -8583,7 +8584,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × End Crystal"
+		"&eRequirement&r  Carry 1 x End Crystal"
 	]
 	quest.6C53B0BE8A9F512A.quest_subtitle: "Nearly every quest of this section"
 	quest.6C53B0BE8A9F512A.title: "&bSection Complete"
@@ -8592,14 +8593,14 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 3 × Honey Bottle"
+		"&eRequirement&r  Carry 3 x Honey Bottle"
 	]
 	quest.6C579AAA3B2018AE.quest_subtitle: "Nearly every quest of this section"
 	quest.6C579AAA3B2018AE.title: "&bSection Complete"
 	quest.6C57F740E58C5273.quest_desc: [
 		"&eFinish 11 of these 22 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 1 × Uranium Rod"
+		"&eRequirement&r  Carry 1 x Uranium Rod"
 	]
 	quest.6C57F740E58C5273.quest_subtitle: "Any 11 quests of this chapter"
 	quest.6C57F740E58C5273.title: "&6Halfway"
@@ -8608,7 +8609,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 2 × Copper Block"
+		"&eRequirement&r  Carry 2 x Copper Block"
 	]
 	quest.6C58AAD82A0DEE09.quest_subtitle: "Nearly every quest of this section"
 	quest.6C58AAD82A0DEE09.title: "&bSection Complete"
@@ -8616,14 +8617,14 @@
 		"&eFinish 7 of these 9 quests.&r Leave out the ones you do not like."
 		"Fights marked as optional do not count."
 		""
-		"&eRequirement&r  Carry 6 × Iron Ingot"
+		"&eRequirement&r  Carry 6 x Iron Ingot"
 	]
 	quest.6C5B32103BBACD81.quest_subtitle: "Tier 1  /  Complete 7 of 9 listed quests"
 	quest.6C5B32103BBACD81.title: "&6Finished: Tier 1, First machines"
 	quest.6C5CFC6CA7290A88.quest_desc: [
 		"&eFinish 21 of these 62 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 8 × Andesite Alloy"
+		"&eRequirement&r  Carry 8 x Andesite Alloy"
 	]
 	quest.6C5CFC6CA7290A88.quest_subtitle: "Any 21 quests of this chapter"
 	quest.6C5CFC6CA7290A88.title: "&6One Third Done"
@@ -8633,7 +8634,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Gold Block"
+		"&eRequirement&r  Carry 1 x Gold Block"
 	]
 	quest.6C5E377F12809CFE.quest_subtitle: "Nearly every quest of this section"
 	quest.6C5E377F12809CFE.title: "&bSection Complete"
@@ -8641,7 +8642,7 @@
 		"&eFinish 9 of these 11 quests.&r Finish the Field Guide or defeat every Cataclysm boss. To skip both combat quests, finish the guide and the other eight tasks."
 		"Fights marked as optional do not count."
 		""
-		"&eRequirement&r  Carry 1 × Nether Star"
+		"&eRequirement&r  Carry 1 x Nether Star"
 	]
 	quest.6C5F353CF0B3527D.quest_subtitle: "Tier 6  /  Complete 9 of 11 listed quests"
 	quest.6C5F353CF0B3527D.title: "&6Finished: Tier 6, Mastery"
@@ -8653,14 +8654,14 @@
 		"&7- Enchantment Library   - Echoing Sculkshelf   - Endshelf"
 		"&7- Draconic Endshelf"
 		""
-		"&eRequirement&r  Carry 8 × Bookshelf"
+		"&eRequirement&r  Carry 8 x Bookshelf"
 	]
 	quest.6C61E1824AE583EA.quest_subtitle: "The reward for this section"
 	quest.6C61E1824AE583EA.title: "&6Finished: Enchanting"
 	quest.6C62B590908AD7DF.quest_desc: [
 		"&eFinish 22 of these 33 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 1 × Cauldron"
+		"&eRequirement&r  Carry 1 x Cauldron"
 	]
 	quest.6C62B590908AD7DF.quest_subtitle: "Any 22 quests of this chapter"
 	quest.6C62B590908AD7DF.title: "&6Two Thirds Done"
@@ -8669,7 +8670,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Enchanting Table"
+		"&eRequirement&r  Carry 1 x Enchanting Table"
 	]
 	quest.6C653AE37A8754DC.quest_subtitle: "Nearly every quest of this section"
 	quest.6C653AE37A8754DC.title: "&bSection Complete"
@@ -8679,35 +8680,35 @@
 		"&7- Control Consoles   - Control Modules   - Servos and Gyroscopes"
 		"&7- Drive-by-Wire   - Remote Control   - Network Backup"
 		""
-		"&eRequirement&r  Carry 4 × Lever"
+		"&eRequirement&r  Carry 4 x Lever"
 	]
 	quest.6C656F4FCA1CCD59.quest_subtitle: "The reward for this section"
 	quest.6C656F4FCA1CCD59.title: "&6Finished: Controls"
 	quest.6C6598BB511E3822.quest_desc: [
 		"&eFinish 21 of these 32 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 1 × Gold Block"
+		"&eRequirement&r  Carry 1 x Gold Block"
 	]
 	quest.6C6598BB511E3822.quest_subtitle: "Any 21 quests of this chapter"
 	quest.6C6598BB511E3822.title: "&6Two Thirds Done"
 	quest.6C65B75912DB847B.quest_desc: [
 		"&eFinish 18 of these 21 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 6 × Arcane Essence"
+		"&eRequirement&r  Carry 6 x Arcane Essence"
 	]
 	quest.6C65B75912DB847B.quest_subtitle: "The reward for this section"
 	quest.6C65B75912DB847B.title: "&6Finished: The path of a wizard"
 	quest.6C66262CA16F6277.quest_desc: [
 		"&eFinish 21 of these 24 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 8 × Steel Ingot"
+		"&eRequirement&r  Carry 8 x Steel Ingot"
 	]
 	quest.6C66262CA16F6277.quest_subtitle: "The reward for this section"
 	quest.6C66262CA16F6277.title: "&6Finished: Oil"
 	quest.6C69CE7D2EC11063.quest_desc: [
 		"&eFinish 24 of these 36 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 16 × Bricks"
+		"&eRequirement&r  Carry 16 x Bricks"
 	]
 	quest.6C69CE7D2EC11063.quest_subtitle: "Any 24 quests of this chapter"
 	quest.6C69CE7D2EC11063.title: "&6Two Thirds Done"
@@ -8718,7 +8719,7 @@
 		"&7- Nest Locator   - Advanced Beehive   - Centrifuge"
 		"&7- Plan Your Apiary"
 		""
-		"&eRequirement&r  Carry 1 × Beehive"
+		"&eRequirement&r  Carry 1 x Beehive"
 	]
 	quest.6C6A4A4FB29FA11D.quest_subtitle: "The reward for this section"
 	quest.6C6A4A4FB29FA11D.title: "&6Finished: Bees"
@@ -8728,14 +8729,14 @@
 		"&7- Accelerator Core   - Particle Accelerator   - Chromatic Compound"
 		"&7- Shadow and Radiance   - Stellarite Without Explosions"
 		""
-		"&eRequirement&r  Carry 1 × Amethyst Block"
+		"&eRequirement&r  Carry 1 x Amethyst Block"
 	]
 	quest.6C6ADD39FEC17205.quest_subtitle: "The reward for this section"
 	quest.6C6ADD39FEC17205.title: "&6Finished: Particle Accelerator"
 	quest.6C6CABA18F603CFF.quest_desc: [
 		"&eFinish 21 of these 32 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 4 × Brass Sheet"
+		"&eRequirement&r  Carry 4 x Brass Sheet"
 	]
 	quest.6C6CABA18F603CFF.quest_subtitle: "Any 21 quests of this chapter"
 	quest.6C6CABA18F603CFF.title: "&6Two Thirds Done"
@@ -8746,7 +8747,7 @@
 		"&7- Pneumatics   - Universal Joints   - Kinetic Conversion Bearing"
 		"&7- Rope Launcher   - Mounted Rope Launcher"
 		""
-		"&eRequirement&r  Carry 6 × Shaft"
+		"&eRequirement&r  Carry 6 x Shaft"
 	]
 	quest.6C6E1FCBF01876E8.quest_subtitle: "The reward for this section"
 	quest.6C6E1FCBF01876E8.title: "&6Finished: Motion"
@@ -8760,7 +8761,7 @@
 	quest.6C6F862C79D8C882.quest_desc: [
 		"&eFinish 12 of these 14 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 8 × Ender Pearl"
+		"&eRequirement&r  Carry 8 x Ender Pearl"
 	]
 	quest.6C6F862C79D8C882.quest_subtitle: "The reward for this section"
 	quest.6C6F862C79D8C882.title: "&6Finished: Eight knights"
@@ -8769,7 +8770,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Precision Mechanism"
+		"&eRequirement&r  Carry 1 x Precision Mechanism"
 	]
 	quest.6C70173D6BB4342D.quest_subtitle: "Nearly every quest of this section"
 	quest.6C70173D6BB4342D.title: "&bSection Complete"
@@ -8778,14 +8779,14 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 4 × Bone Block"
+		"&eRequirement&r  Carry 4 x Bone Block"
 	]
 	quest.6C7231254C2F110B.quest_subtitle: "Nearly every quest of this section"
 	quest.6C7231254C2F110B.title: "&bSection Complete"
 	quest.6C73421CF7540014.quest_desc: [
 		"&eFinish 13 of these 15 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 4 × Glowstone"
+		"&eRequirement&r  Carry 4 x Glowstone"
 	]
 	quest.6C73421CF7540014.quest_subtitle: "The reward for this section"
 	quest.6C73421CF7540014.title: "&6Finished: The Undergarden"
@@ -8794,7 +8795,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 2 × Fluid Tank"
+		"&eRequirement&r  Carry 2 x Fluid Tank"
 	]
 	quest.6C78DE293E9C135A.quest_subtitle: "Nearly every quest of this section"
 	quest.6C78DE293E9C135A.title: "&bSection Complete"
@@ -8805,7 +8806,7 @@
 		"&7- Flight Control Terminal   - Attitude Stabilizer   - Altitude Hold"
 		"&7- Smart Vector Thruster   - Autopilot"
 		""
-		"&eRequirement&r  Carry 4 × Redstone Torch"
+		"&eRequirement&r  Carry 4 x Redstone Torch"
 	]
 	quest.6C7A3476EC3B1B32.quest_subtitle: "The reward for this section"
 	quest.6C7A3476EC3B1B32.title: "&6Finished: Sky"
@@ -8814,7 +8815,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 2 × Copper Casing"
+		"&eRequirement&r  Carry 2 x Copper Casing"
 	]
 	quest.6C7A9C4CB6253B0D.quest_subtitle: "Nearly every quest of this section"
 	quest.6C7A9C4CB6253B0D.title: "&bSection Complete"
@@ -8823,7 +8824,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Golden Apple"
+		"&eRequirement&r  Carry 1 x Golden Apple"
 	]
 	quest.6C7B708FF220F353.quest_subtitle: "Nearly every quest of this section"
 	quest.6C7B708FF220F353.title: "&bSection Complete"
@@ -8832,14 +8833,14 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Diamond Block"
+		"&eRequirement&r  Carry 1 x Diamond Block"
 	]
 	quest.6C7C6001C388CB3B.quest_subtitle: "Nearly every quest of this section"
 	quest.6C7C6001C388CB3B.title: "&bSection Complete"
 	quest.6C808BE082054574.quest_desc: [
 		"&eFinish 15 of these 17 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 1 × Copper Block"
+		"&eRequirement&r  Carry 1 x Copper Block"
 	]
 	quest.6C808BE082054574.quest_subtitle: "The reward for this section"
 	quest.6C808BE082054574.title: "&6Finished: Electricity"
@@ -8855,7 +8856,7 @@
 	quest.6C85C4BC26A94B72.quest_desc: [
 		"&eFinish 11 of these 33 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 4 × Diamond"
+		"&eRequirement&r  Carry 4 x Diamond"
 	]
 	quest.6C85C4BC26A94B72.quest_subtitle: "Any 11 quests of this chapter"
 	quest.6C85C4BC26A94B72.title: "&6One Third Done"
@@ -8866,7 +8867,7 @@
 		"&7- Red Panda   - Capybara   - Capture Net"
 		"&7- Whistle"
 		""
-		"&eRequirement&r  Carry 6 × Leather"
+		"&eRequirement&r  Carry 6 x Leather"
 	]
 	quest.6C86227D21EC9DF7.quest_subtitle: "The reward for this section"
 	quest.6C86227D21EC9DF7.title: "&6Finished: Animals"
@@ -8876,7 +8877,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Beacon"
+		"&eRequirement&r  Carry 1 x Beacon"
 	]
 	quest.6C8637731A397209.quest_subtitle: "All six tiers"
 	quest.6C8637731A397209.title: "&bSection Complete"
@@ -8887,7 +8888,7 @@
 		"&7- Moonlight Grove   - Desert Oasis   - Emerald Peaks"
 		"&7- Mirage Isles   - Underground Jungle   - Frostfire Caves"
 		""
-		"&eRequirement&r  Carry 3 × Map"
+		"&eRequirement&r  Carry 3 x Map"
 	]
 	quest.6C89401D92AA5F6C.quest_subtitle: "The reward for this section"
 	quest.6C89401D92AA5F6C.title: "&6Finished: Biomes"
@@ -8896,14 +8897,14 @@
 		""
 		"&7- Curios   - Stronger Curios   - Scarab Sigil"
 		""
-		"&eRequirement&r  Carry 6 × Gold Ingot"
+		"&eRequirement&r  Carry 6 x Gold Ingot"
 	]
 	quest.6C89B3D072CCD016.quest_subtitle: "The reward for this section"
 	quest.6C89B3D072CCD016.title: "&6Finished: Curios"
 	quest.6C8A22CBD5A195C6.quest_desc: [
 		"&eFinish 41 of these 62 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 8 × Iron Sheet"
+		"&eRequirement&r  Carry 8 x Iron Sheet"
 	]
 	quest.6C8A22CBD5A195C6.quest_subtitle: "Any 41 quests of this chapter"
 	quest.6C8A22CBD5A195C6.title: "&6Two Thirds Done"
@@ -8912,14 +8913,14 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Ender Chest"
+		"&eRequirement&r  Carry 1 x Ender Chest"
 	]
 	quest.6C8ACF2C4A1EF412.quest_subtitle: "Nearly every quest of this section"
 	quest.6C8ACF2C4A1EF412.title: "&bSection Complete"
 	quest.6C8D0DE88C2F07AA.quest_desc: [
 		"&eFinish 12 of these 23 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 32 × Track"
+		"&eRequirement&r  Carry 32 x Track"
 	]
 	quest.6C8D0DE88C2F07AA.quest_subtitle: "Any 12 quests of this chapter"
 	quest.6C8D0DE88C2F07AA.title: "&6Halfway"
@@ -8928,14 +8929,14 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 4 × Engineering Processor"
+		"&eRequirement&r  Carry 4 x Engineering Processor"
 	]
 	quest.6C8DC18B9B968D42.quest_subtitle: "Nearly every quest of this section"
 	quest.6C8DC18B9B968D42.title: "&bSection Complete"
 	quest.6C8FCA2F3E107A81.quest_desc: [
 		"&eFinish 16 of these 48 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 8 × Honeycomb"
+		"&eRequirement&r  Carry 8 x Honeycomb"
 	]
 	quest.6C8FCA2F3E107A81.quest_subtitle: "Any 16 quests of this chapter"
 	quest.6C8FCA2F3E107A81.title: "&6One Third Done"
@@ -8953,7 +8954,7 @@
 		"&7- The Bank   - Bank Terminal   - Bank Card"
 		"&7- Banking Guide   - Blaze Banker   - ID Card"
 		""
-		"&eRequirement&r  Carry 1 × Bank Terminal"
+		"&eRequirement&r  Carry 1 x Bank Terminal"
 	]
 	quest.6C9D91BDD8CE90C5.quest_subtitle: "The reward for this section"
 	quest.6C9D91BDD8CE90C5.title: "&6Finished: Bank"
@@ -8962,7 +8963,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Diamond Block"
+		"&eRequirement&r  Carry 1 x Diamond Block"
 	]
 	quest.6C9E400A041C9AF8.quest_subtitle: "Nearly every quest of this section"
 	quest.6C9E400A041C9AF8.title: "&bSection Complete"
@@ -8971,7 +8972,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Redstone Block"
+		"&eRequirement&r  Carry 1 x Redstone Block"
 	]
 	quest.6CA09D141F4D7FCC.quest_subtitle: "Nearly every quest of this section"
 	quest.6CA09D141F4D7FCC.title: "&bSection Complete"
@@ -8980,7 +8981,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 3 × Diamond"
+		"&eRequirement&r  Carry 3 x Diamond"
 	]
 	quest.6CA29EF56003A918.quest_subtitle: "Nearly every quest of this section"
 	quest.6CA29EF56003A918.title: "&bSection Complete"
@@ -8990,7 +8991,7 @@
 		"&7- Summoner   - Covenant Codex   - Choose the Target"
 		"&7- Full Slots"
 		""
-		"&eRequirement&r  Carry 2 × Book"
+		"&eRequirement&r  Carry 2 x Book"
 	]
 	quest.6CA4D00CBCB0FCF2.quest_subtitle: "The reward for this section"
 	quest.6CA4D00CBCB0FCF2.title: "&6Finished: How It Works"
@@ -9000,21 +9001,21 @@
 		"&7- Gateways   - Doors You Make   - Time Steel"
 		"&7- Tempad   - Location Cards   - Open a Time Door"
 		""
-		"&eRequirement&r  Carry 2 × Ender Eye"
+		"&eRequirement&r  Carry 2 x Ender Eye"
 	]
 	quest.6CA4E91465378A54.quest_subtitle: "The reward for this section"
 	quest.6CA4E91465378A54.title: "&6Finished: Portal tools"
 	quest.6CA4FBB7D508A63A.quest_desc: [
 		"&eFinish 11 of these 32 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 4 × Cogwheel"
+		"&eRequirement&r  Carry 4 x Cogwheel"
 	]
 	quest.6CA4FBB7D508A63A.quest_subtitle: "Any 11 quests of this chapter"
 	quest.6CA4FBB7D508A63A.title: "&6One Third Done"
 	quest.6CA5EAC8AFC80DC9.quest_desc: [
 		"&eFinish 12 of these 23 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 16 × End Stone"
+		"&eRequirement&r  Carry 16 x End Stone"
 	]
 	quest.6CA5EAC8AFC80DC9.quest_subtitle: "Any 12 quests of this chapter"
 	quest.6CA5EAC8AFC80DC9.title: "&6Halfway"
@@ -9022,7 +9023,7 @@
 		"&eFinish 9 of these 11 quests.&r You need at least one adventure task. Start with the Silver Dungeon in the Aether."
 		"Fights marked as optional do not count."
 		""
-		"&eRequirement&r  Carry 1 × Gold Block"
+		"&eRequirement&r  Carry 1 x Gold Block"
 	]
 	quest.6CA704AF166D0D93.quest_subtitle: "Tier 3  /  Complete 9 of 11 listed quests"
 	quest.6CA704AF166D0D93.title: "&6Finished: Tier 3, Heat and steel"
@@ -9033,21 +9034,21 @@
 		"&7- Skill Trees   - Play as a Team   - Backpack"
 		"&7- Adventure Kit   - Andesite Alloy   - A Place to Live"
 		""
-		"&eRequirement&r  Carry 1 × Furnace"
+		"&eRequirement&r  Carry 1 x Furnace"
 	]
 	quest.6CA8683C23E5E27F.quest_subtitle: "Finish the camp basics and Skill Trees"
 	quest.6CA8683C23E5E27F.title: "&6Finished: The basics"
 	quest.6CA8BE651F738F25.quest_desc: [
 		"&eFinish 23 of these 34 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 8 × Obsidian"
+		"&eRequirement&r  Carry 8 x Obsidian"
 	]
 	quest.6CA8BE651F738F25.quest_subtitle: "Any 23 quests of this chapter"
 	quest.6CA8BE651F738F25.title: "&6Two Thirds Done"
 	quest.6CAB373F2FADACC9.quest_desc: [
 		"&eFinish 20 of these 30 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 4 × Brass Casing"
+		"&eRequirement&r  Carry 4 x Brass Casing"
 	]
 	quest.6CAB373F2FADACC9.quest_subtitle: "Any 20 quests of this chapter"
 	quest.6CAB373F2FADACC9.title: "&6Two Thirds Done"
@@ -9056,7 +9057,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Beacon"
+		"&eRequirement&r  Carry 1 x Beacon"
 	]
 	quest.6CAB92FE47A0986A.quest_subtitle: "Nearly every quest of this section"
 	quest.6CAB92FE47A0986A.title: "&bSection Complete"
@@ -9065,14 +9066,14 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Golden Apple"
+		"&eRequirement&r  Carry 1 x Golden Apple"
 	]
 	quest.6CABF23FCA61866B.quest_subtitle: "Nearly every quest of this section"
 	quest.6CABF23FCA61866B.title: "&bSection Complete"
 	quest.6CB1546E95351BB7.quest_desc: [
 		"&eFinish 11 of these 21 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 6 × Gold Ingot"
+		"&eRequirement&r  Carry 6 x Gold Ingot"
 	]
 	quest.6CB1546E95351BB7.quest_subtitle: "Any 11 quests of this chapter"
 	quest.6CB1546E95351BB7.title: "&6Halfway"
@@ -9081,7 +9082,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 2 × Gearbox"
+		"&eRequirement&r  Carry 2 x Gearbox"
 	]
 	quest.6CB1A98E728C2D86.quest_subtitle: "Nearly every quest of this section"
 	quest.6CB1A98E728C2D86.title: "&bSection Complete"
@@ -9090,7 +9091,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Mana Bucket"
+		"&eRequirement&r  Carry 1 x Mana Bucket"
 	]
 	quest.6CB4161BE28E3F13.quest_subtitle: "Nearly every quest of this section"
 	quest.6CB4161BE28E3F13.title: "&bSection Complete"
@@ -9102,14 +9103,14 @@
 	quest.6CB78962003A44AB.quest_desc: [
 		"&eFinish 15 of these 29 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 16 × Redstone"
+		"&eRequirement&r  Carry 16 x Redstone"
 	]
 	quest.6CB78962003A44AB.quest_subtitle: "Any 15 quests of this chapter"
 	quest.6CB78962003A44AB.title: "&6Halfway"
 	quest.6CB78F883BF6C8AC.quest_desc: [
 		"&eFinish 12 of these 24 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 4 × Arcane Essence"
+		"&eRequirement&r  Carry 4 x Arcane Essence"
 	]
 	quest.6CB78F883BF6C8AC.quest_subtitle: "Any 12 quests of this chapter"
 	quest.6CB78F883BF6C8AC.title: "&6Halfway"
@@ -9120,7 +9121,7 @@
 		"&7- Laser Emitter   - Sunlight Instead of a Blaze   - Sound Suppressor"
 		"&7- Chunk Stabilizer"
 		""
-		"&eRequirement&r  Carry 8 × Amethyst Shard"
+		"&eRequirement&r  Carry 8 x Amethyst Shard"
 	]
 	quest.6CBFD26F8E541ADA.quest_subtitle: "The reward for this section"
 	quest.6CBFD26F8E541ADA.title: "&6Finished: Light"
@@ -9131,7 +9132,7 @@
 		"&7- Magic   - Your First Scroll   - Naturalist"
 		"&7- First Discovery   - Adventurer   - First Special Find"
 		""
-		"&eRequirement&r  Carry 1 × Compass"
+		"&eRequirement&r  Carry 1 x Compass"
 	]
 	quest.6CC0211214F4D086.quest_subtitle: "Complete the nine playstyle introductions"
 	quest.6CC0211214F4D086.title: "&6Finished: Trying the Paths"
@@ -9140,7 +9141,7 @@
 		""
 		"&7- Villagers Pay in Coins   - Your First Income   - Help Each Other"
 		""
-		"&eRequirement&r  Carry 2 × Bevel"
+		"&eRequirement&r  Carry 2 x Bevel"
 	]
 	quest.6CC407991C241148.quest_subtitle: "The reward for this section"
 	quest.6CC407991C241148.title: "&6Finished: Earn"
@@ -9149,7 +9150,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Railway Casing"
+		"&eRequirement&r  Carry 1 x Railway Casing"
 	]
 	quest.6CC62AEF7FFFB182.quest_subtitle: "Nearly every quest of this section"
 	quest.6CC62AEF7FFFB182.title: "&bSection Complete"
@@ -9158,7 +9159,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 4 × Large Cogwheel"
+		"&eRequirement&r  Carry 4 x Large Cogwheel"
 	]
 	quest.6CC69FE53C532341.quest_subtitle: "Nearly every quest of this section"
 	quest.6CC69FE53C532341.title: "&bSection Complete"
@@ -9170,7 +9171,7 @@
 		"&7- Shima Enaga   - Kiwi   - Owl"
 		"&7- Befriend a Crow"
 		""
-		"&eRequirement&r  Carry 8 × Feather"
+		"&eRequirement&r  Carry 8 x Feather"
 	]
 	quest.6CC8B02D2399F5E7.quest_subtitle: "The reward for this section"
 	quest.6CC8B02D2399F5E7.title: "&6Finished: Birds"
@@ -9180,28 +9181,28 @@
 		"&7- Plants   - Wildflower Walk   - Mechanical Insolator"
 		"&7- Compost"
 		""
-		"&eRequirement&r  Carry 6 × Flower Pot"
+		"&eRequirement&r  Carry 6 x Flower Pot"
 	]
 	quest.6CC8E82683581F92.quest_subtitle: "The reward for this section"
 	quest.6CC8E82683581F92.title: "&6Finished: Plants"
 	quest.6CC9D8F63E9BB2AA.quest_desc: [
 		"&eFinish 12 of these 23 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 8 × Prismarine Shard"
+		"&eRequirement&r  Carry 8 x Prismarine Shard"
 	]
 	quest.6CC9D8F63E9BB2AA.quest_subtitle: "Any 12 quests of this chapter"
 	quest.6CC9D8F63E9BB2AA.title: "&6Halfway"
 	quest.6CCA297E620DD693.quest_desc: [
 		"&eFinish 12 of these 23 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 4 × Ender Pearl"
+		"&eRequirement&r  Carry 4 x Ender Pearl"
 	]
 	quest.6CCA297E620DD693.quest_subtitle: "Any 12 quests of this chapter"
 	quest.6CCA297E620DD693.title: "&6Halfway"
 	quest.6CCAA83BB5CF59A1.quest_desc: [
 		"&eFinish 14 of these 27 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 8 × Andesite Alloy"
+		"&eRequirement&r  Carry 8 x Andesite Alloy"
 	]
 	quest.6CCAA83BB5CF59A1.quest_subtitle: "Any 14 quests of this chapter"
 	quest.6CCAA83BB5CF59A1.title: "&6Halfway"
@@ -9210,7 +9211,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Sea Lantern"
+		"&eRequirement&r  Carry 1 x Sea Lantern"
 	]
 	quest.6CCBA87C873B1049.quest_subtitle: "Nearly every quest of this section"
 	quest.6CCBA87C873B1049.title: "&bSection Complete"
@@ -9220,14 +9221,14 @@
 		"&7- A First Minion   - Hive Staff   - Middle Minions"
 		"&7- Nether Minions   - Star Wyrm"
 		""
-		"&eRequirement&r  Carry 1 × Bone Block"
+		"&eRequirement&r  Carry 1 x Bone Block"
 	]
 	quest.6CCCA27F5A0AFE98.quest_subtitle: "The reward for this section"
 	quest.6CCCA27F5A0AFE98.title: "&6Finished: Minions"
 	quest.6CCCB6FFB4ACB6FC.quest_desc: [
 		"&eFinish 23 of these 34 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 8 × Fluix Crystal"
+		"&eRequirement&r  Carry 8 x Fluix Crystal"
 	]
 	quest.6CCCB6FFB4ACB6FC.quest_subtitle: "Any 23 quests of this chapter"
 	quest.6CCCB6FFB4ACB6FC.title: "&6Two Thirds Done"
@@ -9236,7 +9237,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 2 × Brass Casing"
+		"&eRequirement&r  Carry 2 x Brass Casing"
 	]
 	quest.6CCCBB677B228140.quest_subtitle: "Nearly every quest of this section"
 	quest.6CCCBB677B228140.title: "&bSection Complete"
@@ -9246,7 +9247,7 @@
 		"&7- Breeze Core   - Airtight Drill   - Airtight Cannon"
 		"&7- Weather Flares   - Airtight Chestplate   - Sealed to Perfection"
 		""
-		"&eRequirement&r  Carry 12 × Glass"
+		"&eRequirement&r  Carry 12 x Glass"
 	]
 	quest.6CCD3120F246E52D.quest_subtitle: "The reward for this section"
 	quest.6CCD3120F246E52D.title: "&6Finished: Airtight gear"
@@ -9255,7 +9256,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Bookshelf"
+		"&eRequirement&r  Carry 1 x Bookshelf"
 	]
 	quest.6CCF0A74FF1C2B60.quest_subtitle: "Nearly every quest of this section"
 	quest.6CCF0A74FF1C2B60.title: "&bSection Complete"
@@ -9265,7 +9266,7 @@
 		"&7- Bugs   - Butterfly   - Ladybug"
 		"&7- Stag Beetle   - Firefly   - Snail"
 		""
-		"&eRequirement&r  Carry 4 × Honeycomb"
+		"&eRequirement&r  Carry 4 x Honeycomb"
 	]
 	quest.6CCF2C769140B8B0.quest_subtitle: "The reward for this section"
 	quest.6CCF2C769140B8B0.title: "&6Finished: Bugs"
@@ -9273,7 +9274,7 @@
 		"&eFinish 9 of these 11 quests.&r You need at least one adventure task. Start with 4 Echo Shards."
 		"Fights marked as optional do not count."
 		""
-		"&eRequirement&r  Carry 6 × Blaze Powder"
+		"&eRequirement&r  Carry 6 x Blaze Powder"
 	]
 	quest.6CCF33F87E3DC32E.quest_subtitle: "Tier 4  /  Complete 9 of 11 listed quests"
 	quest.6CCF33F87E3DC32E.title: "&6Finished: Tier 4, Oil and alchemy"
@@ -9282,7 +9283,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Netherite Ingot"
+		"&eRequirement&r  Carry 1 x Netherite Ingot"
 	]
 	quest.6CCF994DD9B9750F.quest_subtitle: "Nearly every quest of this section"
 	quest.6CCF994DD9B9750F.title: "&bSection Complete"
@@ -9291,7 +9292,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 16 × Cookie"
+		"&eRequirement&r  Carry 16 x Cookie"
 	]
 	quest.6CD886FF5BD83668.quest_subtitle: "Nearly every quest of this section"
 	quest.6CD886FF5BD83668.title: "&bSection Complete"
@@ -9300,7 +9301,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Propeller"
+		"&eRequirement&r  Carry 1 x Propeller"
 	]
 	quest.6CD910F47F92215C.quest_subtitle: "Nearly every quest of this section"
 	quest.6CD910F47F92215C.title: "&bSection Complete"
@@ -9320,7 +9321,7 @@
 	quest.6CDC0C8ED0D49CDD.quest_desc: [
 		"&eFinish 11 of these 33 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 4 × Candle"
+		"&eRequirement&r  Carry 4 x Candle"
 	]
 	quest.6CDC0C8ED0D49CDD.quest_subtitle: "Any 11 quests of this chapter"
 	quest.6CDC0C8ED0D49CDD.title: "&6One Third Done"
@@ -9329,7 +9330,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 8 × Glowstone"
+		"&eRequirement&r  Carry 8 x Glowstone"
 	]
 	quest.6CDCA5C414E5B2F8.quest_subtitle: "Nearly every quest of this section"
 	quest.6CDCA5C414E5B2F8.title: "&bSection Complete"
@@ -9342,14 +9343,14 @@
 	quest.6CDE2365B2BBFCE9.quest_desc: [
 		"&eFinish 11 of these 34 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 8 × Certus Quartz Crystal"
+		"&eRequirement&r  Carry 8 x Certus Quartz Crystal"
 	]
 	quest.6CDE2365B2BBFCE9.quest_subtitle: "Any 11 quests of this chapter"
 	quest.6CDE2365B2BBFCE9.title: "&6One Third Done"
 	quest.6CE019F10BC11116.quest_desc: [
 		"&eFinish 24 of these 36 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 3 × Book"
+		"&eRequirement&r  Carry 3 x Book"
 	]
 	quest.6CE019F10BC11116.quest_subtitle: "Any 24 quests of this chapter"
 	quest.6CE019F10BC11116.title: "&6Two Thirds Done"
@@ -9358,7 +9359,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 1 × Enchanted Book"
+		"&eRequirement&r  Carry 1 x Enchanted Book"
 	]
 	quest.6CE19D79B5EB445D.quest_subtitle: "Nearly every quest of this section"
 	quest.6CE19D79B5EB445D.title: "&bSection Complete"
@@ -9367,7 +9368,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 4 × Honeycomb Block"
+		"&eRequirement&r  Carry 4 x Honeycomb Block"
 	]
 	quest.6CE5BC9E36BFBC16.quest_subtitle: "Nearly every quest of this section"
 	quest.6CE5BC9E36BFBC16.title: "&bSection Complete"
@@ -9376,14 +9377,14 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 2 × Precision Mechanism"
+		"&eRequirement&r  Carry 2 x Precision Mechanism"
 	]
 	quest.6CE91209F984EFC8.quest_subtitle: "Nearly every quest of this section"
 	quest.6CE91209F984EFC8.title: "&bSection Complete"
 	quest.6CE99D4719F476AA.quest_desc: [
 		"&eFinish 32 of these 48 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 4 × Honey Bottle"
+		"&eRequirement&r  Carry 4 x Honey Bottle"
 	]
 	quest.6CE99D4719F476AA.quest_subtitle: "Any 32 quests of this chapter"
 	quest.6CE99D4719F476AA.title: "&6Two Thirds Done"
@@ -9392,7 +9393,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 2 × Propeller"
+		"&eRequirement&r  Carry 2 x Propeller"
 	]
 	quest.6CEA1D3CF57DEC0D.quest_subtitle: "Nearly every quest of this section"
 	quest.6CEA1D3CF57DEC0D.title: "&bSection Complete"
@@ -9401,7 +9402,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 12 × Glass Bottle"
+		"&eRequirement&r  Carry 12 x Glass Bottle"
 	]
 	quest.6CEA55424491861E.quest_subtitle: "Nearly every quest of this section"
 	quest.6CEA55424491861E.title: "&bSection Complete"
@@ -9410,14 +9411,14 @@
 		""
 		"&7- Sentries   - Better Sentries   - Boss Sentries"
 		""
-		"&eRequirement&r  Carry 1 × Redstone Block"
+		"&eRequirement&r  Carry 1 x Redstone Block"
 	]
 	quest.6CEF46A85408EC86.quest_subtitle: "The reward for this section"
 	quest.6CEF46A85408EC86.title: "&6Finished: Sentries"
 	quest.6CEF93AFB50B5C91.quest_desc: [
 		"&eFinish 11 of these 21 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 8 × Iron Ingot"
+		"&eRequirement&r  Carry 8 x Iron Ingot"
 	]
 	quest.6CEF93AFB50B5C91.quest_subtitle: "Any 11 quests of this chapter"
 	quest.6CEF93AFB50B5C91.title: "&6Halfway"
@@ -9427,7 +9428,7 @@
 		"&7- Waxweave   - Silkspinner   - Bastion"
 		"&7- Starweave"
 		""
-		"&eRequirement&r  Carry 16 × String"
+		"&eRequirement&r  Carry 16 x String"
 	]
 	quest.6CF36935E699C918.quest_subtitle: "The reward for this section"
 	quest.6CF36935E699C918.title: "&6Finished: Armor"
@@ -9437,7 +9438,7 @@
 		"&7- Crucible Core   - Runic Crucible   - Parts from Finds"
 		"&7- Steel by the Batch   - Precision Without Luck"
 		""
-		"&eRequirement&r  Carry 1 × Iron Block"
+		"&eRequirement&r  Carry 1 x Iron Block"
 	]
 	quest.6CF3FCEA75ACEDFA.quest_subtitle: "The reward for this section"
 	quest.6CF3FCEA75ACEDFA.title: "&6Finished: Runic Crucible"
@@ -9446,7 +9447,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 4 × Echo Shard"
+		"&eRequirement&r  Carry 4 x Echo Shard"
 	]
 	quest.6CF54665E7D49399.quest_subtitle: "Nearly every quest of this section"
 	quest.6CF54665E7D49399.title: "&bSection Complete"
@@ -9457,7 +9458,7 @@
 		"&7- Ascent   - Rare Materials   - Summit"
 		"&7- Epic Materials   - Pinnacle"
 		""
-		"&eRequirement&r  Carry 1 × Diamond Block"
+		"&eRequirement&r  Carry 1 x Diamond Block"
 	]
 	quest.6CF5C54D4605CD8C.quest_subtitle: "The reward for this section"
 	quest.6CF5C54D4605CD8C.title: "&6Finished: World Tiers"
@@ -9466,7 +9467,7 @@
 		"Go to caves, villages and small dungeons. Bring food and torches."
 		"Mark what you find on your map (&eM&r)."
 		""
-		"&eRequirement&r  Carry 1 × Shield"
+		"&eRequirement&r  Carry 1 x Shield"
 	]
 	quest.6CF5DC03F22C05A1.quest_subtitle: "Your first trip away from home"
 	quest.6CF5DC03F22C05A1.title: "&cReady to Leave"
@@ -9478,7 +9479,7 @@
 		"&7- Your First Airship   - Read the Wind   - Fly a Kite"
 		"&7- A Plane for One   - The Long Haul"
 		""
-		"&eRequirement&r  Carry 1 × Compass"
+		"&eRequirement&r  Carry 1 x Compass"
 	]
 	quest.6CF619D1C9913B8A.quest_subtitle: "The reward for this section"
 	quest.6CF619D1C9913B8A.title: "&6Finished: On the move"
@@ -9487,7 +9488,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 4 × Packed Ice"
+		"&eRequirement&r  Carry 4 x Packed Ice"
 	]
 	quest.6CF75E81D674BC86.quest_subtitle: "Nearly every quest of this section"
 	quest.6CF75E81D674BC86.title: "&bSection Complete"
@@ -9496,7 +9497,7 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 6 × Andesite Casing"
+		"&eRequirement&r  Carry 6 x Andesite Casing"
 	]
 	quest.6CF83FD7BA2486A5.quest_subtitle: "Nearly every quest of this section"
 	quest.6CF83FD7BA2486A5.title: "&bSection Complete"
@@ -9505,14 +9506,14 @@
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
-		"&eRequirement&r  Carry 6 × Bowl"
+		"&eRequirement&r  Carry 6 x Bowl"
 	]
 	quest.6CF9C4119727B0B4.quest_subtitle: "Nearly every quest of this section"
 	quest.6CF9C4119727B0B4.title: "&bSection Complete"
 	quest.6CFA81E95F4D1ECF.quest_desc: [
 		"&eFinish 10 of these 30 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 4 × Brass Sheet"
+		"&eRequirement&r  Carry 4 x Brass Sheet"
 	]
 	quest.6CFA81E95F4D1ECF.quest_subtitle: "Any 10 quests of this chapter"
 	quest.6CFA81E95F4D1ECF.title: "&6One Third Done"
@@ -9522,21 +9523,21 @@
 		"&7- A Train With a Real Engine   - Analog Controller   - Build and Drive It"
 		"&7- Knuckle Coupler   - Turntable"
 		""
-		"&eRequirement&r  Carry 1 × Track Station"
+		"&eRequirement&r  Carry 1 x Track Station"
 	]
 	quest.6CFAD33398DE81B1.quest_subtitle: "The reward for this section"
 	quest.6CFAD33398DE81B1.title: "&6Finished: Rails"
 	quest.6CFD83D6D0AD3663.quest_desc: [
 		"&eFinish 22 of these 33 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 3 × Golden Apple"
+		"&eRequirement&r  Carry 3 x Golden Apple"
 	]
 	quest.6CFD83D6D0AD3663.quest_subtitle: "Any 22 quests of this chapter"
 	quest.6CFD83D6D0AD3663.title: "&6Two Thirds Done"
 	quest.6CFE0EE2F8B80ECD.quest_desc: [
 		"&eFinish 15 of these 29 quests.&r Leave out the ones you do not like."
 		""
-		"&eRequirement&r  Carry 16 × Sculk"
+		"&eRequirement&r  Carry 16 x Sculk"
 	]
 	quest.6CFE0EE2F8B80ECD.quest_subtitle: "Any 15 quests of this chapter"
 	quest.6CFE0EE2F8B80ECD.title: "&6Halfway"
@@ -9678,7 +9679,7 @@
 		""
 		"Old spells work too. Telekinesis carries a ship, Gust pushes it, and fire spells heat a balloon. &cBe careful near your own ship."
 		""
-		"&eRequirement&r  Carry 1 × Scroll"
+		"&eRequirement&r  Carry 1 x Scroll"
 	]
 	quest.6EE346FD9816190A.quest_subtitle: "IronSable: magic works on airships"
 	quest.6EE346FD9816190A.title: "&bSpells That Move Ships"
@@ -9795,7 +9796,7 @@
 		"The quests around this one are small redstone parts. You do not need them now."
 		"Take a look when a machine should start or stop by itself."
 		""
-		"&eRequirement&r  Carry 4 × Redstone"
+		"&eRequirement&r  Carry 4 x Redstone"
 	]
 	quest.7003D050CAD2307C.title: "Redstone + Create"
 	quest.7015F2CDC0CD0351.quest_desc: [
@@ -9806,7 +9807,7 @@
 	quest.7015F2CDC0CD0351.title: "&bThe Storm"
 	quest.70194725A7663B28.quest_desc: [
 		"&eCelestigem:&r a whole &eblock&r counts as one material. See &eJust Dire Things&r."
-		"&eNoctite:&r see &eCreate Addons: Mid and Late&r."
+		"&eNoctite:&r see &eCreate Addons&r."
 	]
 	quest.70194725A7663B28.quest_subtitle: "The tech materials of tier 5"
 	quest.70194725A7663B28.title: "&6Celestigem or Noctite"
@@ -9904,7 +9905,7 @@
 		"No glowstone yet? Look for villages and traders that sell it, or wait for the Nether."
 		"&cThere is no ground under the islands.&r If you fall off, you drop out of the sky in the Overworld."
 		""
-		"&eRequirement&r  Carry 1 × Glowstone"
+		"&eRequirement&r  Carry 1 x Glowstone"
 	]
 	quest.70C7D853BB0E0997.quest_subtitle: "From tier 2. A world of floating islands"
 	quest.70C7D853BB0E0997.title: "&bThe Aether"
@@ -9969,7 +9970,7 @@
 		""
 		"If a key does something else, open Options, Controls, Key Binds and type the name in the search box. Two mods may share a key. Change one of them."
 		""
-		"&eRequirement&r  Carry 1 × Stone Axe"
+		"&eRequirement&r  Carry 1 x Stone Axe"
 	]
 	quest.716F7F8EAF08513F.quest_subtitle: "The keys you will use every day"
 	quest.716F7F8EAF08513F.title: "&6Useful Keys"
@@ -9978,7 +9979,7 @@
 		"Examples: &fDeep Miner&r for the Pickaxe, &fTimberfall&r for the Broad Axe, &fBackstab&r for the Dagger."
 		"&cYou can only choose once for each tool,&r so read all of them first."
 		""
-		"&eRequirement&r  Carry 2 × Diamond"
+		"&eRequirement&r  Carry 2 x Diamond"
 	]
 	quest.7174BA673D7D3309.quest_subtitle: "At level 10 your tool picks a path"
 	quest.7174BA673D7D3309.title: "&dMastery"
@@ -10085,7 +10086,7 @@
 		"Mark your base, every portal and every gateway."
 		"A good marker name says what is there and which way it goes."
 		""
-		"&eRequirement&r  Carry 1 × Map"
+		"&eRequirement&r  Carry 1 x Map"
 	]
 	quest.72757EA0B073A7B7.quest_subtitle: "Press M, then add a marker"
 	quest.72757EA0B073A7B7.title: "&6Mark Everything"
@@ -10099,7 +10100,7 @@
 		"Rot monsters and utheric shards slowly infect you. A bar shows how bad it is."
 		"Move away from them when it fills up."
 		""
-		"&eRequirement&r  Carry 1 × Utheric Shard"
+		"&eRequirement&r  Carry 1 x Utheric Shard"
 	]
 	quest.7292C6577734F9E6.quest_subtitle: "Know the danger"
 	quest.7292C6577734F9E6.title: "&dUtheric Infection"
@@ -10175,7 +10176,7 @@
 		"Honey sells well in a shop."
 		"Honeycomb and herbs also make &dcommon ink&r in a Mixing Cauldron. Mages need a lot of it."
 		""
-		"&eRequirement&r  Carry 3 × Flower Pot"
+		"&eRequirement&r  Carry 3 x Flower Pot"
 	]
 	quest.7353C0D995D03F4A.quest_subtitle: "Give each hive its own flower bed"
 	quest.7353C0D995D03F4A.title: "&6Plan Your Apiary"
@@ -10292,7 +10293,7 @@
 		"&eA normal day in tier 6:&r the factory builds what you ask for. Your spells, armor and tools are the strongest in the pack. You hunt the hardest monsters, finish your collections and build something huge with friends."
 		"There is no last quest here. Pick what you like."
 		""
-		"&eRequirement&r  Carry 2 × Ender Eye"
+		"&eRequirement&r  Carry 2 x Ender Eye"
 	]
 	quest.7487E676262D45ED.quest_subtitle: "Where you are: you choose your own goals"
 	quest.7487E676262D45ED.title: "&dTier 6: Mastery"
@@ -10300,7 +10301,7 @@
 		"Start with heat and engines. Then make thrusters that push your ship."
 		"Build a working ship with the Simulated and Aeronautics chapters before you start here."
 		""
-		"&eRequirement&r  Carry 4 × Iron Ingot"
+		"&eRequirement&r  Carry 4 x Iron Ingot"
 	]
 	quest.74A663BECB035204.quest_subtitle: "&d&lCreate Propulsion: Simulated&r is an addon that introduces &6Propulsion&r-focused &6&lCreate&r gameplay to the &6Sable&r + &6Create Aeronautics&r ecosystem"
 	quest.74A663BECB035204.title: "Welcome to &d&lCreate: Propulsion&r!"
@@ -10358,7 +10359,7 @@
 	quest.7588EB544EF0536F.quest_desc: [
 		"Choose a place in the Tempad and open the door. Friends and animals can walk through too, so count heads before it closes."
 		""
-		"&eRequirement&r  Carry 1 × Tempad"
+		"&eRequirement&r  Carry 1 x Tempad"
 	]
 	quest.7588EB544EF0536F.quest_subtitle: "It closes again after a short time"
 	quest.7588EB544EF0536F.title: "&6Open a Time Door"
@@ -10490,7 +10491,7 @@
 		"Scan each new one, then bring one home."
 		"Use shears or your hand on flowers. Bone meal makes many of them spread."
 		""
-		"&eRequirement&r  Carry 1 × Flower Pot"
+		"&eRequirement&r  Carry 1 x Flower Pot"
 	]
 	quest.7717EEE6BDA0226A.quest_subtitle: "Build a botanical garden"
 	quest.7717EEE6BDA0226A.title: "&dPlants"
@@ -10617,7 +10618,7 @@
 		"They appear once you activate the World Tier &eFrontier&r. A message tells you where."
 		"Each one drops a piece of its own special gear. Collect salvage from affix gear to record your progress."
 		""
-		"&eRequirement&r  Carry 1 × Mysterious Scrap Metal"
+		"&eRequirement&r  Carry 1 x Mysterious Scrap Metal"
 	]
 	quest.785449C8EDA60623.quest_subtitle: "Fight: a strong monster with a beam of light"
 	quest.785449C8EDA60623.title: "&cApothic Invader"
@@ -10799,7 +10800,7 @@
 		"The paths feed each other."
 		"Strong items have two recipes: a long one with materials from one path, and a short one that uses two paths. So trade with your friends."
 		""
-		"&eRequirement&r  Carry 1 × Stone Pickaxe"
+		"&eRequirement&r  Carry 1 x Stone Pickaxe"
 	]
 	quest.7A2B533C6FB786D6.quest_subtitle: "A starting point, not a class. Change any time"
 	quest.7A2B533C6FB786D6.title: "&6Choose a Path"
@@ -10879,7 +10880,7 @@
 		""
 		"&eChanged your mind?&r The &dPotion of Second Thoughts&r gives your points back: 4 Cog coins (Numismatics), 4 amethyst shards and a honey bottle."
 		""
-		"&eRequirement&r  Carry 1 × Stone Sword"
+		"&eRequirement&r  Carry 1 x Stone Sword"
 	]
 	quest.7AA742F8751DD8FB.quest_subtitle: "Press O. You have to choose, not everything fits"
 	quest.7AA742F8751DD8FB.title: "&6Skill Trees"
@@ -10921,7 +10922,7 @@
 	quest.7AF9EC379333512B.quest_desc: [
 		"&eA normal day in tier 5:&r AE2 holds your items and crafts for you, and a reactor makes the power. You cast eldritch magic and open doors to far places. You fly through the outer End and the Otherside."
 		""
-		"&eRequirement&r  Carry 3 × Diamond"
+		"&eRequirement&r  Carry 3 x Diamond"
 	]
 	quest.7AF9EC379333512B.quest_subtitle: "Where you are: the whole base on one screen"
 	quest.7AF9EC379333512B.title: "&3Tier 5: Networks"
@@ -10944,7 +10945,7 @@
 		"2. Make a party and invite your friends."
 		"3. From then on, a quest finished by one of you counts for all of you."
 		""
-		"&eRequirement&r  Carry 1 × Chest"
+		"&eRequirement&r  Carry 1 x Chest"
 	]
 	quest.7B160C9C2B55B414.quest_subtitle: "Teammates share quest progress"
 	quest.7B160C9C2B55B414.title: "&6Play as a Team"
@@ -11072,7 +11073,7 @@
 		"&aExploring:&r Eternal Starlight, full collections and your own big projects."
 		"&cFights:&r Starlight's bosses, the Ancient Remnant, Ignis, the Netherite Monstrosity and Tyros."
 		""
-		"&eRequirement&r  Carry 1 × Ender Pearl"
+		"&eRequirement&r  Carry 1 x Ender Pearl"
 	]
 	quest.7CE7B9C96714A6F4.quest_subtitle: "You choose your own goals"
 	quest.7CE7B9C96714A6F4.title: "&d6: Mastery"
@@ -11150,10 +11151,10 @@
 	quest.7D9A83C03F09B32D.quest_subtitle: "Closes a &bCold Room&r. A closed, cooled room lets its machines go past &6&lCreate&r's speed limit"
 	quest.7D9A83C03F09B32D.title: "Craft Cold Wall"
 	quest.7DA4180E1CB23C41.quest_desc: [
-		"The Gatekeeper at the ruin trades it, and drops one the first time you beat him. Press &eR&r on the Orb to see other ways."
-		"Use it on the ring's stone. One Orb wakes any number of rings."
+		"Trade with the Gatekeeper or collect the Orb after your first victory. Use it on the ring. You can reuse the same Orb at other ruins."
+		"The Orb opens the way. You still need to pass the trial for Maelis."
 	]
-	quest.7DA4180E1CB23C41.quest_subtitle: "It wakes the ring and is not used up"
+	quest.7DA4180E1CB23C41.quest_subtitle: "Carry an Orb of Prophecy"
 	quest.7DA4180E1CB23C41.title: "&bOrb of Prophecy"
 	quest.7DB0D0C813B623EF.quest_desc: [
 		"Pour metal into your three casts: &b180 mB&r for the head, &b90 mB&r each for the Haft and the Clamp Band."
@@ -11176,7 +11177,7 @@
 		""
 		"This order is the easiest, but &eyou can build them in any order&r."
 		""
-		"&eRequirement&r  Carry 1 × Arcane Essence"
+		"&eRequirement&r  Carry 1 x Arcane Essence"
 	]
 	quest.7DC1277C297B0706.quest_subtitle: "They need magic and tech together"
 	quest.7DC1277C297B0706.title: "&dBig Machines"
@@ -11201,7 +11202,7 @@
 		"Build a harbour your whole team can land at, with light, storage and fuel."
 		"Show it off. You have seen every world in the pack."
 		""
-		"&eRequirement&r  Carry 8 × Lantern"
+		"&eRequirement&r  Carry 8 x Lantern"
 	]
 	quest.7DDCC7B996C50CD5.quest_subtitle: "The last project"
 	quest.7DDCC7B996C50CD5.title: "&6A Base in the Sky"
@@ -11241,7 +11242,7 @@
 		"Hold &eW&r over any Petrochem machine to see how it is built."
 		"&cYou need a Blaze Burner first.&r Steel is tier 3, the oil tower tier 4."
 		""
-		"&eRequirement&r  Carry 1 × Bucket"
+		"&eRequirement&r  Carry 1 x Bucket"
 	]
 	quest.7E275F9628D5F72D.quest_subtitle: "From a hole in the ground to a running engine"
 	quest.7E275F9628D5F72D.title: "&6Oil"
@@ -11251,7 +11252,7 @@
 		""
 		"&cSo every player needs the spell in their own spell book.&r It costs 150 mana and has a cooldown of one minute."
 		""
-		"&eRequirement&r  Carry 1 × Ender Pearl"
+		"&eRequirement&r  Carry 1 x Ender Pearl"
 	]
 	quest.7E4B5F7E5F2760E8.quest_subtitle: "Please read this before you go in"
 	quest.7E4B5F7E5F2760E8.title: "&cYour Way Home"
@@ -11289,7 +11290,7 @@
 		"&cThe lowest level makes you dizzy.&r Fine takes about 12 minutes and is good enough for cocktails."
 		"You do not have to stand next to it, but the area must stay loaded."
 		""
-		"&eRequirement&r  Carry 1 × Wine"
+		"&eRequirement&r  Carry 1 x Wine"
 	]
 	quest.7E8219120AFF0EF3.quest_subtitle: "Six levels, 30 minutes from first to last"
 	quest.7E8219120AFF0EF3.title: "&6Wait for Vintage"
@@ -11345,7 +11346,7 @@
 	quest.7EFAC13C0485C0D1.quest_desc: [
 		"Explore structures and open loot chests. Every find here makes your character stronger."
 		""
-		"&eRequirement&r  Carry 1 × Chest"
+		"&eRequirement&r  Carry 1 x Chest"
 	]
 	quest.7EFAC13C0485C0D1.quest_subtitle: "Dungeons, ruins and chests hide magical gear you can't craft"
 	quest.7EFAC13C0485C0D1.title: "&dTreasure Hunting"
@@ -11500,7 +11501,7 @@
 		"Check the reward at the end of the World tiers row and the three rewards at the bottom of the Field Atlas."
 		"These four quests earn the page reward. &ePinnacle&r in the expedition column is the Adventurer route to Orrin."
 		""
-		"&eRequirement&r  Carry 3 × Golden Apple"
+		"&eRequirement&r  Carry 3 x Golden Apple"
 	]
 	quest.6A4CB4700F0082C6.title: "Finish the Tutorial"
 	quest.516FAEEB8E9BC5EA.title: "Pressed Rubber"
@@ -11510,184 +11511,269 @@
 		"The workshop and crossover links are here for reference. You do not need them for this page reward."
 		"Each player can claim 10 levels."
 		""
-		"&eRequirement&r  Carry 3 × Precision Mechanism"
+		"&eRequirement&r  Carry 3 x Precision Mechanism"
 	]
 	quest.2B4B104E95958373.quest_desc: [
 		"Finish each row in &bSpellcraft&r through its diamond."
 		"The schools, rituals and crossover links are extra choices. They do not count toward this reward."
 		"Each player can claim 10 levels."
 		""
-		"&eRequirement&r  Carry 12 × Arcane Essence"
+		"&eRequirement&r  Carry 12 x Arcane Essence"
 	]
 	quest.6B5B4CA05080DD83.quest_desc: [
 		"Check the rewards in &eStart at Camp&r, &eTry a Playstyle&r and &eTier Rewards&r. Each player can claim 10 levels."
 		"Contact with Orrin has its own requirements. You can reach him before finishing this page."
 		""
-		"&eRequirement&r  Carry 1 × Nether Star"
+		"&eRequirement&r  Carry 1 x Nether Star"
 	]
-	chapter.6FEA250600000001.title: " &7T2-6&r &3Eldritch &7and &cBlood"
+	chapter.6FEA250600000001.title: " &3Eldritch &7and &cBlood"
 	quest.6FEA250600000008.quest_desc: [
 		"Set aside three pieces for a hood or two for robes. Both upgrades use the Eldritch Pentagram."
 	]
-	quest.6FEA250600000008.quest_subtitle: "Optional collection • Keep the item"
-	quest.6FEA250600000010.quest_subtitle: "Optional collection • Keep the item"
+	quest.6FEA250600000008.quest_subtitle: "Optional collection | Keep the item"
+	quest.6FEA250600000010.quest_subtitle: "Optional collection | Keep the item"
 	quest.6FEA250600000012.quest_desc: [
 		"Save a shard for the staff upgrade at the Eldritch Pentagram."
 	]
-	quest.6FEA250600000012.quest_subtitle: "Optional collection • Keep the item"
+	quest.6FEA250600000012.quest_subtitle: "Optional collection | Keep the item"
 	quest.6FEA250600000014.quest_desc: [
 		"Bring the template, Corrupted Cloth and the matching Netherite Mage gear to the Eldritch Pentagram."
 	]
-	quest.6FEA250600000014.quest_subtitle: "Optional collection • Keep the item"
+	quest.6FEA250600000014.quest_subtitle: "Optional collection | Keep the item"
 	quest.6FEA250600000016.quest_desc: [
 		"Place a Netherite Mage Helmet in the middle of the Pentagram. Add the template and three pieces of Corrupted Cloth at the points."
 	]
-	quest.6FEA250600000016.quest_subtitle: "Optional collection • Keep the item"
+	quest.6FEA250600000016.quest_subtitle: "Optional collection | Keep the item"
 	quest.6FEA250600000018.quest_desc: [
 		"Use a Netherite Mage Chestplate in the middle of the Pentagram, with the template and two pieces of Corrupted Cloth at the points."
 	]
-	quest.6FEA250600000018.quest_subtitle: "Optional collection • Keep the item"
-	quest.6FEA250600000020.quest_subtitle: "Optional collection • Keep the item"
+	quest.6FEA250600000018.quest_subtitle: "Optional collection | Keep the item"
+	quest.6FEA250600000020.quest_subtitle: "Optional collection | Keep the item"
 	quest.6FEA250600000022.quest_desc: [
 		"Place the Staff of Ascension in the Pentagram. Add an Eldritch Soulshard and the broken staff at the points."
 	]
-	quest.6FEA250600000022.quest_subtitle: "Optional collection • Keep the item"
+	quest.6FEA250600000022.quest_subtitle: "Optional collection | Keep the item"
 	quest.6FEA250600000024.quest_desc: [
 		"Look for the Eldritch Pentagram recipe for this spellbook."
 	]
-	quest.6FEA250600000024.quest_subtitle: "Optional collection • Keep the item"
+	quest.6FEA250600000024.quest_subtitle: "Optional collection | Keep the item"
 	quest.6FEA250600000033.quest_desc: [
 		"Bring a vial to the Scroll Forge to focus a Blood scroll."
 	]
-	quest.6FEA250600000033.quest_subtitle: "Optional collection • Keep the item"
+	quest.6FEA250600000033.quest_subtitle: "Optional collection | Keep the item"
 	quest.6FEA250600000035.quest_desc: [
 		"The Dead King can drop this staff. Clear his skeletons first, then attack while he casts."
 	]
-	quest.6FEA250600000035.quest_subtitle: "Optional collection • Keep the item"
-	quest.6FEA250600000037.quest_subtitle: "Optional collection • Keep the item"
-	quest.6FEA250600000039.quest_subtitle: "Optional collection • Keep the item"
-	quest.6FEA250600000041.quest_subtitle: "Optional collection • Keep the item"
-	quest.6FEA250600000043.quest_subtitle: "Optional collection • Keep the item"
+	quest.6FEA250600000035.quest_subtitle: "Optional collection | Keep the item"
+	quest.6FEA250600000037.quest_subtitle: "Optional collection | Keep the item"
+	quest.6FEA250600000039.quest_subtitle: "Optional collection | Keep the item"
+	quest.6FEA250600000041.quest_subtitle: "Optional collection | Keep the item"
+	quest.6FEA250600000043.quest_subtitle: "Optional collection | Keep the item"
 	quest.6FEA250600000045.quest_desc: [
 		"Watch for this spellbook among the drops from the Dead King. He can also drop the Blood Staff."
 	]
-	quest.6FEA250600000045.quest_subtitle: "Optional collection • Keep the item"
-	quest.6FEA250600000047.quest_subtitle: "Optional collection • Keep the item"
-	quest.6FEA250600000049.quest_subtitle: "Optional collection • Keep the item"
-	chapter.6FEA250600000051.title: " &7T1-6&r &5Oathbound Relics"
+	quest.6FEA250600000045.quest_subtitle: "Optional collection | Keep the item"
+	quest.6FEA250600000047.quest_subtitle: "Optional collection | Keep the item"
+	quest.6FEA250600000049.quest_subtitle: "Optional collection | Keep the item"
+	chapter.6FEA250600000051.title: " &5Oathbound Relics"
 	quest.5E5D62726D846A63.title: "&bA Conduit for Potions"
 	quest.27315F57B5D2CB0E.quest_desc: [
-		"&eRequirement&r  Carry 2 × Brass Casing"
+		"&eRequirement&r  Carry 2 x Brass Casing"
 	]
 	quest.477FE5A6644F3123.quest_desc: [
-		"&eRequirement&r  Carry 2 × Precision Mechanism"
+		"&eRequirement&r  Carry 2 x Precision Mechanism"
 	]
 	quest.287CF091D4653798.quest_desc: [
-		"&eRequirement&r  Carry 2 × Iron Block"
+		"&eRequirement&r  Carry 2 x Iron Block"
 	]
 	quest.68EDDA479882EA82.quest_desc: [
-		"&eRequirement&r  Carry 16 × Fluix Crystal"
+		"&eRequirement&r  Carry 16 x Fluix Crystal"
 	]
 	quest.2DA04B69D4CF72F4.quest_desc: [
-		"&eRequirement&r  Carry 4 × Propeller"
+		"&eRequirement&r  Carry 4 x Propeller"
 	]
 	quest.4A96B64558D5FBCF.quest_desc: [
-		"&eRequirement&r  Carry 12 × Glowstone"
+		"&eRequirement&r  Carry 12 x Glowstone"
 	]
 	quest.49010FF2543989ED.quest_desc: [
-		"&eRequirement&r  Carry 1 × Nether Star"
+		"&eRequirement&r  Carry 1 x Nether Star"
 	]
 	quest.2549AD647794F1BC.quest_desc: [
-		"&eRequirement&r  Carry 6 × Honey Block"
+		"&eRequirement&r  Carry 6 x Honey Block"
 	]
 	quest.724AD9F22756DDCF.quest_desc: [
-		"&eRequirement&r  Carry 12 × Lantern"
+		"&eRequirement&r  Carry 12 x Lantern"
 	]
 	quest.3A887E97BECD98FA.quest_desc: [
-		"&eRequirement&r  Carry 1 × Nether Star"
+		"&eRequirement&r  Carry 1 x Nether Star"
 	]
 	quest.29802899D0D54498.quest_desc: [
-		"&eRequirement&r  Carry 7 × Book"
+		"&eRequirement&r  Carry 7 x Book"
 	]
 	quest.5E5A15F722BFDB47.quest_desc: [
-		"&eRequirement&r  Carry 4 × Precision Mechanism"
+		"&eRequirement&r  Carry 4 x Precision Mechanism"
 	]
 	quest.168ACB4046A50AA3.quest_desc: [
-		"&eRequirement&r  Carry 1 × End Crystal"
+		"&eRequirement&r  Carry 1 x End Crystal"
 	]
 	quest.6931653233F498F4.quest_desc: [
-		"&eRequirement&r  Carry 4 × Amethyst Block"
+		"&eRequirement&r  Carry 4 x Amethyst Block"
 	]
 	quest.5F0F114F6E5E3215.quest_desc: [
-		"&eRequirement&r  Carry 6 × Echo Shard"
+		"&eRequirement&r  Carry 6 x Echo Shard"
 	]
 	quest.43B5204FD41ADAA9.quest_desc: [
-		"&eRequirement&r  Carry 3 × Lapis Block"
+		"&eRequirement&r  Carry 3 x Lapis Block"
 	]
 	quest.2E82A8450949DD8F.quest_desc: [
-		"&eRequirement&r  Carry 6 × Diamond"
+		"&eRequirement&r  Carry 6 x Diamond"
 	]
 	quest.49C3E8F4C09DCA7F.quest_desc: [
-		"&eRequirement&r  Carry 1 × Fishing Rod  •  Carry 12 × Salmon"
+		"&eRequirement&r  Carry 1 x Fishing Rod  |  Carry 12 x Salmon"
 	]
 	quest.1C3FF1DD7F19C1E9.quest_desc: [
-		"&eRequirement&r  Carry 1 × Cake"
+		"&eRequirement&r  Carry 1 x Cake"
 	]
 	quest.716744D80DBB2676.quest_desc: [
-		"&eRequirement&r  Carry 24 × Arcane Crystal"
+		"&eRequirement&r  Carry 24 x Arcane Crystal"
 	]
 	quest.1D9479816D05D724.quest_desc: [
-		"&eRequirement&r  Carry 8 × Candle"
+		"&eRequirement&r  Carry 8 x Candle"
 	]
 	quest.59D9157164DBC0A2.quest_desc: [
-		"&eRequirement&r  Carry 12 × Arcane Essence"
+		"&eRequirement&r  Carry 12 x Arcane Essence"
 	]
 	quest.1A8ED06C15AB3A6E.quest_desc: [
-		"&eRequirement&r  Carry 1 × Diamond Block"
+		"&eRequirement&r  Carry 1 x Diamond Block"
 	]
 	quest.6619E262CF18882E.quest_desc: [
-		"&eRequirement&r  Carry 4 × Blaze Rod"
+		"&eRequirement&r  Carry 4 x Blaze Rod"
 	]
 	quest.251245DA8098F988.quest_desc: [
-		"&eRequirement&r  Carry 2 × Cog"
+		"&eRequirement&r  Carry 2 x Cog"
 	]
 	quest.2ADB5AE2511925B2.quest_desc: [
-		"&eRequirement&r  Carry 1 × Iron Pickaxe"
+		"&eRequirement&r  Carry 1 x Iron Pickaxe"
 	]
 	quest.2380598068D6B24B.quest_desc: [
-		"&eRequirement&r  Carry 16 × Steel Ingot"
+		"&eRequirement&r  Carry 16 x Steel Ingot"
 	]
 	quest.73A209DEA37E1807.quest_desc: [
-		"&eRequirement&r  Carry 4 × Ender Eye"
+		"&eRequirement&r  Carry 4 x Ender Eye"
 	]
 	quest.1D728B743B3CBDF3.quest_desc: [
-		"&eRequirement&r  Carry 2 × Propeller"
+		"&eRequirement&r  Carry 2 x Propeller"
 	]
 	quest.1AA99F14ABAB04B5.quest_desc: [
-		"&eRequirement&r  Carry 9 × Book"
+		"&eRequirement&r  Carry 9 x Book"
 	]
 	quest.400E26950E1DBD95.quest_desc: [
-		"&eRequirement&r  Carry 16 × Amethyst Shard"
+		"Pass the Gatekeeper's trial, defeat Permafrost, the Starlight Golem and the Lunar Monstrosity, then finish Three Taps. Carry 16 Amethyst Shards to claim the chapter reward."
 	]
 	quest.1870F18B002BBF96.quest_desc: [
-		"&eRequirement&r  Carry 8 × Chest"
+		"&eRequirement&r  Carry 8 x Chest"
 	]
 	quest.57CB1AAD3B149C92.quest_desc: [
-		"&eRequirement&r  Carry 3 × Bone Block"
+		"&eRequirement&r  Carry 3 x Bone Block"
 	]
 	quest.4C9202067BBF241A.quest_desc: [
-		"&eRequirement&r  Carry 16 × End Stone Bricks"
+		"&eRequirement&r  Carry 16 x End Stone Bricks"
 	]
 	quest.6B67E527EEED6446.quest_desc: [
-		"&eRequirement&r  Carry 1 × Dragon Breath"
+		"&eRequirement&r  Carry 1 x Dragon Breath"
 	]
 	quest.4E36D9A4BB797147.quest_desc: [
-		"&eRequirement&r  Carry 64 × Track"
+		"&eRequirement&r  Carry 64 x Track"
 	]
 	quest.5C72F035B49B9525.quest_desc: [
-		"&eRequirement&r  Carry 1 × Minecart  •  Carry 16 × Rail"
+		"&eRequirement&r  Carry 1 x Minecart  |  Carry 16 x Rail"
 	]
 	quest.679AA11CA00BEC7A.quest_desc: [
-		"&eRequirement&r  Carry 4 × Utheric Shard"
+		"&eRequirement&r  Carry 4 x Utheric Shard"
+	]
+	quest.7B5019A90100000A.title: "Through the Gateway"
+	quest.7B5019A90100000A.quest_desc: [
+		"After the dragon falls, throw an ender pearl through the gap in a bedrock gateway. The exit takes you to the outer islands."
+	]
+	quest.7B5019A90100000D.title: "In the Shadowlands"
+	quest.7B5019A90100000D.quest_desc: [
+		"Find the third Nullscape biome with your Nature's Compass. Set the target to Shadowlands and step into the biome."
+	]
+	quest.7B5019A901000010.title: "A Taste of Chorus"
+	quest.7B5019A901000010.quest_desc: [
+		"Break the base of a chorus plant and collect eight fruit. Save a few for the furnace."
+	]
+	quest.7B5019A901000013.title: "Popped Chorus"
+	quest.7B5019A901000013.quest_desc: [
+		"Smelt four chorus fruit. They make enough popped fruit for a batch of purpur blocks."
+	]
+	quest.7B5019A901000016.title: "Island Stonework"
+	quest.7B5019A901000016.quest_desc: [
+		"Craft four purpur blocks from popped fruit or bring four back from an End City."
+	]
+	quest.7B5019A901000019.title: "A Garden in the Void"
+	quest.7B5019A901000019.quest_desc: [
+		"Break the flower at the tip before you cut down the plant. Take it home to grow chorus on end stone."
+	]
+	quest.7B5019A90100001C.title: "Towers over the Void"
+	quest.7B5019A90100001C.quest_desc: [
+		"Look for purpur towers on the outer islands. Enter an End City to mark it on your route."
+	]
+	quest.7B5019A90100001F.title: "A Pair of Shells"
+	quest.7B5019A90100001F.quest_desc: [
+		"Hunt the shulkers guarding the towers. Collect two shells and keep a chest handy."
+	]
+	quest.7B5019A901000022.title: "Cargo to Go"
+	quest.7B5019A901000022.quest_desc: [
+		"Place a chest between two shulker shells. Collect the undyed box before choosing a color."
+	]
+	quest.7B5019A901000025.title: "Figurehead"
+	quest.7B5019A901000025.quest_desc: [
+		"Find an End ship and build a platform under the bow before breaking the dragon head."
+	]
+	quest.758AC5C0A2000001.title: "&bThe Star Chart"
+	quest.758AC5C0A2000001.quest_subtitle: "Obtain a Seeking Eye"
+	quest.758AC5C0A2000001.quest_desc: [
+		"Use a Seeking Eye in Eternal Starlight. Under Boss Structures, mark the Golem Forge or the Cursed Garden. Either route can come first. The Eye can break when recalled."
+		"&5Maelis&r  &oI put two pins in your map. Two voices share the forge. The choir is under the flowers.&r"
+	]
+	quest.758AC5C0A2000004.title: "The Silent Foundry"
+	quest.758AC5C0A2000004.quest_subtitle: "Enter a Golem Forge"
+	quest.758AC5C0A2000004.quest_desc: [
+		"Follow the Eye to a Golem Forge. Look for Permafrost and the Starlight Golem inside."
+		"&5Maelis&r  &oThe old smiths built an army to save this place. Listen. The hammers never stopped.&r"
+	]
+	quest.758AC5C0A2000007.title: "&bPermafrost"
+	quest.758AC5C0A2000007.quest_subtitle: "Defeat the cooling unit"
+	quest.758AC5C0A2000007.quest_desc: [
+		"Keep moving when the floor freezes. Leave space to dodge the Frozen Tubes. Defeat Permafrost and listen for the change in the receiver."
+		"&5Maelis&r  &oThe ice has gone quiet. I can almost make out a word between the hammer blows.&r"
+	]
+	quest.758AC5C0A200000A.title: "&bThe Starlight Golem"
+	quest.758AC5C0A200000A.quest_subtitle: "Break the shield and defeat the Golem"
+	quest.758AC5C0A200000A.quest_desc: [
+		"Wait for the Golem to recharge, then deactivate the nearby Energy Blocks. Strike while its shield is down. A Frozen Tube can bring on the recharge sooner."
+		"&5Maelis&r  &oThe hammer stopped. The receiver picked up three taps, then three more. Orrin used to knock like that.&r"
+	]
+	quest.758AC5C0A200000D.title: "The Garden of Voices"
+	quest.758AC5C0A200000D.quest_subtitle: "Enter the Cursed Garden"
+	quest.758AC5C0A200000D.quest_desc: [
+		"Find the Cursed Garden with the Seeking Eye. Take a way to set your target on fire, and mark the turns in the maze."
+		"&5Maelis&r  &oI thought they were singing. When I slowed the recording down I heard names. Someone should remember them.&r"
+	]
+	quest.758AC5C0A2000010.title: "&dThe Lunar Monstrosity"
+	quest.758AC5C0A2000010.quest_subtitle: "Burn through its hide and defeat it"
+	quest.758AC5C0A2000010.quest_desc: [
+		"Ignite the Lunar Monstrosity to soften its hide. Attack while it burns and move when it burrows."
+		"&5Maelis&r  &oI wrote down every name I could hear. Just before the last voice faded, somebody said thank you.&r"
+	]
+	quest.758AC5C0A2000013.title: "&bThree Taps"
+	quest.758AC5C0A2000013.quest_subtitle: "Bring a Starlit Diamond for the receiver"
+	quest.758AC5C0A2000013.quest_desc: [
+		"After both routes are clear, carry one Starlit Diamond to focus the signal. The tower answers through your receiver."
+		"&5Maelis&r  &oOne moment. Let me turn the dial back a hair.&r"
+		"&6Orrin&r  &oMaelis? If you can hear me, give me three taps.&r"
+		"She taps the glass three times. Far away, a knuckle raps against the other side."
+		"&5Maelis&r  &oI had forgotten what his voice sounded like. Thank you. We still have to decide how to bring him home.&r"
 	]
 }

@@ -70,39 +70,123 @@
 		}
 		{
 			click_action: "none:"
+			height: 2.24d
 			id: "6ACB210000000104"
 			image: "#4D2918"
-			height: 2.24d
+			order: -9
+			position_locked: 1b
+			rotation: 45.0d
 			width: 2.24d
 			x: 6.7378d
-			y: -10d
-			rotation: 45d
-			position_locked: 1b
-			order: -9
+			y: -10.0d
 		}
 		{
 			click_action: "none:"
+			height: 2.02d
 			id: "6ACB210000000105"
 			image: "#FFCB51"
-			height: 2.02d
+			order: -8
+			position_locked: 1b
+			rotation: 45.0d
 			width: 2.02d
 			x: 6.7378d
-			y: -10d
-			rotation: 45d
-			position_locked: 1b
-			order: -8
+			y: -10.0d
 		}
 		{
 			click_action: "none:"
+			height: 1.79d
 			id: "6ACB210000000106"
 			image: "#30201C"
-			height: 1.79d
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
 			width: 1.79d
 			x: 6.7378d
-			y: -10d
-			rotation: 45d
+			y: -10.0d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6B694E09C687A95F"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
 			position_locked: 1b
-			order: -7
+			rotation: 0.0d
+			width: 4.2468d
+			x: -14.14d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6A694E09C687A95F"
+			image: "kubejs:textures/quest/armor/alchemist_90.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.2468d
+			x: -14.14d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6BC4D6F119CC72F8"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.87617d
+			x: -1.0d
+			y: -4.82d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6AC4D6F119CC72F8"
+			image: "kubejs:textures/quest/armor/thermal_springstone_91.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.87617d
+			x: -1.0d
+			y: -4.82d
+		}
+		{
+			click_action: "none:"
+			height: 2.352d
+			id: "6A54654AF3FCA060"
+			image: "kubejs:textures/quest/armor/weapon_starlit_diamond_sword.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.352d
+			x: 10.25119d
+			y: -2.424d
+		}
+		{
+			click_action: "none:"
+			height: 5.88d
+			id: "6B6423D5DAFAF86D"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.00868d
+			x: 6.889d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.88d
+			id: "6A6423D5DAFAF86D"
+			image: "kubejs:textures/quest/armor/starlit_diamond_92.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.00868d
+			x: 6.889d
+			y: -3.0d
 		}
 	]
 	order_index: 7
@@ -125,6 +209,7 @@
 			icon: {
 				id: "eternal_starlight:chiseled_voidstone"
 			}
+			icon_scale: 2.0d
 			id: "695A2FF15AA71E50"
 			min_required_dependencies: 1
 			progression_mode: "linear"
@@ -158,20 +243,16 @@
 			]
 			shape: "hexagon"
 			size: 1.94d
-			tasks: [
-				{
-					id: "6CD2457DC7CB5235"
-					structure: "#eternal_starlight:portal_ruins"
-					type: "structure"
-				}
-			]
+			tasks: [{
+				id: "6CD2457DC7CB5235"
+				structure: "#eternal_starlight:portal_ruins"
+				type: "structure"
+			}]
 			x: -10.0d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"695A2FF15AA71E50"
-			]
+			dependencies: ["695A2FF15AA71E50"]
 			id: "7DA4180E1CB23C41"
 			rewards: [
 				{
@@ -196,56 +277,44 @@
 			]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "4BCE9D0CA8F2DC78"
-					item: {
-						count: 1
-						id: "eternal_starlight:orb_of_prophecy"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4BCE9D0CA8F2DC78"
+				item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }
+				type: "item"
+			}]
 			x: -6.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"695A2FF15AA71E50"
-			]
+			dependencies: ["695A2FF15AA71E50"]
 			hide_dependency_lines: true
 			icon: {
 				id: "eternal_starlight:book"
 			}
 			id: "6C2976FEA8E5599D"
 			optional: true
-			rewards: [
-				{
-					id: "27852CA0D23067AA"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "27852CA0D23067AA"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.7d
-			tasks: [
-				{
-					advancement: "eternal_starlight:challenge_gatekeeper"
-					criterion: ""
-					id: "4D68E200CCCD3FCC"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "eternal_starlight:challenge_gatekeeper"
+				criterion: ""
+				id: "4D68E200CCCD3FCC"
+				type: "advancement"
+			}]
 			x: -6.0d
 			y: 5.0d
 		}
 		{
-			dependencies: [
-				"7DA4180E1CB23C41"
-			]
+			dependencies: ["7DA4180E1CB23C41"]
 			icon: {
 				id: "eternal_starlight:chiseled_voidstone"
 			}
+			icon_scale: 2.0d
 			id: "1E9A82EC578E243A"
 			rewards: [
 				{
@@ -270,48 +339,35 @@
 			]
 			shape: "hexagon"
 			size: 1.9d
-			tasks: [
-				{
-					advancement: "eternal_starlight:enter_starlight"
-					criterion: ""
-					id: "10E920105647653A"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "eternal_starlight:enter_starlight"
+				criterion: ""
+				id: "10E920105647653A"
+				type: "advancement"
+			}]
 			x: -1.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"1E9A82EC578E243A"
-			]
+			dependencies: ["1E9A82EC578E243A"]
 			id: "11F686528E90AB21"
-			rewards: [
-				{
-					id: "2B518EBA0B586E2D"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "2B518EBA0B586E2D"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "53D3AF41937B8FD2"
-					item: {
-						count: 1
-						id: "eternal_starlight:deepsilver_ingot"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "53D3AF41937B8FD2"
+				item: { count: 1, id: "eternal_starlight:deepsilver_ingot" }
+				type: "item"
+			}]
 			x: 4.0d
 			y: -3.0d
 		}
 		{
-			dependencies: [
-				"1E9A82EC578E243A"
-			]
+			dependencies: ["1E9A82EC578E243A"]
 			icon: {
 				id: "irons_spellbooks:eldritch_manuscript"
 			}
@@ -338,14 +394,12 @@
 			]
 			shape: "hexagon"
 			size: 1.75d
-			tasks: [
-				{
-					advancement: "aoc:npc/met_maelis"
-					criterion: ""
-					id: "2E8F8F98F9627B26"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "aoc:npc/met_maelis"
+				criterion: ""
+				id: "2E8F8F98F9627B26"
+				type: "advancement"
+			}]
 			x: 4.0d
 			y: 3.0d
 		}
@@ -363,28 +417,21 @@
 				id: "minecraft:beacon"
 			}
 			id: "400E26950E1DBD95"
-			rewards: [
-				{
-					id: "737AA4B4F03B8333"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-			]
+			rewards: [{
+				id: "737AA4B4F03B8333"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
 			shape: "octagon"
 			size: 1.65d
-			tasks: [
-				{
-					id: "28D854AE7A9AFC47"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:amethyst_shard"
-					}
-					count: 16L
-				}
-			]
+			tasks: [{
+				count: 16L
+				id: "28D854AE7A9AFC47"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
 			x: 6.7378d
-			y: -10d
+			y: -10.0d
 		}
 	]
 }

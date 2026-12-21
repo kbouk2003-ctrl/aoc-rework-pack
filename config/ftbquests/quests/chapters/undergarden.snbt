@@ -106,45 +106,46 @@
 		}
 		{
 			click_action: "none:"
+			height: 2.24d
 			id: "6ACB210000000129"
 			image: "#4D2918"
-			height: 2.24d
+			order: -9
+			position_locked: 1b
+			rotation: 45.0d
 			width: 2.24d
 			x: 9.5283d
-			y: -12d
-			rotation: 45d
-			position_locked: 1b
-			order: -9
+			y: -12.0d
 		}
 		{
 			click_action: "none:"
+			height: 2.02d
 			id: "6ACB210000000130"
 			image: "#FFCB51"
-			height: 2.02d
+			order: -8
+			position_locked: 1b
+			rotation: 45.0d
 			width: 2.02d
 			x: 9.5283d
-			y: -12d
-			rotation: 45d
-			position_locked: 1b
-			order: -8
+			y: -12.0d
 		}
 		{
 			click_action: "none:"
+			height: 1.79d
 			id: "6ACB210000000131"
 			image: "#30201C"
-			height: 1.79d
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
 			width: 1.79d
 			x: 9.5283d
-			y: -12d
-			rotation: 45d
-			position_locked: 1b
-			order: -7
+			y: -12.0d
 		}
 	]
 	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
+			icon_scale: 2.0d
 			id: "53E1408CDBB02B14"
 			rewards: [
 				{
@@ -168,26 +169,20 @@
 			]
 			shape: "hexagon"
 			size: 1.94d
-			tasks: [
-				{
-					id: "48D45BD102FC8FFC"
-					item: {
-						count: 1
-						id: "undergarden:catalyst"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "48D45BD102FC8FFC"
+				item: { count: 1, id: "undergarden:catalyst" }
+				type: "item"
+			}]
 			x: -14.0d
 			y: -3.0d
 		}
 		{
-			dependencies: [
-				"53E1408CDBB02B14"
-			]
+			dependencies: ["53E1408CDBB02B14"]
 			icon: {
 				id: "undergarden:deepturf_block"
 			}
+			icon_scale: 2.0d
 			id: "69B162815BFB4A16"
 			rewards: [
 				{
@@ -212,329 +207,238 @@
 			]
 			shape: "hexagon"
 			size: 1.62d
-			tasks: [
-				{
-					advancement: "undergarden:undergarden/enter_undergarden"
-					criterion: ""
-					id: "3D4CBE70B793DDA1"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "undergarden:undergarden/enter_undergarden"
+				criterion: ""
+				id: "3D4CBE70B793DDA1"
+				type: "advancement"
+			}]
 			x: -10.0d
 			y: -3.0d
 		}
 		{
-			dependencies: [
-				"69B162815BFB4A16"
-			]
+			dependencies: ["69B162815BFB4A16"]
+			icon_scale: 2.0d
 			id: "4C35094390D80757"
-			rewards: [
-				{
-					id: "7F5F32B974DD9513"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "7F5F32B974DD9513"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.62d
-			tasks: [
-				{
-					count: 8L
-					id: "6B1CF3CEA132132C"
-					item: {
-						count: 1
-						id: "undergarden:shard_torch"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 8L
+				id: "6B1CF3CEA132132C"
+				item: { count: 1, id: "undergarden:shard_torch" }
+				type: "item"
+			}]
 			x: -6.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"69B162815BFB4A16"
-			]
+			dependencies: ["69B162815BFB4A16"]
 			id: "719C5A2A803268A1"
-			rewards: [
-				{
-					id: "3BA18564A243F184"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "3BA18564A243F184"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "7E76EFAD0BA518D5"
-					item: {
-						count: 1
-						id: "undergarden:gwibling_bucket"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7E76EFAD0BA518D5"
+				item: { count: 1, id: "undergarden:gwibling_bucket" }
+				type: "item"
+			}]
 			x: -10.0d
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"69B162815BFB4A16"
-			]
+			dependencies: ["69B162815BFB4A16"]
 			icon: {
 				id: "undergarden:regalium_crystal"
 			}
 			id: "31072FBC8ABA6FF9"
-			rewards: [
-				{
-					id: "3CCE3DB43FAA53B6"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "3CCE3DB43FAA53B6"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					advancement: "undergarden:undergarden/stoneborn_trade"
-					criterion: ""
-					id: "27B091AF170AA6E9"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "undergarden:undergarden/stoneborn_trade"
+				criterion: ""
+				id: "27B091AF170AA6E9"
+				type: "advancement"
+			}]
 			x: -7.0d
 			y: -6.0d
 		}
 		{
-			dependencies: [
-				"4C35094390D80757"
-			]
+			dependencies: ["4C35094390D80757"]
 			icon: {
 				id: "undergarden:gloomgourd"
 			}
 			id: "30C17AE05234E0F4"
-			rewards: [
-				{
-					id: "1ED32A262EF94AA1"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "1ED32A262EF94AA1"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					advancement: "undergarden:undergarden/plant_gloomgourd"
-					criterion: ""
-					id: "23B61B66C5588E96"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "undergarden:undergarden/plant_gloomgourd"
+				criterion: ""
+				id: "23B61B66C5588E96"
+				type: "advancement"
+			}]
 			x: -4.0d
 			y: -3.0d
 		}
 		{
-			dependencies: [
-				"4C35094390D80757"
-			]
+			dependencies: ["4C35094390D80757"]
 			icon: {
 				id: "undergarden:utheric_shard"
 			}
 			id: "7292C6577734F9E6"
 			progression_mode: "linear"
-			rewards: [
-				{
-					id: "5F4F8B3ED14767B6"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "5F4F8B3ED14767B6"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "6DC43CE49725C08B"
-					type: "item"
-					item: {
-						count: 1
-						id: "undergarden:utheric_shard"
-					}
-				}
-			]
+			tasks: [{
+				id: "6DC43CE49725C08B"
+				item: { count: 1, id: "undergarden:utheric_shard" }
+				type: "item"
+			}]
 			x: -3.0d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"7292C6577734F9E6"
-			]
+			dependencies: ["7292C6577734F9E6"]
 			icon: {
 				id: "undergarden:rogdorium"
 			}
 			id: "7FF2445C345FABDC"
-			rewards: [
-				{
-					id: "16DFA6DE3DFEB1E1"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "16DFA6DE3DFEB1E1"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					advancement: "undergarden:undergarden/cure_utheric_infection"
-					criterion: ""
-					id: "1D43E5D9E17BC5F6"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "undergarden:undergarden/cure_utheric_infection"
+				criterion: ""
+				id: "1D43E5D9E17BC5F6"
+				type: "advancement"
+			}]
 			x: 0.0d
 			y: 5.0d
 		}
 		{
-			dependencies: [
-				"4C35094390D80757"
-			]
+			dependencies: ["4C35094390D80757"]
+			icon_scale: 2.0d
 			id: "4BE2EAB190668A4E"
-			rewards: [
-				{
-					id: "504D00FF3C9B6A0D"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "504D00FF3C9B6A0D"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.45d
-			tasks: [
-				{
-					count: 8L
-					id: "179B8B3785C73BC5"
-					item: {
-						count: 1
-						id: "undergarden:cloggrum_ingot"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 8L
+				id: "179B8B3785C73BC5"
+				item: { count: 1, id: "undergarden:cloggrum_ingot" }
+				type: "item"
+			}]
 			x: -1.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"4BE2EAB190668A4E"
-			]
+			dependencies: ["4BE2EAB190668A4E"]
 			id: "5058463CFC5D8B27"
-			rewards: [
-				{
-					id: "3F3CA50DBEB4E3A3"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "3F3CA50DBEB4E3A3"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "32D3FE751C25C33A"
-					item: {
-						count: 1
-						id: "undergarden:slingshot"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "32D3FE751C25C33A"
+				item: { count: 1, id: "undergarden:slingshot" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: -2.0d
 		}
 		{
-			dependencies: [
-				"4BE2EAB190668A4E"
-			]
+			dependencies: ["4BE2EAB190668A4E"]
 			id: "55F9B651337BDEFB"
-			rewards: [
-				{
-					id: "2D557F2716828B6A"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "2D557F2716828B6A"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					count: 4L
-					id: "182293DFA8CD04DE"
-					item: {
-						count: 1
-						id: "undergarden:froststeel_ingot"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "182293DFA8CD04DE"
+				item: { count: 1, id: "undergarden:froststeel_ingot" }
+				type: "item"
+			}]
 			x: 3.0d
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"55F9B651337BDEFB"
-			]
+			dependencies: ["55F9B651337BDEFB"]
+			icon_scale: 2.0d
 			id: "26841872A294F297"
-			rewards: [
-				{
-					id: "392F01A1B6821040"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "392F01A1B6821040"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.7d
-			tasks: [
-				{
-					id: "53575E86C82990DD"
-					item: {
-						count: 1
-						id: "undergarden:infuser"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "53575E86C82990DD"
+				item: { count: 1, id: "undergarden:infuser" }
+				type: "item"
+			}]
 			x: 7.0d
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"26841872A294F297"
-			]
+			dependencies: ["26841872A294F297"]
 			id: "1387AC2071D563E2"
-			rewards: [
-				{
-					id: "1C9793DC65EC8326"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "1C9793DC65EC8326"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					count: 4L
-					id: "59CD05D2F68FEEB4"
-					item: {
-						count: 1
-						id: "undergarden:regalium_crystal"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "59CD05D2F68FEEB4"
+				item: { count: 1, id: "undergarden:regalium_crystal" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: -2.0d
 		}
 		{
-			dependencies: [
-				"26841872A294F297"
-			]
+			dependencies: ["26841872A294F297"]
 			icon: {
 				id: "undergarden:forgotten_ingot"
 			}
@@ -561,42 +465,34 @@
 			]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					advancement: "undergarden:undergarden/kill_forgotten_guardian"
-					criterion: ""
-					id: "74AC79D0BCBE040A"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "undergarden:undergarden/kill_forgotten_guardian"
+				criterion: ""
+				id: "74AC79D0BCBE040A"
+				type: "advancement"
+			}]
 			x: 11.0d
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"26841872A294F297"
-			]
+			dependencies: ["26841872A294F297"]
 			icon: {
 				id: "undergarden:depthrock_bricks"
 			}
 			id: "131F4757B7349D2F"
-			rewards: [
-				{
-					id: "6395E014A4772D2F"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "6395E014A4772D2F"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					advancement: "undergarden:undergarden/catacombs"
-					criterion: ""
-					id: "6EE4863B2FBA031F"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "undergarden:undergarden/catacombs"
+				criterion: ""
+				id: "6EE4863B2FBA031F"
+				type: "advancement"
+			}]
 			x: 10.0d
 			y: 4.0d
 		}
@@ -661,51 +557,37 @@
 			]
 			shape: "diamond"
 			size: 1.52d
-			tasks: [
-				{
-					id: "6CE41CCB609BD917"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:glowstone"
-					}
-					count: 4L
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "6CE41CCB609BD917"
+				item: { count: 1, id: "minecraft:glowstone" }
+				type: "item"
+			}]
 			x: 14.0d
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"6C73421CF7540014"
-			]
+			dependencies: ["6C73421CF7540014"]
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:beacon"
 			}
 			id: "679AA11CA00BEC7A"
-			rewards: [
-				{
-					id: "77FD67B7822800EB"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-			]
+			rewards: [{
+				id: "77FD67B7822800EB"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
 			shape: "octagon"
 			size: 1.65d
-			tasks: [
-				{
-					id: "34A9C713A85959C2"
-					type: "item"
-					item: {
-						count: 1
-						id: "undergarden:utheric_shard"
-					}
-					count: 4L
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "34A9C713A85959C2"
+				item: { count: 1, id: "undergarden:utheric_shard" }
+				type: "item"
+			}]
 			x: 9.5283d
-			y: -12d
+			y: -12.0d
 		}
 	]
 }

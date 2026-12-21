@@ -22,13 +22,13 @@
 		}
 		{
 			click_action: "none:"
-			height: 3.0d
+			height: 2.58623d
 			id: "71DB94631A513001"
 			image: "kubejs:textures/quest/ac_ch_13_playstyles_and_classes.png"
 			order: -2
 			position_locked: 1b
 			rotation: 0.0d
-			width: 31.1538d
+			width: 33.1038d
 			x: -1.6d
 			y: -6.0d
 		}
@@ -94,82 +94,289 @@
 		}
 		{
 			click_action: "none:"
+			height: 2.24d
 			id: "6ACB210000000089"
 			image: "#4D2918"
-			height: 2.24d
+			order: -9
+			position_locked: 1b
+			rotation: 45.0d
 			width: 2.24d
 			x: 16.8269d
-			y: -6d
-			rotation: 45d
-			position_locked: 1b
-			order: -9
+			y: -6.0d
 		}
 		{
 			click_action: "none:"
+			height: 2.02d
 			id: "6ACB210000000090"
 			image: "#FFCB51"
-			height: 2.02d
+			order: -8
+			position_locked: 1b
+			rotation: 45.0d
 			width: 2.02d
 			x: 16.8269d
-			y: -6d
-			rotation: 45d
-			position_locked: 1b
-			order: -8
+			y: -6.0d
 		}
 		{
 			click_action: "none:"
+			height: 1.79d
 			id: "6ACB210000000091"
 			image: "#30201C"
-			height: 1.79d
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
 			width: 1.79d
 			x: 16.8269d
-			y: -6d
-			rotation: 45d
+			y: -6.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.35d
+			id: "6AD78D44D59E7988"
+			image: "kubejs:textures/quest/armor/caption_playstyles0.png"
+			order: -3
 			position_locked: 1b
-			order: -7
+			rotation: 0.0d
+			width: 11.0d
+			x: -11.0d
+			y: 6.3d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6B487281800BFE25"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.22053d
+			x: -16.61592d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6A487281800BFE25"
+			image: "kubejs:textures/quest/armor/hero_109.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.22053d
+			x: -16.61592d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6BE7A6E525EE8B5A"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.70524d
+			x: -12.98924d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6AE7A6E525EE8B5A"
+			image: "kubejs:textures/quest/armor/evening_ghost_100.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.70524d
+			x: -12.98924d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6BC2CA1FCC609AFD"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.49133d
+			x: -9.25594d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6AC2CA1FCC609AFD"
+			image: "kubejs:textures/quest/armor/frieren_robes_29.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.49133d
+			x: -9.25594d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6BA761241E0B5EAD"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.63885d
+			x: -5.54878d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6AA761241E0B5EAD"
+			image: "kubejs:textures/quest/armor/giorno_giovanna_s_outfit_30.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.63885d
+			x: -5.54878d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.35d
+			id: "6A9C84D8445A504C"
+			image: "kubejs:textures/quest/armor/caption_playstyles1.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 11.0d
+			x: 11.0d
+			y: 6.3d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6B6CA8F7F6032ECB"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.3623d
+			x: 5.84208d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6A6CA8F7F6032ECB"
+			image: "kubejs:textures/quest/armor/ironclad_129.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.3623d
+			x: 5.84208d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.45125d
+			id: "6B68EF64861C97FB"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.26372d
+			x: 9.79165d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.45125d
+			id: "6A68EF64861C97FB"
+			image: "kubejs:textures/quest/armor/chlorophyte_47.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.26372d
+			x: 9.79165d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6B87B751AB0DC2C3"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.41445d
+			x: 13.36805d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6A87B751AB0DC2C3"
+			image: "kubejs:textures/quest/armor/creaking_46.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.41445d
+			x: 13.36805d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6BBD6C74210669A2"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.87405d
+			x: 16.74384d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6ABD6C74210669A2"
+			image: "kubejs:textures/quest/armor/scarecrow_76.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.87405d
+			x: 16.74384d
+			y: 10.0d
 		}
 	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [
-				"690432595BA4EA4C"
-			]
+			dependencies: ["690432595BA4EA4C"]
 			icon: {
 				id: "minecraft:experience_bottle"
 			}
+			icon_scale: 2.0d
 			id: "7AA742F8751DD8FB"
 			progression_mode: "linear"
-			rewards: [
-				{
-					id: "312B92394AE27A41"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "312B92394AE27A41"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "gear"
 			size: 2.25d
-			tasks: [
-				{
-					id: "771BA2D042E8ABDC"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:stone_sword"
-					}
-				}
-			]
+			tasks: [{
+				id: "771BA2D042E8ABDC"
+				item: { count: 1, id: "minecraft:stone_sword" }
+				type: "item"
+			}]
 			x: 4.0d
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"6331383D407D9072"
-			]
+			dependencies: ["6331383D407D9072"]
 			icon: {
 				id: "minecraft:compass"
 			}
+			icon_scale: 2.0d
 			id: "7A2B533C6FB786D6"
 			progression_mode: "linear"
 			rewards: [
@@ -186,16 +393,11 @@
 			]
 			shape: "hexagon"
 			size: 1.94d
-			tasks: [
-				{
-					id: "1769379255F7A732"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:stone_pickaxe"
-					}
-				}
-			]
+			tasks: [{
+				id: "1769379255F7A732"
+				item: { count: 1, id: "minecraft:stone_pickaxe" }
+				type: "item"
+			}]
 			x: -4.0d
 			y: 1.0d
 		}
@@ -209,27 +411,20 @@
 				id: "minecraft:beacon"
 			}
 			id: "2ADB5AE2511925B2"
-			rewards: [
-				{
-					id: "20FD4F335B3E1BF8"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-			]
+			rewards: [{
+				id: "20FD4F335B3E1BF8"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
 			shape: "octagon"
 			size: 1.65d
-			tasks: [
-				{
-					id: "452C3FB536805CF6"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:iron_pickaxe"
-					}
-				}
-			]
+			tasks: [{
+				id: "452C3FB536805CF6"
+				item: { count: 1, id: "minecraft:iron_pickaxe" }
+				type: "item"
+			}]
 			x: 16.8269d
-			y: -6d
+			y: -6.0d
 		}
 	]
 }

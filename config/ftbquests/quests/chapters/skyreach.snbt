@@ -22,13 +22,13 @@
 		}
 		{
 			click_action: "none:"
-			height: 3.0d
+			height: 2.2776d
 			id: "71DB94631A515001"
 			image: "kubejs:textures/quest/ac_ch_15_skyreach.png"
 			order: -2
 			position_locked: 1b
 			rotation: 0.0d
-			width: 11.7692d
+			width: 13.7192d
 			x: -1.6d
 			y: -9.0d
 		}
@@ -106,39 +106,111 @@
 		}
 		{
 			click_action: "none:"
+			height: 2.24d
 			id: "6ACB210000000098"
 			image: "#4D2918"
-			height: 2.24d
+			order: -9
+			position_locked: 1b
+			rotation: 45.0d
 			width: 2.24d
 			x: 7.1346d
-			y: -9d
-			rotation: 45d
-			position_locked: 1b
-			order: -9
+			y: -9.0d
 		}
 		{
 			click_action: "none:"
+			height: 2.02d
 			id: "6ACB210000000099"
 			image: "#FFCB51"
-			height: 2.02d
+			order: -8
+			position_locked: 1b
+			rotation: 45.0d
 			width: 2.02d
 			x: 7.1346d
-			y: -9d
-			rotation: 45d
-			position_locked: 1b
-			order: -8
+			y: -9.0d
 		}
 		{
 			click_action: "none:"
+			height: 1.79d
 			id: "6ACB210000000100"
 			image: "#30201C"
-			height: 1.79d
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
 			width: 1.79d
 			x: 7.1346d
-			y: -9d
-			rotation: 45d
+			y: -9.0d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6B9DB300FCFE63E3"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
 			position_locked: 1b
-			order: -7
+			rotation: 0.0d
+			width: 3.77372d
+			x: -14.0d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6A9DB300FCFE63E3"
+			image: "kubejs:textures/quest/armor/wind_worshipper_122.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.77372d
+			x: -14.0d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6B526C1F32615534"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.73616d
+			x: 6.0d
+			y: 0.05d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6A526C1F32615534"
+			image: "kubejs:textures/quest/armor/sunset_wings_118.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.73616d
+			x: 6.0d
+			y: 0.05d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6BE21B7636528841"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.68524d
+			x: 2.0d
+			y: 1.82d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6AE21B7636528841"
+			image: "kubejs:textures/quest/armor/thunder_prowler_65.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.68524d
+			x: 2.0d
+			y: 1.82d
 		}
 	]
 	order_index: 0
@@ -148,6 +220,7 @@
 			icon: {
 				id: "create:propeller"
 			}
+			icon_scale: 2.0d
 			id: "55ED1F85A62DEFA8"
 			progression_mode: "linear"
 			rewards: [
@@ -164,24 +237,17 @@
 			]
 			shape: "hexagon"
 			size: 1.94d
-			tasks: [
-				{
-					id: "44D608A5CE059E5E"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:white_wool"
-					}
-					count: 4L
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "44D608A5CE059E5E"
+				item: { count: 1, id: "minecraft:white_wool" }
+				type: "item"
+			}]
 			x: -10.0d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"55ED1F85A62DEFA8"
-			]
+			dependencies: ["55ED1F85A62DEFA8"]
 			icon: {
 				id: "aeroscapes:aerolite"
 			}
@@ -208,103 +274,75 @@
 			]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					dimension: "aoc:skyreach"
-					id: "4F8E7591C6F23FA4"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "aoc:skyreach"
+				id: "4F8E7591C6F23FA4"
+				type: "dimension"
+			}]
 			x: -6.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"55ED1F85A62DEFA8"
-			]
+			dependencies: ["55ED1F85A62DEFA8"]
 			id: "4C9CC858ACC659AD"
-			rewards: [
-				{
-					id: "146DA1DBA7A58827"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "146DA1DBA7A58827"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					count: 16L
-					id: "1D4845F86BAC9940"
-					item: {
-						count: 1
-						id: "aeroscapes:aerolite_twig"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 16L
+				id: "1D4845F86BAC9940"
+				item: { count: 1, id: "aeroscapes:aerolite_twig" }
+				type: "item"
+			}]
 			x: -6.0d
 			y: 5.0d
 		}
 		{
-			dependencies: [
-				"6905F0FD21617247"
-			]
+			dependencies: ["6905F0FD21617247"]
 			icon: {
 				id: "aeroscapes:quickslate"
 			}
 			id: "5946CBFC98860646"
-			rewards: [
-				{
-					id: "448E330D984E7934"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "448E330D984E7934"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					biome: "aeroscapes:voidsea"
-					id: "1B1F1CF39C728994"
-					type: "biome"
-				}
-			]
+			tasks: [{
+				biome: "aeroscapes:voidsea"
+				id: "1B1F1CF39C728994"
+				type: "biome"
+			}]
 			x: -2.0d
 			y: -2.0d
 		}
 		{
-			dependencies: [
-				"5946CBFC98860646"
-			]
+			dependencies: ["5946CBFC98860646"]
 			id: "136CD1098F58AE8F"
-			rewards: [
-				{
-					id: "30DFD5F789223A75"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "30DFD5F789223A75"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					count: 8L
-					id: "1344B4FFABB8B234"
-					item: {
-						count: 1
-						id: "aeroscapes:selenite_crystal"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 8L
+				id: "1344B4FFABB8B234"
+				item: { count: 1, id: "aeroscapes:selenite_crystal" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: -2.0d
 		}
 		{
-			dependencies: [
-				"136CD1098F58AE8F"
-			]
+			dependencies: ["136CD1098F58AE8F"]
 			icon: {
 				id: "minecraft:beacon"
 			}
@@ -324,17 +362,12 @@
 			]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "2F47F8C1ACFD1DDD"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:lantern"
-					}
-					count: 8L
-				}
-			]
+			tasks: [{
+				count: 8L
+				id: "2F47F8C1ACFD1DDD"
+				item: { count: 1, id: "minecraft:lantern" }
+				type: "item"
+			}]
 			x: 6.0d
 			y: -4.0d
 		}
@@ -389,51 +422,37 @@
 			]
 			shape: "diamond"
 			size: 1.52d
-			tasks: [
-				{
-					id: "6C17E26FEDCEF61C"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:scaffolding"
-					}
-					count: 16L
-				}
-			]
+			tasks: [{
+				count: 16L
+				id: "6C17E26FEDCEF61C"
+				item: { count: 1, id: "minecraft:scaffolding" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: -5.0d
 		}
 		{
-			dependencies: [
-				"6C45FC73CDE008D2"
-			]
+			dependencies: ["6C45FC73CDE008D2"]
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:beacon"
 			}
 			id: "1D728B743B3CBDF3"
-			rewards: [
-				{
-					id: "6524CF28A27C3E31"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-			]
+			rewards: [{
+				id: "6524CF28A27C3E31"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
 			shape: "octagon"
 			size: 1.65d
-			tasks: [
-				{
-					id: "695CDBA5021E9B78"
-					type: "item"
-					item: {
-						count: 1
-						id: "create:propeller"
-					}
-					count: 2L
-				}
-			]
+			tasks: [{
+				count: 2L
+				id: "695CDBA5021E9B78"
+				item: { count: 1, id: "create:propeller" }
+				type: "item"
+			}]
 			x: 7.1346d
-			y: -9d
+			y: -9.0d
 		}
 	]
 }

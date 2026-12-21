@@ -154,27 +154,34 @@
   // Nagakiba and the Beasthunter Saif needed no relic at all; their Blood Loss burst (12% of max health) now asks for a Soul in a Bottle and tier 4.
   T('soulscraft sets', ['soulscraft_tarnished_legacy'], e => {
     let S = 'soulscraft_tarnished_legacy:'
-    // set, tier, dimension material, the letter of the plain ingredient it replaces in helmet/legs/boots
-    let SETS = [['night_rider', 2, 'minecraft:phantom_membrane', 'S'], ['ronin', 2, 'minecraft:bamboo', 'S'],
-      ['tree_sentinel', 3, 'deep_aether:skyjade', 'S'], ['blaidd', 4, 'undergarden:froststeel_ingot', 'S'],
-      ['malenia', 4, 'undergarden:utherium_crystal', 'S'], ['black_knife', 4, 'minecraft:echo_shard', 'S'],
-      ['radahn', 5, 'minecraft:shulker_shell', 'I'], ['maliketh', 6, 'deeperdarker:soul_crystal', 'S']]
+    // set, tier, dimension material (chest), the letter of the plain ingredient it replaces, what replaces it in helmet/legs/boots,
+    // and a new plain metal M if any. Armor brief (Dec 20): the rare item only in the chest, a common one in the small pieces;
+    // new names in kubejs/assets/soulscraft_tarnished_legacy/lang, perks in startup_scripts/armor_sets.js.
+    let SETS = [['night_rider', 2, 'minecraft:phantom_membrane', 'S', 'minecraft:black_wool'], // Gloam Rider
+      ['ronin', 2, 'minecraft:bamboo', 'S', 'minecraft:bamboo'], // Reedblade Wanderer
+      ['tree_sentinel', 3, 'deep_aether:skyjade', 'S', 'minecraft:vine'], // Canopy Sentinel
+      ['blaidd', 4, 'undergarden:froststeel_ingot', 'S', 'minecraft:leather'], // Frostfang Warden
+      ['malenia', 5, 'undergarden:utherium_crystal', 'S', 'minecraft:string'], // Scarlet Petal (was T4)
+      ['black_knife', 4, 'minecraft:echo_shard', 'S', 'minecraft:obsidian', 'minecraft:leather'], // Veilknife: dark leather, not iron
+      ['radahn', 6, 'minecraft:shulker_shell', 'I', 'minecraft:shulker_shell'], // Gravity Sovereign (was T5)
+      ['maliketh', 6, 'deeperdarker:soul_crystal', 'S', 'deeperdarker:soul_crystal']] // Oath of Ash
     SETS.forEach(s => {
-      let set = s[0], tier = s[1], X = { item: s[2] }, k = s[3]
+      let set = s[0], tier = s[1], X = { item: s[2] }, k = s[3], small = { item: s[4] }, M = s[5] ? { item: s[5] } : null
       // chestplate: M M / MRM / MSM (radahn: G G / GRG / GIG); the plain ingredient k becomes the dimension material X
       loose(e, S + set + '_chestplate', tier, 'found', ['# #', 'MRM', '#X#'], ['+ *', 'MRM', 'MXM'], j => {
         let r = Object.keys(j.key).find(c => String(j.key[c].item).indexOf(S) === 0), m = Object.keys(j.key).find(c => c !== r && c !== k)
-        j.key = { R: j.key[r], M: j.key[m], X: X } // relic, plain metal, dimension material (Ronin calls its relic B)
+        j.key = { R: j.key[r], M: M || j.key[m], X: X } // relic, plain metal, dimension material (Ronin calls its relic B)
       })
-      ;['helmet', 'leggings', 'boots'].forEach(p => AOC.gate(e, S + set + '_' + p, j => { j.key[k] = X }))
+      ;['helmet', 'leggings', 'boots'].forEach(p => AOC.gate(e, S + set + '_' + p, j => { j.key[k] = small; if (M) j.key.M = M }))
       AOC.expect('T' + tier, 2, [S + set + '_chestplate'])
     })
-    // Steamwright Bulwark and Strider (Kole, Dec 18): the two Crucible Knight sets are Runesmith sets now, tech T4, made and not found.
-    // No relic: 1 Undergarden Forgotten Ingot takes its place. Bulwark is mostly steel, Strider mostly brass.
+    // Steamwright Bulwark (Kole, Dec 18): Vanguard, tech T4, made and not found, mostly steel. No relic: 1 Undergarden Forgotten
+    // Ingot takes its place. Briarhart Strider (armor brief, Dec 20; was Steamwright Strider): Naturalist T4 on the found path,
+    // leather and Farmer's Delight tree bark instead of brass and steel, the Forgotten Ingot kept. Neither needs the Crucible Scale.
     let STEEL = { tag: 'c:ingots/steel' }, BRASS = { item: 'create:brass_ingot' }, FORGOTTEN = { item: 'undergarden:forgotten_ingot' }
-    ;[['crucible_knight', STEEL, BRASS], ['crucible_knight_variant', BRASS, STEEL]].forEach(s => {
+    ;[['crucible_knight', STEEL, BRASS, 'tech'], ['crucible_knight_variant', { item: 'minecraft:leather' }, { item: 'farmersdelight:tree_bark' }, 'found']].forEach(s => {
       let key = () => ({ M: s[1], R: FORGOTTEN, S: s[2] }) // the mod's letters: M plain metal, R relic, S the odd one
-      loose(e, S + s[0] + '_chestplate', 4, 'tech', ['# #', 'MRM', '#S#'], ['+ *', 'MRM', 'MSM'], j => { j.key = key() })
+      loose(e, S + s[0] + '_chestplate', 4, s[3], ['# #', 'MRM', '#S#'], ['+ *', 'MRM', 'MSM'], j => { j.key = key() })
       ;['helmet', 'leggings', 'boots'].forEach(p => AOC.gate(e, S + s[0] + '_' + p, j => { j.key = key() }))
       AOC.expect('T4', 2, [S + s[0] + '_chestplate'])
     })

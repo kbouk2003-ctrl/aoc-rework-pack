@@ -22,15 +22,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 3.65d
+			height: 6.9d
 			id: "6FEA250600000003"
 			image: "kubejs:textures/quest/ref_eldritch.png"
 			order: -2
 			position_locked: 1b
 			rotation: 0.0d
-			width: 14.3192d
-			x: -14.5d
-			y: -11.0d
+			width: 40.49054d
+			x: -17.0d
+			y: 13.25d
 		}
 		{
 			click_action: "none:"
@@ -41,8 +41,8 @@
 			position_locked: 1b
 			rotation: 45.0d
 			width: 2.52d
-			x: -14.5d
-			y: -7.0d
+			x: -17.0d
+			y: 7.0d
 		}
 		{
 			click_action: "none:"
@@ -53,8 +53,8 @@
 			position_locked: 1b
 			rotation: 45.0d
 			width: 2.24d
-			x: -14.5d
-			y: -7.0d
+			x: -17.0d
+			y: 7.0d
 		}
 		{
 			click_action: "none:"
@@ -65,20 +65,20 @@
 			position_locked: 1b
 			rotation: 45.0d
 			width: 1.96d
-			x: -14.5d
-			y: -7.0d
+			x: -17.0d
+			y: 7.0d
 		}
 		{
 			click_action: "none:"
-			height: 3.65d
+			height: 6.9d
 			id: "6FEA250600000028"
 			image: "kubejs:textures/quest/ref_blood_magic.png"
 			order: -2
 			position_locked: 1b
 			rotation: 0.0d
-			width: 19.3731d
-			x: 14.5d
-			y: -11.0d
+			width: 51.01516d
+			x: 17.0d
+			y: -13.25d
 		}
 		{
 			click_action: "none:"
@@ -89,7 +89,7 @@
 			position_locked: 1b
 			rotation: 45.0d
 			width: 2.52d
-			x: 14.5d
+			x: 17.0d
 			y: -7.0d
 		}
 		{
@@ -101,7 +101,7 @@
 			position_locked: 1b
 			rotation: 45.0d
 			width: 2.24d
-			x: 14.5d
+			x: 17.0d
 			y: -7.0d
 		}
 		{
@@ -113,8 +113,140 @@
 			position_locked: 1b
 			rotation: 45.0d
 			width: 1.96d
-			x: 14.5d
+			x: 17.0d
 			y: -7.0d
+		}
+		{
+			click_action: "none:"
+			height: 7.112d
+			id: "6B2D373AEDAA93AF"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.00722d
+			x: -27.55d
+			y: -1.0d
+		}
+		{
+			click_action: "none:"
+			height: 7.112d
+			id: "6A2D373AEDAA93AF"
+			image: "kubejs:textures/quest/armor/ascended_one_with_crimson_stag_antlers_17.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.00722d
+			x: -27.55d
+			y: -1.0d
+		}
+		{
+			click_action: "none:"
+			height: 7.112d
+			id: "6B305F680C8758A9"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.0119d
+			x: -4.36d
+			y: -1.5d
+		}
+		{
+			click_action: "none:"
+			height: 7.112d
+			id: "6A305F680C8758A9"
+			image: "kubejs:textures/quest/armor/ascended_one_robes_18.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.0119d
+			x: -4.36d
+			y: -1.5d
+		}
+		{
+			click_action: "none:"
+			height: 7.112d
+			id: "6B91EE9A8109FA57"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.20657d
+			x: 7.18d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 7.112d
+			id: "6A91EE9A8109FA57"
+			image: "kubejs:textures/quest/armor/dark_ritual_templar_with_some_woman_s_hair_43.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.20657d
+			x: 7.18d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 7.112d
+			id: "6B353504FB0F7590"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.05639d
+			x: 27.64d
+			y: 0.75d
+		}
+		{
+			click_action: "none:"
+			height: 7.112d
+			id: "6A353504FB0F7590"
+			image: "kubejs:textures/quest/armor/flesh_mass_armor_39.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.05639d
+			x: 27.64d
+			y: 0.75d
+		}
+		{
+			click_action: "none:"
+			height: 2.744d
+			id: "6ADCC7F0C341F946"
+			image: "kubejs:textures/quest/armor/weapon_echo_greatsword_gui.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.744d
+			x: -16.93457d
+			y: -6.828d
+		}
+		{
+			click_action: "none:"
+			height: 7.112d
+			id: "6BA02F571E4DA5AE"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.2567d
+			x: -12.713d
+			y: -7.5d
+		}
+		{
+			click_action: "none:"
+			height: 7.112d
+			id: "6AA02F571E4DA5AE"
+			image: "kubejs:textures/quest/armor/starvoid_armor_19.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.2567d
+			x: -12.713d
+			y: -7.5d
 		}
 	]
 	order_index: 2
@@ -124,487 +256,273 @@
 			linked_quest: "7EC269C89892B52F"
 			shape: "hexagon"
 			size: 2.0d
-			x: -14.5d
-			y: -7.0d
+			x: -17.0d
+			y: 7.0d
 		}
 		{
 			id: "6FEA250600000029"
 			linked_quest: "30AF4B5F8C2290B7"
 			shape: "hexagon"
 			size: 2.0d
-			x: 14.5d
+			x: 17.0d
 			y: -7.0d
 		}
 	]
 	quests: [
 		{
-			dependencies: [
-				"7EC269C89892B52F"
-			]
+			dependencies: ["7EC269C89892B52F"]
 			id: "6FEA250600000008"
 			optional: true
 			shape: "circle"
 			size: 1.65d
-			tasks: [
-				{
-					id: "6FEA250600000009"
-					item: {
-						count: 1
-						id: "discerning_the_eldritch:corrupted_cloth"
-					}
-					type: "item"
-				}
-			]
-			x: -19.5d
-			y: -4.0d
+			tasks: [{
+				id: "6FEA250600000009"
+				item: { count: 1, id: "discerning_the_eldritch:corrupted_cloth" }
+				type: "item"
+			}]
+			x: -23.0d
+			y: 3.0d
 		}
 		{
-			dependencies: [
-				"7EC269C89892B52F"
-			]
+			dependencies: ["7EC269C89892B52F"]
 			id: "6FEA250600000010"
 			optional: true
 			shape: "circle"
 			size: 1.65d
-			tasks: [
-				{
-					id: "6FEA250600000011"
-					item: {
-						count: 1
-						id: "discerning_the_eldritch:eldritch_rune"
-					}
-					type: "item"
-				}
-			]
-			x: -14.5d
-			y: -3.0d
+			tasks: [{
+				id: "6FEA250600000011"
+				item: { count: 1, id: "discerning_the_eldritch:eldritch_rune" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 3.0d
 		}
 		{
-			dependencies: [
-				"7EC269C89892B52F"
-			]
+			dependencies: ["7EC269C89892B52F"]
+			icon_scale: 2.0d
 			id: "6FEA250600000012"
 			optional: true
 			shape: "circle"
 			size: 1.65d
-			tasks: [
-				{
-					id: "6FEA250600000013"
-					item: {
-						count: 1
-						id: "discerning_the_eldritch:eldritch_soul_shard"
-					}
-					type: "item"
-				}
-			]
-			x: -9.5d
-			y: -4.0d
+			tasks: [{
+				id: "6FEA250600000013"
+				item: { count: 1, id: "discerning_the_eldritch:eldritch_soul_shard" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 3.0d
 		}
 		{
-			dependencies: [
-				"6FEA250600000008"
-			]
+			dependencies: ["6FEA250600000008"]
+			icon_scale: 2.0d
 			id: "6FEA250600000014"
 			optional: true
 			shape: "circle"
 			size: 1.65d
-			tasks: [
-				{
-					id: "6FEA250600000015"
-					item: {
-						count: 1
-						id: "discerning_the_eldritch:eldritch_upgrade_template"
-					}
-					type: "item"
-				}
-			]
-			x: -22.5d
-			y: 0.0d
+			tasks: [{
+				id: "6FEA250600000015"
+				item: { count: 1, id: "discerning_the_eldritch:eldritch_upgrade_template" }
+				type: "item"
+			}]
+			x: -23.0d
+			y: -1.0d
 		}
 		{
-			dependencies: [
-				"6FEA250600000014"
-			]
+			dependencies: ["6FEA250600000014"]
 			id: "6FEA250600000016"
 			optional: true
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "6FEA250600000017"
-					item: {
-						components: {
-							"irons_spellbooks:spell_container": {
-								data: [ ]
-								maxSpells: 1
-								mustEquip: 1b
-								spellWheel: 1b
-							}
-						}
-						count: 1
-						id: "discerning_the_eldritch:eldritch_warlock_hood"
-					}
-					type: "item"
-				}
-			]
-			x: -24.5d
-			y: 4.0d
+			tasks: [{
+				id: "6FEA250600000017"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "discerning_the_eldritch:eldritch_warlock_hood" }
+				type: "item"
+			}]
+			x: -26.0d
+			y: -6.0d
 		}
 		{
-			dependencies: [
-				"6FEA250600000014"
-			]
+			dependencies: ["6FEA250600000014"]
 			id: "6FEA250600000018"
 			optional: true
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "6FEA250600000019"
-					item: {
-						components: {
-							"irons_spellbooks:spell_container": {
-								data: [ ]
-								maxSpells: 1
-								mustEquip: 1b
-								spellWheel: 1b
-							}
-						}
-						count: 1
-						id: "discerning_the_eldritch:eldritch_warlock_robes"
-					}
-					type: "item"
-				}
-			]
-			x: -20.5d
-			y: 6.0d
+			tasks: [{
+				id: "6FEA250600000019"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "discerning_the_eldritch:eldritch_warlock_robes" }
+				type: "item"
+			}]
+			x: -20.0d
+			y: -6.0d
 		}
 		{
-			dependencies: [
-				"6FEA250600000010"
-			]
+			dependencies: ["6FEA250600000010"]
 			id: "6FEA250600000020"
 			optional: true
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "6FEA250600000021"
-					item: {
-						count: 1
-						id: "discerning_the_eldritch:eldritch_upgrade_orb"
-					}
-					type: "item"
-				}
-			]
-			x: -14.5d
-			y: 2.0d
+			tasks: [{
+				id: "6FEA250600000021"
+				item: { count: 1, id: "discerning_the_eldritch:eldritch_upgrade_orb" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: -3.0d
 		}
 		{
-			dependencies: [
-				"6FEA250600000012"
-			]
+			dependencies: ["6FEA250600000012"]
 			id: "6FEA250600000022"
 			optional: true
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "6FEA250600000023"
-					item: {
-						components: {
-							"irons_spellbooks:spell_container": {
-								data: [
-									{
-										id: "discerning_the_eldritch:esoteric_edge"
-										index: 0
-										level: 6
-										locked: 1b
-									}
-									{
-										id: "discerning_the_eldritch:abracadabra"
-										index: 1
-										level: 6
-										locked: 1b
-									}
-								]
-								maxSpells: 2
-								mustEquip: 0b
-								spellWheel: 1b
-							}
-						}
-						count: 1
-						id: "discerning_the_eldritch:staff_of_eldritch"
-					}
-					type: "item"
-				}
-			]
-			x: -5.5d
-			y: 1.0d
+			tasks: [{
+				id: "6FEA250600000023"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ { id: "discerning_the_eldritch:esoteric_edge", index: 0, level: 6, locked: 1b }, { id: "discerning_the_eldritch:abracadabra", index: 1, level: 6, locked: 1b } ], maxSpells: 2, mustEquip: 0b, spellWheel: 1b } }, count: 1, id: "discerning_the_eldritch:staff_of_eldritch" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: -1.5d
 		}
 		{
-			dependencies: [
-				"6FEA250600000012"
-			]
+			dependencies: ["6FEA250600000012"]
 			id: "6FEA250600000024"
 			optional: true
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "6FEA250600000025"
-					item: {
-						components: {
-							"irons_spellbooks:spell_container": {
-								data: [ ]
-								maxSpells: 13
-								mustEquip: 1b
-								spellWheel: 1b
-							}
-						}
-						count: 1
-						id: "discerning_the_eldritch:the_apocrypha_spellbook"
-					}
-					type: "item"
-				}
-			]
-			x: -8.5d
-			y: 6.0d
+			tasks: [{
+				id: "6FEA250600000025"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 13, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "discerning_the_eldritch:the_apocrypha_spellbook" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.5d
 		}
 		{
-			dependencies: [
-				"30AF4B5F8C2290B7"
-			]
+			dependencies: ["30AF4B5F8C2290B7"]
 			id: "6FEA250600000033"
 			optional: true
 			shape: "circle"
 			size: 1.65d
-			tasks: [
-				{
-					id: "6FEA250600000034"
-					item: {
-						count: 1
-						id: "irons_spellbooks:blood_vial"
-					}
-					type: "item"
-				}
-			]
-			x: 9.5d
-			y: -4.0d
+			tasks: [{
+				id: "6FEA250600000034"
+				item: { count: 1, id: "irons_spellbooks:blood_vial" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -3.0d
 		}
 		{
-			dependencies: [
-				"30AF4B5F8C2290B7"
-			]
+			dependencies: ["30AF4B5F8C2290B7"]
 			id: "6FEA250600000035"
 			optional: true
 			shape: "circle"
 			size: 1.65d
-			tasks: [
-				{
-					id: "6FEA250600000036"
-					item: {
-						count: 1
-						id: "irons_spellbooks:blood_staff"
-					}
-					type: "item"
-				}
-			]
-			x: 14.5d
+			tasks: [{
+				id: "6FEA250600000036"
+				item: { count: 1, id: "irons_spellbooks:blood_staff" }
+				type: "item"
+			}]
+			x: 17.0d
 			y: -3.0d
 		}
 		{
-			dependencies: [
-				"30AF4B5F8C2290B7"
-			]
+			dependencies: ["30AF4B5F8C2290B7"]
 			id: "6FEA250600000037"
 			optional: true
 			shape: "circle"
 			size: 1.65d
-			tasks: [
-				{
-					id: "6FEA250600000038"
-					item: {
-						count: 1
-						id: "irons_spellbooks:blood_upgrade_orb"
-					}
-					type: "item"
-				}
-			]
-			x: 20.5d
-			y: -4.0d
+			tasks: [{
+				id: "6FEA250600000038"
+				item: { count: 1, id: "irons_spellbooks:blood_upgrade_orb" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: -3.0d
 		}
 		{
-			dependencies: [
-				"6FEA250600000033"
-			]
+			dependencies: ["6FEA250600000033"]
 			id: "6FEA250600000039"
 			optional: true
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "6FEA250600000040"
-					item: {
-						count: 1
-						id: "irons_spellbooks:bloody_vellum"
-					}
-					type: "item"
-				}
-			]
-			x: 6.5d
-			y: 0.0d
+			tasks: [{
+				id: "6FEA250600000040"
+				item: { count: 1, id: "irons_spellbooks:bloody_vellum" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 2.0d
 		}
 		{
-			dependencies: [
-				"6FEA250600000037"
-			]
+			dependencies: ["6FEA250600000037"]
 			id: "6FEA250600000041"
 			optional: true
 			shape: "circle"
 			size: 1.65d
-			tasks: [
-				{
-					id: "6FEA250600000042"
-					item: {
-						count: 1
-						id: "irons_spellbooks:cultist_helmet"
-					}
-					type: "item"
-				}
-			]
-			x: 23.5d
+			tasks: [{
+				id: "6FEA250600000042"
+				item: { count: 1, id: "irons_spellbooks:cultist_helmet" }
+				type: "item"
+			}]
+			x: 23.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"6FEA250600000041"
-			]
+			dependencies: ["6FEA250600000041"]
+			icon_scale: 2.0d
 			id: "6FEA250600000043"
 			optional: true
 			shape: "circle"
 			size: 1.65d
-			tasks: [
-				{
-					id: "6FEA250600000044"
-					item: {
-						components: {
-							"irons_spellbooks:spell_container": {
-								data: [ ]
-								maxSpells: 1
-								mustEquip: 1b
-								spellWheel: 1b
-							}
-						}
-						count: 1
-						id: "irons_spellbooks:cultist_chestplate"
-					}
-					type: "item"
-				}
-			]
-			x: 23.5d
-			y: 4.0d
+			tasks: [{
+				id: "6FEA250600000044"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:cultist_chestplate" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 3.0d
 		}
 		{
-			dependencies: [
-				"6FEA250600000035"
-			]
+			dependencies: ["6FEA250600000035"]
 			id: "6FEA250600000045"
 			optional: true
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "6FEA250600000046"
-					item: {
-						components: {
-							"irons_spellbooks:affinity_data": {
-								bonuses: {
-									"irons_spellbooks:raise_dead": 2
-								}
-							}
-							"irons_spellbooks:spell_container": {
-								data: [
-									{
-										id: "irons_spellbooks:blood_slash"
-										index: 0
-										level: 5
-										locked: 1b
-									}
-									{
-										id: "irons_spellbooks:blood_step"
-										index: 1
-										level: 5
-										locked: 1b
-									}
-									{
-										id: "irons_spellbooks:ray_of_siphoning"
-										index: 2
-										level: 5
-										locked: 1b
-									}
-									{
-										id: "irons_spellbooks:blaze_storm"
-										index: 3
-										level: 5
-										locked: 1b
-									}
-								]
-								maxSpells: 10
-								mustEquip: 1b
-								spellWheel: 1b
-							}
-						}
-						count: 1
-						id: "irons_spellbooks:necronomicon_spell_book"
-					}
-					type: "item"
-				}
-			]
-			x: 14.5d
+			tasks: [{
+				id: "6FEA250600000046"
+				item: { components: { "irons_spellbooks:affinity_data": { bonuses: { "irons_spellbooks:raise_dead": 2 } }, "irons_spellbooks:spell_container": { data: [ { id: "irons_spellbooks:blood_slash", index: 0, level: 5, locked: 1b }, { id: "irons_spellbooks:blood_step", index: 1, level: 5, locked: 1b }, { id: "irons_spellbooks:ray_of_siphoning", index: 2, level: 5, locked: 1b }, { id: "irons_spellbooks:blaze_storm", index: 3, level: 5, locked: 1b } ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:necronomicon_spell_book" }
+				type: "item"
+			}]
+			x: 17.0d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"6FEA250600000043"
-			]
+			dependencies: ["6FEA250600000043"]
 			id: "6FEA250600000047"
 			optional: true
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "6FEA250600000048"
-					item: {
-						count: 1
-						id: "irons_spellbooks:cultist_boots"
-					}
-					type: "item"
-				}
-			]
-			x: 20.5d
-			y: 7.0d
+			tasks: [{
+				id: "6FEA250600000048"
+				item: { count: 1, id: "irons_spellbooks:cultist_boots" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 6.0d
 		}
 		{
-			dependencies: [
-				"6FEA250600000043"
-			]
+			dependencies: ["6FEA250600000043"]
 			id: "6FEA250600000049"
 			optional: true
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "6FEA250600000050"
-					item: {
-						count: 1
-						id: "irons_spellbooks:cultist_leggings"
-					}
-					type: "item"
-				}
-			]
-			x: 25.5d
-			y: 7.0d
+			tasks: [{
+				id: "6FEA250600000050"
+				item: { count: 1, id: "irons_spellbooks:cultist_leggings" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 6.0d
 		}
 	]
 }

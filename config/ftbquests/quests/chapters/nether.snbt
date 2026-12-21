@@ -22,13 +22,13 @@
 		}
 		{
 			click_action: "none:"
-			height: 3.6d
+			height: 3.22007d
 			id: "71DB94631A511001"
 			image: "kubejs:textures/quest/ac_ch_11_the_nether.png"
 			order: -2
 			position_locked: 1b
 			rotation: 0.0d
-			width: 17.4462d
+			width: 19.3962d
 			x: -1.6d
 			y: -8.0d
 		}
@@ -106,76 +106,138 @@
 		}
 		{
 			click_action: "none:"
+			height: 2.24d
 			id: "6ACB210000000083"
 			image: "#4D2918"
-			height: 2.24d
+			order: -9
+			position_locked: 1b
+			rotation: 45.0d
 			width: 2.24d
 			x: 9.9731d
-			y: -8d
-			rotation: 45d
-			position_locked: 1b
-			order: -9
+			y: -8.0d
 		}
 		{
 			click_action: "none:"
+			height: 2.02d
 			id: "6ACB210000000084"
 			image: "#FFCB51"
-			height: 2.02d
+			order: -8
+			position_locked: 1b
+			rotation: 45.0d
 			width: 2.02d
 			x: 9.9731d
-			y: -8d
-			rotation: 45d
-			position_locked: 1b
-			order: -8
+			y: -8.0d
 		}
 		{
 			click_action: "none:"
+			height: 1.79d
 			id: "6ACB210000000085"
 			image: "#30201C"
-			height: 1.79d
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
 			width: 1.79d
 			x: 9.9731d
-			y: -8d
-			rotation: 45d
+			y: -8.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.461d
+			id: "6B82AB8209CF021C"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
 			position_locked: 1b
-			order: -7
+			rotation: 0.0d
+			width: 4.78594d
+			x: 0.5d
+			y: -2.89d
+		}
+		{
+			click_action: "none:"
+			height: 5.461d
+			id: "6A82AB8209CF021C"
+			image: "kubejs:textures/quest/armor/blazeborne_49.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.78594d
+			x: 0.5d
+			y: -2.89d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6B3901C75B44EC2B"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.55883d
+			x: 12.0d
+			y: 7.14d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6A3901C75B44EC2B"
+			image: "kubejs:textures/quest/armor/infernal_sorcerer_with_tarnished_crown_and_boots_of_speed_68.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.55883d
+			x: 12.0d
+			y: 7.14d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6BD6A8799A98C597"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.29825d
+			x: -12.0d
+			y: 7.14d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6AD6A8799A98C597"
+			image: "kubejs:textures/quest/armor/the_wither_56.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.29825d
+			x: -12.0d
+			y: 7.14d
 		}
 	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [
-				"22E2E4CAE2E08266"
-			]
+			dependencies: ["22E2E4CAE2E08266"]
 			hide_dependency_lines: true
 			id: "2D658F9FFFC81681"
-			rewards: [
-				{
-					id: "1097BF0B6431B304"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "1097BF0B6431B304"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.94d
 			tasks: [
 				{
 					count: 16L
 					id: "6C2597DABD0AC697"
-					item: {
-						count: 1
-						id: "netherexp:soul_slate"
-					}
+					item: { count: 1, id: "netherexp:soul_slate" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "45318B7E36CDEDC7"
-					item: {
-						count: 1
-						id: "netherexp:fossil_fuel"
-					}
+					item: { count: 1, id: "netherexp:fossil_fuel" }
 					type: "item"
 				}
 			]
@@ -183,29 +245,24 @@
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"2D658F9FFFC81681"
-			]
+			dependencies: ["2D658F9FFFC81681"]
 			icon: {
 				id: "netherexp:black_ice"
 			}
+			icon_scale: 2.0d
 			id: "34252ADBC8AECA04"
-			rewards: [
-				{
-					id: "1BD4FD89E1840239"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "1BD4FD89E1840239"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "gear"
 			size: 2.2d
-			tasks: [
-				{
-					biome: "netherexp:black_ice_glaciers"
-					id: "2F0AAF2ABC609F89"
-					type: "biome"
-				}
-			]
+			tasks: [{
+				biome: "netherexp:black_ice_glaciers"
+				id: "2F0AAF2ABC609F89"
+				type: "biome"
+			}]
 			x: 5.0d
 			y: 0.0d
 		}
@@ -219,28 +276,21 @@
 				id: "minecraft:beacon"
 			}
 			id: "6619E262CF18882E"
-			rewards: [
-				{
-					id: "17F70F931C241D42"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-			]
+			rewards: [{
+				id: "17F70F931C241D42"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
 			shape: "octagon"
 			size: 1.65d
-			tasks: [
-				{
-					id: "715FF120C415B0D9"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:blaze_rod"
-					}
-					count: 4L
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "715FF120C415B0D9"
+				item: { count: 1, id: "minecraft:blaze_rod" }
+				type: "item"
+			}]
 			x: 9.9731d
-			y: -8d
+			y: -8.0d
 		}
 	]
 }

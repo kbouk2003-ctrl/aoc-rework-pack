@@ -30,15 +30,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 3.4d
+			height: 2.6885d
 			id: "61A75FAA41001001"
 			image: "kubejs:textures/quest/ac_sorcery_spell_schools.png"
 			order: -2
 			position_locked: 1b
 			rotation: 0.0d
-			width: 21.184615384615384d
-			x: -1.6d
-			y: -11.0d
+			width: 23.13462d
+			x: -2.016d
+			y: -13.86d
 		}
 		{
 			click_action: "none:"
@@ -86,7 +86,7 @@
 			rotation: 0.0d
 			width: 2.9076923076923076d
 			x: 0.0d
-			y: -8.04d
+			y: -10.1304d
 		}
 		{
 			click_action: "none:"
@@ -97,8 +97,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 2.2615384615384615d
-			x: 8.79d
-			y: -6.16d
+			x: 11.0754d
+			y: -7.7616d
 		}
 		{
 			click_action: "none:"
@@ -109,8 +109,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 6.138461538461538d
-			x: 13.47d
-			y: -1.4d
+			x: 16.9722d
+			y: -1.764d
 		}
 		{
 			click_action: "none:"
@@ -121,8 +121,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 2.9076923076923076d
-			x: 11.85d
-			y: 4.02d
+			x: 14.931d
+			y: 5.0652d
 		}
 		{
 			click_action: "none:"
@@ -133,8 +133,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.5538461538461537d
-			x: 4.68d
-			y: 7.56d
+			x: 5.8968d
+			y: 9.5256d
 		}
 		{
 			click_action: "none:"
@@ -145,8 +145,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.5538461538461537d
-			x: -4.68d
-			y: 7.56d
+			x: -5.8968d
+			y: 9.5256d
 		}
 		{
 			click_action: "none:"
@@ -157,8 +157,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 6.138461538461538d
-			x: -11.85d
-			y: 4.02d
+			x: -14.931d
+			y: 5.0652d
 		}
 		{
 			click_action: "none:"
@@ -169,8 +169,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.199999999999999d
-			x: -13.47d
-			y: -1.4d
+			x: -16.9722d
+			y: -1.764d
 		}
 		{
 			click_action: "none:"
@@ -181,8 +181,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 5.4923076923076914d
-			x: -8.79d
-			y: -6.16d
+			x: -11.0754d
+			y: -7.7616d
 		}
 		{
 			click_action: "none:"
@@ -194,7 +194,7 @@
 			rotation: 0.0d
 			width: 2.67d
 			x: 0.0d
-			y: 10.0d
+			y: 12.6d
 		}
 		{
 			click_action: "none:"
@@ -206,7 +206,7 @@
 			rotation: 0.0d
 			width: 2.3366666666666664d
 			x: 0.0d
-			y: 10.0d
+			y: 12.6d
 		}
 		{
 			click_action: "none:"
@@ -218,52 +218,351 @@
 			rotation: 0.0d
 			width: 2.0033333333333334d
 			x: 0.0d
-			y: 10.0d
+			y: 12.6d
 		}
 		{
 			click_action: "none:"
+			height: 2.24d
 			id: "6ACB210000000101"
 			image: "#4D2918"
-			height: 2.24d
-			width: 2.24d
-			x: 11.8423d
-			y: -11d
-			rotation: 45d
-			position_locked: 1b
 			order: -9
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.24d
+			x: 14.9213d
+			y: -13.86d
 		}
 		{
 			click_action: "none:"
+			height: 2.02d
 			id: "6ACB210000000102"
 			image: "#FFCB51"
-			height: 2.02d
-			width: 2.02d
-			x: 11.8423d
-			y: -11d
-			rotation: 45d
-			position_locked: 1b
 			order: -8
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.02d
+			x: 14.9213d
+			y: -13.86d
 		}
 		{
 			click_action: "none:"
+			height: 1.79d
 			id: "6ACB210000000103"
 			image: "#30201C"
-			height: 1.79d
-			width: 1.79d
-			x: 11.8423d
-			y: -11d
-			rotation: 45d
-			position_locked: 1b
 			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.79d
+			x: 14.9213d
+			y: -13.86d
+		}
+		{
+			click_action: "none:"
+			height: 5.334d
+			id: "6B8C60827D78CF9D"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.76051d
+			x: -3.0d
+			y: -7.5d
+		}
+		{
+			click_action: "none:"
+			height: 5.334d
+			id: "6A8C60827D78CF9D"
+			image: "kubejs:textures/quest/armor/pyromancer_77.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.76051d
+			x: -3.0d
+			y: -7.5d
+		}
+		{
+			click_action: "none:"
+			height: 2.058d
+			id: "6AE238E51F5A968D"
+			image: "kubejs:textures/quest/armor/weapon_ice_staff.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.058d
+			x: 6.96428d
+			y: -8.746d
+		}
+		{
+			click_action: "none:"
+			height: 5.334d
+			id: "6BD9524A49E77C94"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.42716d
+			x: 4.036d
+			y: -9.25d
+		}
+		{
+			click_action: "none:"
+			height: 5.334d
+			id: "6AD9524A49E77C94"
+			image: "kubejs:textures/quest/armor/cryomancer_71.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.42716d
+			x: 4.036d
+			y: -9.25d
+		}
+		{
+			click_action: "none:"
+			height: 4.5325d
+			id: "6B5C9708A934F1DE"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.32262d
+			x: 11.25d
+			y: -4.61d
+		}
+		{
+			click_action: "none:"
+			height: 4.5325d
+			id: "6A5C9708A934F1DE"
+			image: "kubejs:textures/quest/armor/electromancer_73.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.32262d
+			x: 11.25d
+			y: -4.61d
+		}
+		{
+			click_action: "none:"
+			height: 5.334d
+			id: "6BB5E6484DCCC328"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.29985d
+			x: 9.75d
+			y: 7.57d
+		}
+		{
+			click_action: "none:"
+			height: 5.334d
+			id: "6AB5E6484DCCC328"
+			image: "kubejs:textures/quest/armor/priest_75.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.29985d
+			x: 9.75d
+			y: 7.57d
+		}
+		{
+			click_action: "none:"
+			height: 5.334d
+			id: "6BD0A7029C99380F"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.72035d
+			x: 0.18d
+			y: 7.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.334d
+			id: "6AD0A7029C99380F"
+			image: "kubejs:textures/quest/armor/shadow_walker_78.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.72035d
+			x: 0.18d
+			y: 7.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.058d
+			id: "6A53FB6485F76839"
+			image: "kubejs:textures/quest/armor/weapon_blood_staff_gui.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.058d
+			x: -8.49268d
+			y: 13.504d
+		}
+		{
+			click_action: "none:"
+			height: 5.145d
+			id: "6B214139BB021D75"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.37533d
+			x: -5.536d
+			y: 13.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.145d
+			id: "6A214139BB021D75"
+			image: "kubejs:textures/quest/armor/cultist_72.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.37533d
+			x: -5.536d
+			y: 13.0d
+		}
+		{
+			click_action: "none:"
+			height: 5.334d
+			id: "6B22E43C020CA1E8"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.66384d
+			x: -9.75d
+			y: 7.57d
+		}
+		{
+			click_action: "none:"
+			height: 5.334d
+			id: "6A22E43C020CA1E8"
+			image: "kubejs:textures/quest/armor/archevoker_70.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.66384d
+			x: -9.75d
+			y: 7.57d
+		}
+		{
+			click_action: "none:"
+			height: 4.5325d
+			id: "6B1B6EE3EDFF996B"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.08639d
+			x: -11.25d
+			y: -4.61d
+		}
+		{
+			click_action: "none:"
+			height: 4.5325d
+			id: "6A1B6EE3EDFF996B"
+			image: "kubejs:textures/quest/armor/plagued_74.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.08639d
+			x: -11.25d
+			y: -4.61d
+		}
+		{
+			click_action: "none:"
+			height: 5.334d
+			id: "6BAACE55FCB44CFC"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.69051d
+			x: -15.89d
+			y: -5.75d
+		}
+		{
+			click_action: "none:"
+			height: 5.334d
+			id: "6AAACE55FCB44CFC"
+			image: "kubejs:textures/quest/armor/necromancer_23.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.69051d
+			x: -15.89d
+			y: -5.75d
+		}
+		{
+			click_action: "none:"
+			height: 1.35d
+			id: "6A07B859E4641DB5"
+			image: "kubejs:textures/quest/armor/caption_spell_schools0.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 11.0d
+			x: 0.0d
+			y: 16.75d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6B5C04A06EAD2051"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.9829d
+			x: -1.84096d
+			y: 20.45d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6A5C04A06EAD2051"
+			image: "kubejs:textures/quest/armor/scourge_48.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.9829d
+			x: -1.84096d
+			y: 20.45d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6BF5F205412B2C7E"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.53304d
+			x: 1.62437d
+			y: 20.45d
+		}
+		{
+			click_action: "none:"
+			height: 5.6515d
+			id: "6AF5F205412B2C7E"
+			image: "kubejs:textures/quest/armor/shadow_jester_59.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.53304d
+			x: 1.62437d
+			y: 20.45d
 		}
 	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [
-				"7AE3D1911B38FFBE"
-			]
+			dependencies: ["7AE3D1911B38FFBE"]
+			icon_scale: 2.0d
 			id: "5AF735C1F85283BC"
 			rewards: [
 				{
@@ -287,239 +586,162 @@
 			]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "16D748C5EC61A33A"
-					item: {
-						count: 1
-						id: "irons_spellbooks:scroll_forge"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "16D748C5EC61A33A"
+				item: { count: 1, id: "irons_spellbooks:scroll_forge" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"5AF735C1F85283BC"
-			]
+			dependencies: ["5AF735C1F85283BC"]
 			id: "6B26E696A65AEB5A"
-			rewards: [
-				{
-					id: "765FC42F828FC42E"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "765FC42F828FC42E"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.6666666666666667d
-			tasks: [
-				{
-					id: "11CE2B34270A0947"
-					item: {
-						count: 1
-						id: "irons_spellbooks:fire_rune"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "11CE2B34270A0947"
+				item: { count: 1, id: "irons_spellbooks:fire_rune" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: -6.0d
+			y: -7.56d
 		}
 		{
-			dependencies: [
-				"5AF735C1F85283BC"
-			]
+			dependencies: ["5AF735C1F85283BC"]
 			id: "3559AA2E39B0C9A8"
-			rewards: [
-				{
-					id: "3F2F475012FCF795"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "3F2F475012FCF795"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.6666666666666667d
-			tasks: [
-				{
-					id: "2D4ADFB8A23F5F34"
-					item: {
-						count: 1
-						id: "irons_spellbooks:ice_rune"
-					}
-					type: "item"
-				}
-			]
-			x: 5.785d
-			y: -4.596d
+			tasks: [{
+				id: "2D4ADFB8A23F5F34"
+				item: { count: 1, id: "irons_spellbooks:ice_rune" }
+				type: "item"
+			}]
+			x: 7.2891d
+			y: -5.79096d
 		}
 		{
-			dependencies: [
-				"5AF735C1F85283BC"
-			]
+			dependencies: ["5AF735C1F85283BC"]
 			id: "1E3A263CCB94A3EB"
-			rewards: [
-				{
-					id: "4D1B8DFD7919DA27"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "4D1B8DFD7919DA27"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.6666666666666667d
-			tasks: [
-				{
-					id: "505577512D1AEE19"
-					item: {
-						count: 1
-						id: "irons_spellbooks:lightning_rune"
-					}
-					type: "item"
-				}
-			]
-			x: 8.863d
-			y: -1.042d
+			tasks: [{
+				id: "505577512D1AEE19"
+				item: { count: 1, id: "irons_spellbooks:lightning_rune" }
+				type: "item"
+			}]
+			x: 11.16738d
+			y: -1.31292d
 		}
 		{
-			dependencies: [
-				"5AF735C1F85283BC"
-			]
+			dependencies: ["5AF735C1F85283BC"]
 			id: "2E1D453F6E83FA05"
-			rewards: [
-				{
-					id: "4076D840A7C7ECE7"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "4076D840A7C7ECE7"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.6666666666666667d
-			tasks: [
-				{
-					id: "1E8A86D9F1A32044"
-					item: {
-						count: 1
-						id: "irons_spellbooks:holy_rune"
-					}
-					type: "item"
-				}
-			]
-			x: 7.794d
-			y: 3.0d
+			tasks: [{
+				id: "1E8A86D9F1A32044"
+				item: { count: 1, id: "irons_spellbooks:holy_rune" }
+				type: "item"
+			}]
+			x: 9.82044d
+			y: 3.78d
 		}
 		{
-			dependencies: [
-				"5AF735C1F85283BC"
-			]
+			dependencies: ["5AF735C1F85283BC"]
 			id: "4AB11D3CE6BD38F7"
-			rewards: [
-				{
-					id: "1FA8AAF6BFF8160F"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "1FA8AAF6BFF8160F"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.6666666666666667d
-			tasks: [
-				{
-					id: "5E8C734A0ED5D153"
-					item: {
-						count: 1
-						id: "irons_spellbooks:ender_rune"
-					}
-					type: "item"
-				}
-			]
-			x: 3.078d
-			y: 5.638d
+			tasks: [{
+				id: "5E8C734A0ED5D153"
+				item: { count: 1, id: "irons_spellbooks:ender_rune" }
+				type: "item"
+			}]
+			x: 3.87828d
+			y: 7.10388d
 		}
 		{
-			dependencies: [
-				"5AF735C1F85283BC"
-			]
+			dependencies: ["5AF735C1F85283BC"]
+			icon_scale: 2.0d
 			id: "30AF4B5F8C2290B7"
-			rewards: [
-				{
-					id: "1539851FB268AC09"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "1539851FB268AC09"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.6666666666666667d
-			tasks: [
-				{
-					id: "3E706BA56B90E9DB"
-					item: {
-						count: 1
-						id: "irons_spellbooks:blood_rune"
-					}
-					type: "item"
-				}
-			]
-			x: -3.078d
-			y: 5.638d
+			tasks: [{
+				id: "3E706BA56B90E9DB"
+				item: { count: 1, id: "irons_spellbooks:blood_rune" }
+				type: "item"
+			}]
+			x: -3.87828d
+			y: 7.10388d
 		}
 		{
-			dependencies: [
-				"5AF735C1F85283BC"
-			]
+			dependencies: ["5AF735C1F85283BC"]
 			id: "7B41A03D006C3296"
-			rewards: [
-				{
-					id: "27FE2C062F37E645"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "27FE2C062F37E645"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.6666666666666667d
-			tasks: [
-				{
-					id: "46796AC659AB9A3E"
-					item: {
-						count: 1
-						id: "irons_spellbooks:evocation_rune"
-					}
-					type: "item"
-				}
-			]
-			x: -7.794d
-			y: 3.0d
+			tasks: [{
+				id: "46796AC659AB9A3E"
+				item: { count: 1, id: "irons_spellbooks:evocation_rune" }
+				type: "item"
+			}]
+			x: -9.82044d
+			y: 3.78d
 		}
 		{
-			dependencies: [
-				"5AF735C1F85283BC"
-			]
+			dependencies: ["5AF735C1F85283BC"]
 			id: "76994EF65BDB1663"
-			rewards: [
-				{
-					id: "40248A9895DD0BB0"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "40248A9895DD0BB0"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "hexagon"
 			size: 1.6666666666666667d
-			tasks: [
-				{
-					id: "2C756A4FC3ED00B0"
-					item: {
-						count: 1
-						id: "irons_spellbooks:nature_rune"
-					}
-					type: "item"
-				}
-			]
-			x: -8.863d
-			y: -1.042d
+			tasks: [{
+				id: "2C756A4FC3ED00B0"
+				item: { count: 1, id: "irons_spellbooks:nature_rune" }
+				type: "item"
+			}]
+			x: -11.16738d
+			y: -1.31292d
 		}
 		{
-			dependencies: [
-				"5AF735C1F85283BC"
-			]
+			dependencies: ["5AF735C1F85283BC"]
+			icon_scale: 2.0d
 			id: "7EC269C89892B52F"
 			rewards: [
 				{
@@ -544,18 +766,13 @@
 			]
 			shape: "hexagon"
 			size: 1.6666666666666667d
-			tasks: [
-				{
-					id: "1AF56A369F456EC9"
-					item: {
-						count: 1
-						id: "irons_spellbooks:eldritch_manuscript"
-					}
-					type: "item"
-				}
-			]
-			x: -5.785d
-			y: -4.596d
+			tasks: [{
+				id: "1AF56A369F456EC9"
+				item: { count: 1, id: "irons_spellbooks:eldritch_manuscript" }
+				type: "item"
+			}]
+			x: -7.2891d
+			y: -5.79096d
 		}
 		{
 			dependencies: [
@@ -612,51 +829,37 @@
 			]
 			shape: "diamond"
 			size: 1.3333333333333333d
-			tasks: [
-				{
-					id: "6CF127E34D0E7A6C"
-					type: "item"
-					item: {
-						count: 1
-						id: "irons_spellbooks:arcane_essence"
-					}
-					count: 8L
-				}
-			]
+			tasks: [{
+				count: 8L
+				id: "6CF127E34D0E7A6C"
+				item: { count: 1, id: "irons_spellbooks:arcane_essence" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: 10.0d
+			y: 12.6d
 		}
 		{
-			dependencies: [
-				"6C50DCD1B688D311"
-			]
+			dependencies: ["6C50DCD1B688D311"]
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:beacon"
 			}
 			id: "1AA99F14ABAB04B5"
-			rewards: [
-				{
-					id: "6D7E9DD4BFF565A2"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-			]
+			rewards: [{
+				id: "6D7E9DD4BFF565A2"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
 			shape: "octagon"
 			size: 1.65d
-			tasks: [
-				{
-					id: "4EF00A1D2B45EC63"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:book"
-					}
-					count: 9L
-				}
-			]
-			x: 11.8423d
-			y: -11d
+			tasks: [{
+				count: 9L
+				id: "4EF00A1D2B45EC63"
+				item: { count: 1, id: "minecraft:book" }
+				type: "item"
+			}]
+			x: 14.9213d
+			y: -13.86d
 		}
 	]
 }

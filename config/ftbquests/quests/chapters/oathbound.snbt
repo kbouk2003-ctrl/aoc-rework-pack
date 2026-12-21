@@ -22,13 +22,13 @@
 		}
 		{
 			click_action: "none:"
-			height: 3.35d
+			height: 2.64511d
 			id: "6FEA250600000053"
 			image: "kubejs:textures/quest/ref_oathbound.png"
 			order: -2
 			position_locked: 1b
 			rotation: 0.0d
-			width: 25.5115d
+			width: 28.5115d
 			x: 0.0d
 			y: -14.5d
 		}
@@ -104,6 +104,78 @@
 			x: 0.0d
 			y: 14.0d
 		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6BB44A18B463677A"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.90991d
+			x: -6.5d
+			y: -7.0d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6AB44A18B463677A"
+			image: "kubejs:textures/quest/armor/redeemer_114.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.90991d
+			x: -6.5d
+			y: -7.0d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6BB50435C0E10382"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.97482d
+			x: 10.0d
+			y: -4.45d
+		}
+		{
+			click_action: "none:"
+			height: 6.096d
+			id: "6AB50435C0E10382"
+			image: "kubejs:textures/quest/armor/twinned_120.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.97482d
+			x: 10.0d
+			y: -4.45d
+		}
+		{
+			click_action: "none:"
+			height: 5.232d
+			id: "6B2CE46D458322F7"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.49635d
+			x: 10.5d
+			y: -10.39d
+		}
+		{
+			click_action: "none:"
+			height: 5.232d
+			id: "6A2CE46D458322F7"
+			image: "kubejs:textures/quest/armor/lightbringer_with_iron_s_crown_81.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.49635d
+			x: 10.5d
+			y: -10.39d
+		}
 	]
 	order_index: 4
 	quest_links: [ ]
@@ -112,6 +184,7 @@
 			icon: {
 				id: "oathboundrelics:oathbound_relic"
 			}
+			icon_scale: 2.0d
 			id: "5BDDFBCFC6F02BCA"
 			progression_mode: "linear"
 			rewards: [
@@ -149,24 +222,17 @@
 			]
 			shape: "hexagon"
 			size: 1.94d
-			tasks: [
-				{
-					id: "71E79ADA7C4AA9E2"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:gold_ingot"
-					}
-					count: 2L
-				}
-			]
+			tasks: [{
+				count: 2L
+				id: "71E79ADA7C4AA9E2"
+				item: { count: 1, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: -10.0d
 		}
 		{
-			dependencies: [
-				"5BDDFBCFC6F02BCA"
-			]
+			dependencies: ["5BDDFBCFC6F02BCA"]
 			icon: {
 				id: "oathboundrelics:hollow_eye"
 			}
@@ -194,53 +260,35 @@
 			]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "7A9F589EEE9D9B54"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(oathboundrelics:hollow_eye)item(oathboundrelics:pilgrims_thorn)item(oathboundrelics:vulture_charm)item(oathboundrelics:ashen_nail)item(oathboundrelics:censer_of_ash)item(oathboundrelics:gravebell_locket)item(oathboundrelics:mourners_thread)item(oathboundrelics:executioners_coin)item(oathboundrelics:hunters_sigil)item(oathboundrelics:thornbound_carapace)item(oathboundrelics:voidstep_band)item(oathboundrelics:shroud_of_the_forsaken)item(oathboundrelics:torch_of_gravesong)item(oathboundrelics:relic_of_the_last_breath))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7A9F589EEE9D9B54"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oathboundrelics:hollow_eye)item(oathboundrelics:pilgrims_thorn)item(oathboundrelics:vulture_charm)item(oathboundrelics:ashen_nail)item(oathboundrelics:censer_of_ash)item(oathboundrelics:gravebell_locket)item(oathboundrelics:mourners_thread)item(oathboundrelics:executioners_coin)item(oathboundrelics:hunters_sigil)item(oathboundrelics:thornbound_carapace)item(oathboundrelics:voidstep_band)item(oathboundrelics:shroud_of_the_forsaken)item(oathboundrelics:torch_of_gravesong)item(oathboundrelics:relic_of_the_last_breath))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: -6.0d
 		}
 		{
-			dependencies: [
-				"5BDDFBCFC6F02BCA"
-			]
+			dependencies: ["5BDDFBCFC6F02BCA"]
 			id: "5C4DFF1CE94090AF"
-			rewards: [
-				{
-					id: "37C1389CB8F52C68"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "37C1389CB8F52C68"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "2426BEC69F9318C2"
-					item: {
-						count: 1
-						id: "oathboundrelics:gold_ring"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "2426BEC69F9318C2"
+				item: { count: 1, id: "oathboundrelics:gold_ring" }
+				type: "item"
+			}]
 			x: -3.0d
 			y: -7.0d
 		}
 		{
-			dependencies: [
-				"5BDDFBCFC6F02BCA"
-			]
+			dependencies: ["5BDDFBCFC6F02BCA"]
+			icon_scale: 2.0d
 			id: "16902179EB468EC6"
 			rewards: [
 				{
@@ -265,16 +313,11 @@
 			]
 			shape: "gear"
 			size: 1.62d
-			tasks: [
-				{
-					id: "6187F376540A041C"
-					item: {
-						count: 1
-						id: "oathboundrelics:oblivion_stone"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "6187F376540A041C"
+				item: { count: 1, id: "oathboundrelics:oblivion_stone" }
+				type: "item"
+			}]
 			x: -3.0d
 			y: -3.0d
 		}
@@ -283,33 +326,25 @@
 				"5C4DFF1CE94090AF"
 				"16902179EB468EC6"
 			]
+			icon_scale: 2.0d
 			id: "355F908D43360930"
-			rewards: [
-				{
-					id: "79ECD04508F9375C"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "79ECD04508F9375C"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "469B8DC5A75134D4"
-					item: {
-						count: 1
-						id: "oathboundrelics:cyan_ring"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "469B8DC5A75134D4"
+				item: { count: 1, id: "oathboundrelics:cyan_ring" }
+				type: "item"
+			}]
 			x: -6.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"355F908D43360930"
-			]
+			dependencies: ["355F908D43360930"]
 			id: "7AB8B0A529347A17"
 			rewards: [
 				{
@@ -334,26 +369,20 @@
 			]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "1E2EFE1A699B463E"
-					item: {
-						count: 1
-						id: "oathboundrelics:nebula_ring"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "1E2EFE1A699B463E"
+				item: { count: 1, id: "oathboundrelics:nebula_ring" }
+				type: "item"
+			}]
 			x: -5.0d
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"5BDDFBCFC6F02BCA"
-			]
+			dependencies: ["5BDDFBCFC6F02BCA"]
 			icon: {
 				id: "oathboundrelics:oathbound_relic"
 			}
+			icon_scale: 2.0d
 			id: "4464A470F14E93AA"
 			rewards: [
 				{
@@ -377,141 +406,95 @@
 			]
 			shape: "hexagon"
 			size: 1.62d
-			tasks: [
-				{
-					advancement: "oathboundrelics:bear_the_oath"
-					criterion: ""
-					id: "255708FC270A4D01"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "oathboundrelics:bear_the_oath"
+				criterion: ""
+				id: "255708FC270A4D01"
+				type: "advancement"
+			}]
 			x: 4.0d
 			y: -7.0d
 		}
 		{
-			dependencies: [
-				"4464A470F14E93AA"
-			]
+			dependencies: ["4464A470F14E93AA"]
 			id: "3D8265A78F1204BB"
-			rewards: [
-				{
-					id: "23C9A8E25DE5EAEE"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "23C9A8E25DE5EAEE"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "72747B124819619A"
-					item: {
-						count: 1
-						id: "oathboundrelics:rite_of_severance"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "72747B124819619A"
+				item: { count: 1, id: "oathboundrelics:rite_of_severance" }
+				type: "item"
+			}]
 			x: 7.0d
 			y: -5.0d
 		}
 		{
-			dependencies: [
-				"4464A470F14E93AA"
-			]
+			dependencies: ["4464A470F14E93AA"]
 			id: "33833DDBFB28BF6C"
-			rewards: [
-				{
-					id: "24A916CA0C55279C"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "24A916CA0C55279C"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "6CF7733F10210F7D"
-					item: {
-						count: 1
-						id: "oathboundrelics:rite_of_repose"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "6CF7733F10210F7D"
+				item: { count: 1, id: "oathboundrelics:rite_of_repose" }
+				type: "item"
+			}]
 			x: 7.0d
 			y: -9.0d
 		}
 		{
-			dependencies: [
-				"16902179EB468EC6"
-			]
+			dependencies: ["16902179EB468EC6"]
 			icon: {
 				id: "oathboundrelics:colossus_heart"
 			}
 			id: "11847F3A20B41DC2"
-			rewards: [
-				{
-					id: "5479A9AAF4196550"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "5479A9AAF4196550"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "450D04E030B2A9FD"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(oathboundrelics:colossus_heart)item(oathboundrelics:ember_seed)item(oathboundrelics:tide_pearl)item(oathboundrelics:skybrand_feather)item(oathboundrelics:nebula_lens)item(oathboundrelics:void_pearl))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "450D04E030B2A9FD"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oathboundrelics:colossus_heart)item(oathboundrelics:ember_seed)item(oathboundrelics:tide_pearl)item(oathboundrelics:skybrand_feather)item(oathboundrelics:nebula_lens)item(oathboundrelics:void_pearl))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: -1.0d
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"16902179EB468EC6"
-			]
+			dependencies: ["16902179EB468EC6"]
 			icon: {
 				id: "oathboundrelics:mirrorsteel_idol"
 			}
 			id: "154C703E8381EF9A"
-			rewards: [
-				{
-					id: "5B11FE95A593AD3D"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "5B11FE95A593AD3D"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "3EDAF5A5B70B2AA5"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(oathboundrelics:burdened_flail_idol)item(oathboundrelics:mirrorsteel_idol)item(oathboundrelics:hollow_fang_idol)item(oathboundrelics:grudgebound_idol)item(oathboundrelics:sanguine_idol))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "3EDAF5A5B70B2AA5"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oathboundrelics:burdened_flail_idol)item(oathboundrelics:mirrorsteel_idol)item(oathboundrelics:hollow_fang_idol)item(oathboundrelics:grudgebound_idol)item(oathboundrelics:sanguine_idol))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"16902179EB468EC6"
-			]
+			dependencies: ["16902179EB468EC6"]
 			icon: {
 				id: "oathboundrelics:aredrite_chestplate"
 			}
@@ -539,19 +522,11 @@
 			]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "5EED24E7F4637A3B"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(oathboundrelics:aredrite_chestplate)item(oathboundrelics:aredrite_leggings))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "5EED24E7F4637A3B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oathboundrelics:aredrite_chestplate)item(oathboundrelics:aredrite_leggings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: -3.0d
 			y: 0.0d
 		}
@@ -564,6 +539,7 @@
 			icon: {
 				id: "oathboundrelics:ruinwake"
 			}
+			icon_scale: 2.0d
 			id: "303827E41D43C783"
 			rewards: [
 				{
@@ -587,48 +563,34 @@
 			]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					id: "16A23AA6B68AFC5D"
-					item: {
-						components: {
-							"ftbfiltersystem:filter": "or(item(oathboundrelics:lethargic_greatsword)item(oathboundrelics:vanitys_edge)item(oathboundrelics:covetfang)item(oathboundrelics:ruinwake)item(oathboundrelics:heartseeker))"
-						}
-						count: 1
-						id: "ftbfiltersystem:smart_filter"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "16A23AA6B68AFC5D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(oathboundrelics:lethargic_greatsword)item(oathboundrelics:vanitys_edge)item(oathboundrelics:covetfang)item(oathboundrelics:ruinwake)item(oathboundrelics:heartseeker))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 7.0d
 		}
 		{
-			dependencies: [
-				"303827E41D43C783"
-			]
+			dependencies: ["303827E41D43C783"]
 			icon: {
 				id: "oathboundrelics:heartseeker"
 			}
 			id: "7B00AA7EFADA07BD"
 			optional: true
-			rewards: [
-				{
-					id: "61E5D31E8F2BF399"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			rewards: [{
+				id: "61E5D31E8F2BF399"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
 			shape: "circle"
 			size: 1.22d
-			tasks: [
-				{
-					advancement: "oathboundrelics:all_five_sins"
-					criterion: ""
-					id: "32700F6974006397"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "oathboundrelics:all_five_sins"
+				criterion: ""
+				id: "32700F6974006397"
+				type: "advancement"
+			}]
 			x: 0.0d
 			y: 10.0d
 		}
@@ -704,16 +666,11 @@
 			]
 			shape: "diamond"
 			size: 1.52d
-			tasks: [
-				{
-					id: "6C39FA01955394EB"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:gold_block"
-					}
-				}
-			]
+			tasks: [{
+				id: "6C39FA01955394EB"
+				item: { count: 1, id: "minecraft:gold_block" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 14.0d
 		}
