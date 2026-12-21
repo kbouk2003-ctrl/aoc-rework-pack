@@ -6866,7 +6866,7 @@ hash = "fb71a5bcecdb2497d8e06015201f2a06d2a39d383546c87e60b1e2bd383b2aef"
 
 [[files]]
 file = "kubejs/assets/discerning_the_eldritch/lang/en_us.json"
-hash = "2c3ce9f238054f95f5d0bd1ed13f5a2eda8cd9f1bc2aa2c1066200103f726f6f"
+hash = "f1bae9b903ffc040959c8e90acb58c671661a825bb3a6b600b4e78538994d043"
 
 [[files]]
 file = "kubejs/assets/fantasy_armor/lang/en_us.json"
@@ -6874,7 +6874,7 @@ hash = "81a805949405bbfa025df076f78e3a905379c50adb2d13c41132042bab4cd124"
 
 [[files]]
 file = "kubejs/assets/hazennstuff/lang/en_us.json"
-hash = "40ea36ed7569805e26a6fee3bc0a9341dd8c12b1a5d059f58ef4fdf54b9e4a72"
+hash = "14cf72b468aab9fbc12d4c040257528929fea0146b72f4d66ecaed07803ec780"
 
 [[files]]
 file = "kubejs/assets/hazens_archaic_hexerei_armaments/lang/en_us.json"
@@ -10326,7 +10326,7 @@ hash = "1b29252cb3bae14efb5989c49cc5ba35b4f3a35e8cf41c7ebcfe7477a4c9b98d"
 
 [[files]]
 file = "kubejs/server_scripts/armor_sets.js"
-hash = "002b770a2bfc7bab595b574121ee25552c869e95d431b769ef83383bb621fe77"
+hash = "296fc0f4628f5a579c2101a529bcddedb8ec9503cece4e01e7a90422095e664c"
 
 [[files]]
 file = "kubejs/server_scripts/armory.js"
@@ -10394,7 +10394,7 @@ hash = "174bc7e6d3b25049c05eb4e5e4654c0625f2d7c6826794e4ef5162c1e02133ae"
 
 [[files]]
 file = "kubejs/startup_scripts/armor_sets.js"
-hash = "e28ccbcac6b780d05e2089377dfa046e22e1ea25cd7b489ce6ef4d7005d1d338"
+hash = "ea99ef0e589407142d03282f1d3fa5dc73ef7c6657a017f66e196793fb10c6f1"
 
 [[files]]
 file = "kubejs/startup_scripts/banned_effects.js"

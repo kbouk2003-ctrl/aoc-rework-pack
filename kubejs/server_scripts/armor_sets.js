@@ -32,13 +32,14 @@
     natural_guard: p => p.isBlocking() && /grass|dirt|podzol|moss|leaves|mud|mycelium|rooted|_log$/.test(under(p)),
     still: (p, moved) => !moved
   }
-  let last = {} // player uuid -> [x, z] at the last pass (server-side movement, for 'still')
+  let last = {} // player name -> [x, z] at the last pass (server-side movement, for 'still')
+  // getStringUUID is not reachable from KubeJS (boot Dec 21: every pass failed on it); sky_travel.js keys players by username too
   let warned = false
 
   let apply = p => {
     let worn = {}
     Object.keys(SLOTS).forEach(s => { worn[s] = String(BR.ITEM.getKey(p.getItemBySlot(SLOTS[s]).getItem())) })
-    let uuid = String(p.getStringUUID()), prev = last[uuid], x = p.getX(), z = p.getZ()
+    let uuid = String(p.username), prev = last[uuid], x = p.getX(), z = p.getZ()
     last[uuid] = [x, z]
     let moved = !prev || Math.abs(prev[0] - x) + Math.abs(prev[1] - z) > 0.05
     let on = {}
@@ -59,7 +60,7 @@
     if (p.tickCount % 10 !== 0) return
     try { apply(p) } catch (err) { if (!warned) { warned = true; console.error('AOCCHECK FAIL armor sets: ' + err) } }
   })
-  PlayerEvents.loggedOut(e => { delete last[String(e.player.getStringUUID())] })
+  PlayerEvents.loggedOut(e => { delete last[String(e.player.username)] })
 
   // Static checks, and a dump of the armor values each set piece has now and had before this pass.
   ServerEvents.loaded(e => {
