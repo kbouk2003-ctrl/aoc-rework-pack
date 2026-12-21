@@ -1,0 +1,31 @@
+{
+  "essences": {
+    "aureal": 600,
+    "blood": 400,
+    "experience": 300,
+    "souls": 4
+  },
+  "forge_tier": 3,
+  "inputs": [
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "hazentouvelib:cosmic_rune"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "forbidden_arcanus:stellarite_piece"
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "hazennstuff:geckolib_astraconic_weaver_helmet"
+  },
+  "result": {
+    "type": "forbidden_arcanus:transmute_input",
+    "result_item": "hazennstuff:astraconic_weaver_helmet"
+  }
+}

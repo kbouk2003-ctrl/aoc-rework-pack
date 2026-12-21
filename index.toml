@@ -9565,6 +9565,22 @@ file = "kubejs/client_scripts/pause_menu.js"
 hash = "b7492c1866b50f4164856c9fc5e0c245da0f8e31d64328e7e5ec08a9b75390b2"
 
 [[files]]
+file = "kubejs/data/kubejs/forbidden_arcanus/hephaestus_forge/ritual/astraconic_runeweaver_boots.json"
+hash = "0ed91983de27f8764e5a029a86f48328aa19551e5bea9cb9d5d0e92fd28ee669"
+
+[[files]]
+file = "kubejs/data/kubejs/forbidden_arcanus/hephaestus_forge/ritual/astraconic_runeweaver_chestplate.json"
+hash = "207db604fb932a41f468036f1165a16a86ab90e879b9b2e78f10813596de9909"
+
+[[files]]
+file = "kubejs/data/kubejs/forbidden_arcanus/hephaestus_forge/ritual/astraconic_runeweaver_helmet.json"
+hash = "19a54709ba029a37b580988bc97fb6c0cef12a7141e80851ab2c47892e41a4da"
+
+[[files]]
+file = "kubejs/data/kubejs/forbidden_arcanus/hephaestus_forge/ritual/astraconic_runeweaver_leggings.json"
+hash = "a6f13998ef16a46cc80c5446730c42813293b0b72601841bdb691b52bf22a50a"
+
+[[files]]
 file = "kubejs/data/paraglider/loot_table/blocks/horned_statue.json"
 hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
 
@@ -9598,7 +9614,7 @@ hash = "002b770a2bfc7bab595b574121ee25552c869e95d431b769ef83383bb621fe77"
 
 [[files]]
 file = "kubejs/server_scripts/armory.js"
-hash = "b931dd0bbcb482b3a97df531b1010080494bf76d555d4c7040b80fde093d1305"
+hash = "97c56a5231a176a79cc5b977e5e9d60cb7dad77fa11db07d3bbf5461e4f495f6"
 
 [[files]]
 file = "kubejs/server_scripts/basin_conflicts.js"
@@ -9662,7 +9678,7 @@ hash = "174bc7e6d3b25049c05eb4e5e4654c0625f2d7c6826794e4ef5162c1e02133ae"
 
 [[files]]
 file = "kubejs/startup_scripts/armor_sets.js"
-hash = "455339838c293ce7afbbfa39c04af6b6f314524f1668ad87e9f377bbbd139bac"
+hash = "e28ccbcac6b780d05e2089377dfa046e22e1ea25cd7b489ce6ef4d7005d1d338"
 
 [[files]]
 file = "kubejs/startup_scripts/banned_effects.js"

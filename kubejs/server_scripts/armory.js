@@ -119,6 +119,22 @@
     AOC.expect('T1', 1, ['helmet', 'chestplate', 'leggings', 'boots'].map(p => H + p))
   })
 
+  // Astraconic (Kole, Dec 20): two sets. The mod's crafting recipe now makes the plain Astraconic Weaver (054, GeckoLib piece).
+  // A Hephaestus Forge ritual (kubejs/data/kubejs/forbidden_arcanus/hephaestus_forge/ritual/astraconic_runeweaver_*.json)
+  // adds the runes: 054 piece + cosmic rune + Stellarite Piece -> Astraconic Runeweaver (050), keeping the item's data.
+  // The way back is cheap: 050 piece + 2 paper at a smithing table (smithing keeps enchantments, dye, trims, spell slot).
+  AOC.recipes('armory: astraconic', ['hazennstuff'], e => {
+    let H = 'hazennstuff:'
+    ;['helmet', 'chestplate', 'leggings', 'boots'].forEach(p => {
+      let rune = H + 'astraconic_weaver_' + p, plain = H + 'geckolib_astraconic_weaver_' + p
+      AOC.gate(e, 'hazennstuff:crafting/armor/astraconic_weaver/astraconic_weaver_' + p, j => { j.result.id = plain })
+      AOC.add(e, 'kubejs:armory/hazennstuff/astraconic_plain_' + p, { type: 'minecraft:smithing_transform',
+        template: it('minecraft:paper'), base: it(rune), addition: it('minecraft:paper'), result: { id: plain, count: 1 } })
+      AOC.expect('T6', 2, [plain]) // the mod's crafting recipe and the paper step back
+      AOC.expect('T6', 0, [rune]) // only the forge ritual makes it, and rituals are not recipes
+    })
+  })
+
   // Desert Prowler (Hazen Hexerei): Gunslinger T2. An iron piece and brass instead of a diamond piece and gold.
   AOC.recipes('armory: desert prowler', ['hazens_archaic_hexerei_armaments', 'create'], e => {
     let H = 'hazens_archaic_hexerei_armaments:'
