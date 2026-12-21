@@ -1097,6 +1097,10 @@ file = "config/ftbquests/quests/chapters/the_end.snbt"
 hash = "9a51a183d02e97442ecb2457c71f20f444c8a7476af1d11850ebdf6fed5e5080"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/the_long_hunt.snbt"
+hash = "f6a05190237ea65f3159edf1c7a1411be3c3946597e29049b669f4f9e5471427"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/trains.snbt"
 hash = "d7ab23217a3e6be71c589c1170f71fd46d4306ecebc381854d061f400a11d9f3"
 
@@ -1114,7 +1118,7 @@ hash = "6b47478d923be2262f3332b5e41d64911b0241e4edbcac5d5613b6f3f1fc6664"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "763cd31ea8c72991a22e7467e84e45649e41e8a52fcc98b8bc18d1208d0ab370"
+hash = "7b9f79a83d378207a38e6d42f5097fb72bfc138c868ad9baa188161a36b171cc"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
@@ -9483,6 +9487,78 @@ hash = "07edde741f468a950cd3c1e2ed3d7c23725b99db92e17b5debf57e0f9dba8f7b"
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/logo_icon.png"
 hash = "33d9904b374948cd61126900e1aac3bc60716adf6bce3f014bb2e9be5f443715"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_0.png"
+hash = "d3d453a0bf2cb991a73114f4a1903defb51f409182d57561bda6a4c998d2716e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_1.png"
+hash = "3b4e4449a396ef5580b68ce8cfee4123e6f80fa38add6887a65819436c6ec67f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_10.png"
+hash = "dcbedf96182f1b6db1e712479843fc3f2e9174d59ce81610a5b3fd1c4243c48c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_11.png"
+hash = "d0c7d2eb2eaa4bb8301549a20261290ea7ad260e03d2e131f56f2c4d9d16df41"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_12.png"
+hash = "53a23d6b348bdc9bf87be975f0bac8aed00fb85845fe41fb024f90f128ad30a9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_13.png"
+hash = "67274f9b0c8fc1eba648aebe0f4f2f06e57c93112b0bad285e2e6aa22aba502a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_14.png"
+hash = "7885ea30c433512692824296d0d254f93d5afaaeef8fd38148691fa943b658e9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_15.png"
+hash = "0d1025fc01cef7657e55ec28036652ca15b79a8f11ab5c49a93817822ba5f0b1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_16.png"
+hash = "657c125b328a3693ea2be6afe32df08b8d06e9122a5389c59b12f29a11842814"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_2.png"
+hash = "1e64195735428c8705a479a24241aec8f62426b0ee90cd65300506164757c693"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_3.png"
+hash = "e5663a239f691b099581adde274f99f85d3b09e93b80b3548ccfdc5b5a07476a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_4.png"
+hash = "9ec2a4dabc22c7c6277f605e2066c63a56bc4754e83fa9533eeef88c5ec3a28a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_5.png"
+hash = "ff3a186a379439c871537bd074fc95c7dd1d6620bdb92eedde5540142db68a41"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_6.png"
+hash = "76851921eb878a4621cf480846d9299098005f07d3728d400b972cacf87a9aba"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_7.png"
+hash = "107748e7d33711f1c695f60fd9d50f3f34fb31c4bf489058f94642430c198d61"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_8.png"
+hash = "7362206fbd06e333061837fefbadf15a22a65f8a02f9caa2e0fdf1078628446b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_9.png"
+hash = "4bf56bbdded73327b83a92d74b8dbfb82deef1f119fb32a33b30b7aeeeefca2a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/note.png"
+hash = "051ce8aa40bf316031c7c008f3549d30b5f73e326d5dc5fd582a7e4eeff6919a"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/modular_bees_end.png"

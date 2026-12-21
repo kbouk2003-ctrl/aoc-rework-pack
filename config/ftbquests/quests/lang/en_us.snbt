@@ -12851,4 +12851,3574 @@
 	quest.47E259F59C34B9BE.title: "Recover a Liquid"
 	quest.47E259F59C34B9BE.quest_subtitle: "Obtain Item Drain"
 	quest.47E259F59C34B9BE.quest_desc: ["Place a filled honey bottle on the drain. Pipe recovered honey into a tank and collect the returned glass separately."]
+	chapter.5A1711E000000000.title: " &6The Long Hunt"
+	image.5A1711E000000075.title: "&cLost & Found\n&rA torn corner shows a collar, three little\npaw prints and a note in a child's hand.\nThe name has been rubbed away.\n&7The lady at the tollgate swears she has seen\n&7that cat die eight times."
+	image.5A1711E000000076.title: "&bOne plus one\n&rA beggar has scratched a little equation\ninto the stone. Every coin here casts two\nshadows.\n&7Someone has already tried to spend the\n&7shadows."
+	image.5A1711E000000077.title: "&cThe first offering\n&rAbel's little fire burns straight up.\nCain's smoke crawls along the ground and\ndisappears beneath the floor.\n&7Follow the smoke. There's a hollow sound\n&7behind the stone."
+	image.5A1711E000000078.title: "&bThe ram\n&rA length of rope, a knife and a ram caught\nin the bushes. The child has drawn himself\nrunning home.\n&7The knife was left on the hill."
+	image.5A1711E000000079.title: "&6Royal Knight\n&7Royal Variations\n&bRoyal Zombie"
+	image.5A1711E00000007A.title: "&6Elder Guardian\n&7Hazen N Stuff\n&bElder Guardian"
+	image.5A1711E00000007B.title: "&6Witch (Plain Hat)\n&7Hexerei\n&bWitch Woods"
+	image.5A1711E00000007C.title: "&6Wizard\n&7Iron's Spells 'n Spellbooks\n&bWanderer"
+	image.5A1711E00000007D.title: "&6Old Knight\n&7Fantasy Armor\n&bThe Bell Tower"
+	image.5A1711E00000007E.title: "&6Bounty Hunter\n&7Hazen N Stuff\n&bFlintlock"
+	image.5A1711E00000007F.title: "&cJacob's ladder\n&rA ladder disappears into the clouds above\nSkyreach. Something bright descends one rung\nat a time.\n&7The lower rungs smell of lightning."
+	image.5A1711E000000080.title: "&bThe dove\n&rA white feather, an olive leaf and a damp\npiece of sky. Somebody has counted forty\ndays on the wall.\n&7The last tally is dry."
+	image.5A1711E000000081.title: "&cNine lives\n&rThere are nine knots in a string around an\nempty collar. Eight have come loose.\n&7A blue fly waits by the ninth."
+	image.5A1711E000000082.title: "&bCricket's keepsake\n&rA chewed ball has rolled under the\nincubator. It is much heavier than it looks.\n&7One very large paw print dents the brass."
+	image.5A1711E000000083.title: "&6Wind Worshipper\n&7Fantasy Armor\n&bSkyreach"
+	image.5A1711E000000084.title: "&6Sunset Wings\n&7Fantasy Armor\n&bSkyhold"
+	image.5A1711E000000085.title: "&6Night's Cavalry\n&7Tarnished Legacy\n&bThe Tarnished"
+	image.5A1711E000000086.title: "&6Dawncrest\n&7Fantasy Armor\n&bLorekeeper"
+	image.5A1711E000000087.title: "&6Witch (Mushroom Hat)\n&7Hexerei\n&bMixing Pot"
+	image.5A1711E000000088.title: "&6Ferricore\n&7Just Dire Things\n&bGoo Armor"
+	image.5A1711E000000089.title: "&cA price in red\n&rA narrow door opens onto an empty room. Two\nhearts are scratched beneath a smoking seal.\n&7A sign reads 'Take it now. Pay forever.'"
+	image.5A1711E00000008A.title: "&bA gift in white\n&rAcross the hall, a white heart floats in a\nring of fire. Nothing is written on the\nprice tag.\n&7The door appeared when you walked past the\n&7red one."
+	image.5A1711E00000008B.title: "&cThirty pieces\n&rJudas left the silver in a heap. Each piece\nhas a tiny face on the wrong side.\n&7An empty purse would have been lighter."
+	image.5A1711E00000008C.title: "&bThe wafer\n&rHalf of a broken wafer lies on a clean\ncloth. Somebody has drawn a great axe beside\na very small wound.\n&7The other half is still warm."
+	image.5A1711E00000008D.title: "&6Ornstein\n&7Fantasy Armor\n&bMedal Hunt"
+	image.5A1711E00000008E.title: "&6Mycelium Guardian\n&7Hazen N Stuff\n&bGloom Garden"
+	image.5A1711E00000008F.title: "&6Seraph\n&7Hazen N Stuff\n&bValkyrie Queen"
+	image.5A1711E000000090.title: "&6Tree Sentinel\n&7Tarnished Legacy\n&bTree Sentinel"
+	image.5A1711E000000091.title: "&6Dark Ritual Templar with Some Woman's Hair\n&7Hazen N Stuff\n&bBlood Tithe"
+	image.5A1711E000000092.title: "&6Forgotten Trace\n&7Fantasy Armor\n&bForgotten Guardian"
+	image.5A1711E000000093.title: "&cThe left half\n&rA brass bow lies beneath the shattered wing\nof a statue. The teeth are missing.\n&7Somewhere below, a very large lock turns\n&7halfway."
+	image.5A1711E000000094.title: "&bThe right half\n&rA broken shaft rests in a stone hand. The\nbow has snapped off.\n&7Hold the two drawings together and the\n&7outline of a door appears."
+	image.5A1711E000000095.title: "&cLazarus\n&rThe burial cloth lies neatly folded by an\nopen tomb. A single red heart beats in the\ndust.\n&7Someone has scratched out the first name on\n&7the death roll."
+	image.5A1711E000000096.title: "&bThe fourth rider\n&rA pale horseshoe hangs above a little\nscythe. Three older prints lead into the\nash.\n&7The tracks stop. The flies keep going."
+	image.5A1711E000000097.title: "&6Dead Gladiator\n&7Fantasy Armor\n&bOminous Trial"
+	image.5A1711E000000098.title: "&6Blazegold\n&7Just Dire Things\n&bBlazegold"
+	image.5A1711E000000099.title: "&6Cursium\n&7L_Ender's Cataclysm\n&bMaledictus"
+	image.5A1711E00000009A.title: "&6Blaidd's\n&7Tarnished Legacy\n&bBlaidd & Malenia"
+	image.5A1711E00000009B.title: "&6Pyromancer\n&7Iron's Spells 'n Spellbooks\n&bFire Scroll"
+	image.5A1711E00000009C.title: "&6Celestigem\n&7Just Dire Things\n&bHunter's Bow"
+	image.5A1711E00000009D.title: "&cUnder the knife\n&rA kitchen knife is pinned to the chapel\nwall. The point always turns toward the\nnearest monster.\n&7A child has written 'don't tell her'\n&7underneath."
+	image.5A1711E00000009E.title: "&bThe book\n&rThe old book falls open to the same page\nevery time. There are wings in the margins\nand a single enormous foot.\n&7The word 'Mother' has been underlined\n&7twice."
+	image.5A1711E00000009F.title: "&cThe missing page\n&rA black page has slipped out of the book. A\nwhite cross hangs upside down in the margin.\n&7No ink remains in the bottle."
+	image.5A1711E0000000A0.title: "&bThe seventh seal\n&rSeven seals hold a narrow scroll shut. The\nfirst six have split. The last is humming.\n&7Something tiny rides in circles around the\n&7wax."
+	image.5A1711E0000000A1.title: "&6Alchemist\n&7Eternal Starlight\n&bThe Gatekeeper"
+	image.5A1711E0000000A2.title: "&6Ascended One Robes\n&7Discerning The Eldritch\n&bMaelis' Tower"
+	image.5A1711E0000000A3.title: "&6Ascended One with Crimson Stag Antlers\n&7Discerning The Eldritch\n&bWarlock"
+	image.5A1711E0000000A4.title: "&6Starlit Diamond\n&7Eternal Starlight\n&bEmpty Blade"
+	image.5A1711E0000000A5.title: "&6Spectral Spelunker\n&7Hazen N Stuff\n&bThe Otherside"
+	image.5A1711E0000000A6.title: "&6Abyssal Warlock Robes\n&7Cataclysm: Spellbooks\n&bThe Leviathan"
+	image.5A1711E0000000A7.title: "&cThe photograph\n&rA little white photograph shows a house with\na bright attic. There's a chest in the\nupstairs window.\n&7Someone drew a halo above the roof."
+	image.5A1711E0000000A8.title: "&bThe negative\n&rThe same house, printed in reverse. The\nattic has vanished. A trapdoor stands open\nin the cellar.\n&7A horned shadow is reaching for the latch."
+	image.5A1711E0000000A9.title: "&cThe Lamb\n&rA horned skull lies in a room without light.\nSomething has drawn a second set of bones\nwalking away from it.\n&7The brass key fits a door in the dark."
+	image.5A1711E0000000AA.title: "&bThe last chest\n&rThe lid creaks. There's a crumpled drawing\ninside, a single tear, and a patch of\nsunlight.\n&7In the drawing, the front door is open."
+	image.5A1711E0000000AB.title: "&6Pharaoh Sacred Armor\n&7Cataclysm: Spellbooks\n&bCursed Pyramid"
+	image.5A1711E0000000AC.title: "&6Desert Prowler\n&7Hazen's Archaic Hexerei Armaments\n&bDesert Necklace"
+	image.5A1711E0000000AD.title: "&6Eclipse Alloy\n&7Just Dire Things\n&bEclipse Alloy"
+	image.5A1711E0000000AE.title: "&6Bone Reptile\n&7L_Ender's Cataclysm\n&bAncient Remnant"
+	image.5A1711E0000000AF.title: "&6Redeemer\n&7Fantasy Armor\n&bFive Sins"
+	image.5A1711E0000000B0.title: "&6Radahn's\n&7Tarnished Legacy\n&bRadahn & Maliketh"
+	image.5A1711E0000000B1.title: "&6Tyros\n&7Hazen N Stuff\n&bTyros"
+	image.5A1711E0000000B2.title: "&6Ignitium\n&7L_Ender's Cataclysm\n&bIgnis"
+	quest.5A1711E0000003E8.title: "&6Haven Outpost"
+	quest.5A1711E0000003E8.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E0000003E8.quest_desc: [
+		"&6The Long Hunt"
+		"Bring a stone sword. Follow the gold trail down or take a pale fork. One incoming path opens a room. Rejoin the trail at the next shrine."
+		"Drag the map upward to descend. Hover the drawings and click an armor alcove to visit its room. Find six cracked stones for a final secret."
+		"&bArmor to look for"
+		" • Hero"
+		"&6Field journal &7(related quests)"
+		"&eMain Progression&r  /  Adventure Kit, Adventurer, Field Guide"
+		"&ePlaystyles and Classes&r  /  Skill Trees, Choose a Path, Page Complete"
+		"&eAdventurer Overview&r  /  Haven"
+	]
+	quest.5A1711E0000003E9.title: "&bFortified Village"
+	quest.5A1711E0000003E9.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E0000003E9.quest_desc: [
+		"&7Explore until you find one, then add a marker on your map (M) so you can come back."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  A Bigger World, Nature's Compass, Compass, Fortified Village"
+	]
+	quest.5A1711E0000003EA.title: "&6The Field Guide"
+	quest.5A1711E0000003EA.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E0000003EA.quest_desc: [
+		"&7Craft a book and a spyglass together."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Up Close"
+		"&eCollections&r  /  Your Field Guide, Field Guide, Naturalist"
+	]
+	quest.5A1711E0000003EB.title: "&bAngler's Cache"
+	quest.5A1711E0000003EB.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E0000003EB.quest_desc: [
+		"&7You can start on day one and come back in every tier."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Gone Fishing, A Fishing Rod, Your First Catch"
+	]
+	quest.5A1711E0000003EC.title: "&bTrail Markers"
+	quest.5A1711E0000003EC.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E0000003EC.quest_desc: [
+		"&7This world is meant to be crossed, not skipped."
+		"&6Field journal &7(related quests)"
+		"&eTransportation&r  /  How Travel Works, Mark Everything"
+	]
+	quest.5A1711E0000003ED.title: "&6First Pack"
+	quest.5A1711E0000003ED.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E0000003ED.quest_desc: [
+		"&7Craft a backpack. Sneak-right-click to place it, use the backpack key to open it while wearing it."
+		"&6Field journal &7(related quests)"
+		"&eStorage & Comfort&r  /  Backpack"
+		"&eMain Progression&r  /  Backpack"
+	]
+	quest.5A1711E0000003EE.title: "&bCoin Purse"
+	quest.5A1711E0000003EE.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E0000003EE.quest_desc: [
+		"&7Sell what you have too much of. Buy what you do not want to make."
+		"&6Field journal &7(related quests)"
+		"&eTrade and Shops&r  /  Money, Spur, Villagers Pay in Coins, Your First Income"
+	]
+	quest.5A1711E0000003EF.title: "&bTrail Kitchen"
+	quest.5A1711E0000003EF.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E0000003EF.quest_desc: [
+		"&7Put food in a wok, stir it, plate it, and set the plate on a table. Good dishes fill you for longer and give buffs."
+		"&6Field journal &7(related quests)"
+		"&eFood and Drink&r  /  A Kitchen by Hand, Stove, Kitchen Knife, Chopping Board"
+	]
+	quest.5A1711E0000003F0.title: "&bMarket Day"
+	quest.5A1711E0000003F0.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E0000003F0.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Pocket change — Trade with two villagers in the same village."
+		"Only the essentials — Buy food, arrows and a light source with a budget of six emeralds."
+	]
+	quest.5A1711E0000003F1.title: "&bWildflower Trail"
+	quest.5A1711E0000003F1.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E0000003F1.quest_desc: [
+		"&7This world has many garden flowers: lupines, foxgloves, hydrangeas and more."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Plants, Wildflower Walk, Mechanical Insolator, Compost, Finished: Plants"
+	]
+	quest.5A1711E0000003F2.title: "&6Old Manor"
+	quest.5A1711E0000003F2.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E0000003F2.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Open the study — Reach the manor library and take a book back to Haven."
+		"Quiet exit — Leave through the front door without breaking a wall."
+		"&7Explore until you find one, then add a marker on your map (M) so you can come back."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Old Manor"
+	]
+	quest.5A1711E0000003F3.title: "&bAffix Gear"
+	quest.5A1711E0000003F3.quest_subtitle: "Haven  /  Armory"
+	quest.5A1711E0000003F3.quest_desc: [
+		"&7Apotheosis gives some weapons, armor and tools extra powers called affixes."
+		"&bArmor to look for"
+		" • Hero"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Gear That Matters, Where to Look"
+	]
+	quest.5A1711E0000003F4.title: "&bCanyon Rim"
+	quest.5A1711E0000003F4.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E0000003F4.quest_desc: [
+		"&7Use a Nature's Compass set to this biome to find it."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Bryce Canyon, Amethyst Canyon"
+	]
+	quest.5A1711E0000003F5.title: "&bWoodland"
+	quest.5A1711E0000003F5.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E0000003F5.quest_desc: [
+		"&7Find and look at: bear, deer, boar, hedgehog."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Forest Walk, Woodland"
+	]
+	quest.5A1711E0000003F6.title: "&6The First Lens"
+	quest.5A1711E0000003F6.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E0000003F6.quest_desc: [
+		"&71. Hold a spyglass and zoom in on an animal, plant or block."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  First Entry, Lens"
+	]
+	quest.5A1711E0000003F7.title: "&bBait Pouch"
+	quest.5A1711E0000003F7.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E0000003F7.quest_desc: [
+		"&7Put 4 leather around one fish."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Fish Satchel, Bait"
+	]
+	quest.5A1711E0000003F8.title: "&bRice Paddy"
+	quest.5A1711E0000003F8.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E0000003F8.quest_desc: [
+		"&7Use a hoe on dirt that is under water, then plant the rice."
+		"&6Field journal &7(related quests)"
+		"&eFood and Drink&r  /  Rice Paddy, Orchard"
+	]
+	quest.5A1711E0000003F9.title: "&bLavender"
+	quest.5A1711E0000003F9.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E0000003F9.quest_desc: [
+		"&7Use a Nature's Compass set to this biome to find it."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Lavender Forest, Moonlight Grove"
+	]
+	quest.5A1711E0000003FA.title: "&6Saddle Up"
+	quest.5A1711E0000003FA.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E0000003FA.quest_desc: [
+		"&7Right-click a horse with an empty hand until it stops throwing you off. Then open its inventory and add the saddle."
+		"&6Field journal &7(related quests)"
+		"&eTransportation&r  /  Saddle Up"
+	]
+	quest.5A1711E0000003FB.title: "&cSavanna"
+	quest.5A1711E0000003FB.quest_subtitle: "Haven  /  Encounter"
+	quest.5A1711E0000003FB.quest_desc: [
+		"&7Find and look at: lion, elephant, giraffe, zebra."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Savanna Safari, Deep Jungle, Swamp Things"
+	]
+	quest.5A1711E0000003FC.title: "&bSunken Crate"
+	quest.5A1711E0000003FC.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E0000003FC.quest_desc: [
+		"&7Lucky Bait: 8 bait around a rabbit foot. It makes 16 and adds 2 luck."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Lucky or Magnetic, A Crate!"
+	]
+	quest.5A1711E0000003FD.title: "&6The Tollgate"
+	quest.5A1711E0000003FD.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E0000003FD.quest_desc: [
+		"&eField challenge &7(optional)"
+		"A coin for the ferryman — Bring a compass and one coin from a villager trade to the river crossing."
+		"&dMarks on the wall"
+		"&eLost & Found&r  /  A torn corner shows a collar, three little paw prints and a note in a child's hand. The name has been rubbed away. The lady at the tollgate swears she has seen that cat die eight times."
+		"&eOne plus one&r  /  A beggar has scratched a little equation into the stone. Every coin here casts two shadows. Someone has already tried to spend the shadows."
+	]
+	quest.5A1711E0000003FE.title: "&bWitch Woods"
+	quest.5A1711E0000003FE.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E0000003FE.quest_desc: [
+		"&7Hexerei is a slow, cozy magic mod. The usual path is:"
+		"&bArmor to look for"
+		" • Witch (Plain Hat)"
+		"&6Field journal &7(related quests)"
+		"&eHexerei&r  /  The Witching World, Dowsing Rod, Witch Woods"
+	]
+	quest.5A1711E0000003FF.title: "&6Forest Herbs"
+	quest.5A1711E0000003FF.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E0000003FF.quest_desc: [
+		"&7Harvest a fully grown plant by right-clicking it, like a sweet berry bush."
+		"&6Field journal &7(related quests)"
+		"&eHexerei&r  /  Witch's Herbs, Roots and Leaves, Sage Seeds, Sage Harvest"
+	]
+	quest.5A1711E000000400.title: "&bRope & Nail"
+	quest.5A1711E000000400.quest_subtitle: "Haven  /  Armory"
+	quest.5A1711E000000400.quest_desc: [
+		"&7A sleeping bag skips the night without setting your spawn. A hammock skips the day."
+		"&6Field journal &7(related quests)"
+		"&eStorage & Comfort&r  /  Creature Comforts, Rope and Nail"
+	]
+	quest.5A1711E000000401.title: "&bWanderer"
+	quest.5A1711E000000401.quest_subtitle: "Haven  /  Armory"
+	quest.5A1711E000000401.quest_desc: [
+		"&71. Get Arcane Essence from magic loot and wizards."
+		"&bArmor to look for"
+		" • Wizard"
+		"&6Field journal &7(related quests)"
+		"&eWizardry and Spells&r  /  Wizard in Training, Arcane Essence, Wandering Magician Robes"
+	]
+	quest.5A1711E000000402.title: "&6The Journal"
+	quest.5A1711E000000402.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E000000402.quest_desc: [
+		"&7It is called the Chronicle of Shadows. Search for it in the item list on the right of your inventory."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Chronicle"
+	]
+	quest.5A1711E000000403.title: "&bCamp Supper"
+	quest.5A1711E000000403.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E000000403.quest_desc: [
+		"&7Light it with flint and steel."
+		"&6Field journal &7(related quests)"
+		"&eFood and Drink&r  /  The Grill, Eat It Hot, Mix a Seasoning, Pickle Jar"
+	]
+	quest.5A1711E000000404.title: "&bRiverboat"
+	quest.5A1711E000000404.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E000000404.quest_desc: [
+		"&7Five planks in a U shape. Rivers and frozen lakes are free roads. A boat on ice is very fast."
+		"&6Field journal &7(related quests)"
+		"&eTransportation&r  /  Boat"
+	]
+	quest.5A1711E000000405.title: "&bFirst Relic"
+	quest.5A1711E000000405.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E000000405.quest_desc: [
+		"&7Explore structures and open loot chests. Every find here makes your character stronger."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Treasure Hunting, Your First Relic, Relic Experience, Collector"
+	]
+	quest.5A1711E000000406.title: "&cThe Bell Tower"
+	quest.5A1711E000000406.quest_subtitle: "Haven  /  Encounter"
+	quest.5A1711E000000406.quest_desc: [
+		"&eField challenge &7(optional)"
+		"The evening watch — Ring a village bell at dusk and defeat three undead before dawn."
+		"Still standing — Finish the watch without sleeping or using a healing potion."
+		"&bArmor to look for"
+		" • Old Knight"
+	]
+	quest.5A1711E000000407.title: "&6Royal Zombie"
+	quest.5A1711E000000407.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E000000407.quest_desc: [
+		"&7A zombie king in heavy armor. Use a shield and hit him after he swings."
+		"&bArmor to look for"
+		" • Royal Knight"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Royal Zombie"
+	]
+	quest.5A1711E000000408.title: "&bKoi Pond"
+	quest.5A1711E000000408.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E000000408.quest_desc: [
+		"&eField challenge &7(optional)"
+		"A fish out of water — Carry a live fish in a bucket between two different biomes."
+		"Back in the pond — Release it into a pond you dug beside your camp."
+		"&7Find and look at: koi fish, sea bunny, dumbo octopus."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Koi Pond, Freshwater"
+	]
+	quest.5A1711E000000409.title: "&bTidal Pools"
+	quest.5A1711E000000409.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E000000409.quest_desc: [
+		"&7Find and look at: great white shark, ray, crab, anglerfish."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Naturalist Seas, Tiny Things"
+	]
+	quest.5A1711E00000040A.title: "&dThe Lost Penny"
+	quest.5A1711E00000040A.quest_subtitle: "Haven  /  Hidden passage"
+	quest.5A1711E00000040A.quest_desc: [
+		"&dA scrap of the missing page"
+		"There is one marked stone in each region. Find all six to unlock the chipped die beside the epilogue."
+		"&eField challenge &7(optional)"
+		"A penny beneath the floor — Trade for an emerald, then leave a single gold nugget in a barrel below Haven."
+	]
+	quest.5A1711E00000040B.title: "&bSpare Key"
+	quest.5A1711E00000040B.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E00000040B.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Check the cellar — Open two different loot chests below the surface."
+		"Finders keepers — Bring back an uncrafted name tag from a chest."
+		"&bArmor to look for"
+		" • Thief"
+	]
+	quest.5A1711E00000040C.title: "&6Graveyard"
+	quest.5A1711E00000040C.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E00000040C.quest_desc: [
+		"&7Explore until you find one, then add a marker on your map (M) so you can come back."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Graveyard"
+	]
+	quest.5A1711E00000040D.title: "&bBirds of Haven"
+	quest.5A1711E00000040D.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E00000040D.quest_desc: [
+		"&7Sea and beach: seagull, pelican, albatross, puffin."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Birds, Finished: Birds"
+	]
+	quest.5A1711E00000040E.title: "&bFeather Mantle"
+	quest.5A1711E00000040E.quest_subtitle: "Haven  /  Armory"
+	quest.5A1711E00000040E.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Light traveler — Cross three biomes wearing leather boots and no metal armor."
+		"Birdwatch — Scan three different birds on the trip."
+		"&7Find and look at: peacock, swan, pelican, puffin."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Hybrid Birds"
+	]
+	quest.5A1711E00000040F.title: "&bFlintlock"
+	quest.5A1711E00000040F.quest_subtitle: "Haven  /  Armory"
+	quest.5A1711E00000040F.quest_desc: [
+		"&7Make blackpowder and simple mechanical parts."
+		"&bArmor to look for"
+		" • Bounty Hunter"
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Iron's Arms 'n Artifice"
+	]
+	quest.5A1711E000000410.title: "&bFire Tower"
+	quest.5A1711E000000410.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E000000410.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Signal fire — Place a lit campfire at the top of a lookout."
+		"Two lights — Build another signal fire in sight of the first."
+		"&7Explore until you find one, then add a marker on your map (M) so you can come back."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Fire Tower"
+	]
+	quest.5A1711E000000411.title: "&6Mage Tower"
+	quest.5A1711E000000411.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E000000411.quest_desc: [
+		"&7Explore until you find one, then add a marker on your map (M) so you can come back."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Mage Tower"
+	]
+	quest.5A1711E000000412.title: "&bThe Old Spire"
+	quest.5A1711E000000412.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E000000412.quest_desc: [
+		"&eField challenge &7(optional)"
+		"High ground — Climb to the spire roof without building an outside pillar."
+		"Long sight — Use the spyglass from the roof to spot another structure."
+		"&7Explore until you find one, then add a marker on your map (M) so you can come back."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Spire"
+	]
+	quest.5A1711E000000413.title: "&bHidden Groves"
+	quest.5A1711E000000413.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E000000413.quest_desc: [
+		"&7Finish all 6, then meet the task below to collect your reward."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Finished: Bugs, Finished: Animals, Section Complete, Desert Dwellers"
+	]
+	quest.5A1711E000000414.title: "&bBug Hunt"
+	quest.5A1711E000000414.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E000000414.quest_desc: [
+		"&7Look close to the ground, under leaves and on flowers."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Bugs, Butterfly, Ladybug, Stag Beetle, Firefly, Snail, Bug Hunt"
+	]
+	quest.5A1711E000000415.title: "&6The Mirror"
+	quest.5A1711E000000415.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E000000415.quest_desc: [
+		"&7Found in loot chests. Use it to teleport home."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Magic Mirror, Arcane Abilities"
+	]
+	quest.5A1711E000000416.title: "&bCrow Call"
+	quest.5A1711E000000416.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E000000416.quest_desc: [
+		"&7Owls can be tamed and can carry messages. Read more in the Hexerei chapter."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Owl, Befriend a Crow, Woodpecker, Shima Enaga"
+	]
+	quest.5A1711E000000417.title: "&bReef Life"
+	quest.5A1711E000000417.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E000000417.quest_desc: [
+		"&7Find and look at: clownfish, boxfish, damselfish, cuttlefish."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Hybrid Aquatic: Coral Reef, Crab Rave, Jellyfish Bloom"
+	]
+	quest.5A1711E000000418.title: "&6Lantern Watch"
+	quest.5A1711E000000418.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E000000418.quest_desc: [
+		"&eField challenge &7(optional)"
+		"The last light — Leave a lit lantern at the edge of a graveyard and get back to the road by sunrise."
+		"&dMarks on the wall"
+		"&eThe first offering&r  /  Abel's little fire burns straight up. Cain's smoke crawls along the ground and disappears beneath the floor. Follow the smoke. There's a hollow sound behind the stone."
+		"&eThe ram&r  /  A length of rope, a knife and a ram caught in the bushes. The child has drawn himself running home. The knife was left on the hill."
+	]
+	quest.5A1711E000000419.title: "&cWoodland Tracks"
+	quest.5A1711E000000419.quest_subtitle: "Haven  /  Encounter"
+	quest.5A1711E000000419.quest_desc: [
+		"&7Most animals follow the food they like. Check the page in your Field Guide."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Animals, Deer, Hedgehog, Little Critters, Critters  & Companions"
+	]
+	quest.5A1711E00000041A.title: "&bOdd Friends"
+	quest.5A1711E00000041A.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E00000041A.quest_desc: [
+		"&7More like a raccoon than a panda."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Red Panda, Capybara, Odd Friends"
+	]
+	quest.5A1711E00000041B.title: "&6Marsh Birds"
+	quest.5A1711E00000041B.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E00000041B.quest_desc: [
+		"&7While you are there, look for pelicans on beaches and albatrosses over deep ocean."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Seagull, Puffin, Swan, Sea Birds"
+	]
+	quest.5A1711E00000041C.title: "&bShallows"
+	quest.5A1711E00000041C.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E00000041C.quest_desc: [
+		"&7Find and look at: arapaima, guppy, freshwater shark."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Fintastic, Aquarium Fish, Shallows"
+	]
+	quest.5A1711E00000041D.title: "&bBestiary"
+	quest.5A1711E00000041D.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E00000041D.quest_desc: [
+		"&7Find and look at: beaver, chameleon, kiwi bird, emperor penguin."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Clutter: Bestiary, Odd Ones Out, Ribbits, Apple Cows, Mutated Items"
+	]
+	quest.5A1711E00000041E.title: "&bThe Hat Rack"
+	quest.5A1711E00000041E.quest_subtitle: "Haven  /  Armory"
+	quest.5A1711E00000041E.quest_desc: [
+		"&7Needs clockwork components. A fast, accurate rifle."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Tick Tock, Gunslinger Hats"
+	]
+	quest.5A1711E00000041F.title: "&6Brass Whistle"
+	quest.5A1711E00000041F.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E00000041F.quest_desc: [
+		"&7Crafting table, like a fishing rod: bamboo and string."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Capture Net, Whistle"
+	]
+	quest.5A1711E000000420.title: "&bPeacocks"
+	quest.5A1711E000000420.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E000000420.quest_desc: [
+		"&7A good bird for a garden at home. Try breeding two."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Peacock, Kiwi, Barnyard Birds"
+	]
+	quest.5A1711E000000421.title: "&bFirst Grimoire"
+	quest.5A1711E000000421.quest_subtitle: "Haven  /  Armory"
+	quest.5A1711E000000421.quest_desc: [
+		"&7Crafting table, diagonal line from bottom left to top right: iron ingot, wooden shovel, Arcane Essence."
+		"&6Field journal &7(related quests)"
+		"&eWizardry and Spells&r  /  Graybeard Staff, Inscription Table, Copper Spell Book"
+		"&eArcane Overview&r  /  Your First Spell Book"
+	]
+	quest.5A1711E000000422.title: "&bField Repairs"
+	quest.5A1711E000000422.quest_subtitle: "Haven  /  Armory"
+	quest.5A1711E000000422.quest_desc: [
+		"&7Put planks in two opposite corners of a 2 by 2 square and sticks in the other two."
+		"&6Field journal &7(related quests)"
+		"&eForge and Temper&r  /  Pattern, Part Casts, Forge Table, Forge Key, Your First Pickaxe"
+	]
+	quest.5A1711E000000423.title: "&6Ruin Raider"
+	quest.5A1711E000000423.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E000000423.quest_desc: [
+		"&7Gateways are rare stone portals in many biomes. Step through one."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Ancient Gateway, Ruin Raider"
+	]
+	quest.5A1711E000000424.title: "&bA Full Table"
+	quest.5A1711E000000424.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E000000424.quest_desc: [
+		"&7Everlasting Beef and Eternal Steak never run out."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Adventurous Eater, Flintlock"
+		"&eFood and Drink&r  /  Jam and Cake"
+	]
+	quest.5A1711E000000425.title: "&bLoot Cache"
+	quest.5A1711E000000425.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E000000425.quest_desc: [
+		"&7Open any structure chest. Everyone gets their own copy of the loot."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Loot for Everyone"
+		"&eArmory and Relics&r  /  Curio Cabinet"
+	]
+	quest.5A1711E000000426.title: "&6Sidearms"
+	quest.5A1711E000000426.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E000000426.quest_desc: [
+		"&7Each gun plays differently. JEI shows all seven."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Gun Modifiers, The Arsenal"
+	]
+	quest.5A1711E000000427.title: "&bIron Binding"
+	quest.5A1711E000000427.quest_subtitle: "Haven  /  Armory"
+	quest.5A1711E000000427.quest_desc: [
+		"&7Crafting table: three chains down the left side, paper in the two middle spots, leather in the other four."
+		"&6Field journal &7(related quests)"
+		"&eWizardry and Spells&r  /  Iron Spell Book, Magic Ink"
+	]
+	quest.5A1711E000000428.title: "&bFirst Haul"
+	quest.5A1711E000000428.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E000000428.quest_desc: [
+		"&7Craft a spyglass: one amethyst shard above two copper ingots. Amethyst grows in geodes underground."
+		"&6Field journal &7(related quests)"
+		"&eMain Progression&r  /  First Discovery, First Special Find"
+	]
+	quest.5A1711E000000429.title: "&bMonument Steps"
+	quest.5A1711E000000429.quest_subtitle: "Haven  /  Explore"
+	quest.5A1711E000000429.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Soundings — Reach the entrance of an ocean monument with milk and a water breathing potion."
+		"One dive — Collect eight prismarine shards without surfacing."
+		"&7Find and look at: hammerhead shark, bull shark, great white shark."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Shark Week, The Abyss"
+	]
+	quest.5A1711E00000042A.title: "&cChest Slayer"
+	quest.5A1711E00000042A.quest_subtitle: "Haven  /  Encounter"
+	quest.5A1711E00000042A.quest_desc: [
+		"&7A chest that attacks when opened. Defeat it for an artifact."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Artifacts, Chest Slayer"
+	]
+	quest.5A1711E00000042B.title: "&6Evoker Fort"
+	quest.5A1711E00000042B.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E00000042B.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Scout the fort — Enter an Evoker Fort and clear three defenders."
+		"Hold the stairs — Defeat a spellcaster with a melee weapon before leaving."
+	]
+	quest.5A1711E00000042C.title: "&bThe Red Door"
+	quest.5A1711E00000042C.quest_subtitle: "Haven  /  Treasure"
+	quest.5A1711E00000042C.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Pay in red — Take a poppy and a redstone torch to a graveyard at night."
+		"Leave a light — Light the gate and walk home before sunrise."
+		"&bArmor to look for"
+		" • Ascended One with Crimson Stag Antlers"
+	]
+	quest.5A1711E00000042D.title: "&6The Archevoker"
+	quest.5A1711E00000042D.quest_subtitle: "Haven  /  Gold trail"
+	quest.5A1711E00000042D.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Silence the hall — Defeat the Archevoker before leaving the fort. Use the stairs to break line of sight."
+		"&7A wizard with a fort full of illagers. Clear the fort first, then go for him."
+		"&bArmor to look for"
+		" • Archevoker"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Archevoker"
+	]
+	quest.5A1711E00000042E.title: "&cElder Guardian"
+	quest.5A1711E00000042E.quest_subtitle: "Haven  /  Boss"
+	quest.5A1711E00000042E.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Clear water — Defeat all three Elder Guardians at the same monument before claiming its gold."
+		"&7Bring water breathing and a bucket of milk. Its curse makes you dig slowly."
+		"&bArmor to look for"
+		" • Elder Guardian"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Elder Guardian"
+	]
+	quest.5A1711E00000042F.title: "&6Frontier Camp"
+	quest.5A1711E00000042F.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E00000042F.quest_desc: [
+		"&7Higher World Tiers mean better loot and stronger monsters. Only activate one when you are ready."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Frontier"
+	]
+	quest.5A1711E000000430.title: "&bThe Nine Biomes"
+	quest.5A1711E000000430.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E000000430.quest_desc: [
+		"&7Visit the nine biomes in the Field Atlas. Use Nature's Compass to find the ones you missed."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  World Traveler, Finished: Biomes"
+	]
+	quest.5A1711E000000431.title: "&6Skyreach"
+	quest.5A1711E000000431.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E000000431.quest_desc: [
+		"&7Fly above height 500 in the Overworld. You arrive under Skyreach at the same spot, with your ship and everyone on it."
+		"&bArmor to look for"
+		" • Wind Worshipper"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Skyreach"
+		"&eSkyreach&r  /  Skyreach, Arrive in Skyreach"
+	]
+	quest.5A1711E000000432.title: "&bOpen Waters"
+	quest.5A1711E000000432.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E000000432.quest_desc: [
+		"&7Put string in the template slot, your rod in the middle, and the new material last."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  A Better Rod, Out to Sea"
+	]
+	quest.5A1711E000000433.title: "&bRidge Camp"
+	quest.5A1711E000000433.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E000000433.quest_desc: [
+		"&7Combine a backpack with metal ingots to upgrade it in place. It keeps its items."
+		"&6Field journal &7(related quests)"
+		"&eStorage & Comfort&r  /  Bigger Backpacks, Backpack Upgrades"
+	]
+	quest.5A1711E000000434.title: "&bTack & Line"
+	quest.5A1711E000000434.quest_subtitle: "Frontier  /  Armory"
+	quest.5A1711E000000434.quest_desc: [
+		"&7Two string on top, two copper ingots in the middle, two planks at the bottom."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Angling Table, A Better Line, Fish Finder"
+	]
+	quest.5A1711E000000435.title: "&6Aerolite"
+	quest.5A1711E000000435.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E000000435.quest_desc: [
+		"&7Mine aerolite on the sky islands. It always breaks into Aerolite Twigs, even with Silk Touch."
+		"&6Field journal &7(related quests)"
+		"&eSkyreach&r  /  Aerolite, The Void Sea"
+	]
+	quest.5A1711E000000436.title: "&cEmerald Peaks"
+	quest.5A1711E000000436.quest_subtitle: "Frontier  /  Encounter"
+	quest.5A1711E000000436.quest_desc: [
+		"&7Use a Nature's Compass set to this biome to find it."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Desert Oasis, Emerald Peaks"
+	]
+	quest.5A1711E000000437.title: "&bMirage Isles"
+	quest.5A1711E000000437.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E000000437.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Across the narrows — Reach a second island in a boat before nightfall."
+		"Message in a bottle — Carry a written book between the islands and store it beside the landing."
+		"&7Use a Nature's Compass set to this biome to find it."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Mirage Isles"
+	]
+	quest.5A1711E000000438.title: "&6Skyhold"
+	quest.5A1711E000000438.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E000000438.quest_desc: [
+		"&7Finish all 6, then meet the task below to collect your reward."
+		"&bArmor to look for"
+		" • Thunder Prowler"
+		" • Sunset Wings"
+		"&6Field journal &7(related quests)"
+		"&eSkyreach&r  /  Finished: Skyreach, Page Complete"
+	]
+	quest.5A1711E000000439.title: "&bNether Gate"
+	quest.5A1711E000000439.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E000000439.quest_desc: [
+		"&7The frame is 4 wide and 5 tall. You can leave out the corners."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Nether"
+		"&eThe Nether&r  /  Page Complete"
+	]
+	quest.5A1711E00000043A.title: "&bFishing Journal"
+	quest.5A1711E00000043A.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E00000043A.quest_desc: [
+		"&7It lists every fish. A fish you have not caught shows hints: where, how deep, what time and what weather."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Fishing Journal"
+	]
+	quest.5A1711E00000043B.title: "&bSelenite"
+	quest.5A1711E00000043B.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E00000043B.quest_desc: [
+		"&7Good for lamps and bright buildings."
+		"&6Field journal &7(related quests)"
+		"&eSkyreach&r  /  Selenite"
+		"&eHexerei&r  /  Selenite"
+	]
+	quest.5A1711E00000043C.title: "&cFrostfire"
+	quest.5A1711E00000043C.quest_subtitle: "Frontier  /  Encounter"
+	quest.5A1711E00000043C.quest_desc: [
+		"&7Use a Nature's Compass set to this biome to find it."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Underground Jungle, Frostfire Caves"
+	]
+	quest.5A1711E00000043D.title: "&6Wind Reader"
+	quest.5A1711E00000043D.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E00000043D.quest_desc: [
+		"&7Start small in tier 2: a balloon, a burner and a propeller."
+		"&6Field journal &7(related quests)"
+		"&eTransportation&r  /  Your First Airship, Read the Wind, Fly a Kite"
+	]
+	quest.5A1711E00000043E.title: "&bIce Age"
+	quest.5A1711E00000043E.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E00000043E.quest_desc: [
+		"&7Find and look at: mammoth."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Ice Age, Gentle Giant"
+	]
+	quest.5A1711E00000043F.title: "&bMidas Catch"
+	quest.5A1711E00000043F.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E00000043F.quest_desc: [
+		"&7Rod of the Hero: a level 4 Fisherman sells it for 15 bevels (coins). Suncatcher: fish in plains."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Rods You Cannot Craft, Midas Rod"
+	]
+	quest.5A1711E000000440.title: "&bSky Dock"
+	quest.5A1711E000000440.quest_subtitle: "Frontier  /  Armory"
+	quest.5A1711E000000440.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Safe landing — Build a fenced landing with a bed and a chest in Skyreach."
+		"Cloud courier — Bring Aerolite and Selenite home together."
+		"&7Build a harbour your whole team can land at, with light, storage and fuel."
+		"&6Field journal &7(related quests)"
+		"&eSkyreach&r  /  A Base in the Sky"
+	]
+	quest.5A1711E000000441.title: "&bTinted Rock"
+	quest.5A1711E000000441.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E000000441.quest_desc: [
+		"&eField challenge &7(optional)"
+		"A different shade — Recover lapis and redstone from the same cave."
+		"Lucky seam — Bring a diamond back without using Fortune."
+	]
+	quest.5A1711E000000442.title: "&6Above the Clouds"
+	quest.5A1711E000000442.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E000000442.quest_desc: [
+		"&71. Build a Nether portal shape out of glowstone."
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  The Aether, Above the Clouds"
+	]
+	quest.5A1711E000000443.title: "&bThe Tarnished"
+	quest.5A1711E000000443.quest_subtitle: "Frontier  /  Armory"
+	quest.5A1711E000000443.quest_desc: [
+		"&7Every set and weapon here needs a relic. Relics hide in chests of old structures, and Ghasts drop one."
+		"&bArmor to look for"
+		" • Night's Cavalry"
+		" • Ronin's"
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Tarnished Legacy, Your First Relic"
+	]
+	quest.5A1711E000000444.title: "&bCave Fishing"
+	quest.5A1711E000000444.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E000000444.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Below the docks — Catch a fish underground with no sky overhead."
+		"A strange catch — Fish up something inedible before you come back up."
+		"&7Fish in water at height 40 or lower. Below 20 you can get all of these."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Cave Fishing, One in a Million"
+	]
+	quest.5A1711E000000445.title: "&6Wind Shrine"
+	quest.5A1711E000000445.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E000000445.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Land softly — Step off a Skyreach island with a way to land safely. Bring Aerolite back to camp."
+		"&dMarks on the wall"
+		"&eJacob's ladder&r  /  A ladder disappears into the clouds above Skyreach. Something bright descends one rung at a time. The lower rungs smell of lightning."
+		"&eThe dove&r  /  A white feather, an olive leaf and a damp piece of sky. Somebody has counted forty days on the wall. The last tally is dry."
+	]
+	quest.5A1711E000000446.title: "&bMoonfish"
+	quest.5A1711E000000446.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E000000446.quest_desc: [
+		"&7Each one bites only in its own moon phase. The Sun Emblem comes on the day of a full moon."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Fish of the Moon"
+	]
+	quest.5A1711E000000447.title: "&bIce Skates"
+	quest.5A1711E000000447.quest_subtitle: "Frontier  /  Armory"
+	quest.5A1711E000000447.quest_desc: [
+		"&7Crafting table: boots from four leather, with two iron ingots under them."
+		"&6Field journal &7(related quests)"
+		"&eTransportation&r  /  Ice Skates"
+	]
+	quest.5A1711E000000448.title: "&6Glider"
+	quest.5A1711E000000448.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E000000448.quest_desc: [
+		"&7Use it when you fall. Always carry one."
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Phygs and Friends, Cold Parachute"
+	]
+	quest.5A1711E000000449.title: "&bAirfield"
+	quest.5A1711E000000449.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E000000449.quest_desc: [
+		"&7Quick to fly, with almost no room for cargo. Good for scouting."
+		"&6Field journal &7(related quests)"
+		"&eTransportation&r  /  A Plane for One, Biplane, Gyrodyne, Aircrafts!"
+	]
+	quest.5A1711E00000044A.title: "&bBladesmith"
+	quest.5A1711E00000044A.quest_subtitle: "Frontier  /  Armory"
+	quest.5A1711E00000044A.quest_desc: [
+		"&7Sledge Hammer: digs 3 by 3 in stone. Excavator: digs 3 by 3 in dirt and sand."
+		"&6Field journal &7(related quests)"
+		"&eForge and Temper&r  /  Big Tools, A Weapon, Other Blades"
+	]
+	quest.5A1711E00000044B.title: "&6The Altar"
+	quest.5A1711E00000044B.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E00000044B.quest_desc: [
+		"&7Makes torches and is the fuel for the Altar."
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Ambrosium, Zanite"
+	]
+	quest.5A1711E00000044C.title: "&bHaunted Valley"
+	quest.5A1711E00000044C.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E00000044C.quest_desc: [
+		"&7Go to a Soul Sand Valley in the Nether."
+		"&6Field journal &7(related quests)"
+		"&eThe Nether&r  /  The Haunted Valley"
+		"&eCollections&r  /  Nether Newts"
+	]
+	quest.5A1711E00000044D.title: "&bGrapevines"
+	quest.5A1711E00000044D.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E00000044D.quest_desc: [
+		"&7The stem in the middle takes you from a wild vine to a good wine. You can start on the first day."
+		"&6Field journal &7(related quests)"
+		"&eFood and Drink&r  /  The Tavern, Wild Grapevine, Trellis"
+	]
+	quest.5A1711E00000044E.title: "&bHot Cuts"
+	quest.5A1711E00000044E.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E00000044E.quest_desc: [
+		"&7Blazes, ghasts, hoglins, striders and wither skeletons drop special parts when a kitchen knife kills them."
+		"&6Field journal &7(related quests)"
+		"&eFood and Drink&r  /  Nether Cuts, Deepslate Stove"
+	]
+	quest.5A1711E00000044F.title: "&6Incubator"
+	quest.5A1711E00000044F.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E00000044F.quest_desc: [
+		"&7Crafting table: ambrosium torch in the middle, 8 holystone around it."
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Incubator, Moa Egg"
+	]
+	quest.5A1711E000000450.title: "&bRepair Kit"
+	quest.5A1711E000000450.quest_subtitle: "Frontier  /  Armory"
+	quest.5A1711E000000450.quest_desc: [
+		"&7A tool at zero says Broken, but it stays with you."
+		"&6Field journal &7(related quests)"
+		"&eForge and Temper&r  /  Repair and Swap, Modifiers"
+	]
+	quest.5A1711E000000451.title: "&dSix Sides"
+	quest.5A1711E000000451.quest_subtitle: "Frontier  /  Hidden passage"
+	quest.5A1711E000000451.quest_desc: [
+		"&dA scrap of the missing page"
+		"There is one marked stone in each region. Find all six to unlock the chipped die beside the epilogue."
+		"&eField challenge &7(optional)"
+		"A chipped die — Open a dungeon chest carrying exactly six lapis. Leave one piece behind."
+	]
+	quest.5A1711E000000452.title: "&bFossil Cache"
+	quest.5A1711E000000452.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E000000452.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Dry bones — Bring bones, flint and a brush to a dig site."
+		"Bag the sample — Recover a fossil and label its storage barrel with the biome name."
+		"&7Find the fossil cliffs on Stony Shores and use a Brush on a Gravel Matrix. It turns into a Fossil Bed."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Fossil Beds"
+	]
+	quest.5A1711E000000453.title: "&cBlack Ice"
+	quest.5A1711E000000453.quest_subtitle: "Frontier  /  Encounter"
+	quest.5A1711E000000453.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Cold feet — Cross the Black Ice Glaciers carrying a fire resistance potion."
+		"Snow in the Nether — Hit a blaze with a snowball."
+		"&7Some Soul Sand Valleys turn into a glacier of black ice. Use Nature's Compass in the Nether to find one."
+		"&6Field journal &7(related quests)"
+		"&eThe Nether&r  /  Black Ice Glaciers"
+	]
+	quest.5A1711E000000454.title: "&6Moa Hatchery"
+	quest.5A1711E000000454.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E000000454.quest_desc: [
+		"&71. Put the egg in the Incubator with ambrosium."
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Raise a Moa"
+	]
+	quest.5A1711E000000455.title: "&bZanite Altar"
+	quest.5A1711E000000455.quest_subtitle: "Frontier  /  Armory"
+	quest.5A1711E000000455.quest_desc: [
+		"&7Crafting table: zanite in the middle, 8 holystone around it."
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Altar"
+	]
+	quest.5A1711E000000456.title: "&bLorekeeper"
+	quest.5A1711E000000456.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E000000456.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Notes on the wind — Consult the Book of Lore in the Aether."
+		"Three samples — Collect three different Aether materials for the trip home."
+		"&7Craft a normal book with glowstone dust, flint or an ambrosium shard."
+		"&bArmor to look for"
+		" • Dawncrest"
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Book of Lore"
+	]
+	quest.5A1711E000000457.title: "&bGhast Hunter"
+	quest.5A1711E000000457.quest_subtitle: "Frontier  /  Armory"
+	quest.5A1711E000000457.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Let it fly — Defeat a ghast with a bow and retrieve a tear."
+		"Return fire — Deflect a fireball into a ghast."
+		"&7Blocking a hit with a shield gives Strength for 4 seconds."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Ronin"
+	]
+	quest.5A1711E000000458.title: "&6Deep Aether"
+	quest.5A1711E000000458.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E000000458.quest_desc: [
+		"&7No new portal. Deep Aether adds new islands, trees and animals to the Aether. Visit all of its biomes."
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Deep Aether, Skyjade"
+	]
+	quest.5A1711E000000459.title: "&bNether Angling"
+	quest.5A1711E000000459.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E000000459.quest_desc: [
+		"&7Visit many places: ocean, jungle, swamp, desert, cherry grove, snow and mushroom islands all have their own fish."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Half the Journal"
+	]
+	quest.5A1711E00000045A.title: "&bFossil Beds"
+	quest.5A1711E00000045A.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E00000045A.quest_desc: [
+		"&7Two mods share this chapter: Unusual Prehistory and Pelagic Prehistory (sea life)."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Prehistoric Life, Fossil Matrix"
+	]
+	quest.5A1711E00000045B.title: "&bFireproof"
+	quest.5A1711E00000045B.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E00000045B.quest_desc: [
+		"&7Put it on your rod at the Angling Table. Now you can fish in lava."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Lavaproof Hook, Fishing in Lava"
+	]
+	quest.5A1711E00000045C.title: "&bPick & Magnet"
+	quest.5A1711E00000045C.quest_subtitle: "Frontier  /  Armory"
+	quest.5A1711E00000045C.quest_desc: [
+		"&7Pickup grabs items you walk over, Magnet pulls them from a distance."
+		"&6Field journal &7(related quests)"
+		"&eStorage & Comfort&r  /  Pickup  & Magnet, Handy Upgrades, Stack Upgrade"
+	]
+	quest.5A1711E00000045D.title: "&6Moa Feed"
+	quest.5A1711E00000045D.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E00000045D.quest_desc: [
+		"&7From Deep Aether, made in the Combiner. Different recipes give different boosts, like extra jumps."
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Moa Fodder"
+	]
+	quest.5A1711E00000045E.title: "&bBarrels"
+	quest.5A1711E00000045E.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E00000045E.quest_desc: [
+		"&7Set it flat on the floor. A tub that leans on a wall only stores things."
+		"&6Field journal &7(related quests)"
+		"&eFood and Drink&r  /  Pressing Tub, The Big Barrel, Tap and Bottles, Your First Wine"
+	]
+	quest.5A1711E00000045F.title: "&6Moa Roost"
+	quest.5A1711E00000045F.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E00000045F.quest_desc: [
+		"&eField challenge &7(optional)"
+		"The empty nest — Return to the hatchery with a Moa Egg and enough food for its first meal."
+		"&dMarks on the wall"
+		"&eNine lives&r  /  There are nine knots in a string around an empty collar. Eight have come loose. A blue fly waits by the ninth."
+		"&eCricket's keepsake&r  /  A chewed ball has rolled under the incubator. It is much heavier than it looks. One very large paw print dents the brass."
+	]
+	quest.5A1711E000000460.title: "&bBroom Brush"
+	quest.5A1711E000000460.quest_subtitle: "Frontier  /  Armory"
+	quest.5A1711E000000460.quest_desc: [
+		"&73 slots, up to 3 items each. Right-click to add, right-click again to take out finished items."
+		"&6Field journal &7(related quests)"
+		"&eHexerei&r  /  Drying Rack, Wet Broom Brush, Broom Brush"
+	]
+	quest.5A1711E000000461.title: "&bMixing Pot"
+	quest.5A1711E000000461.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E000000461.quest_desc: [
+		"&7Kill cows, pigs or sheep."
+		"&bArmor to look for"
+		" • Witch (Mushroom Hat)"
+		"&6Field journal &7(related quests)"
+		"&eHexerei&r  /  Animal Fat, Mixing Cauldron, Book of Shadows"
+		"&eArcane Overview&r  /  Mixing Cauldron"
+	]
+	quest.5A1711E000000462.title: "&6Weathered Tome"
+	quest.5A1711E000000462.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E000000462.quest_desc: [
+		"&7Eterna: the level. Bookshelves raise it. 15 normal shelves reach level 30."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Better Enchanting, Tomes, Enchant at level 30"
+	]
+	quest.5A1711E000000463.title: "&bGoo Armor"
+	quest.5A1711E000000463.quest_subtitle: "Frontier  /  Armory"
+	quest.5A1711E000000463.quest_desc: [
+		"&71. Craft a Goo block and place it."
+		"&bArmor to look for"
+		" • Ferricore"
+		"&6Field journal &7(related quests)"
+		"&eJust Dire Things&r  /  Goo Science, Primogel Goo, Ferricore, Ferricore Tools, Ferricore Armor"
+	]
+	quest.5A1711E000000464.title: "&bBarrel Cellar"
+	quest.5A1711E000000464.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E000000464.quest_desc: [
+		"&7Undrinkable, Inferior, Common, Fine, Crafted, Vintage. Each step takes longer than the one before."
+		"&6Field journal &7(related quests)"
+		"&eFood and Drink&r  /  Wait for Vintage, Strong Drinks, Around the World"
+	]
+	quest.5A1711E000000465.title: "&cInfernal Catch"
+	quest.5A1711E000000465.quest_subtitle: "Frontier  /  Encounter"
+	quest.5A1711E000000465.quest_desc: [
+		"&7Build a wall behind you before you start, so nothing can push you in."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Nether Fish, Hook of the Depths"
+	]
+	quest.5A1711E000000466.title: "&bFerricore Bow"
+	quest.5A1711E000000466.quest_subtitle: "Frontier  /  Armory"
+	quest.5A1711E000000466.quest_desc: [
+		"&7Materials  5 x Ferricore Ingot. Look up the matching template if you want to upgrade a helmet you already wear."
+		"&6Field journal &7(related quests)"
+		"&eJust Dire Things&r  /  Ferricore Helmet, Ferricore Chestplate, Ferricore Bow, Ferricore Boots"
+	]
+	quest.5A1711E000000467.title: "&6First Flight"
+	quest.5A1711E000000467.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E000000467.quest_desc: [
+		"&7Every new broom comes with a brush. Sneak-right-click a placed broom to open its slots: Misc, Satchel and Brush."
+		"&6Field journal &7(related quests)"
+		"&eHexerei&r  /  Fly a Broom, Enhanced Brush, Moon Dust Brush"
+	]
+	quest.5A1711E000000468.title: "&bCandlelight"
+	quest.5A1711E000000468.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E000000468.quest_desc: [
+		"&7Right-click to add one item, sneak-right-click to add a whole stack. Take the result out with a right-click when it finishes."
+		"&6Field journal &7(related quests)"
+		"&eHexerei&r  /  Pestle and Mortar, Dipper, Candles, Sage Burning Plate"
+	]
+	quest.5A1711E000000469.title: "&bOwl Post"
+	quest.5A1711E000000469.quest_subtitle: "Frontier  /  Explore"
+	quest.5A1711E000000469.quest_desc: [
+		"&7Grind seeds in the Pestle and Mortar."
+		"&6Field journal &7(related quests)"
+		"&eHexerei&r  /  Seed Mixture, Crow Familiar, Owl Post"
+	]
+	quest.5A1711E00000046A.title: "&6Sky Satchel"
+	quest.5A1711E00000046A.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E00000046A.quest_desc: [
+		"&7Craft satchels in the cauldron and put them in the broom's Satchel slot."
+		"&6Field journal &7(related quests)"
+		"&eHexerei&r  /  Satchels, Broom Attachments, Broom Whistle"
+	]
+	quest.5A1711E00000046B.title: "&bAether Wine"
+	quest.5A1711E00000046B.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E00000046B.quest_desc: [
+		"&7Press enchanted berries from the Aether. Every Aether wine starts with that juice."
+		"&6Field journal &7(related quests)"
+		"&eFood and Drink&r  /  Aether Wine"
+	]
+	quest.5A1711E00000046C.title: "&cNight Rider"
+	quest.5A1711E00000046C.quest_subtitle: "Frontier  /  Encounter"
+	quest.5A1711E00000046C.quest_desc: [
+		"&720% faster movement. At night you also see in the dark."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Night Rider"
+	]
+	quest.5A1711E00000046D.title: "&bPocket Gems"
+	quest.5A1711E00000046D.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E00000046D.quest_desc: [
+		"&7Gems come from chests, monsters and bosses. Hover over one to see what it does on each item."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Gems, Gem Case"
+	]
+	quest.5A1711E00000046E.title: "&6Salvage Bench"
+	quest.5A1711E00000046E.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E00000046E.quest_desc: [
+		"&7Crafting table: three copper ingots on top. Middle row: iron pickaxe, smithing table, iron axe. Bottom row: gem dust, lava bucket, gem dust."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Do Not Throw It Away, Salvaging Table, Gem Dust"
+	]
+	quest.5A1711E00000046F.title: "&bVintage Red"
+	quest.5A1711E00000046F.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E00000046F.quest_desc: [
+		"&7Break wild vines in the Crimson and Warped Forests. At home, put crimson or warped nylium under the trellis."
+		"&6Field journal &7(related quests)"
+		"&eFood and Drink&r  /  Nether Wine"
+	]
+	quest.5A1711E000000470.title: "&bCloud Cache"
+	quest.5A1711E000000470.quest_subtitle: "Frontier  /  Treasure"
+	quest.5A1711E000000470.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Gravity test — Find Gravitite near the underside of an island."
+		"Spare chute — Return to the surface with Gravitite and an unused parachute."
+		"&7Mine pink gravitite ore with a zanite pickaxe. Put a block on top first, so it does not float away."
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Gravitite"
+	]
+	quest.5A1711E000000471.title: "&6Bronze Dungeon"
+	quest.5A1711E000000471.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E000000471.quest_desc: [
+		"&7The boss is a big block that slides at you. Only a pickaxe hurts it."
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Bronze Dungeon: The Slider"
+	]
+	quest.5A1711E000000472.title: "&cBeam of Light"
+	quest.5A1711E000000472.quest_subtitle: "Frontier  /  Encounter"
+	quest.5A1711E000000472.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Mark the target — Locate an Apothic Invader after unlocking Frontier."
+		"No retreat — Defeat the Invader before leaving the biome."
+		"&7A message and a light beam show where one appeared."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Apothic Invaders"
+	]
+	quest.5A1711E000000473.title: "&bAffix Bench"
+	quest.5A1711E000000473.quest_subtitle: "Frontier  /  Armory"
+	quest.5A1711E000000473.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Salvage run — Take two unwanted affix items home from one expedition."
+		"Nothing wasted — Salvage both pieces and keep their materials for the next tier."
+	]
+	quest.5A1711E000000474.title: "&cApothic Invader"
+	quest.5A1711E000000474.quest_subtitle: "Frontier  /  Boss"
+	quest.5A1711E000000474.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Salvage rights — Defeat an Invader and salvage one of its drops on the same trip."
+		"&7They appear once you activate the World Tier Frontier. A message tells you where."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Apothic Invader"
+	]
+	quest.5A1711E000000475.title: "&6The Slider"
+	quest.5A1711E000000475.quest_subtitle: "Frontier  /  Gold trail"
+	quest.5A1711E000000475.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Stone to dust — Clear a Bronze Dungeon with one pickaxe and no mid-fight repairs."
+		"&7A big block that slides at you. Only a pickaxe hurts it, so bring a good one."
+		"&bArmor to look for"
+		" • Silver Knight"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Slider"
+	]
+	quest.5A1711E000000476.title: "&6High Pass"
+	quest.5A1711E000000476.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E000000476.quest_desc: [
+		"&7Wear a full set of Uncommon affix gear or better, and kill one Apothic Invader."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Bring Something Home, Ascent, Rare Materials"
+		"&eThe Aether&r  /  Combiner"
+	]
+	quest.5A1711E000000477.title: "&bSilver Dungeon"
+	quest.5A1711E000000477.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E000000477.quest_desc: [
+		"&7Fly or build your way across the Aether until you see it."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Silver Dungeon"
+	]
+	quest.5A1711E000000478.title: "&6Rift Key"
+	quest.5A1711E000000478.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E000000478.quest_desc: [
+		"&eField challenge &7(optional)"
+		"First descent — Activate a basic dungeon key, step through the portal and bring a chest find home."
+	]
+	quest.5A1711E000000479.title: "&bThe Undergarden"
+	quest.5A1711E000000479.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E000000479.quest_desc: [
+		"&71. Catalyst: ender pearl in the middle, 4 stone on the sides, 4 copper ingots in the corners."
+		"&6Field journal &7(related quests)"
+		"&eThe Undergarden&r  /  The Undergarden, Into the Garden"
+	]
+	quest.5A1711E00000047A.title: "&bCloggrum Forge"
+	quest.5A1711E00000047A.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E00000047A.quest_desc: [
+		"&7Mine it with an iron pickaxe and smelt it. The boots stop Scintling goo from slowing you down."
+		"&6Field journal &7(related quests)"
+		"&eThe Undergarden&r  /  Cloggrum, Slingshot"
+	]
+	quest.5A1711E00000047B.title: "&bGloom Garden"
+	quest.5A1711E00000047B.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E00000047B.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Into the dark — Locate a gloomgourd patch and a Stoneborn."
+		"The nursery — Grow a gloomgourd near your Undergarden portal."
+		"&bArmor to look for"
+		" • Mycelium Guardian"
+	]
+	quest.5A1711E00000047C.title: "&6Oathbound Relics"
+	quest.5A1711E00000047C.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E00000047C.quest_desc: [
+		"&7Old relics hide in temples, fortresses, bastions, strongholds, trial chambers, ancient cities and End cities."
+		"&6Field journal &7(related quests)"
+		"&eOaths&r  /  Oathbound Relics, Your First Relic"
+	]
+	quest.5A1711E00000047D.title: "&cMedal Hunt"
+	quest.5A1711E00000047D.quest_subtitle: "Ascent  /  Encounter"
+	quest.5A1711E00000047D.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Prove your worth — Collect Victory Medals from the valkyries in a Silver Dungeon."
+		"Audience — Reach the queen with enough medals to challenge her."
+		"&7Beat valkyries to collect Victory Medals."
+		"&bArmor to look for"
+		" • Ornstein"
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Silver Dungeon: The Valkyries"
+	]
+	quest.5A1711E00000047E.title: "&bHeavy Barrel"
+	quest.5A1711E00000047E.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E00000047E.quest_desc: [
+		"&7Clockwork components with copper, iron and two blaze rods around them."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Heavy Components"
+	]
+	quest.5A1711E00000047F.title: "&6Rings of Gold"
+	quest.5A1711E00000047F.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E00000047F.quest_desc: [
+		"&74 gold nuggets around a gold ingot."
+		"&6Field journal &7(related quests)"
+		"&eOaths&r  /  Gold Ring"
+	]
+	quest.5A1711E000000480.title: "&bShard Torch"
+	quest.5A1711E000000480.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E000000480.quest_desc: [
+		"&7A utheric shard on a stick. Put them around your camp."
+		"&6Field journal &7(related quests)"
+		"&eThe Undergarden&r  /  Shard Torch"
+	]
+	quest.5A1711E000000481.title: "&bMossy Steps"
+	quest.5A1711E000000481.quest_subtitle: "Ascent  /  Treasure"
+	quest.5A1711E000000481.quest_desc: [
+		"&7Use a water bucket on one. The big ones are called Gwibs."
+		"&6Field journal &7(related quests)"
+		"&eThe Undergarden&r  /  Catch a Gwibling, The Stoneborn"
+	]
+	quest.5A1711E000000482.title: "&bSilk Touch"
+	quest.5A1711E000000482.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E000000482.quest_desc: [
+		"&7It cannot be on the same tool as Fortune or Looting. Build a second pickaxe just for this."
+		"&6Field journal &7(related quests)"
+		"&eForge and Temper&r  /  Silk Touch, Tools Level Up"
+	]
+	quest.5A1711E000000483.title: "&bForge Bricks"
+	quest.5A1711E000000483.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E000000483.quest_desc: [
+		"&7This starts in tier 1. It runs on lava, so you can make brass here before you ever see the Nether."
+		"&6Field journal &7(related quests)"
+		"&eForge and Temper&r  /  Hephaestus, Forge Bricks, Seared Bricks, Seared Fuel Tank, Seared Melter"
+	]
+	quest.5A1711E000000484.title: "&6Oblivion"
+	quest.5A1711E000000484.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E000000484.quest_desc: [
+		"&7The Wither, the Warden, the Ender Dragon and the Elder Guardian each drop one half the time."
+		"&6Field journal &7(related quests)"
+		"&eOaths&r  /  Oblivion Stone"
+	]
+	quest.5A1711E000000485.title: "&bFirst Rune"
+	quest.5A1711E000000485.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E000000485.quest_desc: [
+		"&7For your first Blank Rune, put 4 tuff, 2 Arcane Essence and 2 Selenite Shards in a Hexerei Mixing Cauldron with 250 mB of water."
+		"&6Field journal &7(related quests)"
+		"&eArcane Overview&r  /  Runes"
+		"&eForbidden and Arcanus&r  /  Runes"
+	]
+	quest.5A1711E000000486.title: "&bCave Harvest"
+	quest.5A1711E000000486.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E000000486.quest_desc: [
+		"&7Plant gloomgourd seeds on farmland. Good food for long trips."
+		"&6Field journal &7(related quests)"
+		"&eThe Undergarden&r  /  Gloomgourd Garden"
+	]
+	quest.5A1711E000000487.title: "&bSteel Casting"
+	quest.5A1711E000000487.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E000000487.quest_desc: [
+		"&7Put the Faucet on the side of the Melter and the Casting Table right below the Faucet."
+		"&6Field journal &7(related quests)"
+		"&eForge and Temper&r  /  Table and Faucet, Ingot Cast, More Casts, Casting Basin, Smeltery Controller, Build the Smeltery, Steel"
+	]
+	quest.5A1711E000000488.title: "&6Cyan Ring"
+	quest.5A1711E000000488.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E000000488.quest_desc: [
+		"&7Prismarine, 2 diamonds, an Oblivion Stone and the Gold Ring."
+		"&6Field journal &7(related quests)"
+		"&eOaths&r  /  Cyan Ring"
+	]
+	quest.5A1711E000000489.title: "&bDarkstone"
+	quest.5A1711E000000489.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E000000489.quest_desc: [
+		"&7Your goal is the Hephaestus Forge, a smithing table that makes magic items in rituals."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Crystals, Souls and a Forge, Arcane Crystal, Darkstone, Polished Darkstone"
+		"&eArcane Overview&r  /  Arcane Crystals"
+	]
+	quest.5A1711E00000048A.title: "&bGarden Infuser"
+	quest.5A1711E00000048A.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E00000048A.quest_desc: [
+		"&7Press U on it in JEI to see everything it can do."
+		"&6Field journal &7(related quests)"
+		"&eThe Undergarden&r  /  Infuser, Regalium"
+	]
+	quest.5A1711E00000048B.title: "&6Ring Chapel"
+	quest.5A1711E00000048B.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E00000048B.quest_desc: [
+		"&eField challenge &7(optional)"
+		"A promise kept — Take one Oathbound ring through a dungeon and bring it home without swapping it."
+		"&dMarks on the wall"
+		"&eA price in red&r  /  A narrow door opens onto an empty room. Two hearts are scratched beneath a smoking seal. A sign reads 'Take it now. Pay forever.'"
+		"&eA gift in white&r  /  Across the hall, a white heart floats in a ring of fire. Nothing is written on the price tag. The door appeared when you walked past the red one."
+	]
+	quest.5A1711E00000048C.title: "&bRebirth"
+	quest.5A1711E00000048C.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E00000048C.quest_desc: [
+		"&7Crafting table: iron ingot on top, enchanting table between two gem dust, three smooth stone below."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Simple Reforging Table, Sigil of Rebirth, Reforging Table"
+	]
+	quest.5A1711E00000048D.title: "&6Nebula Ring"
+	quest.5A1711E00000048D.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E00000048D.quest_desc: [
+		"&7Amethyst, an ender pearl, an Oblivion Stone and the Cyan Ring."
+		"&6Field journal &7(related quests)"
+		"&eOaths&r  /  Nebula Ring"
+	]
+	quest.5A1711E00000048E.title: "&bThe Clibano"
+	quest.5A1711E00000048E.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E00000048E.quest_desc: [
+		"&7Clibano Core: a blast furnace with 8 Darkstone around it."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Clibano, Clibano Core"
+	]
+	quest.5A1711E00000048F.title: "&bGem Cutting"
+	quest.5A1711E00000048F.quest_subtitle: "Ascent  /  Treasure"
+	quest.5A1711E00000048F.quest_desc: [
+		"&7The same gem gets stronger with each step of purity."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Gem Purity, Gem Cutting Table"
+	]
+	quest.5A1711E000000490.title: "&6Gatling"
+	quest.5A1711E000000490.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E000000490.quest_desc: [
+		"&7The longer you hold the trigger, the faster it fires."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Gunsteel Gatling"
+	]
+	quest.5A1711E000000491.title: "&bGolden Grimoire"
+	quest.5A1711E000000491.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E000000491.quest_desc: [
+		"&7Hogskin drops from hoglins in crimson forests."
+		"&6Field journal &7(related quests)"
+		"&eWizardry and Spells&r  /  Gold Spell Book, Alchemist Cauldron"
+	]
+	quest.5A1711E000000492.title: "&bDeorum"
+	quest.5A1711E000000492.quest_subtitle: "Ascent  /  Treasure"
+	quest.5A1711E000000492.quest_desc: [
+		"&7Crafting table: Arcane Crystal Dust in the middle, four bone meal around it. Makes 4."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Arcane Bone Meal, Mundabitur Dust, Deorum Ingot"
+		"&eArcane Overview&r  /  Deorum"
+	]
+	quest.5A1711E000000493.title: "&bSecret Bell"
+	quest.5A1711E000000493.quest_subtitle: "Ascent  /  Dungeon"
+	quest.5A1711E000000493.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Listen closely — Recover a Secret Bell in a Dimensional Dungeon."
+		"Follow the sound — Find a hidden treasure chest with the bell and return alive."
+	]
+	quest.5A1711E000000494.title: "&bThe Ice Maze"
+	quest.5A1711E000000494.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E000000494.quest_desc: [
+		"&7Tier 3 or later. Wear good armor and bring a bow and a lot of food."
+		"&bArmor to look for"
+		" • Terrible"
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  The Ice Maze, Terrible Weapons"
+	]
+	quest.5A1711E000000495.title: "&6Valkyrie Queen"
+	quest.5A1711E000000495.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E000000495.quest_desc: [
+		"&7Beat her valkyries first and bring her ten medals. Only then the real fight starts."
+		"&bArmor to look for"
+		" • Seraph"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Valkyrie Queen"
+	]
+	quest.5A1711E000000496.title: "&cBitter Medicine"
+	quest.5A1711E000000496.quest_subtitle: "Ascent  /  Encounter"
+	quest.5A1711E000000496.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Field research — Locate a source of Utheric Infection and prepare its cure."
+		"Clean return — Return from the Undergarden without an active infection."
+		"&7Rot monsters and utheric shards slowly infect you. A bar shows how bad it is."
+		"&6Field journal &7(related quests)"
+		"&eThe Undergarden&r  /  Utheric Infection, Get Well Soon"
+	]
+	quest.5A1711E000000497.title: "&bFroststeel Vein"
+	quest.5A1711E000000497.quest_subtitle: "Ascent  /  Treasure"
+	quest.5A1711E000000497.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Cold iron — Bring Froststeel and Cloggrum to the same workshop."
+		"Infusion — Use an Infuser before leaving the Undergarden."
+		"&7Weapons from it slow enemies down."
+		"&6Field journal &7(related quests)"
+		"&eThe Undergarden&r  /  Froststeel"
+	]
+	quest.5A1711E000000498.title: "&dThe Quiet Cell"
+	quest.5A1711E000000498.quest_subtitle: "Ascent  /  Hidden passage"
+	quest.5A1711E000000498.quest_desc: [
+		"&dA scrap of the missing page"
+		"There is one marked stone in each region. Find all six to unlock the chipped die beside the epilogue."
+		"&eField challenge &7(optional)"
+		"Salt in the lantern — Return from the Catacombs carrying a ghast tear and a lit lantern in your hotbar."
+	]
+	quest.5A1711E000000499.title: "&bGunsteel Arsenal"
+	quest.5A1711E000000499.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E000000499.quest_desc: [
+		"&7Finish 11 of these 21 quests. Leave out the ones you do not like."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Halfway, Section Complete"
+	]
+	quest.5A1711E00000049A.title: "&6Sun Spirit"
+	quest.5A1711E00000049A.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E00000049A.quest_desc: [
+		"&7Swords do not work. Hit his ice crystals back at him."
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Gold Dungeon: The Sun Spirit"
+	]
+	quest.5A1711E00000049B.title: "&bSalvage Diver"
+	quest.5A1711E00000049B.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E00000049B.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Below the ice — Search the waters around the Ice Maze with a breathing aid."
+		"Dry powder — Reach a ship with a ranged weapon and a spare stack of ammunition."
+		"&7The helmet comes from Cornelia. Craft the other three from 6 echoes, iron and leather."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Salvager Armor"
+	]
+	quest.5A1711E00000049C.title: "&bThe Catacombs"
+	quest.5A1711E00000049C.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E00000049C.quest_desc: [
+		"&7Finding them is the hard part. Dig down from the surface and follow brick walls."
+		"&6Field journal &7(related quests)"
+		"&eThe Undergarden&r  /  The Catacombs"
+	]
+	quest.5A1711E00000049D.title: "&bQuail Trail"
+	quest.5A1711E00000049D.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E00000049D.quest_desc: [
+		"&eField challenge &7(optional)"
+		"A quiet approach — Spot a quail through a spyglass in the Deep Aether."
+		"Island survey — Visit three Deep Aether biomes on the same trip."
+		"&7Breed them with seeds and collect the eggs. Also look for windflies and aerglow fish."
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Quail"
+	]
+	quest.5A1711E00000049E.title: "&cBlood Matriarch"
+	quest.5A1711E00000049E.quest_subtitle: "Ascent  /  Encounter"
+	quest.5A1711E00000049E.quest_desc: [
+		"&7A magic boss. The cultists in her hut stay calm until you attack."
+		"&bArmor to look for"
+		" • Hemomancer"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Blood Matriarch"
+	]
+	quest.5A1711E00000049F.title: "&6Pirate Ship"
+	quest.5A1711E00000049F.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E00000049F.quest_desc: [
+		"&7Look for a big ship stuck in the ice. Pillagers and vindicators guard it."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  The Pirate Ship"
+	]
+	quest.5A1711E0000004A0.title: "&bBlood Tithe"
+	quest.5A1711E0000004A0.quest_subtitle: "Ascent  /  Treasure"
+	quest.5A1711E0000004A0.quest_desc: [
+		"&eField challenge &7(optional)"
+		"A red trail — Find a Blood Cultist hut and collect a sample of redstone dust nearby."
+		"No bargains — Leave the hut with a golden apple still in your inventory."
+		"&bArmor to look for"
+		" • Dark Ritual Templar with Some Woman's Hair"
+	]
+	quest.5A1711E0000004A1.title: "&bTree Sentinel"
+	quest.5A1711E0000004A1.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E0000004A1.quest_desc: [
+		"&7Absorption that comes back every 10 seconds. The halberd and the shield need the same crest."
+		"&bArmor to look for"
+		" • Tree Sentinel"
+		" • Crucible Axe"
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Tree Sentinel"
+	]
+	quest.5A1711E0000004A2.title: "&bCrucible"
+	quest.5A1711E0000004A2.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E0000004A2.quest_desc: [
+		"&7This gun melts your bullets and sprays the hot metal. Its tooltip shows how far it reaches."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Gunsteel Crucible"
+	]
+	quest.5A1711E0000004A3.title: "&6Prismarine"
+	quest.5A1711E0000004A3.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E0000004A3.quest_desc: [
+		"&7A Heart of the Sea comes from buried treasure. Dolphins and shipwreck maps lead you there."
+		"&6Field journal &7(related quests)"
+		"&eForge and Temper&r  /  Welcome to Aquatic Ambitions, Gather Materials and craft a Conduit, Gather Materials to craft a Conduit Cage, Gather Materials, Obtain some Prismarine Alloy and Prismarine Rods"
+	]
+	quest.5A1711E0000004A4.title: "&cPyromancer"
+	quest.5A1711E0000004A4.quest_subtitle: "Ascent  /  Encounter"
+	quest.5A1711E0000004A4.quest_desc: [
+		"&7Bring a shield and fire resistance if you have it."
+		"&6Field journal &7(related quests)"
+		"&eWizardry and Spells&r  /  Pyromancer Tower, Cinder Essence"
+	]
+	quest.5A1711E0000004A5.title: "&bKing's Crypt"
+	quest.5A1711E0000004A5.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E0000004A5.quest_desc: [
+		"&7Bring torches, food and a friend."
+		"&6Field journal &7(related quests)"
+		"&eWizardry and Spells&r  /  The Catacombs"
+	]
+	quest.5A1711E0000004A6.title: "&6The Red Font"
+	quest.5A1711E0000004A6.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E0000004A6.quest_desc: [
+		"&eField challenge &7(optional)"
+		"One red drop — Carry a Ghast Tear through the Catacombs and leave it at the exit as an offering."
+		"&dMarks on the wall"
+		"&eThirty pieces&r  /  Judas left the silver in a heap. Each piece has a tiny face on the wrong side. An empty purse would have been lighter."
+		"&eThe wafer&r  /  Half of a broken wafer lies on a clean cloth. Somebody has drawn a great axe beside a very small wound. The other half is still warm."
+	]
+	quest.5A1711E0000004A7.title: "&bCongreve"
+	quest.5A1711E0000004A7.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E0000004A7.quest_desc: [
+		"&7Every rocket is packed from several bullets."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Gunsteel Congreve, Make It Yours"
+	]
+	quest.5A1711E0000004A8.title: "&bCinder Ring"
+	quest.5A1711E0000004A8.quest_subtitle: "Ascent  /  Treasure"
+	quest.5A1711E0000004A8.quest_desc: [
+		"&7Crafting table: three amethyst blocks on top, a diamond in the middle, an anvil at the bottom. Around them go 4 tier 3 materials, or only 1 deorum and 1 steel. Press R to see both."
+		"&6Field journal &7(related quests)"
+		"&eWizardry and Spells&r  /  Arcane Anvil, Arcane Ingot, Mana Ring"
+		"&eArcane Overview&r  /  Arcane Ingots"
+	]
+	quest.5A1711E0000004A9.title: "&6Shell Hunt"
+	quest.5A1711E0000004A9.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E0000004A9.quest_desc: [
+		"&78 of them make a new Conduit. You also crush them for Spiky Shells."
+		"&6Field journal &7(related quests)"
+		"&eForge and Temper&r  /  Obtain Suspicious Rock, Obtain Nautilus Shell, Obtain Spiky Shell, Throw a Nautilus Shell into the Crushing Wheel"
+	]
+	quest.5A1711E0000004AA.title: "&cThe Dead King"
+	quest.5A1711E0000004AA.quest_subtitle: "Ascent  /  Encounter"
+	quest.5A1711E0000004AA.quest_desc: [
+		"&7He raises skeletons and throws blood magic. Kill his helpers first, then hit him while he is casting."
+		"&6Field journal &7(related quests)"
+		"&eWizardry and Spells&r  /  The Dead King"
+	]
+	quest.5A1711E0000004AB.title: "&bBlood Vial"
+	quest.5A1711E0000004AB.quest_subtitle: "Ascent  /  Treasure"
+	quest.5A1711E0000004AB.quest_desc: [
+		"&7Bring a vial to the Scroll Forge to focus a Blood scroll."
+		"&bArmor to look for"
+		" • Dark Ritual Templar with Some Woman's Hair"
+		"&6Field journal &7(related quests)"
+		"&eEldritch and Blood&r  /  Blood Vial"
+	]
+	quest.5A1711E0000004AC.title: "&bConduit Cage"
+	quest.5A1711E0000004AC.quest_subtitle: "Ascent  /  Treasure"
+	quest.5A1711E0000004AC.quest_desc: [
+		"&7Rods at the top and the sides, the Conduit in the middle, a Fluid Pipe between 2 alloys at the bottom."
+		"&6Field journal &7(related quests)"
+		"&eForge and Temper&r  /  Conduit Cage, Activate the Encased Fan with water, Activate the Encased Fan with a Conduit Cage"
+	]
+	quest.5A1711E0000004AD.title: "&6Sea Trident"
+	quest.5A1711E0000004AD.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E0000004AD.quest_desc: [
+		"&7Crafting grid: 3 Spiky Shells and 2 Prismarine Alloy Rods. Look at the shape in JEI."
+		"&6Field journal &7(related quests)"
+		"&eForge and Temper&r  /  Craft Trident, Obtain Prismarine Shards, Obtain Prismarine Crystals"
+	]
+	quest.5A1711E0000004AE.title: "&bSocketing"
+	quest.5A1711E0000004AE.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E0000004AE.quest_desc: [
+		"&7Crafting table: three Gem-Fused Slate in the middle row, gem dust in the corners, gunpowder on top, amethyst shard below."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Sigil of Socketing, Sigil of Withdrawal"
+	]
+	quest.5A1711E0000004AF.title: "&bBlood Staff"
+	quest.5A1711E0000004AF.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E0000004AF.quest_desc: [
+		"&7The Dead King can drop this staff. Clear his skeletons first, then attack while he casts."
+		"&6Field journal &7(related quests)"
+		"&eEldritch and Blood&r  /  Blood Staff, Blood Upgrade Orb"
+	]
+	quest.5A1711E0000004B0.title: "&bSalty Brew"
+	quest.5A1711E0000004B0.quest_subtitle: "Ascent  /  Treasure"
+	quest.5A1711E0000004B0.quest_desc: [
+		"&7Mix water and Nether Wart in the heated Basin."
+		"&6Field journal &7(related quests)"
+		"&eForge and Temper&r  /  Obtain Awkward potion, Set up Mechanical Mixer with a Blaze burner, Obtain Any Potion on Mechanical Mixer, A Conduit for Potions"
+	]
+	quest.5A1711E0000004B1.title: "&6Warship"
+	quest.5A1711E0000004B1.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E0000004B1.quest_desc: [
+		"&7Built in Mechanical Crafters from a Cargo Airship, two Engines, 5 Reinforced Hulls, a Heavy Crossbow and more."
+		"&6Field journal &7(related quests)"
+		"&eTransportation&r  /  Warship, Reinforced Hull, Telescope, Heavy Crossbow, Rotary Cannon"
+	]
+	quest.5A1711E0000004B2.title: "&bNecronomicon"
+	quest.5A1711E0000004B2.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E0000004B2.quest_desc: [
+		"&7Optional collection | Keep the item"
+		"&6Field journal &7(related quests)"
+		"&eEldritch and Blood&r  /  Bloody Vellum, Necronomicon"
+	]
+	quest.5A1711E0000004B3.title: "&bAbyssal Gear"
+	quest.5A1711E0000004B3.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E0000004B3.quest_desc: [
+		"&7Abyssal Amethyst comes from Treasure Pouches and from the Maze Mother, a very rare monster that comes along with Anglerfish."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Abyssal Gear"
+	]
+	quest.5A1711E0000004B4.title: "&6Storm Rune"
+	quest.5A1711E0000004B4.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E0000004B4.quest_desc: [
+		"&7Find the Pirate Shelter, a hidden base deep below the maze. Eels and Tortured Souls live there."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Rune of the Storm"
+	]
+	quest.5A1711E0000004B5.title: "&bGavel & Souls"
+	quest.5A1711E0000004B5.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E0000004B5.quest_desc: [
+		"&7Craft a glass bottle and a Rune together."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Test Tube, A Corrupt Soul, Edelwood, Souls, Blacksmith Gavel"
+	]
+	quest.5A1711E0000004B6.title: "&bCultist"
+	quest.5A1711E0000004B6.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E0000004B6.quest_desc: [
+		"&7Optional collection | Keep the item"
+		"&bArmor to look for"
+		" • Flesh Mass Armor"
+		"&6Field journal &7(related quests)"
+		"&eEldritch and Blood&r  /  Cultist Helmet, Cultist Chestplate, Cultist Boots, Cultist Leggings"
+	]
+	quest.5A1711E0000004B7.title: "&bForgotten Vault"
+	quest.5A1711E0000004B7.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E0000004B7.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Mark the entrance — Set a waypoint at the Catacombs and enter with a lantern."
+		"Keep the flame — Bring Forgotten metal back through the portal."
+	]
+	quest.5A1711E0000004B8.title: "&bThe Greatshield"
+	quest.5A1711E0000004B8.quest_subtitle: "Ascent  /  Armory"
+	quest.5A1711E0000004B8.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Shield wall — Bring a greatshield into a dungeon and block three hits."
+		"Heavy company — Finish the room using only melee weapons."
+		"&7The Tree Sentinel shield gives Absorption when it blocks. The Crucible shield throws the attacker back."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  A Greatshield, Crucible Knight"
+	]
+	quest.5A1711E0000004B9.title: "&6Shipbreaker"
+	quest.5A1711E0000004B9.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E0000004B9.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Boarding party — Clear the deck of a pirate ship."
+		"Last broadside — Defeat the Shipbreaker before leaving the ship."
+		"&7When the ground shakes, a giant sea monster swims through the maze. It comes about every 30 to 40 minutes while someone is here."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  The Shipbreaker"
+	]
+	quest.5A1711E0000004BA.title: "&bBrass Dungeon"
+	quest.5A1711E0000004BA.quest_subtitle: "Ascent  /  Explore"
+	quest.5A1711E0000004BA.quest_desc: [
+		"&7Harder than the Bronze Dungeon. Finish that one first."
+		"&6Field journal &7(related quests)"
+		"&eThe Aether&r  /  Brass Dungeon, Finished: The Aether, Section Complete, Page Complete"
+	]
+	quest.5A1711E0000004BB.title: "&cEye of the Storm"
+	quest.5A1711E0000004BB.quest_subtitle: "Ascent  /  Boss"
+	quest.5A1711E0000004BB.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Windless — Win the encounter without flying and return to the island on foot."
+		"&7The boss of the Brass Dungeon in the Deep Aether."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Eye of the Storm"
+	]
+	quest.5A1711E0000004BC.title: "&6Captain Cornelia"
+	quest.5A1711E0000004BC.quest_subtitle: "Ascent  /  Gold trail"
+	quest.5A1711E0000004BC.quest_desc: [
+		"&eField challenge &7(optional)"
+		"No shore leave — Take the ship and defeat Cornelia before returning to dry land."
+		"&7Stand close to open water in the Ice Maze and blow the Shell Horn. It is used up."
+		"&bArmor to look for"
+		" • Terrible"
+		" • Nautilus Knight Suit"
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  The Ghost of Captain Cornelia"
+	]
+	quest.5A1711E0000004BD.title: "&cForgotten Guardian"
+	quest.5A1711E0000004BD.quest_subtitle: "Ascent  /  Boss"
+	quest.5A1711E0000004BD.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Last light — Bring the Guardian's metal past three marked lanterns and out of the Catacombs."
+		"&7Slow, but it hits like a truck. Use a bow and keep moving."
+		"&bArmor to look for"
+		" • Forgotten Trace"
+		"&6Field journal &7(related quests)"
+		"&eThe Undergarden&r  /  The Forgotten Guardian, Finished: The Undergarden, Page Complete"
+	]
+	quest.5A1711E0000004BE.title: "&6Ashen Refuge"
+	quest.5A1711E0000004BE.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004BE.quest_desc: [
+		"&7The eight bosses are spread over tiers 4, 5 and 6. You never need one to move up, but their metals count as finds and save you work."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  L_Ender's Cataclysm, How These Bosses Work"
+		"&eAdventurer Overview&r  /  Half the Journal"
+	]
+	quest.5A1711E0000004BF.title: "&bSpiral Fossil"
+	quest.5A1711E0000004BF.quest_subtitle: "The Crossing  /  Treasure"
+	quest.5A1711E0000004BF.quest_desc: [
+		"&7Spiral fossils come from fossil matrix."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Spiral Fossil"
+	]
+	quest.5A1711E0000004C0.title: "&bTest Cell"
+	quest.5A1711E0000004C0.quest_subtitle: "The Crossing  /  Explore"
+	quest.5A1711E0000004C0.quest_desc: [
+		"&7Use a Silk Touch I tool with more than 100 durability remaining. Moving the cage costs 100 durability and retains its mob in this pack. Place it inside a safe enclosure."
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  A Cage to Carry, First Adjustment, Undo a Change, A Safe Test Cell"
+	]
+	quest.5A1711E0000004C1.title: "&6First Eye"
+	quest.5A1711E0000004C1.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004C1.quest_desc: [
+		"&7There is one eye for each structure, and all are crafted around an Ender Eye. Throwing it does not use it up."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Your First Eye"
+	]
+	quest.5A1711E0000004C2.title: "&bBlack Steel"
+	quest.5A1711E0000004C2.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004C2.quest_desc: [
+		"&7Draugr in the ruins drop it, and the chests there hold it too. It is a safer place to learn this mod than a boss arena."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Warm Up: Black Steel"
+	]
+	quest.5A1711E0000004C3.title: "&bFrosted Prison"
+	quest.5A1711E0000004C3.quest_subtitle: "The Crossing  /  Explore"
+	quest.5A1711E0000004C3.quest_desc: [
+		"&7Draugr guard the halls. The chests hold black steel, diamonds and pieces of frozen magic writing."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Frosted Prison"
+	]
+	quest.5A1711E0000004C4.title: "&6Trial Chambers"
+	quest.5A1711E0000004C4.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004C4.quest_desc: [
+		"&7Search a dungeon or mineshaft. Light the room and secure an exit before mining. A Trial Spawner is a different block."
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  Down in the Dark"
+	]
+	quest.5A1711E0000004C5.title: "&bFossil Lab"
+	quest.5A1711E0000004C5.quest_subtitle: "The Crossing  /  Explore"
+	quest.5A1711E0000004C5.quest_desc: [
+		"&7Ancient Sediment is found on the sea floor. Mine it for fossils."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Ancient Sediment"
+	]
+	quest.5A1711E0000004C6.title: "&cAptrgangr"
+	quest.5A1711E0000004C6.quest_subtitle: "The Crossing  /  Encounter"
+	quest.5A1711E0000004C6.quest_desc: [
+		"&7The Aptrgangr is a large undead guard with 160 health."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Strange Key"
+	]
+	quest.5A1711E0000004C7.title: "&6Vault Hunt"
+	quest.5A1711E0000004C7.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004C7.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Trial by stone — Complete a trial spawner wave inside a Trial Chamber."
+		"Turn the key — Open a vault with a key earned during this visit."
+		"&7Find one inside a Trial Chamber. Keep the trial separate from your regular spawner upgrades. Defeat a wave and inspect the rewards."
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  Trial by Combat, A Sealed Vault"
+	]
+	quest.5A1711E0000004C8.title: "&bFossil Matrix"
+	quest.5A1711E0000004C8.quest_subtitle: "The Crossing  /  Treasure"
+	quest.5A1711E0000004C8.quest_desc: [
+		"&eField challenge &7(optional)"
+		"A second life — Bring a Fossil Matrix to the Transmogrifier."
+		"The first breath — Produce a Living Fossil and record where you found the original."
+		"&7It has no recipe. Find an Abandoned Lab in a forest and take its Transmogrifier with you."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Transmogrifier, Living Fossil"
+	]
+	quest.5A1711E0000004C9.title: "&cOminous Trial"
+	quest.5A1711E0000004C9.quest_subtitle: "The Crossing  /  Encounter"
+	quest.5A1711E0000004C9.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Bad omen — Start an ominous trial in a cleared chamber."
+		"No shortcuts — Finish a wave and claim an Ominous Trial Key."
+		"&7Enter a trial with Bad Omen and clear the harder encounter for a chance at a key."
+		"&bArmor to look for"
+		" • Dead Gladiator"
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  Ominous Trial"
+	]
+	quest.5A1711E0000004CA.title: "&bSpiked Seal"
+	quest.5A1711E0000004CA.quest_subtitle: "The Crossing  /  Treasure"
+	quest.5A1711E0000004CA.quest_desc: [
+		"&7Hellshelf: bookshelf in the middle, a blaze rod, a Potion of Regeneration, and six nether bricks blocks."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Hellshelf or Seashelf, Infusing, Blazing Hellshelf, Glowing Hellshelf"
+	]
+	quest.5A1711E0000004CB.title: "&bBlazegold"
+	quest.5A1711E0000004CB.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004CB.quest_desc: [
+		"&7Craft Blazebloom Goo, feed it, and place a gold block next to it."
+		"&bArmor to look for"
+		" • Blazegold"
+		"&6Field journal &7(related quests)"
+		"&eJust Dire Things&r  /  Blazegold, Blazegold Helmet, Blazegold Chestplate, Blazegold Bow, Blazegold Boots"
+	]
+	quest.5A1711E0000004CC.title: "&6Trial Key"
+	quest.5A1711E0000004CC.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004CC.quest_desc: [
+		"&7Complete trials until a key drops. Use it on a normal vault in the chamber."
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  Trial Key"
+	]
+	quest.5A1711E0000004CD.title: "&bKill Switch"
+	quest.5A1711E0000004CD.quest_subtitle: "The Crossing  /  Explore"
+	quest.5A1711E0000004CD.quest_desc: [
+		"&7Use a comparator on the spawner. It now needs a redstone signal to operate. Test the switch with the room closed."
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  Remote Shutdown, Short Fuse, Clockwork"
+	]
+	quest.5A1711E0000004CE.title: "&bGiant Bones"
+	quest.5A1711E0000004CE.quest_subtitle: "The Crossing  /  Treasure"
+	quest.5A1711E0000004CE.quest_desc: [
+		"&7A rare find. JEI shows where it comes from."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Gargantuan Fossil"
+	]
+	quest.5A1711E0000004CF.title: "&bDNA Vials"
+	quest.5A1711E0000004CF.quest_subtitle: "The Crossing  /  Explore"
+	quest.5A1711E0000004CF.quest_desc: [
+		"&7Different fossils give different vials. JEI shows the species."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  DNA Vials, Infuser"
+	]
+	quest.5A1711E0000004D0.title: "&bFast Boots"
+	quest.5A1711E0000004D0.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004D0.quest_desc: [
+		"&7Example: Hammer mines 3x3 to 7x7, Mob Scanner shows nearby mobs. Look each one up in JEI."
+		"&6Field journal &7(related quests)"
+		"&eJust Dire Things&r  /  Upgrades, Tier Templates, Upgrade: Run Speed, Upgrade: Homing Arrow"
+	]
+	quest.5A1711E0000004D1.title: "&6The Swarm"
+	quest.5A1711E0000004D1.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004D1.quest_desc: [
+		"&7Each fermented spider eye adds two spawn attempts. Check the nearby mob limit if waves stop early."
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  A Full Wave, Crowd Control, A Wider Floor, A Longer Reach"
+	]
+	quest.5A1711E0000004D2.title: "&bTidal Shelf"
+	quest.5A1711E0000004D2.quest_subtitle: "The Crossing  /  Explore"
+	quest.5A1711E0000004D2.quest_desc: [
+		"&7Same idea with Seashelves. Mix both kinds to hit the exact stats you need."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Infused Seashelf, Heart Seashelf, Crystal Seashelf"
+	]
+	quest.5A1711E0000004D3.title: "&6Iron Portcullis"
+	quest.5A1711E0000004D3.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004D3.quest_desc: [
+		"&eField challenge &7(optional)"
+		"The jailer's purse — Take a Trial Key from a cleared chamber and spend it on a sealed vault."
+		"&dMarks on the wall"
+		"&eThe left half&r  /  A brass bow lies beneath the shattered wing of a statue. The teeth are missing. Somewhere below, a very large lock turns halfway."
+		"&eThe right half&r  /  A broken shaft rests in a stone hand. The bow has snapped off. Hold the two drawings together and the outline of a door appears."
+	]
+	quest.5A1711E0000004D4.title: "&bSpell Fabric"
+	quest.5A1711E0000004D4.quest_subtitle: "The Crossing  /  Treasure"
+	quest.5A1711E0000004D4.quest_desc: [
+		"&7Craft it in a heated Mixing Cauldron: a diamond, 6 glass and a stone, with 250 mB of lava."
+		"&bArmor to look for"
+		" • Hazel's Outfit"
+		"&6Field journal &7(related quests)"
+		"&eHexerei&r  /  Crystal Ball, Infused Fabric, Witch's Attire, Covens"
+	]
+	quest.5A1711E0000004D5.title: "&6Quiet Room"
+	quest.5A1711E0000004D5.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004D5.quest_desc: [
+		"&7Apply a Chorus Fruit to switch off mob AI. Use water or another transport method if a farm relied on pathfinding."
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  Still as Stone, Day Shift, Quiet Room"
+	]
+	quest.5A1711E0000004D6.title: "&bDark Alloy"
+	quest.5A1711E0000004D6.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004D6.quest_desc: [
+		"&7Find an Artisan Relic in the chests of village armorers, toolsmiths and weaponsmiths. A wandering trader may sell one for 18 bevels (coins)."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Obsidiansteel, Obsidian Skull"
+		"&eArcane Overview&r  /  Obsidiansteel"
+	]
+	quest.5A1711E0000004D7.title: "&cUndead Eggs"
+	quest.5A1711E0000004D7.quest_subtitle: "The Crossing  /  Encounter"
+	quest.5A1711E0000004D7.quest_desc: [
+		"&7Hunt with Capturing and keep the egg until this entry registers. Power down the cage before using the egg."
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  Zombie Egg, Skeleton Egg, Spider Egg"
+	]
+	quest.5A1711E0000004D8.title: "&bEmber Wand"
+	quest.5A1711E0000004D8.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004D8.quest_desc: [
+		"&7Keep it in your inventory. After you die, hold right-click to return."
+		"&6Field journal &7(related quests)"
+		"&eJust Dire Things&r  /  Totem of Death Recall, Blazejet Wand"
+	]
+	quest.5A1711E0000004D9.title: "&6Echo Test"
+	quest.5A1711E0000004D9.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004D9.quest_desc: [
+		"&7Each Echo Shard adds one level of Echoing, up to three. Affected mobs drop extra loot."
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  Echoing, A Softer Target"
+	]
+	quest.5A1711E0000004DA.title: "&bRune Circle"
+	quest.5A1711E0000004DA.quest_subtitle: "The Crossing  /  Explore"
+	quest.5A1711E0000004DA.quest_desc: [
+		"&7Chiseled Polished Darkstone: two slabs on top of each other."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  The Forge Floor, Darkstone Pedestals, Hephaestus Forge"
+	]
+	quest.5A1711E0000004DB.title: "&cMaledictus"
+	quest.5A1711E0000004DB.quest_subtitle: "The Crossing  /  Encounter"
+	quest.5A1711E0000004DB.quest_desc: [
+		"&7Right-click the Cursed Tombstone to call him. If it says its power is weak, come back later. It needs 20 minutes."
+		"&bArmor to look for"
+		" • Cursium"
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Maledictus"
+		"&eAdventurer Overview&r  /  Maledictus"
+	]
+	quest.5A1711E0000004DC.title: "&bBlaidd & Malenia"
+	quest.5A1711E0000004DC.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004DC.quest_desc: [
+		"&7+3 attack damage. His greatsword can slow targets hard."
+		"&bArmor to look for"
+		" • Blaidd's"
+		" • Malenia's"
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Blaidd, Malenia"
+	]
+	quest.5A1711E0000004DD.title: "&6Themed Key"
+	quest.5A1711E0000004DD.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004DD.quest_desc: [
+		"&eField challenge &7(optional)"
+		"A change of scenery — Find a themed key and escape its dungeon with a piece of treasure."
+	]
+	quest.5A1711E0000004DE.title: "&bField Lab"
+	quest.5A1711E0000004DE.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004DE.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Sample rack — Fill two DNA vials from different sources."
+		"A matching pair — Bring a vial and its source fossil to the same laboratory."
+		"&7Put Pelagic Fossils in the Analyzer to get DNA vials."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Analyzer"
+	]
+	quest.5A1711E0000004DF.title: "&bOminous Vault"
+	quest.5A1711E0000004DF.quest_subtitle: "The Crossing  /  Treasure"
+	quest.5A1711E0000004DF.quest_desc: [
+		"&7On one cage, set both delays to 20 ticks. Add redstone control, disable AI and remove player and spawn-condition checks. Leave the switch off until your output can handle the rate."
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  The Ultimate Spawner"
+	]
+	quest.5A1711E0000004E0.title: "&dThe Crooked Scale"
+	quest.5A1711E0000004E0.quest_subtitle: "The Crossing  /  Hidden passage"
+	quest.5A1711E0000004E0.quest_desc: [
+		"&dA scrap of the missing page"
+		"There is one marked stone in each region. Find all six to unlock the chipped die beside the epilogue."
+		"&eField challenge &7(optional)"
+		"Exact change — Bring one gold ingot and nine iron nuggets to the vault, then return with the gold intact."
+	]
+	quest.5A1711E0000004E1.title: "&bJurassic Ocean"
+	quest.5A1711E0000004E1.quest_subtitle: "The Crossing  /  Treasure"
+	quest.5A1711E0000004E1.quest_desc: [
+		"&7Hatch them in water and find them."
+		"&6Field journal &7(related quests)"
+		"&eCollections&r  /  Jurassic Ocean, Section Complete"
+	]
+	quest.5A1711E0000004E2.title: "&bSpawner Trials"
+	quest.5A1711E0000004E2.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004E2.quest_desc: [
+		"&7Use a Conduit to ignore spawn conditions. Keep the spawn area contained and test a single cycle."
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  Beyond Biomes, Walk Away"
+	]
+	quest.5A1711E0000004E3.title: "&6Acropolis"
+	quest.5A1711E0000004E3.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004E3.quest_desc: [
+		"&7It hangs in Skyreach at about height 200, at least 5000 blocks from the middle of the world. An airship is the way there."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Acropolis"
+	]
+	quest.5A1711E0000004E4.title: "&bCursium Smith"
+	quest.5A1711E0000004E4.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004E4.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Haunted steel — Carry a Cursium Ingot out of the Frosted Prison."
+		"A second skin — Equip Cursium armor for the next fight."
+		"&71. Craft the Cursium Upgrade: 6 gold, 2 black steel and a netherite upgrade template."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Cursium Armor, Lost Boss Magic"
+	]
+	quest.5A1711E0000004E5.title: "&bStorm Watch"
+	quest.5A1711E0000004E5.quest_subtitle: "The Crossing  /  Explore"
+	quest.5A1711E0000004E5.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Above the clouds — Mark the Acropolis before approaching its central arena."
+		"Weather the storm — Carry a shield and a slow falling potion into the fight."
+	]
+	quest.5A1711E0000004E6.title: "&bCache of Ash"
+	quest.5A1711E0000004E6.quest_subtitle: "The Crossing  /  Treasure"
+	quest.5A1711E0000004E6.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Ash collector — Recover charcoal, blaze powder and soul sand."
+		"Firebreak — Bring a fire resistance potion and spare food into a Nether fortress."
+	]
+	quest.5A1711E0000004E7.title: "&6Black Knife"
+	quest.5A1711E0000004E7.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004E7.quest_desc: [
+		"&715% faster movement. Crouch to turn invisible. A hit from hiding deals extra damage."
+		"&bArmor to look for"
+		" • Black Knife"
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Black Knife, Blood Loss"
+	]
+	quest.5A1711E0000004E8.title: "&cCage Control"
+	quest.5A1711E0000004E8.quest_subtitle: "The Crossing  /  Encounter"
+	quest.5A1711E0000004E8.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Count the wave — Tune a spawner and observe two complete waves."
+		"Emergency stop — Disable the spawner remotely and clear the remaining mobs."
+	]
+	quest.5A1711E0000004E9.title: "&bEgg Nursery"
+	quest.5A1711E0000004E9.quest_subtitle: "The Crossing  /  Explore"
+	quest.5A1711E0000004E9.quest_desc: [
+		"&eField challenge &7(optional)"
+		"New tenants — Prepare two different spawn eggs."
+		"Separate pens — Build two contained spawning areas and test them separately."
+		"&7Use a weapon enchanted with Capturing. Each level adds a 0.5% drop chance in this pack. Use the egg on a placed spawner to change its mob."
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  A New Resident, Nursery"
+	]
+	quest.5A1711E0000004EA.title: "&bBrewing Shed"
+	quest.5A1711E0000004EA.quest_subtitle: "The Crossing  /  Explore"
+	quest.5A1711E0000004EA.quest_desc: [
+		"&7Set the shaker down and right-click it with 3 drinks that are Fine or better. Then pick it up."
+		"&6Field journal &7(related quests)"
+		"&eFood and Drink&r  /  Shaker and Glass, A Real Cocktail, Refined Brew"
+	]
+	quest.5A1711E0000004EB.title: "&bSmelter Prism"
+	quest.5A1711E0000004EB.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004EB.quest_desc: [
+		"&7Main item: Arcane Crystal Block."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Smelter Prism, Put It on Your Gear, Forge Tier 2"
+	]
+	quest.5A1711E0000004EC.title: "&6Powder Fuse"
+	quest.5A1711E0000004EC.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004EC.quest_desc: [
+		"&7Hunt with Capturing and keep the egg until this entry registers. Power down the cage before using the egg."
+		"&6Field journal &7(related quests)"
+		"&eApothic Spawners&r  /  Creeper Egg, Blaze Egg, Firestarter"
+	]
+	quest.5A1711E0000004ED.title: "&bObelisk"
+	quest.5A1711E0000004ED.quest_subtitle: "The Crossing  /  Treasure"
+	quest.5A1711E0000004ED.quest_desc: [
+		"&71. Take a pedestal away and put Arcane Polished Darkstone on that gilded block."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Arcane Crystal Obelisk, Ferrognetic Mixture, Elementarium"
+	]
+	quest.5A1711E0000004EE.title: "&6Ash Reliquary"
+	quest.5A1711E0000004EE.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004EE.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Nothing but ash — Place a trophy from the Frosted Prison beside a soul lantern in your sanctuary."
+		"&dMarks on the wall"
+		"&eLazarus&r  /  The burial cloth lies neatly folded by an open tomb. A single red heart beats in the dust. Someone has scratched out the first name on the death roll."
+		"&eThe fourth rider&r  /  A pale horseshoe hangs above a little scythe. Three older prints lead into the ash. The tracks stop. The flies keep going."
+	]
+	quest.5A1711E0000004EF.title: "&bFire Scroll"
+	quest.5A1711E0000004EF.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004EF.quest_desc: [
+		"&7Crafting table: three polished deepslate on top, crying obsidian in the middle and along the bottom."
+		"&bArmor to look for"
+		" • Pyromancer"
+		"&6Field journal &7(related quests)"
+		"&eSpell Schools&r  /  Scroll Forge, Fire"
+	]
+	quest.5A1711E0000004F0.title: "&bIce Scroll"
+	quest.5A1711E0000004F0.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004F0.quest_desc: [
+		"&7Use frozen bones in the Scroll Forge to make Ice scrolls."
+		"&bArmor to look for"
+		" • Cryomancer"
+		"&6Field journal &7(related quests)"
+		"&eSpell Schools&r  /  Ice"
+	]
+	quest.5A1711E0000004F1.title: "&6Storm Scroll"
+	quest.5A1711E0000004F1.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004F1.quest_desc: [
+		"&7Use bottles of lightning in the Scroll Forge to make Lightning scrolls."
+		"&bArmor to look for"
+		" • Electromancer"
+		"&6Field journal &7(related quests)"
+		"&eSpell Schools&r  /  Lightning"
+	]
+	quest.5A1711E0000004F2.title: "&bHoly Scroll"
+	quest.5A1711E0000004F2.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004F2.quest_desc: [
+		"&7Use divine pearls in the Scroll Forge to make Holy scrolls."
+		"&bArmor to look for"
+		" • Priest"
+		"&6Field journal &7(related quests)"
+		"&eSpell Schools&r  /  Holy"
+	]
+	quest.5A1711E0000004F3.title: "&bSoul Catcher"
+	quest.5A1711E0000004F3.quest_subtitle: "The Crossing  /  Treasure"
+	quest.5A1711E0000004F3.quest_desc: [
+		"&7Main item: a Quantum Core, which is a Rune, flint and Mundabitur Dust."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Quantum Catcher, Soul Binding Crystal"
+	]
+	quest.5A1711E0000004F4.title: "&bRune Hammer"
+	quest.5A1711E0000004F4.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004F4.quest_desc: [
+		"&7Crafting table: nether star on top, enchanting table between two Godforged Pearls, three polished blackstone below."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Augmenting Table, Enchant at level 60"
+	]
+	quest.5A1711E0000004F5.title: "&bBow Tome"
+	quest.5A1711E0000004F5.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004F5.quest_desc: [
+		"&7Use the tome to focus the enchantment pool. Check the preview before spending your levels."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Bow Tome, Fishing Tome"
+	]
+	quest.5A1711E0000004F6.title: "&6Artisan Relic"
+	quest.5A1711E0000004F6.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004F6.quest_desc: [
+		"&7Fit this relic in the Clibano before attempting the Obsidiansteel recipe."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Artisan Relic, Netherite Blacksmith Gavel"
+	]
+	quest.5A1711E0000004F7.title: "&bWar Tome"
+	quest.5A1711E0000004F7.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004F7.quest_desc: [
+		"&7Place the Scrap Tome on the enchanting table. Match Eterna / Quanta / Arcana to 45 / 25-50 / 35. A range has an upper limit as well as a minimum."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Improved Scrap Tome, Extraction Tome, Weapon Tome"
+	]
+	quest.5A1711E0000004F8.title: "&cUnseen Door"
+	quest.5A1711E0000004F8.quest_subtitle: "The Crossing  /  Encounter"
+	quest.5A1711E0000004F8.quest_desc: [
+		"&7Magic can move you now. Each costs 4 tier 5 materials, or 2 from different paths."
+		"&6Field journal &7(related quests)"
+		"&eArcane Overview&r  /  Doors"
+	]
+	quest.5A1711E0000004F9.title: "&6Clockwork Gate"
+	quest.5A1711E0000004F9.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004F9.quest_desc: [
+		"&7You find them in the world. They cannot be crafted."
+		"&6Field journal &7(related quests)"
+		"&eTransportation&r  /  Gateways, Doors You Make"
+	]
+	quest.5A1711E0000004FA.title: "&bBinding Vow"
+	quest.5A1711E0000004FA.quest_subtitle: "The Crossing  /  Treasure"
+	quest.5A1711E0000004FA.quest_desc: [
+		"&7Blood is a key ingredient for brooms. Drinking it gives Absorption."
+		"&6Field journal &7(related quests)"
+		"&eHexerei&r  /  Blood Sigil"
+		"&eSpell Schools&r  /  Blood"
+	]
+	quest.5A1711E0000004FB.title: "&bHunter's Bow"
+	quest.5A1711E0000004FB.quest_subtitle: "The Crossing  /  Armory"
+	quest.5A1711E0000004FB.quest_desc: [
+		"&7Materials  5 x Celestigem. Look up the matching template if you want to upgrade a helmet you already wear."
+		"&bArmor to look for"
+		" • Celestigem"
+		"&6Field journal &7(related quests)"
+		"&eJust Dire Things&r  /  Celestigem Helmet, Celestigem Chestplate, Celestigem Bow, Celestigem Boots"
+	]
+	quest.5A1711E0000004FC.title: "&bBlack Candles"
+	quest.5A1711E0000004FC.quest_subtitle: "The Crossing  /  Explore"
+	quest.5A1711E0000004FC.quest_desc: [
+		"&7A Sconce is a torch and three iron nuggets. A Candle Holder is one candle and one iron ingot."
+		"&6Field journal &7(related quests)"
+		"&eBuild Something Nice&r  /  Sconces and Candles, Glowing Blocks"
+	]
+	quest.5A1711E0000004FD.title: "&6Tempered Edge"
+	quest.5A1711E0000004FD.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E0000004FD.quest_desc: [
+		"&7Tier 2: you need a Nether fortress."
+		"&6Field journal &7(related quests)"
+		"&eForge and Temper&r  /  Hotter Fuel, Netherite, Mastery, Your Masterpiece"
+	]
+	quest.5A1711E0000004FE.title: "&bMark of Steel"
+	quest.5A1711E0000004FE.quest_subtitle: "The Crossing  /  Treasure"
+	quest.5A1711E0000004FE.quest_desc: [
+		"&7Mithril ore sits below Y -38 and never touches open air, so you have to dig for it."
+		"&6Field journal &7(related quests)"
+		"&eWizardry and Spells&r  /  Mithril, Upgrade Orb"
+		"&eArcane Overview&r  /  Mithril, Upgrade Orb"
+	]
+	quest.5A1711E0000004FF.title: "&bStorm Weapons"
+	quest.5A1711E0000004FF.quest_subtitle: "The Crossing  /  Treasure"
+	quest.5A1711E0000004FF.quest_desc: [
+		"&7Astrape throws spears of lightning."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Storm Weapons, Fight a Boss Again"
+	]
+	quest.5A1711E000000500.title: "&6Wither Hunt"
+	quest.5A1711E000000500.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E000000500.quest_desc: [
+		"&7Wear a full set of Rare or better affix armor, hold a Rare affix weapon, and slay the Wither."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Summit"
+	]
+	quest.5A1711E000000501.title: "&bKey Enscriber"
+	quest.5A1711E000000501.quest_subtitle: "The Crossing  /  Dungeon"
+	quest.5A1711E000000501.quest_desc: [
+		"&eField challenge &7(optional)"
+		"The second door — Recover a blank advanced key during a dungeon expedition."
+		"Replacement parts — Bring an unused key and a spare charging tool to the portal."
+	]
+	quest.5A1711E000000502.title: "&cSkull Collector"
+	quest.5A1711E000000502.quest_subtitle: "The Crossing  /  Encounter"
+	quest.5A1711E000000502.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Three black skulls — Collect three Wither Skeleton skulls in the Nether."
+		"A quiet place — Prepare an isolated arena and bring four soul sand before summoning."
+	]
+	quest.5A1711E000000503.title: "&cScylla"
+	quest.5A1711E000000503.quest_subtitle: "The Crossing  /  Boss"
+	quest.5A1711E000000503.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Hold the summit — Defeat Scylla without falling below the Acropolis."
+		"&7An airship or a jetpack takes you up to the Acropolis. Right-click her to begin."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Scylla"
+		"&eL_Ender's Cataclysm&r  /  Scylla"
+	]
+	quest.5A1711E000000504.title: "&6The Wither"
+	quest.5A1711E000000504.quest_subtitle: "The Crossing  /  Gold trail"
+	quest.5A1711E000000504.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Beacon fire — Turn the Nether Star from this fight into a beacon at your outpost."
+		"&7Build a T from 4 soul sand, put 3 wither skeleton skulls on top and run."
+		"&bArmor to look for"
+		" • The Wither"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Wither"
+	]
+	quest.5A1711E000000505.title: "&6Summit Watch"
+	quest.5A1711E000000505.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000505.quest_desc: [
+		"&7Salvage Epic affix items to get these."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Epic Materials"
+		"&eThe End&r  /  The New End"
+	]
+	quest.5A1711E000000506.title: "&bAncient City"
+	quest.5A1711E000000506.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E000000506.quest_desc: [
+		"&7This fits tiers 4 and 5. You have to beat a Warden, so bring netherite gear."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Deeper and Darker, Back to the Ancient City"
+	]
+	quest.5A1711E000000507.title: "&6Portal Ruin"
+	quest.5A1711E000000507.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000507.quest_desc: [
+		"&7Finish any one Tier 5 quest in The Six Tiers. Look for a dark stone ring on the Overworld surface. Claim the reward here to open the rings for everyone in this world."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  The Briefing at the Ring, Orb of Prophecy"
+	]
+	quest.5A1711E000000508.title: "&bAncient Factory"
+	quest.5A1711E000000508.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E000000508.quest_desc: [
+		"&7The eye needs 4 redstone blocks, 4 iron ingots and an Ender Eye."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Ancient Factory, Stars Without the Wither"
+	]
+	quest.5A1711E000000509.title: "&bMeteor Glass"
+	quest.5A1711E000000509.quest_subtitle: "Summit  /  Treasure"
+	quest.5A1711E000000509.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Watch the sky — Witness a shooting star in Eternal Starlight."
+		"Impact site — Retrieve metal from a fallen star."
+		"&7Keep watch for a meteor shower as you explore."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Metal from the Sky"
+	]
+	quest.5A1711E00000050A.title: "&bMaelis' Tower"
+	quest.5A1711E00000050A.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E00000050A.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Meet the keeper — Visit Maelis after the Gatekeeper trial."
+		"Write it down — Make a field journal entry for each of her four targets."
+		"&7Claim the Tier 5 trophy. Ask Corvane Where is she? for the tower coordinates. If he says to ask later, the tower still needs to be placed."
+		"&bArmor to look for"
+		" • Ascended One Robes"
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Maelis, The Star Chart"
+	]
+	quest.5A1711E00000050B.title: "&6The Gatekeeper"
+	quest.5A1711E00000050B.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E00000050B.quest_desc: [
+		"&7Challenge the Gatekeeper and fight until he yields. Look for the advancement Duke it out!. Trading alone will not earn it."
+		"&bArmor to look for"
+		" • Alchemist"
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  The Gatekeeper"
+	]
+	quest.5A1711E00000050C.title: "&bEcho Garden"
+	quest.5A1711E00000050C.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E00000050C.quest_desc: [
+		"&eField challenge &7(optional)"
+		"A quiet harvest — Collect Echo Seeds near the Ancient City."
+		"Packed lunch — Prepare a stealth meal and return to the city with it."
+		"&7Grind 1 Echo Shard in the Millstone of Kaleidoscope Cookery for 2 seeds."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Echo Seeds, A Meal That Hides You"
+	]
+	quest.5A1711E00000050D.title: "&bEcho Trail"
+	quest.5A1711E00000050D.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E00000050D.quest_desc: [
+		"&7Look for the Deep Dark biome far below mountains."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Echo Shards"
+	]
+	quest.5A1711E00000050E.title: "&6Silver Coil"
+	quest.5A1711E00000050E.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E00000050E.quest_desc: [
+		"&7Enter Eternal Starlight. This visit counts toward Contact with Orrin."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Through the Ring, A Coil of Deepsilver"
+	]
+	quest.5A1711E00000050F.title: "&bGlass Horizon"
+	quest.5A1711E00000050F.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E00000050F.quest_desc: [
+		"&7Mark the edge of the biome before heading into the dunes."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Glass Horizon, Below the Light"
+	]
+	quest.5A1711E000000510.title: "&bStarfall"
+	quest.5A1711E000000510.quest_subtitle: "Summit  /  Treasure"
+	quest.5A1711E000000510.quest_desc: [
+		"&7Keep an eye on the sky while travelling through Starlight."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Shooting Stars, Fallen Star"
+	]
+	quest.5A1711E000000511.title: "&bDeep Library"
+	quest.5A1711E000000511.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E000000511.quest_desc: [
+		"&71. Craft a Dormant Deepshelf from cracked deepslate tiles and books."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Deepshelf, Enchantment Library, Echoing Deepshelf, Soul Touched Deepshelf"
+	]
+	quest.5A1711E000000512.title: "&cAurora Deer"
+	quest.5A1711E000000512.quest_subtitle: "Summit  /  Encounter"
+	quest.5A1711E000000512.quest_desc: [
+		"&7Look for deer on the surface before heading underground."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Aurora Deer"
+	]
+	quest.5A1711E000000513.title: "&6Hot Springs"
+	quest.5A1711E000000513.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000513.quest_desc: [
+		"&7Check the ingot recipe before crafting the matching set."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Hot Springs"
+	]
+	quest.5A1711E000000514.title: "&bAmber Vein"
+	quest.5A1711E000000514.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E000000514.quest_desc: [
+		"&7Process the ore into ingots for a mask or a blade."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Amber Vein"
+	]
+	quest.5A1711E000000515.title: "&bA Dark Shrine"
+	quest.5A1711E000000515.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E000000515.quest_desc: [
+		"&7Set aside three pieces for a hood or two for robes. Both upgrades use the Eldritch Pentagram."
+		"&6Field journal &7(related quests)"
+		"&eEldritch and Blood&r  /  Corrupted Cloth, Eldritch Rune"
+	]
+	quest.5A1711E000000516.title: "&bSpringstone"
+	quest.5A1711E000000516.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E000000516.quest_desc: [
+		"&7Materials  5 x Thermal Springstone Ingot. Fit the headpiece first. Compare its armor and toughness with your current helmet."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Thermal Springstone Helmet, Thermal Springstone Chestplate, Thermal Springstone Pickaxe, Thermal Springstone Sword"
+	]
+	quest.5A1711E000000517.title: "&6Silver Blades"
+	quest.5A1711E000000517.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000517.quest_desc: [
+		"&7Materials  2 x Deepsilver Ingot, 1 x Stick. Compare attack speed as well as damage. Test the reach before a boss run."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Deepsilver Helmet, Deepsilver Chestplate, Deepsilver Pickaxe, Deepsilver Sword"
+	]
+	quest.5A1711E000000518.title: "&bAmber Guard"
+	quest.5A1711E000000518.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E000000518.quest_desc: [
+		"&7Materials  5 x Amaramber Ingot. Fit the headpiece first. Compare its armor and toughness with your current helmet."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Amaramber Mask, Amaramber Chestplate, Amaramber Pickaxe, Amaramber Sword"
+	]
+	quest.5A1711E000000519.title: "&bLost Shard"
+	quest.5A1711E000000519.quest_subtitle: "Summit  /  Treasure"
+	quest.5A1711E000000519.quest_desc: [
+		"&7Save a shard for the staff upgrade at the Eldritch Pentagram."
+		"&6Field journal &7(related quests)"
+		"&eEldritch and Blood&r  /  Eldritch Soul Shard, Eldritch Upgrade Template"
+	]
+	quest.5A1711E00000051A.title: "&6Star Chapel"
+	quest.5A1711E00000051A.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E00000051A.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Under the same sky — Return to Maelis with Deepsilver and a Fallen Star in the same pack."
+		"&dMarks on the wall"
+		"&eUnder the knife&r  /  A kitchen knife is pinned to the chapel wall. The point always turns toward the nearest monster. A child has written 'don't tell her' underneath."
+		"&eThe book&r  /  The old book falls open to the same page every time. There are wings in the margins and a single enormous foot. The word 'Mother' has been underlined twice."
+	]
+	quest.5A1711E00000051B.title: "&bGolem Forge"
+	quest.5A1711E00000051B.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E00000051B.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Foundry shift — Enter the Silent Foundry in Deepsilver gear."
+		"Cold work — Bring the Deepsilver Sword and Pickaxe out together."
+		"&7Follow the Eye to a Golem Forge. Look for Permafrost and the Starlight Golem inside."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  The Silent Foundry"
+	]
+	quest.5A1711E00000051C.title: "&bEmpty Blade"
+	quest.5A1711E00000051C.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E00000051C.quest_desc: [
+		"&7Follow its advancement to learn how to satiate the blade."
+		"&bArmor to look for"
+		" • Thermal Springstone"
+		" • Starlit Diamond"
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  An Empty Blade"
+	]
+	quest.5A1711E00000051D.title: "&6The Warden"
+	quest.5A1711E00000051D.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E00000051D.quest_desc: [
+		"&7It always drops one Heart of the Deep and 1 to 3 Warden Carapaces."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Beat a Warden"
+	]
+	quest.5A1711E00000051E.title: "&bAmber Atelier"
+	quest.5A1711E00000051E.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E00000051E.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Amber vein — Bring Amaramber back from the field."
+		"Mask and blade — Equip the mask and carry an Amaramber Sword."
+	]
+	quest.5A1711E00000051F.title: "&cThe Harbinger"
+	quest.5A1711E00000051F.quest_subtitle: "Summit  /  Encounter"
+	quest.5A1711E00000051F.quest_desc: [
+		"&7Give it a Nether Star to wake it. Tier 4 bosses pay for that star."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Harbinger"
+		"&eL_Ender's Cataclysm&r  /  The Harbinger"
+	]
+	quest.5A1711E000000520.title: "&bFrost Vault"
+	quest.5A1711E000000520.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E000000520.quest_desc: [
+		"&7Pack it before returning to the frozen reaches."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Cold Storage, Cold Edge"
+	]
+	quest.5A1711E000000521.title: "&6Echo Staff"
+	quest.5A1711E000000521.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000521.quest_desc: [
+		"&7Use the first heart for the portal. It stays open, so one heart is enough for the whole team."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Heart of the Deep, Reinforced Echo Shard, Sonorous Staff"
+	]
+	quest.5A1711E000000522.title: "&bWarlock"
+	quest.5A1711E000000522.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E000000522.quest_desc: [
+		"&7Place a Netherite Mage Helmet in the middle of the Pentagram. Add the template and three pieces of Corrupted Cloth at the points."
+		"&bArmor to look for"
+		" • Ascended One with Crimson Stag Antlers"
+		"&6Field journal &7(related quests)"
+		"&eEldritch and Blood&r  /  Eldritch Warlock Hood, Eldritch Warlock Robes, Eldritch Upgrade Orb"
+	]
+	quest.5A1711E000000523.title: "&bNight Harvest"
+	quest.5A1711E000000523.quest_subtitle: "Summit  /  Treasure"
+	quest.5A1711E000000523.quest_desc: [
+		"&7Check the scythe advancement for accepted weapons."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Night Harvest"
+	]
+	quest.5A1711E000000524.title: "&6Portal Heart"
+	quest.5A1711E000000524.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000524.quest_desc: [
+		"&71. Clear every block out of the inside of the reinforced deepslate frame."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Open the Portal"
+	]
+	quest.5A1711E000000525.title: "&bStar Diamonds"
+	quest.5A1711E000000525.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E000000525.quest_desc: [
+		"&7Materials  5 x Starlit Diamond. Fit the headpiece first. Compare its armor and toughness with your current helmet."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Starlit Diamond Helmet, Starlit Diamond Chestplate, Starlit Diamond Pickaxe, Starlit Diamond Sword"
+	]
+	quest.5A1711E000000526.title: "&cEsoteric Edge"
+	quest.5A1711E000000526.quest_subtitle: "Summit  /  Encounter"
+	quest.5A1711E000000526.quest_desc: [
+		"&7Place the Staff of Ascension in the Pentagram. Add an Eldritch Soulshard and the broken staff at the points."
+		"&bArmor to look for"
+		" • Ascended One Robes"
+		"&6Field journal &7(related quests)"
+		"&eEldritch and Blood&r  /  Eldritch Weapons, The Apocrypha Spellbook"
+		"&eSpell Schools&r  /  Eldritch"
+	]
+	quest.5A1711E000000527.title: "&dThe Glass Heart"
+	quest.5A1711E000000527.quest_subtitle: "Summit  /  Hidden passage"
+	quest.5A1711E000000527.quest_desc: [
+		"&dA scrap of the missing page"
+		"There is one marked stone in each region. Find all six to unlock the chipped die beside the epilogue."
+		"&eField challenge &7(optional)"
+		"An empty vessel — Reach Maelis with an empty glass bottle and return to camp carrying a Soul Crystal."
+	]
+	quest.5A1711E000000528.title: "&bThe Otherside"
+	quest.5A1711E000000528.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E000000528.quest_desc: [
+		"&7Get a Heart of the Deep by killing a Warden, then use it on the large deepslate frame in an Ancient City."
+		"&bArmor to look for"
+		" • Spectral Spelunker"
+		" • Infestation Armor (GeckoLib)"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Otherside"
+		"&eDeeper and Darker&r  /  Enter the Otherside"
+	]
+	quest.5A1711E000000529.title: "&6Permafrost"
+	quest.5A1711E000000529.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000529.quest_desc: [
+		"&7Keep moving when the floor freezes. Leave space to dodge the Frozen Tubes. Defeat Permafrost and listen for the change in the receiver."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Permafrost"
+	]
+	quest.5A1711E00000052A.title: "&bGarden of Voices"
+	quest.5A1711E00000052A.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E00000052A.quest_desc: [
+		"&7Find the Cursed Garden with the Seeking Eye. Take a way to set your target on fire, and mark the turns in the maze."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  The Garden of Voices"
+	]
+	quest.5A1711E00000052B.title: "&bFusion Anvil"
+	quest.5A1711E00000052B.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E00000052B.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Recovered technology — Build the Mechanical Fusion Anvil after defeating the Harbinger."
+		"Trial cut — Fuse a weapon and defeat a hostile mob with it."
+		"&7It joins two boss items into one stronger weapon."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Mechanical Fusion Anvil, Fuse a Weapon"
+	]
+	quest.5A1711E00000052C.title: "&bDeeplands"
+	quest.5A1711E00000052C.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E00000052C.quest_desc: [
+		"&7Sculk Jaw: it bites and eats your XP. Sneak to walk over it. Break it to get the XP back."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Watch Your Step, Gleam Gel, The Deeplands"
+	]
+	quest.5A1711E00000052D.title: "&6Resonarium"
+	quest.5A1711E00000052D.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E00000052D.quest_desc: [
+		"&7Let the Sludges split until they are tiny, then finish them off. Looting helps."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Resonarium, Resonarium Gear"
+	]
+	quest.5A1711E00000052E.title: "&bGlacite"
+	quest.5A1711E00000052E.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E00000052E.quest_desc: [
+		"&7Materials  5 x Glacite. Fit the headpiece first. Compare its armor and toughness with your current helmet."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Glacite Helmet, Glacite Chestplate, Glacite Pickaxe, Glacite Sword"
+	]
+	quest.5A1711E00000052F.title: "&bFlowglaze"
+	quest.5A1711E00000052F.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E00000052F.quest_desc: [
+		"&7Keep one uncut for Maelis. You will need it after the three hunts."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  A Light for the Receiver, Flowglaze, A Portable Sun"
+	]
+	quest.5A1711E000000530.title: "&bGlacite Bench"
+	quest.5A1711E000000530.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E000000530.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Into cold storage — Bring Glacite ore to your Starlight base."
+		"Cold edge — Test a Glacite Sword against a hostile mob."
+	]
+	quest.5A1711E000000531.title: "&6Starlight Golem"
+	quest.5A1711E000000531.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000531.quest_desc: [
+		"&7Wait for the Golem to recharge, then deactivate the nearby Energy Blocks. Strike while its shield is down. A Frozen Tube can bring on the recharge sooner."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  The Starlight Golem"
+	]
+	quest.5A1711E000000532.title: "&bSoul Vault"
+	quest.5A1711E000000532.quest_subtitle: "Summit  /  Treasure"
+	quest.5A1711E000000532.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Look twice — Identify the false vases in the Ancient Temple."
+		"Lift off — Return with Soul Crystals for the Soul Elytra."
+		"&7A fake vase lets out some Sculk Leeches, or a Stalker."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Fake Vases"
+	]
+	quest.5A1711E000000533.title: "&bEchoing Forest"
+	quest.5A1711E000000533.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E000000533.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Into the bloom — Visit both the Echoing Forest and Blooming Caverns."
+		"A new friend — Tame a Sculk Snapper and bring it to shelter."
+		"&7The Shattered have 50 health. Fight them one at a time."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Echoing Forest"
+	]
+	quest.5A1711E000000534.title: "&6Lunar Monstrosity"
+	quest.5A1711E000000534.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000534.quest_desc: [
+		"&7Ignite the Lunar Monstrosity to soften its hide. Attack while it burns and move when it burrows."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  The Lunar Monstrosity, Three Taps, Page Complete"
+	]
+	quest.5A1711E000000535.title: "&6Hollow Observatory"
+	quest.5A1711E000000535.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000535.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Four names in chalk — Mark the Gatekeeper, Permafrost, Starlight Golem and Lunar Monstrosity in the journal across your hunts."
+		"&dMarks on the wall"
+		"&eThe missing page&r  /  A black page has slipped out of the book. A white cross hangs upside down in the margin. No ink remains in the bottle."
+		"&eThe seventh seal&r  /  Seven seals hold a narrow scroll shut. The first six have split. The last is humming. Something tiny rides in circles around the wax."
+	]
+	quest.5A1711E000000536.title: "&cSculk Bones"
+	quest.5A1711E000000536.quest_subtitle: "Summit  /  Encounter"
+	quest.5A1711E000000536.quest_desc: [
+		"&7Feed Gleam Gel to a Sculk Snapper. Each one has a 1 in 5 chance to tame it."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Tame a Sculk Snapper, Sculk Bones"
+	]
+	quest.5A1711E000000537.title: "&bSculk Library"
+	quest.5A1711E000000537.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E000000537.quest_desc: [
+		"&7Crafting table: Warden Tendril on top, Echoing Deepshelf between two sculk, sculk catalyst between two sculk. The tendril drops from the Warden."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Echoing Sculkshelf, Soul Touched Sculkshelf, Enchant at level 80"
+	]
+	quest.5A1711E000000538.title: "&6High Columns"
+	quest.5A1711E000000538.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000538.quest_desc: [
+		"&7Gloomy Geysers throw you high into the air. Look at the ceiling before you step on one."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Overcast Columns, Echolocation, Ancient Compass"
+	]
+	quest.5A1711E000000539.title: "&bUnrealium"
+	quest.5A1711E000000539.quest_subtitle: "Summit  /  Treasure"
+	quest.5A1711E000000539.quest_desc: [
+		"&7Equip all four pieces together to earn the armor advancement."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Unrealium"
+	]
+	quest.5A1711E00000053A.title: "&bVoidshift"
+	quest.5A1711E00000053A.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E00000053A.quest_desc: [
+		"&7Craft VoidShimmer Goo, feed it, and place a diamond block next to it."
+		"&6Field journal &7(related quests)"
+		"&eJust Dire Things&r  /  Celestigem, Voidshift Wand, Portal Gun"
+	]
+	quest.5A1711E00000053B.title: "&bBloom Cavern"
+	quest.5A1711E00000053B.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E00000053B.quest_desc: [
+		"&7Glowing vines, roots and flowers grow here."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Blooming Caverns"
+	]
+	quest.5A1711E00000053C.title: "&6Moon Atlas"
+	quest.5A1711E00000053C.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E00000053C.quest_desc: [
+		"&7Check the dimension advancement for any biomes missing from your chart."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Complete the Atlas, Waxing Moon"
+	]
+	quest.5A1711E00000053D.title: "&bSoul Wings"
+	quest.5A1711E00000053D.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E00000053D.quest_desc: [
+		"&7Break vases until a Stalker comes out. Sometimes a crystal is in a temple chest."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Soul Crystals, Soul Elytra"
+	]
+	quest.5A1711E00000053E.title: "&bLunar Tools"
+	quest.5A1711E00000053E.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E00000053E.quest_desc: [
+		"&7Materials  5 x Unrealium Ingot. Fit the headpiece first. Compare its armor and toughness with your current helmet."
+		"&6Field journal &7(related quests)"
+		"&eEternal Starlight&r  /  Unrealium Helmet, Unrealium Chestplate, Unrealium Pickaxe, Unrealium Sword"
+	]
+	quest.5A1711E00000053F.title: "&bCatalyst"
+	quest.5A1711E00000053F.quest_subtitle: "Summit  /  Treasure"
+	quest.5A1711E00000053F.quest_desc: [
+		"&7Set four catalysts on separate pedestals. Fill the remaining four with two Dragon Scales and two Dark Nether Stars."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Sculk Catalyst"
+	]
+	quest.5A1711E000000540.title: "&6Warden Plate"
+	quest.5A1711E000000540.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000540.quest_desc: [
+		"&7The secret chest of the temple always has one. Search every room."
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Sculk Transmitter, Warden Upgrade, Full Warden Armor"
+	]
+	quest.5A1711E000000541.title: "&cFatal Grimoire"
+	quest.5A1711E000000541.quest_subtitle: "Summit  /  Encounter"
+	quest.5A1711E000000541.quest_desc: [
+		"&7Made from diamonds, hogskin, magic cloth and an enchanted book."
+		"&6Field journal &7(related quests)"
+		"&eWizardry and Spells&r  /  Diamond Spell Book, Master of a School"
+		"&eArcane Overview&r  /  A Serious Mage"
+	]
+	quest.5A1711E000000542.title: "&bTempad"
+	quest.5A1711E000000542.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E000000542.quest_desc: [
+		"&7Superheated basin: 1 of each makes 2. Crafting table: 2 of each make 2."
+		"&6Field journal &7(related quests)"
+		"&eTransportation&r  /  Time Steel, Tempad, Location Cards, Open a Time Door, Time Doors"
+	]
+	quest.5A1711E000000543.title: "&6Soul Prism"
+	quest.5A1711E000000543.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000543.quest_desc: [
+		"&7Center  Diamond Block\", \"Pedestals  2 x Flint, 2 x Dripstone Block, 2 x Pointed Dripstone\", \"Essence  300 Aureal, 1500 Blood, 9 Souls."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Terrastomp Prism, Sea Prism, Whirlwind Prism, Quantum Injector"
+	]
+	quest.5A1711E000000544.title: "&bDraco Arcanus"
+	quest.5A1711E000000544.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E000000544.quest_desc: [
+		"&7The dragon drops 1 to 3. End city chests hold some too."
+		"&bArmor to look for"
+		" • Draco Arcanus"
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Dragon Scales, Draco Arcanus Armor"
+	]
+	quest.5A1711E000000545.title: "&bAdvanced Orb"
+	quest.5A1711E000000545.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E000000545.quest_desc: [
+		"&7Main item: Chiseled Polished Darkstone."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Forge Tier 3, Xpetrified Orb"
+		"&eArcane Overview&r  /  Stellarite"
+	]
+	quest.5A1711E000000546.title: "&cAbyssal Altar"
+	quest.5A1711E000000546.quest_subtitle: "Summit  /  Encounter"
+	quest.5A1711E000000546.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Down to the altar — Find the summoning site in the Sunken City."
+		"Into the jaws — Place the Abyssal Sacrifice and survive the opening attack."
+		"&7Craft an Athame, a Coral Chunk, a Nautilus Shell, a Heart of the Sea and one block each of diamond, emerald, gold, iron and amethyst."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Abyssal Sacrifice"
+	]
+	quest.5A1711E000000547.title: "&bSunken City"
+	quest.5A1711E000000547.quest_subtitle: "Summit  /  Explore"
+	quest.5A1711E000000547.quest_desc: [
+		"&7Bring water breathing and night vision for everyone."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Sunken City"
+	]
+	quest.5A1711E000000548.title: "&6Outer Gateway"
+	quest.5A1711E000000548.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E000000548.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Find the stronghold — Follow Eyes of Ender to a stronghold and mark the stairs."
+		"The last eye — Activate the portal with a spare pearl in hand."
+		"&71. Craft eyes of ender from ender pearls and blaze powder."
+		"&bArmor to look for"
+		" • Dragonslayer"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The End"
+	]
+	quest.5A1711E000000549.title: "&bAncient Temple"
+	quest.5A1711E000000549.quest_subtitle: "Summit  /  Armory"
+	quest.5A1711E000000549.quest_desc: [
+		"&7Many chests hold 1 to 9 Echo Shards at once, plus diamonds and Resonarium templates."
+		"&bArmor to look for"
+		" • Shadow Scale"
+		"&6Field journal &7(related quests)"
+		"&eDeeper and Darker&r  /  Ancient Temple, Halfway, Section Complete, Page Complete"
+	]
+	quest.5A1711E00000054A.title: "&6Ender Dragon"
+	quest.5A1711E00000054A.quest_subtitle: "Summit  /  Gold trail"
+	quest.5A1711E00000054A.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Keep a little breath — Collect a bottle of Dragon's Breath before the final hit and carry it through the exit."
+		"&7Destroy the end crystals on the towers, then hit the dragon when it lands in the middle."
+		"&bArmor to look for"
+		" • Ender Dragon"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Ender Dragon"
+		"&eThe End&r  /  Dragon Skeleton"
+	]
+	quest.5A1711E00000054B.title: "&cThe Leviathan"
+	quest.5A1711E00000054B.quest_subtitle: "Summit  /  Boss"
+	quest.5A1711E00000054B.quest_desc: [
+		"&eField challenge &7(optional)"
+		"One breath left — Survive the fight and return to the surface without using a totem."
+		"&7You fight it in the water, so bring water breathing for everyone."
+		"&bArmor to look for"
+		" • Abyssal Warlock Robes"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Leviathan"
+		"&eL_Ender's Cataclysm&r  /  The Leviathan"
+	]
+	quest.5A1711E00000054C.title: "&6Last Sanctuary"
+	quest.5A1711E00000054C.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E00000054C.quest_desc: [
+		"&7Wear a full set of Epic affix armor, hold an Epic affix weapon and slay the Ender Dragon."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Pinnacle, Finished: World Tiers, Elytra"
+	]
+	quest.5A1711E00000054D.title: "&bThe Beyond"
+	quest.5A1711E00000054D.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E00000054D.quest_desc: [
+		"&7Start here when you enter the End. Follow the upper paths to the outer islands, chorus gardens and End Cities."
+		"&6Field journal &7(related quests)"
+		"&eThe End&r  /  The Beyond"
+	]
+	quest.5A1711E00000054E.title: "&6The Rift"
+	quest.5A1711E00000054E.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E00000054E.quest_desc: [
+		"&7The Core heats up with every jump. Fans blowing at it cool it down; fans with ice, snow or water nearby cool it much faster."
+		"&6Field journal &7(related quests)"
+		"&eThe Rift&r  /  First Jump"
+	]
+	quest.5A1711E00000054F.title: "&bCursed Pyramid"
+	quest.5A1711E00000054F.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E00000054F.quest_desc: [
+		"&7It is full of traps, Koboletons and two stronger guards: the Wadjet and the Kobolediator."
+		"&bArmor to look for"
+		" • Pharaoh Sacred Armor"
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Cursed Pyramid"
+	]
+	quest.5A1711E000000550.title: "&bDesert Trophy"
+	quest.5A1711E000000550.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E000000550.quest_desc: [
+		"&7Most are a plank frame with one item in the middle. A bear needs a cod, a blaze needs a blaze rod."
+		"&6Field journal &7(related quests)"
+		"&eBuild Something Nice&r  /  Wall Trophies, Show Your Treasure"
+	]
+	quest.5A1711E000000551.title: "&bChorus Garden"
+	quest.5A1711E000000551.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E000000551.quest_desc: [
+		"&7Break the base of a chorus plant and collect eight fruit. Save a few for the furnace."
+		"&6Field journal &7(related quests)"
+		"&eThe End&r  /  A Taste of Chorus, Popped Chorus, Island Stonework, A Garden in the Void"
+	]
+	quest.5A1711E000000552.title: "&6Wrangler"
+	quest.5A1711E000000552.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E000000552.quest_desc: [
+		"&7Bind it by sneak-right-clicking the Rift Engine Console."
+		"&6Field journal &7(related quests)"
+		"&eThe Rift&r  /  Here, Boy!, Corrupted Shard, Shulker Wrangler"
+	]
+	quest.5A1711E000000553.title: "&bShadowlands"
+	quest.5A1711E000000553.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E000000553.quest_desc: [
+		"&7After the dragon falls, throw an ender pearl through the gap in a bedrock gateway. The exit takes you to the outer islands."
+		"&6Field journal &7(related quests)"
+		"&eThe End&r  /  Through the Gateway, In the Shadowlands"
+	]
+	quest.5A1711E000000554.title: "&bEnd City"
+	quest.5A1711E000000554.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E000000554.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Above the void — Reach the top of an End City without placing a water bucket."
+		"Cargo manifest — Bring back two Shulker Shells and a Dragon Head."
+		"&7Look for purpur towers on the outer islands. Enter an End City to mark it on your route."
+		"&6Field journal &7(related quests)"
+		"&eThe End&r  /  Towers over the Void, A Pair of Shells, Cargo to Go, Figurehead"
+	]
+	quest.5A1711E000000555.title: "&6Phase Shift"
+	quest.5A1711E000000555.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E000000555.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Both ends — Link two Slipgates and walk through them in both directions."
+		"Suspended cargo — Use Stasis to secure a shipment at the destination."
+		"&7Heavy ships need more than one. A locked ship can't make a Rift jump."
+		"&6Field journal &7(related quests)"
+		"&eThe Rift&r  /  Phase Sticker, Stasis"
+	]
+	quest.5A1711E000000556.title: "&bAbyssal Nomads"
+	quest.5A1711E000000556.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E000000556.quest_desc: [
+		"&71. Right click a Nomad with an empty hand. It sits down."
+		"&6Field journal &7(related quests)"
+		"&eThe End&r  /  Sacred Passage, Memories Returned, Enadrakes, Refuge, Halfway, Section Complete, Beyond Complete, Page Complete"
+	]
+	quest.5A1711E000000557.title: "&bDesert Necklace"
+	quest.5A1711E000000557.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E000000557.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Sand in the clasp — Brush a block inside the Cursed Pyramid."
+		"The offering — Reach the sleeping Remnant with the Necklace of the Desert."
+		"&7Brush the suspicious sand in the pyramid. One spot always hides the necklace."
+		"&bArmor to look for"
+		" • Desert Prowler"
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Necklace of the Desert"
+	]
+	quest.5A1711E000000558.title: "&bPearl Beads"
+	quest.5A1711E000000558.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E000000558.quest_desc: [
+		"&7Wait for a thunderstorm while you are in the End."
+		"&6Field journal &7(related quests)"
+		"&eThe End&r  /  As Above, Pearl Beads, Baubles, Trinkets"
+	]
+	quest.5A1711E000000559.title: "&bOcarina"
+	quest.5A1711E000000559.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E000000559.quest_desc: [
+		"&7Crafting table: 6 Pearl Beads in a C shape. Press R for the pattern."
+		"&6Field journal &7(related quests)"
+		"&eThe End&r  /  Ocarina, Lanterns, Pass the Torch"
+	]
+	quest.5A1711E00000055A.title: "&6Slipgates"
+	quest.5A1711E00000055A.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E00000055A.quest_desc: [
+		"&7Craft it from noctite, a noctite casing and a fluid tank. Fill it with Stabilized Phase Fluid."
+		"&6Field journal &7(related quests)"
+		"&eThe Rift&r  /  Phase Fluid Tank, Slipgates"
+	]
+	quest.5A1711E00000055B.title: "&bCloak"
+	quest.5A1711E00000055B.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E00000055B.quest_desc: [
+		"&7When you light a Bonfire, lanterns gather around it for a few seconds. Some split in two."
+		"&6Field journal &7(related quests)"
+		"&eThe End&r  /  Totem of Respite, Ether Cloak, Remembrances"
+	]
+	quest.5A1711E00000055C.title: "&bVoid Fishing"
+	quest.5A1711E00000055C.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E00000055C.quest_desc: [
+		"&7The bobber floats on nothing, below height 50."
+		"&6Field journal &7(related quests)"
+		"&eGone Fishing&r  /  Fishing in the Void, The Full Journal"
+		"&eCollections&r  /  Chorus Beetle"
+	]
+	quest.5A1711E00000055D.title: "&bThe Ichor"
+	quest.5A1711E00000055D.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E00000055D.quest_desc: [
+		"&7Run it up to level 9 for the Nexus chain. Check its stress output with Goggles."
+		"&6Field journal &7(related quests)"
+		"&eThe Rift&r  /  A.P.E.X. Unit, Rift Ichor"
+	]
+	quest.5A1711E00000055E.title: "&bBrittle Metal"
+	quest.5A1711E00000055E.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E00000055E.quest_desc: [
+		"&7Huge stalks grow in the Chestral Hollows. Stalkers jump out of them when you walk by. They only have 10 health."
+		"&6Field journal &7(related quests)"
+		"&eThe End&r  /  Coiled Stalk, Brittle Metal"
+	]
+	quest.5A1711E00000055F.title: "&6Ship Gadgets"
+	quest.5A1711E00000055F.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E00000055F.quest_desc: [
+		"&7Each gadget runs on phase fluid from a Phase Fluid Tank. Ponder shows how each one works."
+		"&6Field journal &7(related quests)"
+		"&eThe Rift&r  /  Ship Gadgets"
+	]
+	quest.5A1711E000000560.title: "&bNomad Camp"
+	quest.5A1711E000000560.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E000000560.quest_desc: [
+		"&7The bottom of the End is a glowing layer called Auroracite. Players fall through it and die."
+		"&6Field journal &7(related quests)"
+		"&eThe End&r  /  The Abyssal Nomads, So Below"
+	]
+	quest.5A1711E000000561.title: "&6The Last Ferry"
+	quest.5A1711E000000561.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E000000561.quest_desc: [
+		"&eField challenge &7(optional)"
+		"No bridge back — Make a crossing between outer islands using a pair of Ender Pearls and no placed blocks."
+		"&dMarks on the wall"
+		"&eThe photograph&r  /  A little white photograph shows a house with a bright attic. There's a chest in the upstairs window. Someone drew a halo above the roof."
+		"&eThe negative&r  /  The same house, printed in reverse. The attic has vanished. A trapdoor stands open in the cellar. A horned shadow is reaching for the latch."
+	]
+	quest.5A1711E000000562.title: "&cRuined Citadel"
+	quest.5A1711E000000562.quest_subtitle: "Pinnacle  /  Encounter"
+	quest.5A1711E000000562.quest_desc: [
+		"&7The eye needs 2 shulker shells, so visit an End City first."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Ruined Citadel"
+	]
+	quest.5A1711E000000563.title: "&bNomad's Forge"
+	quest.5A1711E000000563.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E000000563.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Strange metal — Gather Brittle Metal and Prismuth from the Beyond."
+		"Hold fast — Equip Anchor Leggings before exploring the next island."
+		"&7Walk on Brittle Metal in the ground. First it glows, then it melts. Molten metal burns your feet."
+		"&6Field journal &7(related quests)"
+		"&eThe End&r  /  Prismuth"
+	]
+	quest.5A1711E000000564.title: "&6Advanced Key"
+	quest.5A1711E000000564.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E000000564.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Vault keeper — Escape an advanced dungeon with a trophy you did not bring inside."
+	]
+	quest.5A1711E000000565.title: "&bSoul Forge"
+	quest.5A1711E000000565.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E000000565.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Under the lava — Locate the Nether forge with the Eye of Monstrous."
+		"Wake the forge — Bring fire resistance and strike the sleeping Monstrosity."
+		"&7The eye needs 4 lava buckets, 2 netherite scrap, 2 blackstone and an Ender Eye."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Soul Forge"
+	]
+	quest.5A1711E000000566.title: "&cAncient Remnant"
+	quest.5A1711E000000566.quest_subtitle: "Pinnacle  /  Encounter"
+	quest.5A1711E000000566.quest_desc: [
+		"&7You find him in the desert early on. Leave him asleep until your armor is very good."
+		"&bArmor to look for"
+		" • Bone Reptile"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Ancient Remnant"
+		"&eL_Ender's Cataclysm&r  /  Ancient Remnant"
+	]
+	quest.5A1711E000000567.title: "&bAnchor Greaves"
+	quest.5A1711E000000567.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E000000567.quest_desc: [
+		"&7Projector: 3 Prismuth / Obiroot, mirror, Obiroot / Obiroot, redstone, Obiroot. A mirror is 4 pearl blocks in a ring."
+		"&6Field journal &7(related quests)"
+		"&eThe End&r  /  Silent Movie, Magnet, Anchor Leggings"
+	]
+	quest.5A1711E000000568.title: "&6Bright Dust"
+	quest.5A1711E000000568.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E000000568.quest_desc: [
+		"&7Pick crystals up where they grow, or smelt a full block of bismuth to get one."
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Rainbow Bismuth Crystal, One Colour at a Time, Bismuth Candy, Bismuth Chisel"
+	]
+	quest.5A1711E000000569.title: "&bAether Engine"
+	quest.5A1711E000000569.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E000000569.quest_desc: [
+		"&7Higher-tier goo can do everything lower tiers can, and much faster."
+		"&6Field journal &7(related quests)"
+		"&eJust Dire Things&r  /  Eclipse Alloy, Polymorphic Fluid, Portal Fluid, Budding Time Crystal, Time Crystals"
+	]
+	quest.5A1711E00000056A.title: "&bLast Breath"
+	quest.5A1711E00000056A.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E00000056A.quest_desc: [
+		"&7Place the Flimsy Ender Lead on the enchanting table. Match Eterna / Quanta / Arcana to 45 / 25 / 40. A range has an upper limit as well as a minimum."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Ender Lead, Occult Ender Lead, Infused Breath"
+	]
+	quest.5A1711E00000056B.title: "&bEnd Library"
+	quest.5A1711E00000056B.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E00000056B.quest_desc: [
+		"&7Infuse a bottle of Dragon's Breath first. The infused breath goes into the shelf."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Endshelf, Draconic Endshelf, Pearl Endshelf, Ender Library"
+	]
+	quest.5A1711E00000056C.title: "&6Phase Shift II"
+	quest.5A1711E00000056C.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E00000056C.quest_desc: [
+		"&7Charge it with FE and Time Fluid, then use it on blocks."
+		"&6Field journal &7(related quests)"
+		"&eJust Dire Things&r  /  Time Wand, Upgrade: Elytra, Upgrade: Drops Teleport, Upgrade: Flight, Upgrade: Phase"
+	]
+	quest.5A1711E00000056D.title: "&bEclipse Alloy"
+	quest.5A1711E00000056D.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E00000056D.quest_desc: [
+		"&7Materials  5 x Eclipse Alloy Ingot. Look up the matching template if you want to upgrade a helmet you already wear."
+		"&bArmor to look for"
+		" • Eclipse Alloy"
+		"&6Field journal &7(related quests)"
+		"&eJust Dire Things&r  /  Eclipse Alloy Helmet, Eclipse Alloy Pickaxe, Eclipse Alloy Chestplate, Eclipse Alloy Bow, Eclipse Alloy Boots"
+	]
+	quest.5A1711E00000056E.title: "&dThe Last Page"
+	quest.5A1711E00000056E.quest_subtitle: "Pinnacle  /  Hidden passage"
+	quest.5A1711E00000056E.quest_desc: [
+		"&dA scrap of the missing page"
+		"There is one marked stone in each region. Find all six to unlock the chipped die beside the epilogue."
+		"&eField challenge &7(optional)"
+		"Six scraps of paper — Carry a signed book through the last gateway and return to Haven with it."
+	]
+	quest.5A1711E00000056F.title: "&cNetherite Monstrosity"
+	quest.5A1711E00000056F.quest_subtitle: "Pinnacle  /  Encounter"
+	quest.5A1711E00000056F.quest_desc: [
+		"&7It sleeps until you hit it, so prepare in peace first."
+		"&bArmor to look for"
+		" • Blazeborne"
+		" • Infernal Sorcerer with Tarnished Crown and Boots of Speed"
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Netherite Monstrosity"
+	]
+	quest.5A1711E000000570.title: "&bBurning Arena"
+	quest.5A1711E000000570.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E000000570.quest_desc: [
+		"&7The eye needs 3 blaze powder, 2 netherite scrap, 3 soul sand and an Ender Eye."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Burning Arena"
+	]
+	quest.5A1711E000000571.title: "&6A.P.E.X. Nexus"
+	quest.5A1711E000000571.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E000000571.quest_desc: [
+		"&7Place it between two A.P.E.X. Units running at level 9."
+		"&6Field journal &7(related quests)"
+		"&eThe Rift&r  /  A.P.E.X. Nexus, Halfway, Section Complete, Page Complete"
+	]
+	quest.5A1711E000000572.title: "&cEnder Guardian"
+	quest.5A1711E000000572.quest_subtitle: "Pinnacle  /  Encounter"
+	quest.5A1711E000000572.quest_desc: [
+		"&7Arrows do nothing until his helmet breaks at half health."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Ender Guardian"
+		"&eL_Ender's Cataclysm&r  /  Ender Guardian"
+	]
+	quest.5A1711E000000573.title: "&bRedmane Arsenal"
+	quest.5A1711E000000573.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E000000573.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Starscourge — Equip Radahn's armor in the outer End."
+		"Grounded — Clear a room in an End City without using Elytra."
+		"&7Landing from 4 or more blocks sends out a shockwave. The Starscourge Greatsword chains three slashes."
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Radahn"
+	]
+	quest.5A1711E000000574.title: "&bFull Field Guide"
+	quest.5A1711E000000574.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E000000574.quest_desc: [
+		"&7Scan animals and monsters with a Spyglass or Lens. The guide shows which ones you still need."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  The Full Field Guide, Finished: Landmarks, Section Complete"
+		"&eCollections&r  /  A Place for Everything, One Third Done, Two Thirds Done, Section Complete, Page Complete"
+		"&eGone Fishing&r  /  One Third Done, Two Thirds Done, Section Complete, Page Complete"
+	]
+	quest.5A1711E000000575.title: "&6Rainbow Seam"
+	quest.5A1711E000000575.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E000000575.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Beyond the chorus — Find Rainbow Bismuth on the End islands."
+		"Every color — Bring two different bismuth colors to the same workbench."
+		"&7Rainbow crystals in the End open a way to a strange new dimension."
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Crystals and Knights, Rainbow in the End"
+	]
+	quest.5A1711E000000576.title: "&bFive Sins"
+	quest.5A1711E000000576.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E000000576.quest_desc: [
+		"&7Once worn it stays on, even through death, and you become Branded."
+		"&bArmor to look for"
+		" • Redeemer"
+		" • Twinned"
+		" • Lightbringer with Iron's Crown"
+		"&6Field journal &7(related quests)"
+		"&eOaths&r  /  Bear the Oath"
+	]
+	quest.5A1711E000000577.title: "&bA Titan's Debt"
+	quest.5A1711E000000577.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E000000577.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Relic of a titan — Find the Titan's Remnant and craft an idol."
+		"Bound in steel — Equip Aredrite armor before facing another boss."
+		"&7Hold the remnant, hold the next catalyst in your other hand, and use it: Oblivion Stone, Void Ashes, Mirrorsteel Idol, Nether Star, then a Soul Gem."
+		"&6Field journal &7(related quests)"
+		"&eOaths&r  /  A Titan's Remnant"
+	]
+	quest.5A1711E000000578.title: "&bStellarite"
+	quest.5A1711E000000578.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E000000578.quest_desc: [
+		"&7Dig between Y -44 and Y 42 with a diamond pickaxe. It is rare."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Stella Arcanum, Eternal Stella, Forge Tier 4, Stellarite Block"
+		"&eArcane Overview&r  /  Eternal Stella"
+	]
+	quest.5A1711E000000579.title: "&bAredrite"
+	quest.5A1711E000000579.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E000000579.quest_desc: [
+		"&7Each idol is made around a weapon: diamond or netherite swords, or a bow."
+		"&6Field journal &7(related quests)"
+		"&eOaths&r  /  An Idol, Aredrite Armor"
+	]
+	quest.5A1711E00000057A.title: "&6Crystals"
+	quest.5A1711E00000057A.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E00000057A.quest_desc: [
+		"&7Put four focus items of one school around a Divine Soulshard. You get four shards, enough for one full suit."
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Crystal Shards"
+	]
+	quest.5A1711E00000057B.title: "&bThe Red Rite"
+	quest.5A1711E00000057B.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E00000057B.quest_desc: [
+		"&7Crying obsidian, stone bricks, 2 Soul Gems and an Oblivion Stone."
+		"&6Field journal &7(related quests)"
+		"&eOaths&r  /  Rite of Severance, Rite of Repose"
+	]
+	quest.5A1711E00000057C.title: "&6Prism Lock"
+	quest.5A1711E00000057C.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E00000057C.quest_desc: [
+		"&eField challenge &7(optional)"
+		"White light — Return to the citadel with a Bismuth Crystal and one piece of elemental knight gear."
+		"&dMarks on the wall"
+		"&eThe Lamb&r  /  A horned skull lies in a room without light. Something has drawn a second set of bones walking away from it. The brass key fits a door in the dark."
+		"&eThe last chest&r  /  The lid creaks. There's a crumpled drawing inside, a single tear, and a patch of sunlight. In the drawing, the front door is open."
+	]
+	quest.5A1711E00000057D.title: "&bCryomancer"
+	quest.5A1711E00000057D.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E00000057D.quest_desc: [
+		"&7Smithing table: the Ice Rune, the Cryomancer Coat and one Cryolite Shard."
+		"&bArmor to look for"
+		" • Cryomancer"
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Cryomancer"
+	]
+	quest.5A1711E00000057E.title: "&bPyromancer"
+	quest.5A1711E00000057E.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E00000057E.quest_desc: [
+		"&7Smithing table: the Fire Rune, the Pyromancer Robe and one Volcanite Shard."
+		"&bArmor to look for"
+		" • Pyromancer"
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Pyromancer"
+	]
+	quest.5A1711E00000057F.title: "&6Paladin"
+	quest.5A1711E00000057F.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E00000057F.quest_desc: [
+		"&7Smithing table: the Holy Rune, the Priest Robes and one Divinite Shard."
+		"&bArmor to look for"
+		" • Paladin"
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Paladin, Paladin's Shield"
+	]
+	quest.5A1711E000000580.title: "&bStorm Knight"
+	quest.5A1711E000000580.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E000000580.quest_desc: [
+		"&7Smithing table: the Lightning Rune, the Electromancer Robe and one Voltite Shard."
+		"&bArmor to look for"
+		" • Electromancer"
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Electromancer"
+	]
+	quest.5A1711E000000581.title: "&bDark Star"
+	quest.5A1711E000000581.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E000000581.quest_desc: [
+		"&7Place a Nether Star between four Obsidiansteel Ingots in a cross. Double the recipe for the final upgrade."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Dark Nether Star"
+	]
+	quest.5A1711E000000582.title: "&bEvoker"
+	quest.5A1711E000000582.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E000000582.quest_desc: [
+		"&7Smithing table: the Evocation Rune, the Archevoker Coat and one Avaricite Shard."
+		"&bArmor to look for"
+		" • Battle-Evoker"
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Battle-Evoker"
+	]
+	quest.5A1711E000000583.title: "&bVenom Knight"
+	quest.5A1711E000000583.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E000000583.quest_desc: [
+		"&7Smithing table: the Nature Rune, the Plagued Coat and one Floralite Shard."
+		"&bArmor to look for"
+		" • Venomous Crusader"
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Venomous Crusader"
+	]
+	quest.5A1711E000000584.title: "&6Voidwalker"
+	quest.5A1711E000000584.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E000000584.quest_desc: [
+		"&7Smithing table: the Ender Rune, the Shadow-Walker Armor and one Abyssal Crystal Shard."
+		"&bArmor to look for"
+		" • Voidwalker"
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Voidwalker"
+	]
+	quest.5A1711E000000585.title: "&bHemomancer"
+	quest.5A1711E000000585.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E000000585.quest_desc: [
+		"&7Eldritch Pentagram: the Cultist Armor in the middle, the Blood Rune and one Hemalite Shard, plus 750 blood."
+		"&bArmor to look for"
+		" • Hemomancer"
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Hemomancer"
+	]
+	quest.5A1711E000000586.title: "&bDiffraction"
+	quest.5A1711E000000586.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E000000586.quest_desc: [
+		"&7Crafting table: a Divine Soulshard and one Pyrium Ingot, corner to corner."
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Diffraction Ring"
+	]
+	quest.5A1711E000000587.title: "&6Crystal Blade"
+	quest.5A1711E000000587.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E000000587.quest_desc: [
+		"&7Made from 3 mithril ingots and 2 arcane ingots."
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Weapon Parts, A Weapon That Casts"
+	]
+	quest.5A1711E000000588.title: "&bTyr Guard"
+	quest.5A1711E000000588.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E000000588.quest_desc: [
+		"&7Main item: the same piece of Draco Arcanus armor."
+		"&6Field journal &7(related quests)"
+		"&eForbidden and Arcanus&r  /  Tyr Armor, Forge Tier 5, Boss Catcher"
+	]
+	quest.5A1711E000000589.title: "&bLast Scroll"
+	quest.5A1711E000000589.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E000000589.quest_desc: [
+		"&7Eldritch Manuscript: 8 Ancient Knowledge Fragments from Ancient Cities around an echo shard."
+		"&6Field journal &7(related quests)"
+		"&eArcane Overview&r  /  Forbidden Knowledge, Legendary Ink, Master of Magic"
+		"&eWizardry and Spells&r  /  Finished: The path of a wizard"
+	]
+	quest.5A1711E00000058A.title: "&bFinal Seal"
+	quest.5A1711E00000058A.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E00000058A.quest_desc: [
+		"&7Eterna raises the available enchanting level. Check the cap on each shelf and keep the one-block gap clear."
+		"&6Field journal &7(related quests)"
+		"&eEnchanting, Reforging and Gems&r  /  Enchant at level 100, Enchant with 0% Quanta, Enchant with 50% Quanta, Enchant with 100% Quanta, Enchant with 50% Arcana, Enchant with 100% Arcana, A Steady Hand, All Three Stars, Perfect Control"
+	]
+	quest.5A1711E00000058B.title: "&6Prism Plate"
+	quest.5A1711E00000058B.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E00000058B.quest_desc: [
+		"&7Smithing table: an Arcane Rune, the chestplate of any knight and one more Divine Soulshard."
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Prismatic Chestplate, The Prismatic Knight"
+	]
+	quest.5A1711E00000058C.title: "&bSin Weapon"
+	quest.5A1711E00000058C.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E00000058C.quest_desc: [
+		"&7You need: 99.5% Branded Progress, the weapon's Tablet (only in chests), its Idol, Void Ashes from shulkers and a Nebula Ring."
+		"&6Field journal &7(related quests)"
+		"&eOaths&r  /  A Sin Weapon"
+	]
+	quest.5A1711E00000058D.title: "&bRadahn & Maliketh"
+	quest.5A1711E00000058D.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E00000058D.quest_desc: [
+		"&7The strongest set: +6 attack damage. The Black Blade withers what it hits."
+		"&bArmor to look for"
+		" • Radahn's"
+		" • Maliketh's"
+		"&6Field journal &7(related quests)"
+		"&eArmory and Relics&r  /  Maliketh, Section Complete, Page Complete"
+	]
+	quest.5A1711E00000058E.title: "&cSin Eater"
+	quest.5A1711E00000058E.quest_subtitle: "Pinnacle  /  Encounter"
+	quest.5A1711E00000058E.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Choose your vice — Carry one Sin weapon into a dungeon."
+		"The full price — Collect all five Sin weapons across multiple hunts."
+		"&7Every sin weapon at once. Nothing else needs this."
+		"&6Field journal &7(related quests)"
+		"&eOaths&r  /  All Five Sins, Section Complete"
+	]
+	quest.5A1711E00000058F.title: "&6Crystal Knights"
+	quest.5A1711E00000058F.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E00000058F.quest_desc: [
+		"&7Finish 12 of these 14 quests. Leave out the ones you do not like."
+		"&bArmor to look for"
+		" • Prismatic Knight"
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Finished: Eight knights, Section Complete, Page Complete"
+	]
+	quest.5A1711E000000590.title: "&bThe Last Bell"
+	quest.5A1711E000000590.quest_subtitle: "Pinnacle  /  Dungeon"
+	quest.5A1711E000000590.quest_desc: [
+		"&eField challenge &7(optional)"
+		"An advanced descent — Enter an advanced dungeon and return alive with a trophy."
+		"No second trip — Recover a second distinct treasure before leaving."
+		"&bArmor to look for"
+		" • Starvoid Armor"
+	]
+	quest.5A1711E000000591.title: "&bBurning Ashes"
+	quest.5A1711E000000591.quest_subtitle: "Pinnacle  /  Treasure"
+	quest.5A1711E000000591.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Before the flame — Find the altar at the Burning Arena and bring Burning Ashes."
+		"A final bargain — Offer the ashes and survive the first phase of Ignis."
+		"&7The Ignited Revenant in the arena (80 health) drops them."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Burning Ashes"
+	]
+	quest.5A1711E000000592.title: "&cIgnis"
+	quest.5A1711E000000592.quest_subtitle: "Pinnacle  /  Boss"
+	quest.5A1711E000000592.quest_desc: [
+		"&eField challenge &7(optional)"
+		"The unbroken shield — Take a fresh shield into the arena and carry it out with durability left."
+		"&7His shield blocks you and his burning hits heal him."
+		"&bArmor to look for"
+		" • Ignitium"
+		" • Ignis Mage Robes"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Ignis"
+		"&eL_Ender's Cataclysm&r  /  Ignis"
+	]
+	quest.5A1711E000000593.title: "&6Tyros"
+	quest.5A1711E000000593.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E000000593.quest_desc: [
+		"&eField challenge &7(optional)"
+		"Three keys, one gate — Collect three Pyrium Ingots from Citadel vaults across your hunts. Open the Crystal Realm."
+		"&7The fire boss of Iron's Spells. With more players he gets more health."
+		"&bArmor to look for"
+		" • Tyros"
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Tyros"
+		"&eElemental Knights&r  /  Wake Tyros"
+		"&eThe Crystal Realm&r  /  Finished: New world, Page Complete"
+	]
+	quest.5A1711E000000594.title: "&6Pyrium"
+	quest.5A1711E000000594.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E000000594.quest_desc: [
+		"&7Use a Decrepit Key on a vault in the Citadel. One vault gives one ingot."
+		"&bArmor to look for"
+		" • Pyrium"
+		"&6Field journal &7(related quests)"
+		"&eElemental Knights&r  /  Pyrium, A Legendary Scroll, Divine Soulshard"
+	]
+	quest.5A1711E000000595.title: "&bIgnitium"
+	quest.5A1711E000000595.quest_subtitle: "Pinnacle  /  Armory"
+	quest.5A1711E000000595.quest_desc: [
+		"&7The Incinerator: 2 Ignitium, a netherite sword and 4 blaze rods."
+		"&6Field journal &7(related quests)"
+		"&eL_Ender's Cataclysm&r  /  Ignitium Gear"
+	]
+	quest.5A1711E000000596.title: "&bRift Matter"
+	quest.5A1711E000000596.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E000000596.quest_desc: [
+		"&7Fill the Nexus's Genesis to full, then feed it a Rift Ichor Chunk. It turns into Primordium and empties Genesis and Ascension."
+		"&6Field journal &7(related quests)"
+		"&eThe Rift&r  /  Something From Nothing"
+	]
+	quest.5A1711E000000597.title: "&6Crystal Door"
+	quest.5A1711E000000597.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E000000597.quest_desc: [
+		"&7One craft makes four: a Pyrium Ingot in the middle, 4 rainbow bismuth bricks on the sides, 4 polished stone bricks in the corners."
+		"&bArmor to look for"
+		" • Radiant Crystal (Spiked)"
+		" • Radiant Crystal (GeckoLib)"
+		"&6Field journal &7(related quests)"
+		"&eThe Crystal Realm&r  /  Portal Frame, Your Way Home, Through the Crystal Door"
+	]
+	quest.5A1711E000000598.title: "&cThe Flesh"
+	quest.5A1711E000000598.quest_subtitle: "Pinnacle  /  Encounter"
+	quest.5A1711E000000598.quest_desc: [
+		"&7The ground is muscle and fat, and the trees are no real trees."
+		"&6Field journal &7(related quests)"
+		"&eThe Crystal Realm&r  /  The Flesh, Player Sensor"
+	]
+	quest.5A1711E000000599.title: "&6The Heavens"
+	quest.5A1711E000000599.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E000000599.quest_desc: [
+		"&7Take some holy marble home. It makes stairs, slabs and walls for a bright temple."
+		"&bArmor to look for"
+		" • Atlas's Armor"
+		"&6Field journal &7(related quests)"
+		"&eThe Crystal Realm&r  /  The Heavens"
+	]
+	quest.5A1711E00000059A.title: "&cThe Storm"
+	quest.5A1711E00000059A.quest_subtitle: "Pinnacle  /  Encounter"
+	quest.5A1711E00000059A.quest_desc: [
+		"&7Look for charged thunderstone between the dark rock."
+		"&6Field journal &7(related quests)"
+		"&eThe Crystal Realm&r  /  The Storm"
+	]
+	quest.5A1711E00000059B.title: "&bThe Volcano"
+	quest.5A1711E00000059B.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E00000059B.quest_desc: [
+		"&7Watch your feet, lava rivers run through this land."
+		"&bArmor to look for"
+		" • Masked Fool Suit"
+		"&6Field journal &7(related quests)"
+		"&eThe Crystal Realm&r  /  The Volcano, Fool's Gold"
+	]
+	quest.5A1711E00000059C.title: "&6Orrin's Letter"
+	quest.5A1711E00000059C.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E00000059C.quest_desc: [
+		"&7Complete The Best Gear, Pinnacle in the expedition column, or Master of Magic. Just one will do."
+		"&6Field journal &7(related quests)"
+		"&eMain Progression&r  /  Contact with Orrin"
+	]
+	quest.5A1711E00000059D.title: "&6The Choice"
+	quest.5A1711E00000059D.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E00000059D.quest_desc: [
+		"&cYour world has one ending."
+		"Make this choice in Main Progression. This journal records the result without running the ending twice."
+		"&6Field journal &7(related quests)"
+		"&eMain Progression&r  /  The Choice"
+	]
+	quest.5A1711E00000059E.title: "&cDeception"
+	quest.5A1711E00000059E.quest_subtitle: "Pinnacle  /  Encounter"
+	quest.5A1711E00000059E.quest_desc: [
+		"&cYour world has one ending."
+		"Make this choice in Main Progression. This journal records the result without running the ending twice."
+		"&6Field journal &7(related quests)"
+		"&eMain Progression&r  /  Trick Maelis"
+	]
+	quest.5A1711E00000059F.title: "&6Mercy"
+	quest.5A1711E00000059F.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E00000059F.quest_desc: [
+		"&cYour world has one ending."
+		"Make this choice in Main Progression. This journal records the result without running the ending twice."
+		"&6Field journal &7(related quests)"
+		"&eMain Progression&r  /  Win Her Over"
+	]
+	quest.5A1711E0000005A0.title: "&bWalk Away"
+	quest.5A1711E0000005A0.quest_subtitle: "Pinnacle  /  Explore"
+	quest.5A1711E0000005A0.quest_desc: [
+		"&cYour world has one ending."
+		"Make this choice in Main Progression. This journal records the result without running the ending twice."
+		"&6Field journal &7(related quests)"
+		"&eMain Progression&r  /  Leave Him There"
+	]
+	quest.5A1711E0000005A1.title: "&6Epilogue"
+	quest.5A1711E0000005A1.quest_subtitle: "Pinnacle  /  Gold trail"
+	quest.5A1711E0000005A1.quest_desc: [
+		"The radio falls silent. What happens to Orrin and Maelis depends on the ending you chose in Main Progression."
+		"Bring a book to record the journey."
+		"&6Field journal &7(related quests)"
+		"&eAdventurer Overview&r  /  Every Cataclysm Boss, Page Complete"
+		"&eL_Ender's Cataclysm&r  /  The Cataclysmfarer, One Third Done, Two Thirds Done, Section Complete, Page Complete"
+		"&eMain Progression&r  /  Orrin Comes Home"
+	]
+	quest.5A1711E0000005A2.title: "&dThe Chipped Die"
+	quest.5A1711E0000005A2.quest_subtitle: "Pinnacle  /  Hidden passage"
+	quest.5A1711E0000005A2.quest_desc: [
+		"Six scraps make one page. Fit a shard into the missing corner."
+		"The die has a single word on every face. &dAgain."
+	]
 }
