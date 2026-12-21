@@ -22,15 +22,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 3.9d
+			height: 7.46194d
 			id: "71DB94631A516001"
 			image: "kubejs:textures/quest/pathlogo_starlight.png"
 			order: -2
 			position_locked: 1b
 			rotation: 0.0d
-			width: 10.9757d
-			x: -1.6d
-			y: -10.0d
+			width: 21.00000d
+			x: 0.00000d
+			y: -15.00000d
 		}
 		{
 			click_action: "none:"
@@ -41,8 +41,8 @@
 			position_locked: 1b
 			rotation: 45.0d
 			width: 2.57d
-			x: -10.0d
-			y: 2.0d
+			x: -10.00000d
+			y: 0.00000d
 		}
 		{
 			click_action: "none:"
@@ -53,8 +53,8 @@
 			position_locked: 1b
 			rotation: 45.0d
 			width: 2.25d
-			x: -10.0d
-			y: 2.0d
+			x: -10.00000d
+			y: 0.00000d
 		}
 		{
 			click_action: "none:"
@@ -65,8 +65,8 @@
 			position_locked: 1b
 			rotation: 45.0d
 			width: 1.94d
-			x: -10.0d
-			y: 2.0d
+			x: -10.00000d
+			y: 0.00000d
 		}
 		{
 			click_action: "none:"
@@ -77,8 +77,8 @@
 			position_locked: 1b
 			rotation: 45.0d
 			width: 2.24d
-			x: 6.7378d
-			y: -10.0d
+			x: 11.60000d
+			y: -15.00000d
 		}
 		{
 			click_action: "none:"
@@ -89,8 +89,8 @@
 			position_locked: 1b
 			rotation: 45.0d
 			width: 2.02d
-			x: 6.7378d
-			y: -10.0d
+			x: 11.60000d
+			y: -15.00000d
 		}
 		{
 			click_action: "none:"
@@ -101,20 +101,20 @@
 			position_locked: 1b
 			rotation: 45.0d
 			width: 1.79d
-			x: 6.7378d
-			y: -10.0d
+			x: 11.60000d
+			y: -15.00000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6B694E09C687A95F"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.2468d
-			x: -14.14d
-			y: 2.0d
+			width: 4.92680d
+			x: -28.00000d
+			y: -9.00000d
 		}
 		{
 			click_action: "none:"
@@ -125,20 +125,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.2468d
-			x: -14.14d
-			y: 2.0d
+			x: -28.00000d
+			y: -9.00000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.29600d
 			id: "6BC4D6F119CC72F8"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.87617d
-			x: -1.0d
-			y: -4.82d
+			width: 4.07617d
+			x: -22.50000d
+			y: -9.00000d
 		}
 		{
 			click_action: "none:"
@@ -149,32 +149,44 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.87617d
-			x: -1.0d
-			y: -4.82d
+			x: -22.50000d
+			y: -9.00000d
 		}
 		{
 			click_action: "none:"
-			height: 2.352d
+			height: 4.77000d
+			id: "7D54654AF3FCA060"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.77000d
+			x: -12.60000d
+			y: -9.00000d
+		}
+		{
+			click_action: "none:"
+			height: 3.86370d
 			id: "6A54654AF3FCA060"
 			image: "kubejs:textures/quest/armor/weapon_starlit_diamond_sword.png"
 			order: -3
 			position_locked: 1b
 			rotation: 0.0d
-			width: 2.352d
-			x: 10.25119d
-			y: -2.424d
+			width: 3.86370d
+			x: -12.60000d
+			y: -9.00000d
 		}
 		{
 			click_action: "none:"
-			height: 5.88d
+			height: 6.08000d
 			id: "6B6423D5DAFAF86D"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.00868d
-			x: 6.889d
-			y: -3.0d
+			width: 4.20868d
+			x: -17.50000d
+			y: -9.00000d
 		}
 		{
 			click_action: "none:"
@@ -185,8 +197,116 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.00868d
-			x: 6.889d
-			y: -3.0d
+			x: -17.50000d
+			y: -9.00000d
+		}
+		{
+			click_action: "none:"
+			height: 23.00000d
+			id: "5215A41EB3D49306"
+			image: "kubejs:textures/quest/at4_orbit.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 23.00000d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.45000d
+			id: "591AA07CE88929DB"
+			image: "kubejs:textures/quest/at4_legend_starforged_armor.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 15.00000d
+			x: -21.0d
+			y: -15.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.45000d
+			id: "58634D51036300F5"
+			image: "kubejs:textures/quest/at4_legend_field_tools.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.00000d
+			x: -21.0d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.45000d
+			id: "51424A1DEDBB3FC5"
+			image: "kubejs:textures/quest/at4_legend_the_three_voices.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 16.00000d
+			x: 22.8d
+			y: -15.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.45000d
+			id: "55D5612B7DD71208"
+			image: "kubejs:textures/quest/at4_legend_nightfall.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 9.00000d
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.45000d
+			id: "5A4D4648A5759472"
+			image: "kubejs:textures/quest/at4_legend_rare_finds.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.00000d
+			x: 22.0d
+			y: 11.15d
+		}
+		{
+			click_action: "none:"
+			height: 7.90000d
+			id: "58251A7642581243"
+			image: "kubejs:textures/quest/orn_permafrost.png"
+			order: -5
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.07344d
+			x: 16.0d
+			y: -8.6d
+		}
+		{
+			click_action: "none:"
+			height: 7.60000d
+			id: "56C755C1DEB3C628"
+			image: "kubejs:textures/quest/orn_starlightgolem.png"
+			order: -5
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.18437d
+			x: 23.0d
+			y: -9.35d
+		}
+		{
+			click_action: "none:"
+			height: 5.90000d
+			id: "53AC2297F144457D"
+			image: "kubejs:textures/quest/orn_lunarmonstrosity.png"
+			order: -5
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.99409d
+			x: 19.0d
+			y: 6.75d
 		}
 	]
 	order_index: 7
@@ -248,8 +368,8 @@
 				structure: "#eternal_starlight:portal_ruins"
 				type: "structure"
 			}]
-			x: -10.0d
-			y: 2.0d
+			x: -10.00000d
+			y: 0.00000d
 		}
 		{
 			dependencies: ["695A2FF15AA71E50"]
@@ -282,8 +402,8 @@
 				item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 0.0d
+			x: -5.00000d
+			y: 0.00000d
 		}
 		{
 			dependencies: ["695A2FF15AA71E50"]
@@ -306,8 +426,8 @@
 				id: "4D68E200CCCD3FCC"
 				type: "advancement"
 			}]
-			x: -6.0d
-			y: 5.0d
+			x: -7.50000d
+			y: 4.00000d
 		}
 		{
 			dependencies: ["7DA4180E1CB23C41"]
@@ -345,8 +465,8 @@
 				id: "10E920105647653A"
 				type: "advancement"
 			}]
-			x: -1.0d
-			y: 0.0d
+			x: 0.00000d
+			y: 0.00000d
 		}
 		{
 			dependencies: ["1E9A82EC578E243A"]
@@ -363,8 +483,8 @@
 				item: { count: 1, id: "eternal_starlight:deepsilver_ingot" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -3.0d
+			x: -4.00000d
+			y: -4.00000d
 		}
 		{
 			dependencies: ["1E9A82EC578E243A"]
@@ -400,11 +520,12 @@
 				id: "2E8F8F98F9627B26"
 				type: "advancement"
 			}]
-			x: 4.0d
-			y: 3.0d
+			x: 5.00000d
+			y: 0.00000d
 		}
 		{
 			dependencies: [
+				"758AC5C0A2000013"
 				"695A2FF15AA71E50"
 				"7DA4180E1CB23C41"
 				"6C2976FEA8E5599D"
@@ -430,8 +551,891 @@
 				item: { count: 1, id: "minecraft:amethyst_shard" }
 				type: "item"
 			}]
-			x: 6.7378d
-			y: -10.0d
+			x: 11.60000d
+			y: -15.00000d
+		}
+		{
+			dependencies: ["354F28D7F8C93B01"]
+			icon: { id: "eternal_starlight:seeking_eye" }
+			icon_scale: 1.6d
+			id: "758AC5C0A2000001"
+			rewards: [{ id: "5ECC3269433E4758", type: "xp", xp: 150 }]
+			shape: "diamond"
+			size: 1.7d
+			tasks: [{
+				id: "5BAF990E99BDFC95"
+				advancement: "eternal_starlight:obtain_seeking_eye"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["758AC5C0A2000001"]
+			icon: { id: "eternal_starlight:golem_steel_pillar" }
+			icon_scale: 1.6d
+			id: "758AC5C0A2000004"
+			rewards: [{ id: "5BFCDCB838257F47", type: "xp", xp: 150 }]
+			shape: "diamond"
+			size: 1.6d
+			tasks: [{
+				id: "5B99AF4C7EE6F156"
+				advancement: "eternal_starlight:enter_golem_forge"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 14.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["758AC5C0A2000004"]
+			icon: { id: "eternal_starlight:coldsnap" }
+			icon_scale: 1.35d
+			id: "758AC5C0A2000007"
+			rewards: [{ id: "53840F5AB1BDD42C", type: "xp", xp: 150 }]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "52F141FCDBFED241"
+				advancement: "eternal_starlight:kill_permafrost"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 18.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["758AC5C0A2000004"]
+			icon: { id: "eternal_starlight:chiseled_golem_steel_block" }
+			icon_scale: 1.35d
+			id: "758AC5C0A200000A"
+			rewards: [{ id: "53053E208ADC8B4E", type: "xp", xp: 150 }]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "5B3D307A3753C22C"
+				advancement: "eternal_starlight:kill_golem"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 24.0d
+			y: -4.1d
+		}
+		{
+			dependencies: ["758AC5C0A2000001"]
+			icon: { id: "minecraft:flowering_azalea" }
+			icon_scale: 1.6d
+			id: "758AC5C0A200000D"
+			rewards: [{ id: "5D6186C8EC1B8C5A", type: "xp", xp: 150 }]
+			shape: "diamond"
+			size: 1.6d
+			tasks: [{
+				id: "5FF7BEAC3A6AB2CB"
+				structure: "eternal_starlight:cursed_garden"
+				type: "structure"
+			}]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["758AC5C0A200000D"]
+			icon: { id: "eternal_starlight:parasol_grass" }
+			icon_scale: 1.35d
+			id: "758AC5C0A2000010"
+			rewards: [{ id: "5B43993099BF389A", type: "xp", xp: 150 }]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "515DA5C62FCD6EC2"
+				advancement: "eternal_starlight:kill_lunar_monstrosity"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 24.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["758AC5C0A2000007" "758AC5C0A200000A" "758AC5C0A2000010"]
+			icon: { id: "eternal_starlight:starlit_diamond" }
+			icon_scale: 1.35d
+			id: "758AC5C0A2000013"
+			rewards: [{ id: "5C7B7B63A6B69792", type: "xp", xp: 150 }]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "5AD62A49BEDE15F5"
+				item: { count: 1, id: "eternal_starlight:starlit_diamond" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:deepsilver_helmet" }
+			icon_scale: 1.35d
+			id: "54588AE570553D29"
+			optional: true
+			rewards: [{ id: "5CC8526A53F6DCA9", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5E4DE4A652B7A0FB"
+				item: { count: 1, id: "eternal_starlight:deepsilver_helmet" }
+				type: "item"
+			}]
+			x: -29.0d
+			y: -3.6d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:deepsilver_chestplate" }
+			icon_scale: 1.35d
+			id: "5D16BDAC1BD3B1AD"
+			optional: true
+			rewards: [{ id: "58125BD3B685F018", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "57868FC5F4E8412B"
+				item: { count: 1, id: "eternal_starlight:deepsilver_chestplate" }
+				type: "item"
+			}]
+			x: -29.0d
+			y: -1.15d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:deepsilver_pickaxe" }
+			icon_scale: 1.35d
+			id: "5D60C89D4467DE75"
+			optional: true
+			rewards: [{ id: "58B97205D7C422B2", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5E4CAEC95A7D349B"
+				item: { count: 1, id: "eternal_starlight:deepsilver_pickaxe" }
+				type: "item"
+			}]
+			x: -29.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:deepsilver_sword" }
+			icon_scale: 1.35d
+			id: "50FDC8004CA9C264"
+			optional: true
+			rewards: [{ id: "5CDED356C78F1C86", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5349AC642FA1AE53"
+				item: { count: 1, id: "eternal_starlight:deepsilver_sword" }
+				type: "item"
+			}]
+			x: -29.0d
+			y: 9.7d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:amaramber_mask" }
+			icon_scale: 1.35d
+			id: "5D684470E0219367"
+			optional: true
+			rewards: [{ id: "50023C2D11347696", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5218B396F61B31C9"
+				item: { count: 1, id: "eternal_starlight:amaramber_mask" }
+				type: "item"
+			}]
+			x: -25.95d
+			y: -3.6d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:amaramber_chestplate" }
+			icon_scale: 1.35d
+			id: "591537A613C64A9D"
+			optional: true
+			rewards: [{ id: "5246243715F73BEC", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5D8EA2423A87C82E"
+				item: { count: 1, id: "eternal_starlight:amaramber_chestplate" }
+				type: "item"
+			}]
+			x: -25.95d
+			y: -1.15d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:amaramber_pickaxe" }
+			icon_scale: 1.35d
+			id: "5C36E9A57E2B5B39"
+			optional: true
+			rewards: [{ id: "5868199A07995A0C", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5C7FB5FA359B7E14"
+				item: { count: 1, id: "eternal_starlight:amaramber_pickaxe" }
+				type: "item"
+			}]
+			x: -25.95d
+			y: 7.2d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:amaramber_sword" }
+			icon_scale: 1.35d
+			id: "5B29F43AB46E97C5"
+			optional: true
+			rewards: [{ id: "54B03EC146E0EF93", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "595B4668881BC050"
+				item: { count: 1, id: "eternal_starlight:amaramber_sword" }
+				type: "item"
+			}]
+			x: -25.95d
+			y: 9.7d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:glacite_helmet" }
+			icon_scale: 1.35d
+			id: "5EF3962E64369E69"
+			optional: true
+			rewards: [{ id: "543012007D4E99CA", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5A6C2B3C041A93AF"
+				item: { count: 1, id: "eternal_starlight:glacite_helmet" }
+				type: "item"
+			}]
+			x: -22.9d
+			y: -3.6d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:glacite_chestplate" }
+			icon_scale: 1.35d
+			id: "52842D675017A767"
+			optional: true
+			rewards: [{ id: "596827D577329F3B", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5F79F39C6D450115"
+				item: { count: 1, id: "eternal_starlight:glacite_chestplate" }
+				type: "item"
+			}]
+			x: -22.9d
+			y: -1.15d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:glacite_pickaxe" }
+			icon_scale: 1.35d
+			id: "5BEFAB31F0DAEAE3"
+			optional: true
+			rewards: [{ id: "549A581AA085AA6C", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5FC48B4D391872E5"
+				item: { count: 1, id: "eternal_starlight:glacite_pickaxe" }
+				type: "item"
+			}]
+			x: -22.9d
+			y: 7.2d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:glacite_sword" }
+			icon_scale: 1.35d
+			id: "513A626758E6F441"
+			optional: true
+			rewards: [{ id: "5BCE9147BA543F54", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5A74DA2C59497141"
+				item: { count: 1, id: "eternal_starlight:glacite_sword" }
+				type: "item"
+			}]
+			x: -22.9d
+			y: 9.7d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:thermal_springstone_helmet" }
+			icon_scale: 1.35d
+			id: "5D9D6F82C6B7E014"
+			optional: true
+			rewards: [{ id: "5DDFBFE69B09B707", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5F14C12779C6EFC4"
+				item: { count: 1, id: "eternal_starlight:thermal_springstone_helmet" }
+				type: "item"
+			}]
+			x: -19.85d
+			y: -3.6d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:thermal_springstone_chestplate" }
+			icon_scale: 1.35d
+			id: "56E300F7A85C4B02"
+			optional: true
+			rewards: [{ id: "537667875E6E6993", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5F84C133FFF13F61"
+				item: { count: 1, id: "eternal_starlight:thermal_springstone_chestplate" }
+				type: "item"
+			}]
+			x: -19.85d
+			y: -1.15d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:thermal_springstone_pickaxe" }
+			icon_scale: 1.35d
+			id: "57BD8D6715329D0F"
+			optional: true
+			rewards: [{ id: "58BE7378DAAAC6C0", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5BC0CB1CFBCB854F"
+				item: { count: 1, id: "eternal_starlight:thermal_springstone_pickaxe" }
+				type: "item"
+			}]
+			x: -19.85d
+			y: 7.2d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:thermal_springstone_sword" }
+			icon_scale: 1.35d
+			id: "58DA26A0B510F29F"
+			optional: true
+			rewards: [{ id: "5BDDE81C97BB561B", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "50DE9F93A712DBEC"
+				item: { count: 1, id: "eternal_starlight:thermal_springstone_sword" }
+				type: "item"
+			}]
+			x: -19.85d
+			y: 9.7d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:starlit_diamond_helmet" }
+			icon_scale: 1.35d
+			id: "59D099CB643A74A3"
+			optional: true
+			rewards: [{ id: "5E8CEF48D1534423", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "597B3F06FEEC23E4"
+				item: { count: 1, id: "eternal_starlight:starlit_diamond_helmet" }
+				type: "item"
+			}]
+			x: -16.8d
+			y: -3.6d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:starlit_diamond_chestplate" }
+			icon_scale: 1.35d
+			id: "510D7C577961D822"
+			optional: true
+			rewards: [{ id: "520673B7726B182D", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5A6D9133549181BB"
+				item: { count: 1, id: "eternal_starlight:starlit_diamond_chestplate" }
+				type: "item"
+			}]
+			x: -16.8d
+			y: -1.15d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:starlit_diamond_pickaxe" }
+			icon_scale: 1.35d
+			id: "5A15D8FD2FD784CB"
+			optional: true
+			rewards: [{ id: "5D678E9EF66BB055", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5D1052C6DEB7EF40"
+				item: { count: 1, id: "eternal_starlight:starlit_diamond_pickaxe" }
+				type: "item"
+			}]
+			x: -16.8d
+			y: 7.2d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:starlit_diamond_sword" }
+			icon_scale: 1.35d
+			id: "5E7E597ABF6BD7EA"
+			optional: true
+			rewards: [{ id: "56878E6903866B98", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "574A267441680E4D"
+				item: { count: 1, id: "eternal_starlight:starlit_diamond_sword" }
+				type: "item"
+			}]
+			x: -16.8d
+			y: 9.7d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:unrealium_helmet" }
+			icon_scale: 1.35d
+			id: "561A726175852B99"
+			optional: true
+			rewards: [{ id: "5C9FD2B85279BE62", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "59A7E76F2C39A464"
+				item: { count: 1, id: "eternal_starlight:unrealium_helmet" }
+				type: "item"
+			}]
+			x: -13.75d
+			y: -3.6d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:unrealium_chestplate" }
+			icon_scale: 1.35d
+			id: "5617650748B62CCC"
+			optional: true
+			rewards: [{ id: "55B8DDBC24FED18B", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "545D9CD8A368882A"
+				item: { count: 1, id: "eternal_starlight:unrealium_chestplate" }
+				type: "item"
+			}]
+			x: -13.75d
+			y: -1.15d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:unrealium_pickaxe" }
+			icon_scale: 1.35d
+			id: "535E1A164CCA03AB"
+			optional: true
+			rewards: [{ id: "54F48B46186A308B", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "571E8D7611CE4EA9"
+				item: { count: 1, id: "eternal_starlight:unrealium_pickaxe" }
+				type: "item"
+			}]
+			x: -13.75d
+			y: 7.2d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:unrealium_sword" }
+			icon_scale: 1.35d
+			id: "5526F4DCDF1C3D2E"
+			optional: true
+			rewards: [{ id: "56980D945386FA18", type: "xp", xp: 30 }]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "559C4B4A88E79DD0"
+				item: { count: 1, id: "eternal_starlight:unrealium_sword" }
+				type: "item"
+			}]
+			x: -13.75d
+			y: 9.7d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:blue_starlight_crystal_shard" }
+			icon_scale: 1.35d
+			id: "541667CA0F7E9DD2"
+			optional: true
+			rewards: [{ id: "525113E752D7E0EE", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.55d
+			tasks: [{
+				id: "5931E95B4FA5D4FF"
+				advancement: "eternal_starlight:enter_crystallized_desert"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: 16.1d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:abysslate" }
+			icon_scale: 1.35d
+			id: "5BD28AC179EC9F18"
+			optional: true
+			rewards: [{ id: "5A6AA166E63A2DD7", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.55d
+			tasks: [{
+				id: "597AF85E40B97F13"
+				advancement: "eternal_starlight:enter_abyss"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -3.5d
+			y: 15.25d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:raw_aethersent" }
+			icon_scale: 1.35d
+			id: "5EC288772292EED5"
+			optional: true
+			rewards: [{ id: "51B5A650C4AF901E", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.55d
+			tasks: [{
+				id: "599BD0AAAD940A31"
+				advancement: "eternal_starlight:witness_meteor_shower"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 14.4d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:creteor_hide" }
+			icon_scale: 1.35d
+			id: "519ECE12227C1869"
+			optional: true
+			rewards: [{ id: "5745AED53CF69815", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.55d
+			tasks: [{
+				id: "563F76FED06E04CA"
+				advancement: "eternal_starlight:kill_creteor"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 15.25d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:golden_grass_block" }
+			icon_scale: 1.35d
+			id: "539654F9C62333AE"
+			optional: true
+			rewards: [{ id: "579B5CD1EFADC927", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.55d
+			tasks: [{
+				id: "53BBC28F3A02852E"
+				advancement: "eternal_starlight:all_starlight_biomes"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 16.1d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:crescent_spear" }
+			icon_scale: 1.35d
+			id: "513E2C8FD8F637E1"
+			optional: true
+			rewards: [{ id: "580E5D273D9119DA", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.55d
+			tasks: [{
+				id: "5F62846AD6B6B1CA"
+				advancement: "eternal_starlight:obtain_crescent_spear"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: 16.1d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:dagger_of_hunger" }
+			icon_scale: 1.35d
+			id: "5F3CB61AB8717CF4"
+			optional: true
+			rewards: [{ id: "573142ED3C20C05C", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.55d
+			tasks: [{
+				id: "51639E9D625D46C1"
+				advancement: "eternal_starlight:obtain_dagger_of_hunger"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 18.5d
+			y: 15.25d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:petal_scythe" }
+			icon_scale: 1.35d
+			id: "53921DB150CFEE90"
+			optional: true
+			rewards: [{ id: "5EF316E06C75A8E4", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.55d
+			tasks: [{
+				id: "53DD85125E3DFF5E"
+				advancement: "eternal_starlight:obtain_scythe"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 22.0d
+			y: 14.4d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:frozen_bomb" }
+			icon_scale: 1.35d
+			id: "54BBE599A15E9A16"
+			optional: true
+			rewards: [{ id: "578B8E7A02DE46EA", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.55d
+			tasks: [{
+				id: "52A1F1531F013B52"
+				advancement: "eternal_starlight:obtain_frozen_bomb"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 25.5d
+			y: 15.25d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			hide_dependency_lines: true
+			icon: { id: "eternal_starlight:unrealium_helmet" }
+			icon_scale: 1.35d
+			id: "5237B9CB486B8673"
+			optional: true
+			rewards: [{ id: "535CD542FB168142", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.55d
+			tasks: [{
+				id: "55BDC88B81F291DC"
+				advancement: "eternal_starlight:full_unrealium_armor"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 29.0d
+			y: 16.1d
+		}
+		{
+			dependencies: ["11F686528E90AB21"]
+			icon: { id: "eternal_starlight:glacite_shard" }
+			icon_scale: 1.6d
+			id: "5857B06DD1C45306"
+			optional: true
+			rewards: [{ id: "5E7BD0D8E154E9B1", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.45d
+			tasks: [{
+				id: "55D7D9A5AA86A529"
+				advancement: "eternal_starlight:obtain_glacite_shard"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -6.7d
+			y: -6.7d
+		}
+		{
+			dependencies: ["11F686528E90AB21"]
+			icon: { id: "eternal_starlight:raw_amaramber" }
+			icon_scale: 1.6d
+			id: "55A392FC896C2856"
+			optional: true
+			rewards: [{ id: "5A743F8BD38DE739", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.45d
+			tasks: [{
+				id: "5C192C83332D9E60"
+				advancement: "eternal_starlight:obtain_raw_amaramber"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: -8.6d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			icon: { id: "eternal_starlight:thermal_springstone" }
+			icon_scale: 1.6d
+			id: "5C7753E66279AD60"
+			optional: true
+			rewards: [{ id: "5DA3454607F9A990", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.45d
+			tasks: [{
+				id: "5963F55BBA9AE1A5"
+				advancement: "eternal_starlight:obtain_thermal_springstone"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			icon: { id: "eternal_starlight:starlit_diamond" }
+			icon_scale: 1.6d
+			id: "56F08A29D3B35399"
+			optional: true
+			rewards: [{ id: "508F2ACDE24F43F7", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.45d
+			tasks: [{
+				id: "57ABAE6CD8165AAA"
+				advancement: "eternal_starlight:obtain_starlit_diamond"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -8.6d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			icon: { id: "eternal_starlight:flowglaze" }
+			icon_scale: 1.6d
+			id: "5FCCBD2C0E41F2B6"
+			optional: true
+			rewards: [{ id: "53026BA334485B88", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.45d
+			tasks: [{
+				id: "5ADD9DC0F1AC0EBE"
+				advancement: "eternal_starlight:obtain_flowglaze"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 6.7d
+			y: -6.7d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			icon: { id: "eternal_starlight:starfire" }
+			icon_scale: 1.6d
+			id: "5AAC037CF5A525C8"
+			optional: true
+			rewards: [{ id: "5439ABB420B2B6A0", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.45d
+			tasks: [{
+				id: "513E9AB54258108A"
+				advancement: "eternal_starlight:obtain_starfire"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			icon: { id: "eternal_starlight:aethersent_ingot" }
+			icon_scale: 1.6d
+			id: "51C2641EF9511F95"
+			optional: true
+			rewards: [{ id: "57CD350C4200AFEE", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.45d
+			tasks: [{
+				id: "562F9AA7AE64DD99"
+				advancement: "eternal_starlight:obtain_aethersent_ingot"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -3.7d
+			y: 7.9d
+		}
+		{
+			dependencies: ["1E9A82EC578E243A"]
+			icon: { id: "eternal_starlight:aurora_deer_antler" }
+			icon_scale: 1.6d
+			id: "5241ECB427F76CBC"
+			optional: true
+			rewards: [{ id: "5FEB1902195AC4C5", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.45d
+			tasks: [{
+				id: "5ADCBF0170FAA8FC"
+				advancement: "eternal_starlight:obtain_aurora_deer_antler"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 3.7d
+			y: 7.9d
 		}
 	]
 }

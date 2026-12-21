@@ -214,15 +214,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6B5AEC24C71AF636"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.33643d
-			x: -7.0d
-			y: -5.5d
+			width: 5.01643d
+			x: -6.82000d
+			y: -5.50000d
 		}
 		{
 			click_action: "none:"
@@ -233,20 +233,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.33643d
-			x: -7.0d
-			y: -5.5d
+			x: -6.82000d
+			y: -5.50000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6BDA0C2EE1F756DB"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.40608d
-			x: 12.55d
-			y: 1.5d
+			width: 4.08608d
+			x: 12.82000d
+			y: 1.86000d
 		}
 		{
 			click_action: "none:"
@@ -257,20 +257,44 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.40608d
-			x: 12.55d
-			y: 1.5d
+			x: 12.82000d
+			y: 1.86000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 4.25000d
+			id: "7FB64645F96F412E"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.25000d
+			x: 8.40196d
+			y: 2.86000d
+		}
+		{
+			click_action: "none:"
+			height: 3.40000d
+			id: "7EB64645F96F412E"
+			image: "kubejs:textures/quest/oathpass/sonorous_staff.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.40000d
+			x: 8.40196d
+			y: 2.86000d
+		}
+		{
+			click_action: "none:"
+			height: 6.77600d
 			id: "6B620C5B0F17278F"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.69244d
-			x: 15.5d
-			y: -7.0d
+			width: 4.37244d
+			x: 15.50000d
+			y: -7.09000d
 		}
 		{
 			click_action: "none:"
@@ -281,8 +305,32 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.69244d
-			x: 15.5d
-			y: -7.0d
+			x: 15.50000d
+			y: -7.09000d
+		}
+		{
+			click_action: "none:"
+			height: 4.25000d
+			id: "7FA5C39FC22DB1DF"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.25000d
+			x: 20.06122d
+			y: -7.09000d
+		}
+		{
+			click_action: "none:"
+			height: 3.40000d
+			id: "7EA5C39FC22DB1DF"
+			image: "kubejs:textures/quest/oathpass/warden_sword.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.40000d
+			x: 20.06122d
+			y: -7.09000d
 		}
 	]
 	order_index: 5

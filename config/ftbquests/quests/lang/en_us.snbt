@@ -9712,7 +9712,7 @@
 		"&eMain item:&r Chiseled Polished Darkstone."
 		"&ePedestals:&r 4 Stellarite Pieces and 4 Runes."
 		"&eNeeds:&r 2000 Aureal, 12000 Blood, 100 Souls."
-		"There is a tier 5 with more room. It costs 500 Souls and 2 Dark Nether Stars, see &eArcane Machines&r. No ritual needs it."
+		"The optional Tier 5 forge is next on the right. Set aside 500 Souls and two Dark Nether Stars for the upgrade."
 		""
 		"&eRequirement&r  Observe Hephaestus Forge Tier 4"
 	]
@@ -11575,7 +11575,7 @@
 	quest.6FEA250600000045.quest_subtitle: "Optional collection | Keep the item"
 	quest.6FEA250600000047.quest_subtitle: "Optional collection | Keep the item"
 	quest.6FEA250600000049.quest_subtitle: "Optional collection | Keep the item"
-	chapter.6FEA250600000051.title: " &5Oathbound Relics"
+	chapter.6FEA250600000051.title: " &5Oaths"
 	quest.5E5D62726D846A63.title: "&bA Conduit for Potions"
 	quest.27315F57B5D2CB0E.quest_desc: [
 		"&eRequirement&r  Carry 2 x Brass Casing"
@@ -11776,4 +11776,1079 @@
 		"She taps the glass three times. Far away, a knuckle raps against the other side."
 		"&5Maelis&r  &oI had forgotten what his voice sounded like. Thank you. We still have to decide how to bring him home.&r"
 	]
+	quest.54588AE570553D29.title: "Deepsilver Helmet"
+	quest.54588AE570553D29.quest_subtitle: "Collect the Deepsilver helmet"
+	quest.54588AE570553D29.quest_desc: ["&eMaterials&r  5 x Deepsilver Ingot. Fit the headpiece first. Compare its armor and toughness with your current helmet."]
+	quest.5D16BDAC1BD3B1AD.title: "Deepsilver Chestplate"
+	quest.5D16BDAC1BD3B1AD.quest_subtitle: "Collect the Deepsilver chestplate"
+	quest.5D16BDAC1BD3B1AD.quest_desc: ["&eMaterials&r  8 x Deepsilver Ingot. Check the full set before spending your remaining stock on leggings."]
+	quest.5D60C89D4467DE75.title: "Deepsilver Pickaxe"
+	quest.5D60C89D4467DE75.quest_subtitle: "Collect the Deepsilver pickaxe"
+	quest.5D60C89D4467DE75.quest_desc: ["&eMaterials&r  3 x Deepsilver Ingot, 2 x Stick. Check the mining level before taking this pick into the Abyss."]
+	quest.50FDC8004CA9C264.title: "Deepsilver Sword"
+	quest.50FDC8004CA9C264.quest_subtitle: "Collect the Deepsilver sword"
+	quest.50FDC8004CA9C264.quest_desc: ["&eMaterials&r  2 x Deepsilver Ingot, 1 x Stick. Compare attack speed as well as damage. Test the reach before a boss run."]
+	quest.5D684470E0219367.title: "Amaramber Mask"
+	quest.5D684470E0219367.quest_subtitle: "Collect the Amaramber mask"
+	quest.5D684470E0219367.quest_desc: ["&eMaterials&r  5 x Amaramber Ingot. Fit the headpiece first. Compare its armor and toughness with your current helmet."]
+	quest.591537A613C64A9D.title: "Amaramber Chestplate"
+	quest.591537A613C64A9D.quest_subtitle: "Collect the Amaramber chestplate"
+	quest.591537A613C64A9D.quest_desc: ["&eMaterials&r  8 x Amaramber Ingot. Pair the chestplate with the mask. There are no Amaramber leggings to craft."]
+	quest.5C36E9A57E2B5B39.title: "Amaramber Pickaxe"
+	quest.5C36E9A57E2B5B39.quest_subtitle: "Collect the Amaramber pickaxe"
+	quest.5C36E9A57E2B5B39.quest_desc: ["&eMaterials&r  3 x Amaramber Ingot, 2 x Stick. Check the mining level before taking this pick into the Abyss."]
+	quest.5B29F43AB46E97C5.title: "Amaramber Sword"
+	quest.5B29F43AB46E97C5.quest_subtitle: "Collect the Amaramber sword"
+	quest.5B29F43AB46E97C5.quest_desc: ["&eMaterials&r  2 x Amaramber Ingot, 1 x Stick. Compare attack speed as well as damage. Test the reach before a boss run."]
+	quest.5EF3962E64369E69.title: "Glacite Helmet"
+	quest.5EF3962E64369E69.quest_subtitle: "Collect the Glacite helmet"
+	quest.5EF3962E64369E69.quest_desc: ["&eMaterials&r  5 x Glacite. Fit the headpiece first. Compare its armor and toughness with your current helmet."]
+	quest.52842D675017A767.title: "Glacite Chestplate"
+	quest.52842D675017A767.quest_subtitle: "Collect the Glacite chestplate"
+	quest.52842D675017A767.quest_desc: ["&eMaterials&r  8 x Glacite. Check the full set before spending your remaining stock on leggings."]
+	quest.5BEFAB31F0DAEAE3.title: "Glacite Pickaxe"
+	quest.5BEFAB31F0DAEAE3.quest_subtitle: "Collect the Glacite pickaxe"
+	quest.5BEFAB31F0DAEAE3.quest_desc: ["&eMaterials&r  3 x Glacite, 2 x Stick. Check the mining level before taking this pick into the Abyss."]
+	quest.513A626758E6F441.title: "Glacite Sword"
+	quest.513A626758E6F441.quest_subtitle: "Collect the Glacite sword"
+	quest.513A626758E6F441.quest_desc: ["&eMaterials&r  2 x Glacite, 1 x Stick. Compare attack speed as well as damage. Test the reach before a boss run."]
+	quest.5D9D6F82C6B7E014.title: "Thermal Springstone Helmet"
+	quest.5D9D6F82C6B7E014.quest_subtitle: "Collect the Thermal Springstone helmet"
+	quest.5D9D6F82C6B7E014.quest_desc: ["&eMaterials&r  5 x Thermal Springstone Ingot. Fit the headpiece first. Compare its armor and toughness with your current helmet."]
+	quest.56E300F7A85C4B02.title: "Thermal Springstone Chestplate"
+	quest.56E300F7A85C4B02.quest_subtitle: "Collect the Thermal Springstone chestplate"
+	quest.56E300F7A85C4B02.quest_desc: ["&eMaterials&r  8 x Thermal Springstone Ingot. Check the full set before spending your remaining stock on leggings."]
+	quest.57BD8D6715329D0F.title: "Thermal Springstone Pickaxe"
+	quest.57BD8D6715329D0F.quest_subtitle: "Collect the Thermal Springstone pickaxe"
+	quest.57BD8D6715329D0F.quest_desc: ["&eMaterials&r  3 x Thermal Springstone Ingot, 2 x Stick. Check the mining level before taking this pick into the Abyss."]
+	quest.58DA26A0B510F29F.title: "Thermal Springstone Sword"
+	quest.58DA26A0B510F29F.quest_subtitle: "Collect the Thermal Springstone sword"
+	quest.58DA26A0B510F29F.quest_desc: ["&eMaterials&r  2 x Thermal Springstone Ingot, 1 x Stick. Compare attack speed as well as damage. Test the reach before a boss run."]
+	quest.59D099CB643A74A3.title: "Starlit Diamond Helmet"
+	quest.59D099CB643A74A3.quest_subtitle: "Collect the Starlit Diamond helmet"
+	quest.59D099CB643A74A3.quest_desc: ["&eMaterials&r  5 x Starlit Diamond. Fit the headpiece first. Compare its armor and toughness with your current helmet."]
+	quest.510D7C577961D822.title: "Starlit Diamond Chestplate"
+	quest.510D7C577961D822.quest_subtitle: "Collect the Starlit Diamond chestplate"
+	quest.510D7C577961D822.quest_desc: ["&eMaterials&r  8 x Starlit Diamond. Check the full set before spending your remaining stock on leggings."]
+	quest.5A15D8FD2FD784CB.title: "Starlit Diamond Pickaxe"
+	quest.5A15D8FD2FD784CB.quest_subtitle: "Collect the Starlit Diamond pickaxe"
+	quest.5A15D8FD2FD784CB.quest_desc: ["&eMaterials&r  3 x Starlit Diamond, 2 x Stick. Check the mining level before taking this pick into the Abyss."]
+	quest.5E7E597ABF6BD7EA.title: "Starlit Diamond Sword"
+	quest.5E7E597ABF6BD7EA.quest_subtitle: "Collect the Starlit Diamond sword"
+	quest.5E7E597ABF6BD7EA.quest_desc: ["&eMaterials&r  2 x Starlit Diamond, 1 x Stick. Compare attack speed as well as damage. Test the reach before a boss run."]
+	quest.561A726175852B99.title: "Unrealium Helmet"
+	quest.561A726175852B99.quest_subtitle: "Collect the Unrealium helmet"
+	quest.561A726175852B99.quest_desc: ["&eMaterials&r  5 x Unrealium Ingot. Fit the headpiece first. Compare its armor and toughness with your current helmet."]
+	quest.5617650748B62CCC.title: "Unrealium Chestplate"
+	quest.5617650748B62CCC.quest_subtitle: "Collect the Unrealium chestplate"
+	quest.5617650748B62CCC.quest_desc: ["&eMaterials&r  8 x Unrealium Ingot. Check the full set before spending your remaining stock on leggings."]
+	quest.535E1A164CCA03AB.title: "Unrealium Pickaxe"
+	quest.535E1A164CCA03AB.quest_subtitle: "Collect the Unrealium pickaxe"
+	quest.535E1A164CCA03AB.quest_desc: ["&eMaterials&r  3 x Unrealium Ingot, 2 x Stick. Check the mining level before taking this pick into the Abyss."]
+	quest.5526F4DCDF1C3D2E.title: "Unrealium Sword"
+	quest.5526F4DCDF1C3D2E.quest_subtitle: "Collect the Unrealium sword"
+	quest.5526F4DCDF1C3D2E.quest_desc: ["&eMaterials&r  2 x Unrealium Ingot, 1 x Stick. Compare attack speed as well as damage. Test the reach before a boss run."]
+	quest.541667CA0F7E9DD2.title: "Glass Horizon"
+	quest.541667CA0F7E9DD2.quest_subtitle: "Visit the Crystallized Desert"
+	quest.541667CA0F7E9DD2.quest_desc: ["Mark the edge of the biome before heading into the dunes."]
+	quest.5BD28AC179EC9F18.title: "Below the Light"
+	quest.5BD28AC179EC9F18.quest_subtitle: "Enter the Abyss"
+	quest.5BD28AC179EC9F18.quest_desc: ["Leave a lit route back to the surface."]
+	quest.5EC288772292EED5.title: "Shooting Stars"
+	quest.5EC288772292EED5.quest_subtitle: "Watch a meteor shower"
+	quest.5EC288772292EED5.quest_desc: ["Keep an eye on the sky while travelling through Starlight."]
+	quest.519ECE12227C1869.title: "Fallen Star"
+	quest.519ECE12227C1869.quest_subtitle: "Defeat a Creteor"
+	quest.519ECE12227C1869.quest_desc: ["This optional hunt is separate from the three signals on the receiver."]
+	quest.539654F9C62333AE.title: "Complete the Atlas"
+	quest.539654F9C62333AE.quest_subtitle: "Visit every Starlight biome"
+	quest.539654F9C62333AE.quest_desc: ["Check the dimension advancement for any biomes missing from your chart."]
+	quest.513E2C8FD8F637E1.title: "Waxing Moon"
+	quest.513E2C8FD8F637E1.quest_subtitle: "Find a Crescent Spear"
+	quest.513E2C8FD8F637E1.quest_desc: ["Add a reach weapon to the expedition kit."]
+	quest.5F3CB61AB8717CF4.title: "An Empty Blade"
+	quest.5F3CB61AB8717CF4.quest_subtitle: "Obtain the Dagger of Hunger"
+	quest.5F3CB61AB8717CF4.quest_desc: ["Follow its advancement to learn how to satiate the blade."]
+	quest.53921DB150CFEE90.title: "Night Harvest"
+	quest.53921DB150CFEE90.quest_subtitle: "Find a Starlight scythe"
+	quest.53921DB150CFEE90.quest_desc: ["Check the scythe advancement for accepted weapons."]
+	quest.54BBE599A15E9A16.title: "Cold Storage"
+	quest.54BBE599A15E9A16.quest_subtitle: "Obtain a Frozen Bomb"
+	quest.54BBE599A15E9A16.quest_desc: ["Pack it before returning to the frozen reaches."]
+	quest.5237B9CB486B8673.title: "Unrealium"
+	quest.5237B9CB486B8673.quest_subtitle: "Wear the full Unrealium set"
+	quest.5237B9CB486B8673.quest_desc: ["Equip all four pieces together to earn the armor advancement."]
+	quest.5857B06DD1C45306.title: "Cold Edge"
+	quest.5857B06DD1C45306.quest_subtitle: "Recover a Glacite Shard"
+	quest.5857B06DD1C45306.quest_desc: ["Save shards for the Glacite equipment on the left of the chart."]
+	quest.55A392FC896C2856.title: "Amber Vein"
+	quest.55A392FC896C2856.quest_subtitle: "Mine Raw Amaramber"
+	quest.55A392FC896C2856.quest_desc: ["Process the ore into ingots for a mask or a blade."]
+	quest.5C7753E66279AD60.title: "Hot Springs"
+	quest.5C7753E66279AD60.quest_subtitle: "Find Thermal Springstone"
+	quest.5C7753E66279AD60.quest_desc: ["Check the ingot recipe before crafting the matching set."]
+	quest.56F08A29D3B35399.title: "A Light for the Receiver"
+	quest.56F08A29D3B35399.quest_subtitle: "Find a Starlit Diamond"
+	quest.56F08A29D3B35399.quest_desc: ["Keep one uncut for Maelis. You will need it after the three hunts."]
+	quest.5FCCBD2C0E41F2B6.title: "Flowglaze"
+	quest.5FCCBD2C0E41F2B6.quest_subtitle: "Obtain Flowglaze"
+	quest.5FCCBD2C0E41F2B6.quest_desc: ["Inspect smithing recipes for Flowglaze before replacing your tools."]
+	quest.5AAC037CF5A525C8.title: "A Portable Sun"
+	quest.5AAC037CF5A525C8.quest_subtitle: "Obtain Starfire"
+	quest.5AAC037CF5A525C8.quest_desc: ["Check the smithing recipes for a Starfire tool."]
+	quest.51C2641EF9511F95.title: "Metal from the Sky"
+	quest.51C2641EF9511F95.quest_subtitle: "Obtain an Aethersent Ingot"
+	quest.51C2641EF9511F95.quest_desc: ["Keep watch for a meteor shower as you explore."]
+	quest.5241ECB427F76CBC.title: "Aurora Deer"
+	quest.5241ECB427F76CBC.quest_subtitle: "Recover an Aurora Deer Antler"
+	quest.5241ECB427F76CBC.quest_desc: ["Look for deer on the surface before heading underground."]
+	quest.591C787A2A459AAA.title: "Blazing Hellshelf"
+	quest.591C787A2A459AAA.quest_subtitle: "Branch from an Infused Hellshelf"
+	quest.591C787A2A459AAA.quest_desc: ["A Hellshelf needs 45 Eterna and 30 Quanta to infuse. Keep one spare for the other upgrade."]
+	quest.52B03087472C0904.title: "Glowing Hellshelf"
+	quest.52B03087472C0904.quest_subtitle: "Branch from an Infused Hellshelf"
+	quest.52B03087472C0904.quest_desc: ["A Hellshelf needs 45 Eterna and 30 Quanta to infuse. Keep one spare for the other upgrade."]
+	quest.586A73BC54F9A26C.title: "Heart Seashelf"
+	quest.586A73BC54F9A26C.quest_subtitle: "Branch from an Infused Seashelf"
+	quest.586A73BC54F9A26C.quest_desc: ["Start with 45 Eterna, 15 Quanta and 10 Arcana to infuse a Seashelf. Compare the upgraded shelves before swapping the row."]
+	quest.53138AECE6540650.title: "Crystal Seashelf"
+	quest.53138AECE6540650.quest_subtitle: "Branch from an Infused Seashelf"
+	quest.53138AECE6540650.quest_desc: ["Start with 45 Eterna, 15 Quanta and 10 Arcana to infuse a Seashelf. Compare the upgraded shelves before swapping the row."]
+	quest.56EBE6242FF6BCA0.title: "Echoing Deepshelf"
+	quest.56EBE6242FF6BCA0.quest_subtitle: "Tune a Deep Dark shelf"
+	quest.56EBE6242FF6BCA0.quest_desc: ["Wake a Dormant Deepshelf with 60 Eterna, 40 Quanta and 40 Arcana. Keep an air gap between the shelf and table."]
+	quest.5A2503E7C369E85C.title: "Soul Touched Deepshelf"
+	quest.5A2503E7C369E85C.quest_subtitle: "Tune a Deep Dark shelf"
+	quest.5A2503E7C369E85C.quest_desc: ["Wake a Dormant Deepshelf with 60 Eterna, 40 Quanta and 40 Arcana. Keep an air gap between the shelf and table."]
+	quest.5E5D0701FD64706E.title: "Soul Touched Sculkshelf"
+	quest.5E5D0701FD64706E.quest_subtitle: "Tune a Deep Dark shelf"
+	quest.5E5D0701FD64706E.quest_desc: ["Wake a Dormant Deepshelf with 60 Eterna, 40 Quanta and 40 Arcana. Keep an air gap between the shelf and table."]
+	quest.584193C4DE785A9B.title: "Pearl Endshelf"
+	quest.584193C4DE785A9B.quest_subtitle: "Take the End shelf route"
+	quest.584193C4DE785A9B.quest_desc: ["Infuse Dragon's Breath with 80 Eterna, 15-30 Quanta and at least 60 Arcana. Trade out high-Quanta shelves if the recipe disappears."]
+	quest.580D9935ABC0E783.title: "Ender Library"
+	quest.580D9935ABC0E783.quest_subtitle: "Infuse an Enchantment Library"
+	quest.580D9935ABC0E783.quest_desc: ["Set Eterna and Arcana to 100. Hold Quanta between 45 and 50. Empty your library before moving it."]
+	quest.59B561ACF46F3F7B.title: "Enchant at level 30"
+	quest.59B561ACF46F3F7B.quest_subtitle: "Enchant an item to record the result"
+	quest.59B561ACF46F3F7B.quest_desc: ["Eterna raises the available enchanting level. Check the cap on each shelf and keep the one-block gap clear."]
+	quest.5E80B93CD583615F.title: "Enchant at level 60"
+	quest.5E80B93CD583615F.quest_subtitle: "Enchant an item to record the result"
+	quest.5E80B93CD583615F.quest_desc: ["Eterna raises the available enchanting level. Check the cap on each shelf and keep the one-block gap clear."]
+	quest.5F26903140A8EA91.title: "Enchant at level 80"
+	quest.5F26903140A8EA91.quest_subtitle: "Enchant an item to record the result"
+	quest.5F26903140A8EA91.quest_desc: ["Eterna raises the available enchanting level. Check the cap on each shelf and keep the one-block gap clear."]
+	quest.5AB5990D50E34875.title: "Enchant at level 100"
+	quest.5AB5990D50E34875.quest_subtitle: "Enchant an item to record the result"
+	quest.5AB5990D50E34875.quest_desc: ["Eterna raises the available enchanting level. Check the cap on each shelf and keep the one-block gap clear."]
+	quest.5FC3BABD0320654F.title: "Enchant with 0% Quanta"
+	quest.5FC3BABD0320654F.quest_subtitle: "Enchant an item to record the result"
+	quest.5FC3BABD0320654F.quest_desc: ["Quanta adds variation to the roll. Keep a few shelves removable so you can lower it again for narrow infusion ranges."]
+	quest.5E358907D4F00A5D.title: "Enchant with 50% Quanta"
+	quest.5E358907D4F00A5D.quest_subtitle: "Enchant an item to record the result"
+	quest.5E358907D4F00A5D.quest_desc: ["Quanta adds variation to the roll. Keep a few shelves removable so you can lower it again for narrow infusion ranges."]
+	quest.5E945AA5D44D5CD2.title: "Enchant with 100% Quanta"
+	quest.5E945AA5D44D5CD2.quest_subtitle: "Enchant an item to record the result"
+	quest.5E945AA5D44D5CD2.quest_desc: ["Quanta adds variation to the roll. Keep a few shelves removable so you can lower it again for narrow infusion ranges."]
+	quest.5B4194A05730BC46.title: "Enchant with 50% Arcana"
+	quest.5B4194A05730BC46.quest_subtitle: "Enchant an item to record the result"
+	quest.5B4194A05730BC46.quest_desc: ["Arcana improves the odds of rare enchantments. Compare the table readout before and after swapping a shelf."]
+	quest.5DF777849D5BF567.title: "Enchant with 100% Arcana"
+	quest.5DF777849D5BF567.quest_subtitle: "Enchant an item to record the result"
+	quest.5DF777849D5BF567.quest_desc: ["Arcana improves the odds of rare enchantments. Compare the table readout before and after swapping a shelf."]
+	quest.5539D367DFE7F19F.title: "A Steady Hand"
+	quest.5539D367DFE7F19F.quest_subtitle: "Max Eterna and Arcana with zero Quanta"
+	quest.5539D367DFE7F19F.quest_desc: ["Enchant an item at this setting. Check the percentage bars before spending lapis."]
+	quest.54C924FCD4D6C1D7.title: "All Three Stars"
+	quest.54C924FCD4D6C1D7.quest_subtitle: "Maximize all three stats"
+	quest.54C924FCD4D6C1D7.quest_desc: ["Enchant an item at this setting. Check the percentage bars before spending lapis."]
+	quest.5B8410CED1FC194B.title: "Perfect Control"
+	quest.5B8410CED1FC194B.quest_subtitle: "Max stats with Quantic Stability"
+	quest.5B8410CED1FC194B.quest_desc: ["Enchant an item at this setting. Check the percentage bars before spending lapis."]
+	quest.561E26B92EEF46A9.title: "Improved Scrap Tome"
+	quest.561E26B92EEF46A9.quest_subtitle: "Infuse Scrap Tome"
+	quest.561E26B92EEF46A9.quest_desc: ["Place the Scrap Tome on the enchanting table. Match Eterna / Quanta / Arcana to &b45 / 25-50 / 35&r. A range has an upper limit as well as a minimum."]
+	quest.51952711C61AB061.title: "Extraction Tome"
+	quest.51952711C61AB061.quest_subtitle: "Infuse Improved Scrap Tome"
+	quest.51952711C61AB061.quest_desc: ["Place the Improved Scrap Tome on the enchanting table. Match Eterna / Quanta / Arcana to &b60 / 25-75 / 45&r. A range has an upper limit as well as a minimum."]
+	quest.5DC809AF097CF91F.title: "Ender Lead"
+	quest.5DC809AF097CF91F.quest_subtitle: "Infuse Flimsy Ender Lead"
+	quest.5DC809AF097CF91F.quest_desc: ["Place the Flimsy Ender Lead on the enchanting table. Match Eterna / Quanta / Arcana to &b45 / 25 / 40&r. A range has an upper limit as well as a minimum."]
+	quest.5A99DA36CF944EE8.title: "Occult Ender Lead"
+	quest.5A99DA36CF944EE8.quest_subtitle: "Infuse Ender Lead"
+	quest.5A99DA36CF944EE8.quest_desc: ["Place the Ender Lead on the enchanting table. Match Eterna / Quanta / Arcana to &b75 / 85 / 60-85&r. A range has an upper limit as well as a minimum."]
+	quest.55A9A574609D9C31.title: "Infused Breath"
+	quest.55A9A574609D9C31.quest_subtitle: "Infuse Dragon\u2019s Breath"
+	quest.55A9A574609D9C31.quest_desc: ["Place the Dragon\u2019s Breath on the enchanting table. Match Eterna / Quanta / Arcana to &b80 / 15-30 / 60&r. A range has an upper limit as well as a minimum."]
+	quest.5BF8D88B13A4F58B.title: "Weapon Tome"
+	quest.5BF8D88B13A4F58B.quest_subtitle: "Prepare a dedicated tome"
+	quest.5BF8D88B13A4F58B.quest_desc: ["Use the tome to focus the enchantment pool. Check the preview before spending your levels."]
+	quest.5A82708FDAF4CE3F.title: "Pickaxe Tome"
+	quest.5A82708FDAF4CE3F.quest_subtitle: "Prepare a dedicated tome"
+	quest.5A82708FDAF4CE3F.quest_desc: ["Use the tome to focus the enchantment pool. Check the preview before spending your levels."]
+	quest.5E5D2C21E96C83CC.title: "Bow Tome"
+	quest.5E5D2C21E96C83CC.quest_subtitle: "Prepare a dedicated tome"
+	quest.5E5D2C21E96C83CC.quest_desc: ["Use the tome to focus the enchantment pool. Check the preview before spending your levels."]
+	quest.59DADFB15D02536B.title: "Fishing Tome"
+	quest.59DADFB15D02536B.quest_subtitle: "Prepare a dedicated tome"
+	quest.59DADFB15D02536B.quest_desc: ["Use the tome to focus the enchantment pool. Check the preview before spending your levels."]
+	quest.583E6EC76514BBA5.title: "Advanced Sensor"
+	quest.583E6EC76514BBA5.quest_subtitle: "Read the work area"
+	quest.583E6EC76514BBA5.quest_desc: ["Test the target area with a single block first. Use the resulting signal to gate the next operation."]
+	quest.5EB2D25F36AE5D10.title: "Advanced Block Breaker"
+	quest.5EB2D25F36AE5D10.quest_subtitle: "Break the target block"
+	quest.5EB2D25F36AE5D10.quest_desc: ["Test the target area with a single block first. Give the drops somewhere to go before running continuously."]
+	quest.59AAC15C83CD7441.title: "Advanced Block Placer"
+	quest.59AAC15C83CD7441.quest_subtitle: "Replace the block"
+	quest.59AAC15C83CD7441.quest_desc: ["Test the target area with a single block first. Load only the block you want to place."]
+	quest.5F9CF082265D0600.title: "Advanced Clicker"
+	quest.5F9CF082265D0600.quest_subtitle: "Trigger a right click"
+	quest.5F9CF082265D0600.quest_desc: ["Test the target area with a single block first. Put the tool or item in the machine before starting the cycle."]
+	quest.5B6F26F4A2C24918.title: "Advanced Swapper"
+	quest.5B6F26F4A2C24918.quest_subtitle: "Exchange blocks"
+	quest.5B6F26F4A2C24918.quest_desc: ["Test the target area with a single block first. Try exchanging two different colors of wool before moving valuable blocks."]
+	quest.547AFBE5C1A59C3A.title: "Advanced Dropper"
+	quest.547AFBE5C1A59C3A.quest_subtitle: "Eject an item"
+	quest.547AFBE5C1A59C3A.quest_desc: ["Test the target area with a single block first. Aim at a contained collection area to avoid loose items."]
+	quest.5C4DF68158AACA35.title: "Advanced Fluid Collector"
+	quest.5C4DF68158AACA35.quest_subtitle: "Collect a fluid source"
+	quest.5C4DF68158AACA35.quest_desc: ["Test the target area with a single block first. Keep a separate tank for each fluid."]
+	quest.5FFDEC33C99125E6.title: "Advanced Fluid Placer"
+	quest.5FFDEC33C99125E6.quest_subtitle: "Place a fluid source"
+	quest.5FFDEC33C99125E6.quest_desc: ["Test the target area with a single block first. Enclose the output before opening the supply."]
+	quest.5C690641E6CDDDB1.title: "Ferricore Helmet"
+	quest.5C690641E6CDDDB1.quest_subtitle: "Head protection"
+	quest.5C690641E6CDDDB1.quest_desc: ["&eMaterials&r  5 x Ferricore Ingot. Look up the matching template if you want to upgrade a helmet you already wear."]
+	quest.551F6C8318D20A24.title: "Ferricore Pickaxe"
+	quest.551F6C8318D20A24.quest_subtitle: "Mining tool"
+	quest.551F6C8318D20A24.quest_desc: ["&eMaterials&r  3 x Ferricore Ingot, 2 x Stick. Look up this pickaxe in the upgrade recipes before choosing a mining module."]
+	quest.51CD64E3C397C285.title: "Ferricore Chestplate"
+	quest.51CD64E3C397C285.quest_subtitle: "Chest protection"
+	quest.51CD64E3C397C285.quest_desc: ["&eMaterials&r  8 x Ferricore Ingot. Compare the protection and available upgrades with your previous chestplate."]
+	quest.50EC27BFECEC6BBB.title: "Ferricore Bow"
+	quest.50EC27BFECEC6BBB.quest_subtitle: "Ranged weapon"
+	quest.50EC27BFECEC6BBB.quest_desc: ["&eMaterials&r  3 x Ferricore Ingot, 3 x String. Inspect bow upgrades separately from sword upgrades."]
+	quest.5D3A83A2CEA55A43.title: "Ferricore Boots"
+	quest.5D3A83A2CEA55A43.quest_subtitle: "Foot protection"
+	quest.5D3A83A2CEA55A43.quest_desc: ["&eMaterials&r  4 x Ferricore Ingot. Check the boots in the upgrade recipe viewer for movement options."]
+	quest.575409116B1D09B4.title: "Blazegold Helmet"
+	quest.575409116B1D09B4.quest_subtitle: "Head protection"
+	quest.575409116B1D09B4.quest_desc: ["&eMaterials&r  5 x Blazegold Ingot. Look up the matching template if you want to upgrade a helmet you already wear."]
+	quest.5486C4A96E175B26.title: "Blazegold Pickaxe"
+	quest.5486C4A96E175B26.quest_subtitle: "Mining tool"
+	quest.5486C4A96E175B26.quest_desc: ["&eMaterials&r  3 x Blazegold Ingot, 2 x Stick. Look up this pickaxe in the upgrade recipes before choosing a mining module."]
+	quest.5404198181868EBA.title: "Blazegold Chestplate"
+	quest.5404198181868EBA.quest_subtitle: "Chest protection"
+	quest.5404198181868EBA.quest_desc: ["&eMaterials&r  8 x Blazegold Ingot. Compare the protection and available upgrades with your previous chestplate."]
+	quest.5E048F1895BF3206.title: "Blazegold Bow"
+	quest.5E048F1895BF3206.quest_subtitle: "Ranged weapon"
+	quest.5E048F1895BF3206.quest_desc: ["&eMaterials&r  3 x Blazegold Ingot, 3 x String. Inspect bow upgrades separately from sword upgrades."]
+	quest.53062303F4AD0490.title: "Blazegold Boots"
+	quest.53062303F4AD0490.quest_subtitle: "Foot protection"
+	quest.53062303F4AD0490.quest_desc: ["&eMaterials&r  4 x Blazegold Ingot. Check the boots in the upgrade recipe viewer for movement options."]
+	quest.514C0B82C41C1B7F.title: "Celestigem Helmet"
+	quest.514C0B82C41C1B7F.quest_subtitle: "Head protection"
+	quest.514C0B82C41C1B7F.quest_desc: ["&eMaterials&r  5 x Celestigem. Look up the matching template if you want to upgrade a helmet you already wear."]
+	quest.58ACF2F14E8F57A9.title: "Celestigem Pickaxe"
+	quest.58ACF2F14E8F57A9.quest_subtitle: "Mining tool"
+	quest.58ACF2F14E8F57A9.quest_desc: ["&eMaterials&r  3 x Celestigem, 2 x Stick. Look up this pickaxe in the upgrade recipes before choosing a mining module."]
+	quest.54BCF07F5B014FB5.title: "Celestigem Chestplate"
+	quest.54BCF07F5B014FB5.quest_subtitle: "Chest protection"
+	quest.54BCF07F5B014FB5.quest_desc: ["&eMaterials&r  8 x Celestigem. Compare the protection and available upgrades with your previous chestplate."]
+	quest.5237995546BFAE95.title: "Celestigem Bow"
+	quest.5237995546BFAE95.quest_subtitle: "Ranged weapon"
+	quest.5237995546BFAE95.quest_desc: ["&eMaterials&r  3 x Celestigem, 3 x String. Inspect bow upgrades separately from sword upgrades."]
+	quest.57EF278ECC7261E0.title: "Celestigem Boots"
+	quest.57EF278ECC7261E0.quest_subtitle: "Foot protection"
+	quest.57EF278ECC7261E0.quest_desc: ["&eMaterials&r  4 x Celestigem. Check the boots in the upgrade recipe viewer for movement options."]
+	quest.5538660EA49379A2.title: "Eclipse Alloy Helmet"
+	quest.5538660EA49379A2.quest_subtitle: "Head protection"
+	quest.5538660EA49379A2.quest_desc: ["&eMaterials&r  5 x Eclipse Alloy Ingot. Look up the matching template if you want to upgrade a helmet you already wear."]
+	quest.5B1D00EAF4D49433.title: "Eclipse Alloy Pickaxe"
+	quest.5B1D00EAF4D49433.quest_subtitle: "Mining tool"
+	quest.5B1D00EAF4D49433.quest_desc: ["&eMaterials&r  3 x Eclipse Alloy Ingot, 2 x Stick. Look up this pickaxe in the upgrade recipes before choosing a mining module."]
+	quest.50CE13488ACD3B88.title: "Eclipse Alloy Chestplate"
+	quest.50CE13488ACD3B88.quest_subtitle: "Chest protection"
+	quest.50CE13488ACD3B88.quest_desc: ["&eMaterials&r  8 x Eclipse Alloy Ingot. Compare the protection and available upgrades with your previous chestplate."]
+	quest.5E41739CBA576A0C.title: "Eclipse Alloy Bow"
+	quest.5E41739CBA576A0C.quest_subtitle: "Ranged weapon"
+	quest.5E41739CBA576A0C.quest_desc: ["&eMaterials&r  3 x Eclipse Alloy Ingot, 3 x String. Inspect bow upgrades separately from sword upgrades."]
+	quest.5A6911A742F7F095.title: "Eclipse Alloy Boots"
+	quest.5A6911A742F7F095.quest_subtitle: "Foot protection"
+	quest.5A6911A742F7F095.quest_desc: ["&eMaterials&r  4 x Eclipse Alloy Ingot. Check the boots in the upgrade recipe viewer for movement options."]
+	quest.5B8FA9510FD39DA5.title: "Upgrade: Ore Miner"
+	quest.5B8FA9510FD39DA5.quest_subtitle: "Compatible with the Ferricore Pickaxe"
+	quest.5B8FA9510FD39DA5.quest_desc: ["Obtain the module before installing it. Check the uses of the Ferricore Pickaxe for the matching application recipe."]
+	quest.56E67D574A22CEF4.title: "Upgrade: Treefeller"
+	quest.56E67D574A22CEF4.quest_subtitle: "Compatible with the Ferricore Axe"
+	quest.56E67D574A22CEF4.quest_desc: ["Obtain the module before installing it. Check the uses of the Ferricore Axe for the matching application recipe."]
+	quest.54839EB29D570954.title: "Upgrade: Run Speed"
+	quest.54839EB29D570954.quest_subtitle: "Compatible with the Ferricore Leggings"
+	quest.54839EB29D570954.quest_desc: ["Obtain the module before installing it. Check the uses of the Ferricore Leggings for the matching application recipe."]
+	quest.509B509F596CCBAF.title: "Upgrade: Hammer"
+	quest.509B509F596CCBAF.quest_subtitle: "Compatible with the Blazegold Pickaxe"
+	quest.509B509F596CCBAF.quest_desc: ["Obtain the module before installing it. Check the uses of the Blazegold Pickaxe for the matching application recipe."]
+	quest.5169BFABDC137B53.title: "Upgrade: Homing Arrow"
+	quest.5169BFABDC137B53.quest_subtitle: "Compatible with the Celestigem Bow"
+	quest.5169BFABDC137B53.quest_desc: ["Obtain the module before installing it. Check the uses of the Celestigem Bow for the matching application recipe."]
+	quest.551D1BAD8E7B0D8D.title: "Upgrade: Elytra"
+	quest.551D1BAD8E7B0D8D.quest_subtitle: "Compatible with the Celestigem Chestplate"
+	quest.551D1BAD8E7B0D8D.quest_desc: ["Obtain the module before installing it. Check the uses of the Celestigem Chestplate for the matching application recipe."]
+	quest.51A5F3B2BF9C3D07.title: "Upgrade: Drops Teleport"
+	quest.51A5F3B2BF9C3D07.quest_subtitle: "Compatible with the Celestigem Pickaxe"
+	quest.51A5F3B2BF9C3D07.quest_desc: ["Obtain the module before installing it. Check the uses of the Celestigem Pickaxe for the matching application recipe."]
+	quest.51FCEE415DE9C673.title: "Upgrade: Ore X-Ray"
+	quest.51FCEE415DE9C673.quest_subtitle: "Compatible with the Eclipse Alloy Pickaxe"
+	quest.51FCEE415DE9C673.quest_desc: ["Obtain the module before installing it. Check the uses of the Eclipse Alloy Pickaxe for the matching application recipe."]
+	quest.5EFF150BFC24A903.title: "Upgrade: Flight"
+	quest.5EFF150BFC24A903.quest_subtitle: "Compatible with the Eclipse Alloy Chestplate"
+	quest.5EFF150BFC24A903.quest_desc: ["Obtain the module before installing it. Check the uses of the Eclipse Alloy Chestplate for the matching application recipe."]
+	quest.5FCC872CD8E6A018.title: "Upgrade: Phase"
+	quest.5FCC872CD8E6A018.quest_subtitle: "Compatible with the Eclipse Alloy Leggings"
+	quest.5FCC872CD8E6A018.quest_desc: ["Obtain the module before installing it. Check the uses of the Eclipse Alloy Leggings for the matching application recipe."]
+	quest.599283E5F79F1CD5.title: "Unrefined Blaze Ember Fuel Bucket"
+	quest.599283E5F79F1CD5.quest_subtitle: "Bucket the raw fluid"
+	quest.599283E5F79F1CD5.quest_desc: ["Reserve a bucket for the refining recipe. Keep raw and finished fuel in separate tanks."]
+	quest.591EEAEA042B5A88.title: "Blaze Ember Fuel Bucket"
+	quest.591EEAEA042B5A88.quest_subtitle: "Collect the refined fuel"
+	quest.591EEAEA042B5A88.quest_desc: ["Check the uses of this fuel in the recipe viewer before upgrading the next supply line."]
+	quest.564E57187CC9B755.title: "Unrefined Voidflame Fuel Bucket"
+	quest.564E57187CC9B755.quest_subtitle: "Bucket the raw fluid"
+	quest.564E57187CC9B755.quest_desc: ["Reserve a bucket for the refining recipe. Keep raw and finished fuel in separate tanks."]
+	quest.54A5FFA700AAA074.title: "Voidflame Fuel Bucket"
+	quest.54A5FFA700AAA074.quest_subtitle: "Collect the refined fuel"
+	quest.54A5FFA700AAA074.quest_desc: ["Check the uses of this fuel in the recipe viewer before upgrading the next supply line."]
+	quest.595DAECCFC68A5B5.title: "Unrefined Eclipse Ember Fuel Bucket"
+	quest.595DAECCFC68A5B5.quest_subtitle: "Bucket the raw fluid"
+	quest.595DAECCFC68A5B5.quest_desc: ["Reserve a bucket for the refining recipe. Keep raw and finished fuel in separate tanks."]
+	quest.578A1AF4102E3806.title: "Eclipse Ember Fuel Bucket"
+	quest.578A1AF4102E3806.quest_subtitle: "Collect the refined fuel"
+	quest.578A1AF4102E3806.quest_desc: ["Check the uses of this fuel in the recipe viewer before upgrading the next supply line."]
+	quest.50984B014B7FF1E4.title: "Time Fluid Bucket"
+	quest.50984B014B7FF1E4.quest_subtitle: "Collect a bucket of Time Fluid"
+	quest.50984B014B7FF1E4.quest_desc: ["Keep a sample beside your budding crystal setup. Check its uses before committing a full tank."]
+	quest.593C2365534A9840.title: "&dForge Tier 5"
+	quest.593C2365534A9840.quest_subtitle: "Look at the completed Tier 5 forge"
+	quest.593C2365534A9840.quest_desc: ["&eCenter&r  Stellarite Block", "&ePedestals&r  4 x Sculk Catalyst, 2 x Dark Nether Star, 2 x Dragon Scale", "&eEssence&r  5000 Aureal, 20000 Blood, 500 Souls", "Start the ritual with the gavel, then look at the upgraded forge."]
+	quest.5988E58E7EBF4C64.title: "Dark Nether Star"
+	quest.5988E58E7EBF4C64.quest_subtitle: "Reserve two for the final ritual"
+	quest.5988E58E7EBF4C64.quest_desc: ["Place a Nether Star between four Obsidiansteel Ingots in a cross. Double the recipe for the final upgrade."]
+	quest.5D5496805FCAA9FF.title: "Stellarite Block"
+	quest.5D5496805FCAA9FF.quest_subtitle: "The centerpiece for Tier 5"
+	quest.5D5496805FCAA9FF.quest_desc: ["Keep this block for the center slot of the forge. The eight pedestal slots are for the catalysts, stars and scales."]
+	quest.538162DFBD3ACB09.title: "Sculk Catalyst"
+	quest.538162DFBD3ACB09.quest_subtitle: "Prepare four catalysts"
+	quest.538162DFBD3ACB09.quest_desc: ["Set four catalysts on separate pedestals. Fill the remaining four with two Dragon Scales and two Dark Nether Stars."]
+	quest.5542D2BE2A2B36A4.title: "Clibano Core"
+	quest.5542D2BE2A2B36A4.quest_subtitle: "Prepare the furnace core"
+	quest.5542D2BE2A2B36A4.quest_desc: ["Surround a Blast Furnace with eight Darkstone. Place the core in the center of the front wall of the hollow furnace."]
+	quest.5EBBFE4E6F130C9B.title: "Artisan Relic"
+	quest.5EBBFE4E6F130C9B.quest_subtitle: "Keep one for Obsidiansteel"
+	quest.5EBBFE4E6F130C9B.quest_desc: ["Fit this relic in the Clibano before attempting the Obsidiansteel recipe."]
+	quest.57FCB3BD8DA8FB91.title: "Netherite Blacksmith Gavel"
+	quest.57FCB3BD8DA8FB91.quest_subtitle: "Prepare a durable gavel"
+	quest.57FCB3BD8DA8FB91.quest_desc: ["Combine a Diamond Blacksmith Gavel, a Netherite Upgrade template and a Netherite Ingot at a smithing table."]
+	quest.593480FFA9097521.title: "Terrastomp Prism"
+	quest.593480FFA9097521.quest_subtitle: "Tier 2 ritual with Diamond Block"
+	quest.593480FFA9097521.quest_desc: ["&eCenter&r  Diamond Block", "&ePedestals&r  2 x Flint, 2 x Dripstone Block, 2 x Pointed Dripstone", "&eEssence&r  300 Aureal, 1500 Blood, 9 Souls."]
+	quest.5391536EA681B07D.title: "Sea Prism"
+	quest.5391536EA681B07D.quest_subtitle: "Tier 3 ritual with Heart Of The Sea"
+	quest.5391536EA681B07D.quest_desc: ["&eCenter&r  Heart Of The Sea", "&ePedestals&r  2 x Prismarine Shard, 2 x Turtle Scute, 2 x Lapis Lazuli", "&eEssence&r  1000 Aureal, 2000 Blood, 8 Souls."]
+	quest.5560557CF9FF7D8B.title: "Whirlwind Prism"
+	quest.5560557CF9FF7D8B.quest_subtitle: "Tier 3 ritual with White Wool"
+	quest.5560557CF9FF7D8B.quest_desc: ["&eCenter&r  White Wool", "&ePedestals&r  1 x Bat Wing, 2 x Feather, 3 x Phantom Membrane", "&eEssence&r  1000 Aureal, 2250 Blood, 3 Souls."]
+	quest.564F7CCAC3D46AC4.title: "Quantum Injector"
+	quest.564F7CCAC3D46AC4.quest_subtitle: "Tier 3 ritual with Mundabitur Dust"
+	quest.564F7CCAC3D46AC4.quest_desc: ["&eCenter&r  Mundabitur Dust", "&ePedestals&r  4 x Quantum Core", "&eEssence&r  5000 Aureal, 3000 Blood, 1060 Experience, 50 Souls."]
+	quest.5252776FB557435A.title: "Soul Binding Crystal"
+	quest.5252776FB557435A.quest_subtitle: "Tier 4 ritual with Quartz"
+	quest.5252776FB557435A.quest_desc: ["&eCenter&r  Quartz", "&ePedestals&r  1 x Soul, 1 x Corrupt Soul, 1 x Enchanted Soul, 2 x Amethyst Shard, 3 x Ender Pearl Fragment", "&eEssence&r  1500 Aureal, 375 Blood, 220 Experience, 20 Souls."]
+	quest.5F996E3932072C88.title: "Boss Catcher"
+	quest.5F996E3932072C88.quest_subtitle: "Tier 4 ritual with Quantum Catcher"
+	quest.5F996E3932072C88.quest_desc: ["&eCenter&r  Quantum Catcher", "&ePedestals&r  1 x Nether Star, 3 x Stellarite Piece", "&eEssence&r  500 Aureal, 7500 Blood, 1200 Experience, 10 Souls."]
+	quest.4913EE7E594B4606.title: "Oak Wood Nest"
+	quest.4913EE7E594B4606.quest_subtitle: "Collect the Oak Wood Nest"
+	quest.4913EE7E594B4606.quest_desc: ["Possible visitors include Green Carpenter, Yellow Black Carpenter. Check the biome tag &e#c:is_overworld&r. Check the Nest Locator for suitable terrain before placing the nest."]
+	quest.4D0DAB90D6D5B8B9.title: "Spruce Wood Nest"
+	quest.4D0DAB90D6D5B8B9.quest_subtitle: "Collect the Spruce Wood Nest"
+	quest.4D0DAB90D6D5B8B9.quest_desc: ["Possible visitors include Resin, Yellow Black Carpenter. Check the biome tag &e#c:is_overworld&r. Check the Nest Locator for suitable terrain before placing the nest."]
+	quest.44A35EA4A5E329E0.title: "Birch Wood Nest"
+	quest.44A35EA4A5E329E0.quest_subtitle: "Collect the Birch Wood Nest"
+	quest.44A35EA4A5E329E0.quest_desc: ["Possible visitors include Green Carpenter, Yellow Black Carpenter. Check the biome tag &e#c:is_overworld&r. Check the Nest Locator for suitable terrain before placing the nest."]
+	quest.4E9E9D3F196471BC.title: "Acacia Wood Nest"
+	quest.4E9E9D3F196471BC.quest_subtitle: "Collect the Acacia Wood Nest"
+	quest.4E9E9D3F196471BC.quest_desc: ["Possible visitors include Blue Banded. Check the biome tag &e#c:is_overworld&r. Check the Nest Locator for suitable terrain before placing the nest."]
+	quest.47BDB51779609145.title: "Dark Oak Wood Nest"
+	quest.47BDB51779609145.quest_subtitle: "Collect the Dark Oak Wood Nest"
+	quest.47BDB51779609145.quest_desc: ["Possible visitors include Blue Banded, Green Carpenter, Yellow Black Carpenter. Check the biome tag &e#c:is_overworld&r. Check the Nest Locator for suitable terrain before placing the nest."]
+	quest.4669E99A0E5AF5DA.title: "Jungle Wood Nest"
+	quest.4669E99A0E5AF5DA.quest_subtitle: "Collect the Jungle Wood Nest"
+	quest.4669E99A0E5AF5DA.quest_desc: ["Possible visitors include Green Carpenter. Check the biome tag &e#c:is_overworld&r. Check the Nest Locator for suitable terrain before placing the nest."]
+	quest.4E8FEEB9C7D60997.title: "Mangrove Wood Nest"
+	quest.4E8FEEB9C7D60997.quest_subtitle: "Collect the Mangrove Wood Nest"
+	quest.4E8FEEB9C7D60997.quest_desc: ["Possible visitors include Green Carpenter. Check the biome tag &e#c:is_overworld&r. Check the Nest Locator for suitable terrain before placing the nest."]
+	quest.4E4C62598C87D3D5.title: "Coarse Dirt Nest"
+	quest.4E4C62598C87D3D5.quest_subtitle: "Collect the Coarse Dirt Nest"
+	quest.4E4C62598C87D3D5.quest_desc: ["Possible visitors include Ashy Mining, Chocolate Mining, Leafcutter. Check the biome tag &e#c:is_overworld&r. Check the Nest Locator for suitable terrain before placing the nest."]
+	quest.493D98806823C2AB.title: "Stone Nest"
+	quest.493D98806823C2AB.quest_subtitle: "Collect the Stone Nest"
+	quest.493D98806823C2AB.quest_desc: ["Possible visitors include Digger, Mason. Check the biome tag &e#c:is_overworld&r. Check the Nest Locator for suitable terrain before placing the nest."]
+	quest.4B58A20EA53E16B8.title: "Gravel Nest"
+	quest.4B58A20EA53E16B8.quest_subtitle: "Collect the Gravel Nest"
+	quest.4B58A20EA53E16B8.quest_desc: ["Possible visitors include Ashy Mining, Chocolate Mining, Digger. Check the biome tag &e#productivebees:is_beach_or_river&r. Check the Nest Locator for suitable terrain before placing the nest."]
+	quest.45CFDCB40AE4A0E2.title: "Sand Nest"
+	quest.45CFDCB40AE4A0E2.quest_subtitle: "Collect the Sand Nest"
+	quest.45CFDCB40AE4A0E2.quest_desc: ["Possible visitors include Ashy Mining, Chocolate Mining. Check the biome tag &e#c:is_sandy&r. Check the Nest Locator for suitable terrain before placing the nest."]
+	quest.43BBB628EC016AC0.title: "Sugar Cane Nest"
+	quest.43BBB628EC016AC0.quest_subtitle: "Collect the Sugar Cane Nest"
+	quest.43BBB628EC016AC0.quest_desc: ["Possible visitors include Mason, Reed. Check the biome tag &e#c:is_overworld&r. Check the Nest Locator for suitable terrain before placing the nest."]
+	quest.4FDDC9184ECCED98.title: "Snow Nest"
+	quest.4FDDC9184ECCED98.quest_subtitle: "Collect the Snow Nest"
+	quest.4FDDC9184ECCED98.quest_desc: ["Possible visitors include Sweat. Check the biome tag &e#c:is_snowy&r. Check the Nest Locator for suitable terrain before placing the nest."]
+	quest.4EB4AF4DE86ED426.title: "Nether Brick Nest"
+	quest.4EB4AF4DE86ED426.quest_subtitle: "Collect the Nether Brick Nest"
+	quest.4EB4AF4DE86ED426.quest_desc: ["Possible visitors include Magmatic. Check the biome tag &e#minecraft:is_nether&r. Bait this nest with Magma Cream."]
+	quest.4DB38EF37AE3627B.title: "Glowstone Nest"
+	quest.4DB38EF37AE3627B.quest_subtitle: "Collect the Glowstone Nest"
+	quest.4DB38EF37AE3627B.quest_desc: ["Possible visitors include Glowing. Check the biome tag &e#minecraft:is_nether&r. Bait this nest with Dusts/Glowstone."]
+	quest.42861CA86EF5482E.title: "Nether Gold Nest"
+	quest.42861CA86EF5482E.quest_subtitle: "Collect the Nether Gold Nest"
+	quest.42861CA86EF5482E.quest_desc: ["Possible visitors include Gold. Check the biome tag &e#minecraft:is_nether&r. Bait this nest with Ingots/Gold."]
+	quest.414EC7C829F658C6.title: "Nether Quartz Nest"
+	quest.414EC7C829F658C6.quest_subtitle: "Collect the Nether Quartz Nest"
+	quest.414EC7C829F658C6.quest_desc: ["Possible visitors include Crystalline. Check the biome tag &e#minecraft:is_nether&r. Bait this nest with Gems/Quartz."]
+	quest.41465C516B585F67.title: "Soul Sand Nest"
+	quest.41465C516B585F67.quest_subtitle: "Collect the Soul Sand Nest"
+	quest.41465C516B585F67.quest_desc: ["Possible visitors include Ghostly. Check the biome tag &e#minecraft:is_nether&r. Bait this nest with Ghast Tear."]
+	quest.44E244E979E1A8F3.title: "Obsidian Nest"
+	quest.44E244E979E1A8F3.quest_subtitle: "Collect the Obsidian Nest"
+	quest.44E244E979E1A8F3.quest_desc: ["Possible visitors include Draconic. Check the biome tag &e#minecraft:is_end&r. Bait this nest with Dragon Breath."]
+	quest.44F4C54CE2BF386A.title: "Brown Shroom Comb"
+	quest.44F4C54CE2BF386A.quest_subtitle: "Hold 8 Brown Shroom Combs before processing"
+	quest.44F4C54CE2BF386A.quest_desc: ["Convert Warped Bee with Brown Mushroom.", "Pollination target: &eBrown Mushroom&r (minecraft:brown_mushroom).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.49EAAD0FA75EC6FF.title: "Red Shroom Comb"
+	quest.49EAAD0FA75EC6FF.quest_subtitle: "Hold 8 Red Shroom Combs before processing"
+	quest.49EAAD0FA75EC6FF.quest_desc: ["Convert Warped Bee with Red Mushroom.", "Pollination target: &eRed Mushroom&r (minecraft:red_mushroom).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4A62404751718AB3.title: "Crimson Comb"
+	quest.4A62404751718AB3.quest_subtitle: "Hold 8 Crimson Combs before processing"
+	quest.4A62404751718AB3.quest_desc: ["Convert Warped Bee with Crimson Fungus.", "Pollination target: &eCrimson Fungus&r (minecraft:crimson_fungus).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.458A797A1663A565.title: "Warped Comb"
+	quest.458A797A1663A565.quest_subtitle: "Hold 8 Warped Combs before processing"
+	quest.458A797A1663A565.quest_desc: ["Convert Red Shroom Bee with Warped Fungus.", "Pollination target: &eWarped Fungus&r (minecraft:warped_fungus).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4F819B56ECF268AE.title: "Slimy Comb"
+	quest.4F819B56ECF268AE.quest_subtitle: "Hold 8 Slimy Combs before processing"
+	quest.4F819B56ECF268AE.quest_desc: ["Pollination tag &e#productivebees:flowers/swamp&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4144F86910106402.title: "Frosty Comb"
+	quest.4144F86910106402.quest_subtitle: "Hold 8 Frosty Combs before processing"
+	quest.4144F86910106402.quest_desc: ["Convert Sweat Bee with an ingredient from #productivebees:flowers/frozen.", "Pollination tag &e#productivebees:flowers/frozen&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4DD1762F90484986.title: "Silky Comb"
+	quest.4DD1762F90484986.quest_subtitle: "Hold 8 Silky Combs before processing"
+	quest.4DD1762F90484986.quest_desc: ["Breed Reed Bee with Resin Bee.", "Pollination target: &eCobweb&r (minecraft:cobweb).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4D1DBC8796AB5E4B.title: "Skeletal Comb"
+	quest.4D1DBC8796AB5E4B.quest_subtitle: "Hold 8 Skeletal Combs before processing"
+	quest.4D1DBC8796AB5E4B.quest_desc: ["Pollination target: &eBone Block&r (minecraft:bone_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.42ADA789A53EA724.title: "Zombie Comb"
+	quest.42ADA789A53EA724.quest_subtitle: "Hold 8 Zombie Combs before processing"
+	quest.42ADA789A53EA724.quest_desc: ["Pollination tag &e#minecraft:flowers&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.48DBA11A9720ACA5.title: "Butcher Comb"
+	quest.48DBA11A9720ACA5.quest_subtitle: "Hold 8 Butcher Combs before processing"
+	quest.48DBA11A9720ACA5.quest_desc: ["Convert Bumble Bee with an ingredient from #c:foods/raw_meat.", "Pollination tag &e#productivebees:animals&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.45CEF640F337A42E.title: "Breeze Comb"
+	quest.45CEF640F337A42E.quest_subtitle: "Hold 8 Breeze Combs before processing"
+	quest.45CEF640F337A42E.quest_desc: ["Breed Magmatic Bee with Water Bee.", "Pollination target: &eHeavy Core&r (minecraft:heavy_core).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4D695D670C349762.title: "Magmatic Comb"
+	quest.4D695D670C349762.quest_subtitle: "Hold 8 Magmatic Combs before processing"
+	quest.4D695D670C349762.quest_desc: ["Pollination tag &e#productivebees:flowers/magmatic&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4C0D94EC6A30BD50.title: "Lava Comb"
+	quest.4C0D94EC6A30BD50.quest_subtitle: "Hold 8 Lava Combs before processing"
+	quest.4C0D94EC6A30BD50.quest_desc: ["Convert Magmatic Bee with Lava Bucket.", "Pollination target: &eLava&r (minecraft:lava).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4C6A87254B190800.title: "Ender Comb"
+	quest.4C6A87254B190800.quest_subtitle: "Hold 8 Ender Combs before processing"
+	quest.4C6A87254B190800.quest_desc: ["Pollination tag &e#productivebees:flowers/ender&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4E2159BDDA6E67F2.title: "Sculk Comb"
+	quest.4E2159BDDA6E67F2.quest_subtitle: "Hold 8 Sculk Combs before processing"
+	quest.4E2159BDDA6E67F2.quest_desc: ["Convert Digger Bee with Sculk.", "Pollination target: &eSculk Shrieker&r (minecraft:sculk_shrieker).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4F7A3D4901964603.title: "Experience Comb"
+	quest.4F7A3D4901964603.quest_subtitle: "Hold 8 Experience Combs before processing"
+	quest.4F7A3D4901964603.quest_desc: ["Breed Emerald Bee with Lapis Bee.", "Pollination tag &e#c:bookshelves&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.48761FE8D2F59BD1.title: "Draconic Comb"
+	quest.48761FE8D2F59BD1.quest_subtitle: "Hold 8 Draconic Combs before processing"
+	quest.48761FE8D2F59BD1.quest_desc: ["Pollination tag &e#productivebees:flowers/draconic&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4E085A353DB5E45F.title: "Ghostly Comb"
+	quest.4E085A353DB5E45F.quest_subtitle: "Hold 8 Ghostly Combs before processing"
+	quest.4E085A353DB5E45F.quest_desc: ["Use a Ghostly Bee from a Soul Sand Nest.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4E31241EE859FF85.title: "Powdery Comb"
+	quest.4E31241EE859FF85.quest_subtitle: "Hold 8 Powdery Combs before processing"
+	quest.4E31241EE859FF85.quest_desc: ["Collect Powdery Honeycombs from the CreeBee.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4C35F66552D136E2.title: "Coal Comb"
+	quest.4C35F66552D136E2.quest_subtitle: "Hold 8 Coal Combs before processing"
+	quest.4C35F66552D136E2.quest_desc: ["Breed Magmatic Bee with Leafcutter Bee.", "Pollination tag &e#c:storage_blocks/coal&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4CCCC1D8B576A7B7.title: "Copper Comb"
+	quest.4CCCC1D8B576A7B7.quest_subtitle: "Hold 8 Copper Combs before processing"
+	quest.4CCCC1D8B576A7B7.quest_desc: ["Breed Crystalline Bee with Ashy Mining Bee.", "Pollination tag &e#productivebees:flowers/cupric&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.48A16FEB0FE6FCCE.title: "Iron Comb"
+	quest.48A16FEB0FE6FCCE.quest_subtitle: "Hold 8 Iron Combs before processing"
+	quest.48A16FEB0FE6FCCE.quest_desc: ["Breed Crystalline Bee with Ashy Mining Bee.", "Pollination tag &e#productivebees:flowers/ferric&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4690011B58BCF1EA.title: "Zinc Comb"
+	quest.4690011B58BCF1EA.quest_subtitle: "Hold 8 Zinc Combs before processing"
+	quest.4690011B58BCF1EA.quest_desc: ["Breed Iron Bee with Sweat Bee.", "Pollination tag &e#c:storage_blocks/zinc&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4C3159878C7AB7FB.title: "Brass Comb"
+	quest.4C3159878C7AB7FB.quest_subtitle: "Hold 8 Brass Combs before processing"
+	quest.4C3159878C7AB7FB.quest_desc: ["Breed Copper Bee with Zinc Bee.", "Pollination tag &e#c:storage_blocks/brass&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.46A48D27BAA4CBD3.title: "Crystalline Comb"
+	quest.46A48D27BAA4CBD3.quest_subtitle: "Hold 8 Crystalline Combs before processing"
+	quest.46A48D27BAA4CBD3.quest_desc: ["Pollination tag &e#productivebees:flowers/crystalline&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.47EE4FF1EA0AA86F.title: "Gold Comb"
+	quest.47EE4FF1EA0AA86F.quest_subtitle: "Hold 8 Gold Combs before processing"
+	quest.47EE4FF1EA0AA86F.quest_desc: ["Breed Crystalline Bee with Mason Bee.", "Pollination tag &e#productivebees:flowers/gilded&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.452B8B1EF6F23F29.title: "Glowing Comb"
+	quest.452B8B1EF6F23F29.quest_subtitle: "Hold 8 Glowing Combs before processing"
+	quest.452B8B1EF6F23F29.quest_desc: ["Pollination tag &e#productivebees:flowers/glowing&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.43A5BA1D3A72A0E6.title: "Redstone Comb"
+	quest.43A5BA1D3A72A0E6.quest_subtitle: "Hold 8 Redstone Combs before processing"
+	quest.43A5BA1D3A72A0E6.quest_desc: ["Breed Glowing Bee with Chocolate Mining Bee.", "Pollination tag &e#productivebees:flowers/redstone&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.461405A58DB76C73.title: "Diamond Comb"
+	quest.461405A58DB76C73.quest_subtitle: "Hold 8 Diamond Combs before processing"
+	quest.461405A58DB76C73.quest_desc: ["Breed Ender Bee with Lapis Bee.", "Pollination tag &e#productivebees:flowers/diamond&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4DBE955B5B147B19.title: "Lapis Comb"
+	quest.4DBE955B5B147B19.quest_subtitle: "Hold 8 Lapis Combs before processing"
+	quest.4DBE955B5B147B19.quest_desc: ["Breed Redstone Bee with Blue Banded Bee.", "Pollination tag &e#c:storage_blocks/lapis&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4C80B0B9029E9E8E.title: "Emerald Comb"
+	quest.4C80B0B9029E9E8E.quest_subtitle: "Hold 8 Emerald Combs before processing"
+	quest.4C80B0B9029E9E8E.quest_desc: ["Breed Diamond Bee with Slimy Bee.", "Pollination tag &e#productivebees:flowers/emerald&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.499BB8E9EF04DDE6.title: "Blazing Comb"
+	quest.499BB8E9EF04DDE6.quest_subtitle: "Hold 8 Blazing Combs before processing"
+	quest.499BB8E9EF04DDE6.quest_desc: ["Breed Magmatic Bee with Nomad Bee.", "Pollination tag &e#productivebees:flowers/fiery&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.49AF73927D73C182.title: "Netherite Comb"
+	quest.49AF73927D73C182.quest_subtitle: "Hold 8 Netherite Combs before processing"
+	quest.49AF73927D73C182.quest_desc: ["Convert Diamond Bee with Netherite Block.", "Pollination tag &e#c:storage_blocks/netherite&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4CBDDD329B4620BD.title: "Obsidian Comb"
+	quest.4CBDDD329B4620BD.quest_subtitle: "Hold 8 Obsidian Combs before processing"
+	quest.4CBDDD329B4620BD.quest_desc: ["Breed Lava Bee with Water Bee.", "Pollination tag &e#c:obsidians&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4CF5C519B47022E6.title: "Prismarine Comb"
+	quest.4CF5C519B47022E6.quest_subtitle: "Hold 8 Prismarine Combs before processing"
+	quest.4CF5C519B47022E6.quest_desc: ["Pollination tag &e#productivebees:flowers/prismarine&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4FAFC26576F1842B.title: "Fluix Comb"
+	quest.4FAFC26576F1842B.quest_subtitle: "Hold 8 Fluix Combs before processing"
+	quest.4FAFC26576F1842B.quest_desc: ["Convert Spacial Bee with Fluix Pearl.", "Pollination target: &eFluix Block&r (ae2:fluix_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.493E812F54DB9A9C.title: "Spacial Comb"
+	quest.493E812F54DB9A9C.quest_subtitle: "Hold 8 Spacial Combs before processing"
+	quest.493E812F54DB9A9C.quest_desc: ["Breed Crystalline Bee with Ender Bee.", "Pollination target: &eQuartz Block&r (ae2:quartz_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.43E7261115FA16C5.title: "Entro Comb"
+	quest.43E7261115FA16C5.quest_subtitle: "Hold 8 Entro Combs before processing"
+	quest.43E7261115FA16C5.quest_desc: ["Pollination target: &eEntro Block&r (extendedae:entro_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.44A98C23A1E25961.title: "Deepsilver Comb"
+	quest.44A98C23A1E25961.quest_subtitle: "Hold 4 Deepsilver Combs before processing"
+	quest.44A98C23A1E25961.quest_desc: ["Breed Amaramber Bee with Iron Bee.", "Pollination target: &eDeepsilver Block&r (eternal_starlight:deepsilver_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.476225D702993538.title: "Glacite Comb"
+	quest.476225D702993538.quest_subtitle: "Hold 4 Glacite Combs before processing"
+	quest.476225D702993538.quest_desc: ["Convert Frosty Bee with Glacite.", "Pollination target: &eGlacite Block&r (eternal_starlight:glacite_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.40EA625EF13C04DF.title: "Amaramber Comb"
+	quest.40EA625EF13C04DF.quest_subtitle: "Hold 4 Amaramber Combs before processing"
+	quest.40EA625EF13C04DF.quest_desc: ["Convert Coal Bee with Raw Amaramber.", "Pollination target: &eRaw Amaramber Block&r (eternal_starlight:raw_amaramber_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.42E2A362C2CB2590.title: "Thermal Comb"
+	quest.42E2A362C2CB2590.quest_subtitle: "Hold 4 Thermal Combs before processing"
+	quest.42E2A362C2CB2590.quest_desc: ["Breed Amaramber Bee with Lava Bee.", "Pollination target: &eThermal Springstone&r (eternal_starlight:thermal_springstone).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4DDD83CCDDC9A242.title: "Starlit Diamond Comb"
+	quest.4DDD83CCDDC9A242.quest_subtitle: "Hold 4 Starlit Diamond Combs before processing"
+	quest.4DDD83CCDDC9A242.quest_desc: ["Convert Diamond Bee with Starlit Diamond.", "Pollination target: &eStarlit Diamond Block&r (eternal_starlight:starlit_diamond_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.47FB03583ACD7B6F.title: "Malarite Comb"
+	quest.47FB03583ACD7B6F.quest_subtitle: "Hold 4 Malarite Combs before processing"
+	quest.47FB03583ACD7B6F.quest_desc: ["Convert Obsidian Bee with Malarite.", "Pollination target: &eMalarite Block&r (eternal_starlight:malarite_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4FB7020B158B16CA.title: "Starcore Comb"
+	quest.4FB7020B158B16CA.quest_subtitle: "Hold 4 Starcore Combs before processing"
+	quest.4FB7020B158B16CA.quest_desc: ["Convert Lava Bee with Starcore.", "Pollination target: &eStarcore Block&r (eternal_starlight:starcore_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.46A131103C314F58.title: "Arcane Crystal Comb"
+	quest.46A131103C314F58.quest_subtitle: "Hold 4 Arcane Crystal Combs before processing"
+	quest.46A131103C314F58.quest_desc: ["Convert Diamond Bee with Arcane Crystal Block.", "Pollination target: &eArcane Crystal Block&r (forbidden_arcanus:arcane_crystal_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4A8E4D175FEF76E1.title: "Rune Comb"
+	quest.4A8E4D175FEF76E1.quest_subtitle: "Hold 4 Rune Combs before processing"
+	quest.4A8E4D175FEF76E1.quest_desc: ["Convert Arcane Crystal Bee with Rune Block.", "Pollination target: &eRune Block&r (forbidden_arcanus:rune_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.425EA612DBF6C37D.title: "Stellarite Comb"
+	quest.425EA612DBF6C37D.quest_subtitle: "Hold 4 Stellarite Combs before processing"
+	quest.425EA612DBF6C37D.quest_desc: ["Pollination target: &eStellarite Block&r (forbidden_arcanus:stellarite_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4C9F09D0976B4817.title: "Deorum Comb"
+	quest.4C9F09D0976B4817.quest_subtitle: "Hold 4 Deorum Combs before processing"
+	quest.4C9F09D0976B4817.quest_desc: ["Pollination target: &eDeorum Block&r (forbidden_arcanus:deorum_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4816F04643308AE0.title: "Cloggrum Comb"
+	quest.4816F04643308AE0.quest_subtitle: "Hold 4 Cloggrum Combs before processing"
+	quest.4816F04643308AE0.quest_desc: ["Convert Iron Bee with an ingredient from #c:storage_blocks/cloggrum.", "Pollination target: &eCloggrum Block&r (undergarden:cloggrum_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.47DA80E4B306FADF.title: "Froststeel Comb"
+	quest.47DA80E4B306FADF.quest_subtitle: "Hold 4 Froststeel Combs before processing"
+	quest.47DA80E4B306FADF.quest_desc: ["Breed Cloggrum Bee with Frosty Bee.", "Pollination target: &eFroststeel Block&r (undergarden:froststeel_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.43C2F806A0D3E658.title: "Regalium Comb"
+	quest.43C2F806A0D3E658.quest_subtitle: "Hold 4 Regalium Combs before processing"
+	quest.43C2F806A0D3E658.quest_desc: ["Convert Gold Bee with Music Disc Gloomper Anthem.", "Pollination target: &eRegalium Block&r (undergarden:regalium_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4292E2607996EFD5.title: "Utheric Comb"
+	quest.4292E2607996EFD5.quest_subtitle: "Hold 4 Utheric Combs before processing"
+	quest.4292E2607996EFD5.quest_desc: ["Pollination target: &eUtherium Block&r (undergarden:utherium_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4F0EB1DA6BBA5B7B.title: "Forgotten Comb"
+	quest.4F0EB1DA6BBA5B7B.quest_subtitle: "Hold 4 Forgotten Combs before processing"
+	quest.4F0EB1DA6BBA5B7B.quest_desc: ["Pollination target: &eForgotten Block&r (undergarden:forgotten_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.42EF4EBBF4FC7FE2.title: "Arcane Essence Comb"
+	quest.42EF4EBBF4FC7FE2.quest_subtitle: "Hold 4 Arcane Essence Combs before processing"
+	quest.42EF4EBBF4FC7FE2.quest_desc: ["Pollination target: &eRuined Book&r (irons_spellbooks:ruined_book).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4C214FB42317652C.title: "Super Experience Comb"
+	quest.4C214FB42317652C.quest_subtitle: "Hold 4 Super Experience Combs before processing"
+	quest.4C214FB42317652C.quest_desc: ["Convert Experience Bee with Super Enchanting Template.", "Pollination target: &eSuper Experience Block&r (create_enchantment_industry:super_experience_block).", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4A01191BC173F6D3.title: "Withered Comb"
+	quest.4A01191BC173F6D3.quest_subtitle: "Hold 4 Withered Combs before processing"
+	quest.4A01191BC173F6D3.quest_desc: ["Convert Skeletal Bee with Wither Rose.", "Pollination tag &e#productivebees:flowers/wither&r. Check JEI for matching targets.", "The icon marks the resource. Keep the raw combs together in your inventory before processing them."]
+	quest.4903E50D10DC456D.title: "Beehive Structure Box"
+	quest.4903E50D10DC456D.quest_subtitle: "Complete the shell"
+	quest.4903E50D10DC456D.quest_desc: ["Use one core and 26 structure boxes for a solid 3 x 3 x 3 hive. Replace boxes with functional parts after the shell forms."]
+	quest.48E1EF3A6C2EE109.title: "Centrifuge Structure Wall"
+	quest.48E1EF3A6C2EE109.quest_subtitle: "Build the four feet"
+	quest.48E1EF3A6C2EE109.quest_desc: ["Use four corner supports at the bottom, a middle layer of eight walls and a core, and nine walls on top."]
+	quest.41F441503BE546A3.title: "Modular Alveary"
+	quest.41F441503BE546A3.quest_subtitle: "Room for a second colony"
+	quest.41F441503BE546A3.quest_desc: ["Use a cage on each Alveary. Keep breeding pairs outside this simulated hive."]
+	quest.4F94AE02A4DEB142.title: "Modular Feeder"
+	quest.4F94AE02A4DEB142.quest_subtitle: "Separate the flowers"
+	quest.4F94AE02A4DEB142.quest_desc: ["Check both species in JEI before stocking your feeders. Keep the right pollination target for each."]
+	quest.4CF59AEDED651F93.title: "Beehive Stacker"
+	quest.4CF59AEDED651F93.quest_subtitle: "Raise the capacity"
+	quest.4CF59AEDED651F93.quest_desc: ["A stacker raises slot capacity. Expand the food supply and comb output together."]
+	quest.4D84645FCCEE5180.title: "Beehive ME Export Hatch"
+	quest.4D84645FCCEE5180.quest_subtitle: "Connect the hive to AE2"
+	quest.4D84645FCCEE5180.quest_desc: ["Combine the standard export with an ME interface, Fluix and iron bars. Check network storage before replacing the hatch."]
+	quest.4F52F02E0629F89A.title: "Centrifuge ME Import Hatch"
+	quest.4F52F02E0629F89A.quest_subtitle: "Feed combs from the network"
+	quest.4F52F02E0629F89A.quest_desc: ["Use the ME input for unprocessed combs. Keep one stack out of automation for your field collection."]
+	quest.4BE7423691F0E11E.title: "Centrifuge ME Export Hatch"
+	quest.4BE7423691F0E11E.quest_subtitle: "Send the products back"
+	quest.4BE7423691F0E11E.quest_desc: ["Route outputs to the ME network and leave space for wax and secondary drops."]
+	quest.47E0FBEE06BB7DC4.title: "Iron Electrode"
+	quest.47E0FBEE06BB7DC4.quest_subtitle: "Fit an iron pair"
+	quest.47E0FBEE06BB7DC4.quest_desc: ["Electrodes wear with use. Keep a spare pair ready before a long production run."]
+	quest.4D388D30D0068CF0.title: "Gold Electrode"
+	quest.4D388D30D0068CF0.quest_subtitle: "Fit a gold pair"
+	quest.4D388D30D0068CF0.quest_desc: ["Compare the speed bonus on the electrode tooltip. Check power delivery before adding another overclocker."]
+	quest.440963758272979C.title: "Netherite Electrode"
+	quest.440963758272979C.quest_subtitle: "Fit a netherite pair"
+	quest.440963758272979C.quest_desc: ["Use the same pair of electrodes for a timed test. Compare combs per minute with your earlier set."]
+	quest.441BA84E3ABA1F7A.title: "Centrifuge Gearbox"
+	quest.441BA84E3ABA1F7A.quest_subtitle: "Run more combs in parallel"
+	quest.441BA84E3ABA1F7A.quest_desc: ["A gearbox needs 40 wax per work cycle. Divert some wax to the gearbox before exporting the rest."]
+	quest.41471C57C92715A6.title: "Centrifuge Heater"
+	quest.41471C57C92715A6.quest_subtitle: "Process comb blocks"
+	quest.41471C57C92715A6.quest_desc: ["Fit one powered heater. Heating destroys the wax, so keep a separate supply if a gearbox depends on it."]
+	quest.4590D7AA30A14921.title: "Centrifuge Overclocker"
+	quest.4590D7AA30A14921.quest_subtitle: "Speed up a batch"
+	quest.4590D7AA30A14921.quest_desc: ["Supply FE and an electrode. Electrodes lose durability on each working tick."]
+	quest.47FE12A10B9934A0.title: "Ender Treat"
+	quest.47FE12A10B9934A0.quest_subtitle: "Stock the treater"
+	quest.47FE12A10B9934A0.quest_desc: ["The Ender Treat has a 3x production multiplier. Supply enough for all bees when they finish gathering nectar."]
+	quest.49E9F3366DDFB2A2.title: "Royal Treat"
+	quest.49E9F3366DDFB2A2.quest_subtitle: "Compare treater foods"
+	quest.49E9F3366DDFB2A2.quest_desc: ["Royal Treats give a 2x multiplier. Compare the cost with Honey Jelly at 1.4x."]
+	quest.4E2AF6B1826C55FF.title: "Soul Treat"
+	quest.4E2AF6B1826C55FF.quest_subtitle: "Feed the busiest hive"
+	quest.4E2AF6B1826C55FF.quest_desc: ["Soul Treats give a 4.5x multiplier. Watch the treater inventory during a full cycle."]
+	quest.48784420B9F7A662.title: "Dragon Breath Bucket"
+	quest.48784420B9F7A662.quest_subtitle: "Collect liquid breath"
+	quest.48784420B9F7A662.quest_desc: ["Use the Modular Dragon Hive with Draconic Bees. Check the bottling recipe before emptying the bucket."]
+	quest.498EEDC493B440E7.title: "Honey Jelly"
+	quest.498EEDC493B440E7.quest_subtitle: "Prepare a batch of jelly"
+	quest.498EEDC493B440E7.quest_desc: ["A treater can use Honey Jelly for a 1.4x boost. Unlike the overclocker, it consumes food at the end of a nectar cycle."]
+	quest.46A899971A383B4D.title: "Ferricore Comb"
+	quest.46A899971A383B4D.quest_subtitle: "Collect four combs from the Dire line"
+	quest.46A899971A383B4D.quest_desc: ["Convert Iron Bee with Gooblock Tier1.", "Pollination target: &eFerricore Block&r (justdirethings:ferricore_block).", "Divert four combs before processing the rest."]
+	quest.47E57B3EB54DD149.title: "Blazegold Comb"
+	quest.47E57B3EB54DD149.quest_subtitle: "Collect four combs from the Dire line"
+	quest.47E57B3EB54DD149.quest_desc: ["Convert Gold Bee with Gooblock Tier2.", "Pollination target: &eBlazegold Block&r (justdirethings:blazegold_block).", "Divert four combs before processing the rest."]
+	quest.49250006F3B0BF13.title: "Celestigem Comb"
+	quest.49250006F3B0BF13.quest_subtitle: "Collect four combs from the Dire line"
+	quest.49250006F3B0BF13.quest_desc: ["Convert Diamond Bee with Gooblock Tier3.", "Pollination target: &eCelestigem Block&r (justdirethings:celestigem_block).", "Divert four combs before processing the rest."]
+	quest.48D3559CA9C0C457.title: "Eclipsealloy Comb"
+	quest.48D3559CA9C0C457.quest_subtitle: "Collect four combs from the Dire line"
+	quest.48D3559CA9C0C457.quest_desc: ["Convert Netherite Bee with Gooblock Tier4.", "Pollination target: &eEclipsealloy Block&r (justdirethings:eclipsealloy_block).", "Divert four combs before processing the rest."]
+	quest.48B258AEA8940DF5.title: "Time Crystal Comb"
+	quest.48B258AEA8940DF5.quest_subtitle: "Collect four combs from the Dire line"
+	quest.48B258AEA8940DF5.quest_desc: ["Pollination target: &eTime Crystal Block&r (justdirethings:time_crystal_block).", "Divert four combs before processing the rest."]
+	quest.499EB42F8FE7FB37.title: "&aDown in the Dark"
+	quest.499EB42F8FE7FB37.quest_subtitle: "Look at a monster spawner"
+	quest.499EB42F8FE7FB37.quest_desc: ["Search a dungeon or mineshaft. Light the room and secure an exit before mining. A Trial Spawner is a different block."]
+	quest.4F1AC189E77C4F3E.title: "A Cage to Carry"
+	quest.4F1AC189E77C4F3E.quest_subtitle: "Pick up a monster spawner"
+	quest.4F1AC189E77C4F3E.quest_desc: ["Use a Silk Touch I tool with more than 100 durability remaining. Moving the cage costs 100 durability and retains its mob in this pack. Place it inside a safe enclosure."]
+	quest.48C260AFD3D21736.title: "&aFirst Adjustment"
+	quest.48C260AFD3D21736.quest_subtitle: "Apply a spawner modifier"
+	quest.48C260AFD3D21736.quest_desc: ["Use a modifier on a placed spawner. Start with a comparator for an on/off switch. To reverse a modifier hold quartz in your offhand and use the same ingredient again."]
+	quest.452E28E6B18852BC.title: "Undo a Change"
+	quest.452E28E6B18852BC.quest_subtitle: "Carry Nether Quartz"
+	quest.452E28E6B18852BC.quest_desc: ["Hold quartz in the offhand when applying the same modifier. The quartz is kept. Reversing a setting still uses the modifier item."]
+	quest.4611F6C1BB2701B4.title: "A Safe Test Cell"
+	quest.4611F6C1BB2701B4.quest_subtitle: "Prepare a lever"
+	quest.4611F6C1BB2701B4.quest_desc: ["Put the lever outside the enclosure. Confirm that the comparator upgrade cuts power to the spawner before changing its limits."]
+	quest.4F53A265414D87C8.title: "&aRemote Shutdown"
+	quest.4F53A265414D87C8.quest_subtitle: "Install a comparator"
+	quest.4F53A265414D87C8.quest_desc: ["Use a comparator on the spawner. It now needs a redstone signal to operate. Test the switch with the room closed."]
+	quest.4EB35B7093F6BC34.title: "Short Fuse"
+	quest.4EB35B7093F6BC34.quest_subtitle: "Lower the minimum delay to 20 ticks"
+	quest.4EB35B7093F6BC34.quest_desc: ["Each sugar shortens the minimum wait by 10 ticks. The lowest value is 20 ticks."]
+	quest.428AE775B26D9337.title: "Clockwork"
+	quest.428AE775B26D9337.quest_subtitle: "Lower the maximum delay to 20 ticks"
+	quest.428AE775B26D9337.quest_desc: ["Each clock cuts the maximum delay by 20 ticks. Lower the minimum first so both limits can reach 20."]
+	quest.49C027F3FF8F1BA1.title: "A Full Wave"
+	quest.49C027F3FF8F1BA1.quest_subtitle: "Raise the spawn count to 16"
+	quest.49C027F3FF8F1BA1.quest_desc: ["Each fermented spider eye adds two spawn attempts. Check the nearby mob limit if waves stop early."]
+	quest.4287B9040E99F876.title: "Crowd Control"
+	quest.4287B9040E99F876.quest_subtitle: "Raise the nearby mob limit to 32"
+	quest.4287B9040E99F876.quest_desc: ["Each ghast tear raises the local cap by two. Move mobs clear before increasing the cap."]
+	quest.41E2C0788E56CCE5.title: "A Wider Floor"
+	quest.41E2C0788E56CCE5.quest_subtitle: "Reach a spawn range of 32"
+	quest.41E2C0788E56CCE5.quest_desc: ["Each piston adds two blocks. Expand the enclosure before increasing the range to avoid spawning outside it."]
+	quest.416132A4AB965FBA.title: "A Longer Reach"
+	quest.416132A4AB965FBA.quest_subtitle: "Collect eight Prismarine Crystals"
+	quest.416132A4AB965FBA.quest_desc: ["Each crystal adds four blocks to the activation radius, up to 48. This changes how close a player must stand, not where mobs appear."]
+	quest.4114EFFD208531DD.title: "Still as Stone"
+	quest.4114EFFD208531DD.quest_subtitle: "Disable mob AI with Chorus Fruit"
+	quest.4114EFFD208531DD.quest_desc: ["Apply a Chorus Fruit to switch off mob AI. Use water or another transport method if a farm relied on pathfinding."]
+	quest.43A772D25D78B494.title: "Day Shift"
+	quest.43A772D25D78B494.quest_subtitle: "Override light checks"
+	quest.43A772D25D78B494.quest_desc: ["Use a Soul Lantern to ignore light checks. Torches can no longer stop this spawner."]
+	quest.4FC087F4F04E6CF5.title: "Beyond Biomes"
+	quest.4FC087F4F04E6CF5.quest_subtitle: "Override normal spawn conditions"
+	quest.4FC087F4F04E6CF5.quest_desc: ["Use a Conduit to ignore spawn conditions. Keep the spawn area contained and test a single cycle."]
+	quest.4EFD619FB639ABBF.title: "Walk Away"
+	quest.4EFD619FB639ABBF.quest_subtitle: "Remove the nearby player requirement"
+	quest.4EFD619FB639ABBF.quest_desc: ["Apply a Nether Star. A loaded spawner can now run without you nearby. Keep the redstone switch off when idle."]
+	quest.45CF96B8A28067F4.title: "&aA New Resident"
+	quest.45CF96B8A28067F4.quest_subtitle: "Obtain a spawn egg"
+	quest.45CF96B8A28067F4.quest_desc: ["Use a weapon enchanted with Capturing. Each level adds a 0.5% drop chance in this pack. Use the egg on a placed spawner to change its mob."]
+	quest.4A240AE2A2E2CE8A.title: "Zombie Egg"
+	quest.4A240AE2A2E2CE8A.quest_subtitle: "Obtain a Zombie spawn egg"
+	quest.4A240AE2A2E2CE8A.quest_desc: ["Hunt with Capturing and keep the egg until this entry registers. Power down the cage before using the egg."]
+	quest.41C42A46810ADFFC.title: "Skeleton Egg"
+	quest.41C42A46810ADFFC.quest_subtitle: "Obtain a Skeleton spawn egg"
+	quest.41C42A46810ADFFC.quest_desc: ["Hunt with Capturing and keep the egg until this entry registers. Power down the cage before using the egg."]
+	quest.4DDF518BFAFE908B.title: "Spider Egg"
+	quest.4DDF518BFAFE908B.quest_subtitle: "Obtain a Spider spawn egg"
+	quest.4DDF518BFAFE908B.quest_desc: ["Hunt with Capturing and keep the egg until this entry registers. Power down the cage before using the egg."]
+	quest.4B72D416B544262B.title: "Creeper Egg"
+	quest.4B72D416B544262B.quest_subtitle: "Obtain a Creeper spawn egg"
+	quest.4B72D416B544262B.quest_desc: ["Hunt with Capturing and keep the egg until this entry registers. Power down the cage before using the egg."]
+	quest.41A918610AADF013.title: "Blaze Egg"
+	quest.41A918610AADF013.quest_subtitle: "Obtain a Blaze spawn egg"
+	quest.41A918610AADF013.quest_desc: ["Hunt with Capturing and keep the egg until this entry registers. Power down the cage before using the egg."]
+	quest.4ADA6AF349340820.title: "Firestarter"
+	quest.4ADA6AF349340820.quest_subtitle: "Collect a campfire"
+	quest.4ADA6AF349340820.quest_desc: ["Apply the campfire to set freshly spawned mobs on fire."]
+	quest.4DB0ED47824B907F.title: "Quiet Room"
+	quest.4DB0ED47824B907F.quest_subtitle: "Collect white wool"
+	quest.4DB0ED47824B907F.quest_desc: ["Apply wool to silence the spawner. The modifier accepts any wool color."]
+	quest.46DA17AA12184E02.title: "Echoing"
+	quest.46DA17AA12184E02.quest_subtitle: "Gather three Echo Shards"
+	quest.46DA17AA12184E02.quest_desc: ["Each Echo Shard adds one level of Echoing, up to three. Affected mobs drop extra loot."]
+	quest.433D2868F557D9F3.title: "A Softer Target"
+	quest.433D2868F557D9F3.quest_subtitle: "Gather sixteen Pointed Dripstone"
+	quest.433D2868F557D9F3.quest_desc: ["Each piece reduces initial health by five percentage points. Stop at 20% or sooner."]
+	quest.4F755876DD2F66F3.title: "Nursery"
+	quest.4F755876DD2F66F3.quest_subtitle: "Obtain a turtle egg"
+	quest.4F755876DD2F66F3.quest_desc: ["Use Silk Touch to collect it. The Youthful modifier favors baby mobs where that variant exists."]
+	quest.44E64EC3CFCFB8B1.title: "Trial by Combat"
+	quest.44E64EC3CFCFB8B1.quest_subtitle: "Look at a Trial Spawner"
+	quest.44E64EC3CFCFB8B1.quest_desc: ["Find one inside a Trial Chamber. Keep the trial separate from your regular spawner upgrades. Defeat a wave and inspect the rewards."]
+	quest.4A0C5F66739B8588.title: "Trial Key"
+	quest.4A0C5F66739B8588.quest_subtitle: "Collect a Trial Key"
+	quest.4A0C5F66739B8588.quest_desc: ["Complete trials until a key drops. Use it on a normal vault in the chamber."]
+	quest.4116C188EE8576F7.title: "A Sealed Vault"
+	quest.4116C188EE8576F7.quest_subtitle: "Look at a vault"
+	quest.4116C188EE8576F7.quest_desc: ["Look for a vault in the chamber. Keep an ominous key for an ominous vault."]
+	quest.4167E10B960E3BC2.title: "Ominous Trial"
+	quest.4167E10B960E3BC2.quest_subtitle: "Acquire an Ominous Trial Key"
+	quest.4167E10B960E3BC2.quest_desc: ["Enter a trial with Bad Omen and clear the harder encounter for a chance at a key."]
+	quest.46452797953C2C62.title: "&6The Ultimate Spawner"
+	quest.46452797953C2C62.quest_subtitle: "Complete the ultimate spawner advancement"
+	quest.46452797953C2C62.quest_desc: ["On one cage, set both delays to 20 ticks. Add redstone control, disable AI and remove player and spawn-condition checks. Leave the switch off until your output can handle the rate."]
+	chapter.46B62E750500D41C.title: " &aApothic Spawners"
+	image.4827AFF507B909B6.title: "&bCrystal Nursery\n&rSeat budding Certus between Growth Accelerators.\nPower the pink faces. Keep growth faces clear."
+	quest.42DEA00D3E9F3960.title: "Room to Grow"
+	quest.42DEA00D3E9F3960.quest_subtitle: "Gather 2 x Growth Accelerator"
+	quest.42DEA00D3E9F3960.quest_desc: ["Place the accelerators beside the budding block. Add power through their pink end faces and watch for the lit texture."]
+	quest.4131B4A045A66A0F.title: "A Steady Pulse"
+	quest.4131B4A045A66A0F.quest_subtitle: "Gather 2 x Energy Cell"
+	quest.4131B4A045A66A0F.quest_desc: ["Charge two cells on the ME grid before fitting them underneath the accelerators. They buffer power and eventually need recharging."]
+	quest.4621F3A1D18AE175.title: "Wait for the Cluster"
+	quest.4621F3A1D18AE175.quest_subtitle: "Gather 32 x Certus Quartz Crystal"
+	quest.4621F3A1D18AE175.quest_desc: ["Let the buds reach full size. Harvest the mature clusters while leaving the budding block in place."]
+	quest.48B3F297D828EC98.title: "Glass Cutter"
+	quest.48B3F297D828EC98.quest_subtitle: "Obtain ME Annihilation Plane"
+	quest.48B3F297D828EC98.quest_desc: ["Face the plane toward a crystal growth space. Use a filtered storage destination on a small separate network so it waits for a mature drop."]
+	quest.45612FBB8678EA1A.title: "Place It Back"
+	quest.45612FBB8678EA1A.quest_subtitle: "Obtain ME Formation Plane"
+	quest.45612FBB8678EA1A.quest_desc: ["A formation plane places incoming blocks in front of it. Test it with a filtered supply of stone on a spare branch before using it in a farm."]
+	image.44C103577164AC20.title: "&bCell Workshop\n&rCharge the Energy Cell and put a disk in the ME Chest.\nMove one test disk through the IO Port before migrating a drive."
+	quest.4A5E8E8417A48164.title: "A Single Disk"
+	quest.4A5E8E8417A48164.quest_subtitle: "Obtain ME Chest"
+	quest.4A5E8E8417A48164.quest_desc: ["An ME Chest gives direct access to one cell. Start with a spare disk to test the network before connecting your main storage."]
+	quest.48C49411BC0F3086.title: "Name the Contents"
+	quest.48C49411BC0F3086.quest_subtitle: "Obtain Cell Workbench"
+	quest.48C49411BC0F3086.quest_desc: ["Partition a cell for the materials you want it to accept. Use a separate disk for miscellaneous machines that come in many types."]
+	quest.4953FD2276061EC4.title: "Move the Contents"
+	quest.4953FD2276061EC4.quest_subtitle: "Obtain ME IO Port"
+	quest.4953FD2276061EC4.quest_desc: ["Check free space first. Choose the transfer direction and test one disk before putting the rest in the input slots."]
+	quest.4E54F38AC3EEDFD8.title: "Deep Drawers"
+	quest.4E54F38AC3EEDFD8.quest_subtitle: "Obtain 16k ME Item Storage Cell"
+	quest.4E54F38AC3EEDFD8.quest_desc: ["Store bulk items together. Increasing capacity gives you more bytes while a wide variety of items still benefits from more disks."]
+	quest.4F4DED1AD6A351E0.title: "Separate the Fluids"
+	quest.4F4DED1AD6A351E0.quest_subtitle: "Obtain 4k ME Fluid Storage Cell"
+	quest.4F4DED1AD6A351E0.quest_desc: ["Use a fluid disk for liquids. Give a tank its own bus and check the fluid in the terminal before disconnecting the tank."]
+	image.4DBFC569CD09DC23.title: "&bKinetic Power\n&rTurn the acceptor shaft to power the ME Chest.\nThe Energy Cell buffers brief interruptions in rotation."
+	quest.403CB8A9912B4B52.title: "An Independent Feed"
+	quest.403CB8A9912B4B52.quest_subtitle: "Obtain Water Wheel"
+	quest.403CB8A9912B4B52.quest_desc: ["Run a separate water wheel into the Kinetic Energy Acceptor. Direct flowing water down one side of its paddles."]
+	quest.43B57CB51C6C2F6A.title: "Watch the Load"
+	quest.43B57CB51C6C2F6A.quest_subtitle: "Obtain Stressometer"
+	quest.43B57CB51C6C2F6A.quest_desc: ["Read the strain on the source with goggles. Leave spare capacity before raising the multiplier on the acceptor."]
+	quest.49A9954C1B96EF6B.title: "Reserve Power"
+	quest.49A9954C1B96EF6B.quest_subtitle: "Obtain Dense Energy Cell"
+	quest.49A9954C1B96EF6B.quest_desc: ["Connect the buffer to the network. Stop rotation briefly and watch stored AE fall, then restore the input."]
+	quest.465A145564F04ED9.title: "Nine Patterns"
+	quest.465A145564F04ED9.quest_subtitle: "Obtain Andesite Pattern Provider"
+	quest.465A145564F04ED9.quest_desc: ["Attach the provider to a Mechanical Crafter grid. Start with a single processing pattern and verify where the result returns."]
+	quest.492E5BC944921DC2.title: "A Larger Catalogue"
+	quest.492E5BC944921DC2.quest_subtitle: "Obtain Brass Pattern Provider"
+	quest.492E5BC944921DC2.quest_desc: ["The brass version holds 36 patterns. Confirm that the output returns to this network before queuing a second batch."]
+	image.4594B3E162F51E27.title: "&bController Ring\n&rBuild an open three by three ring with eight controllers.\nUse one connected controller structure per network."
+	quest.47C298994516B548.title: "An Open Center"
+	quest.47C298994516B548.quest_subtitle: "Gather 8 x ME Controller"
+	quest.47C298994516B548.quest_desc: ["Leave the center empty. All eight blocks should join the same controller. Separate controllers on a single network cause a conflict."]
+	quest.443E0E75E7DD2C12.title: "Read the Stripes"
+	quest.443E0E75E7DD2C12.quest_subtitle: "Gather 8 x Fluix ME Smart Cable"
+	quest.443E0E75E7DD2C12.quest_desc: ["Use a short smart cable branch to see its channel load. If a terminal goes dark, trace the indicators back toward the controller."]
+	quest.4257E927B0CE7B71.title: "Trunk Line"
+	quest.4257E927B0CE7B71.quest_subtitle: "Gather 4 x Fluix ME Dense Smart Cable"
+	quest.4257E927B0CE7B71.quest_desc: ["Put dense cable on a controller face and split off regular branches for devices. Check each segment for bottlenecks."]
+	quest.42F2EAFEF3B1B203.title: "Across the Workshop"
+	quest.42F2EAFEF3B1B203.quest_subtitle: "Gather 2 x ME P2P Tunnel"
+	quest.42F2EAFEF3B1B203.quest_desc: ["Place a pair of ME tunnels on a powered carrier network. Feed the input and lead the output into a remote branch."]
+	quest.4E15458BB714B6F0.title: "Save a Frequency"
+	quest.4E15458BB714B6F0.quest_subtitle: "Obtain Memory Card"
+	quest.4E15458BB714B6F0.quest_desc: ["Shift-use the card on the input and use it on the output. Keep the carrier network separate from the traffic routed through the tunnel."]
+	image.4493B23EDBC7D221.title: "&bSpatial IO\n&rSix pylons in three pairs meet at a cable corner.\nOnly the test block inside the three axes swaps places."
+	quest.463A130BC740153A.title: "Three Axes"
+	quest.463A130BC740153A.quest_subtitle: "Gather 6 x Spatial Pylon"
+	quest.463A130BC740153A.quest_desc: ["Start at one cable junction. Extend two pylons each along X, Y and Z. Keep the target inside the three arms. Each line needs a channel."]
+	quest.4A1C3CEBD8956FAE.title: "Check the Volume"
+	quest.4A1C3CEBD8956FAE.quest_subtitle: "Obtain Spatial IO Port"
+	quest.4A1C3CEBD8956FAE.quest_desc: ["Connect the port on the same network. Verify the displayed size and energy cost before using a cell. Use only one spatial region on that network."]
+	quest.4DCD6EDDF8456E1E.title: "A One Block Test"
+	quest.4DCD6EDDF8456E1E.quest_subtitle: "Obtain 2\u00b3 Spatial Storage Cell"
+	quest.4DCD6EDDF8456E1E.quest_desc: ["Use an empty spatial cell and one spare stone block. Insert the cell into the port and pulse it once. Reinsert it to swap the block back."]
+	quest.4C21F46A510D9E42.title: "Enough for a Swap"
+	quest.4C21F46A510D9E42.quest_subtitle: "Obtain ME Energy Level Emitter"
+	quest.4C21F46A510D9E42.quest_desc: ["The transfer needs its energy all at once. Read the port cost and set the emitter threshold above it as a ready signal."]
+	quest.4948ECACC7E88E68.title: "One Pulse"
+	quest.4948ECACC7E88E68.quest_subtitle: "Obtain Stone Button"
+	quest.4948ECACC7E88E68.quest_desc: ["Add a button to the port. Keep the target volume clear of players and valuables while learning how the swap works."]
+	image.4128FF7D397665B0.title: "&bMatrix Shell\n&rSmall ExtendedAE build, four wide by three by three.\nUse 24 frames, 10 panels and two different cores."
+	quest.41F6E118F83D7284.title: "The Twelve Edges"
+	quest.41F6E118F83D7284.quest_subtitle: "Gather 24 x Assembler Matrix Frame"
+	quest.41F6E118F83D7284.quest_desc: ["This is a late Tech project. Make two 4 by 3 rectangular rims, ten blocks each, then connect their four corners across the middle layer."]
+	quest.419AA91AAA216940.title: "Windows on the Cores"
+	quest.419AA91AAA216940.quest_subtitle: "Gather 10 x Assembler Matrix Glass"
+	quest.419AA91AAA216940.quest_desc: ["Fill the ten open face positions with Matrix Glass. Matrix Walls work in the same positions if you prefer a solid shell."]
+	quest.413B49E23405C04D.title: "Inside the Left Slot"
+	quest.413B49E23405C04D.quest_subtitle: "Obtain Assembler Matrix Pattern Core"
+	quest.413B49E23405C04D.quest_desc: ["Before sealing the last face, install a Pattern Core in one of the two interior spaces. It provides 36 slots."]
+	quest.45E7CF742F57BA0E.title: "Inside the Right Slot"
+	quest.45E7CF742F57BA0E.quest_subtitle: "Obtain Assembler Matrix Craft Core"
+	quest.45E7CF742F57BA0E.quest_desc: ["Install a Craft Core in the remaining space. Every interior position must be filled. Power the matrix and check for blue frame lines."]
+	quest.41DC7730116F0103.title: "Remote Access"
+	quest.41DC7730116F0103.quest_subtitle: "Obtain ME Extended Pattern Access Terminal"
+	quest.41DC7730116F0103.quest_desc: ["Connect an Extended Pattern Access Terminal to manage patterns on the network. Give each crafting installation a recognizable name."]
+	image.4526FFCAC60058CB.title: "&bCrafting CPU\n&rA solid two by two by two CPU counts as one processor.\nFour storage blocks, three co-processors and a monitor."
+	quest.4A667406DD8D68D3.title: "A 64k Floor"
+	quest.4A667406DD8D68D3.quest_subtitle: "Gather 4 x 16k Crafting Storage"
+	quest.4A667406DD8D68D3.quest_desc: ["Build the lower layer from four 16k crafting storage blocks. Crafting memory holds work in progress, separate from your storage cells."]
+	quest.4B8C0D960F8E8AF3.title: "Parallel Work"
+	quest.4B8C0D960F8E8AF3.quest_subtitle: "Gather 3 x Crafting Co-Processing Unit"
+	quest.4B8C0D960F8E8AF3.quest_desc: ["Place three co-processors on top. They let this CPU dispatch more steps of one job together when machines are available."]
+	quest.4086E9C5D36E81BF.title: "The Last Corner"
+	quest.4086E9C5D36E81BF.quest_subtitle: "Obtain Crafting Monitor"
+	quest.4086E9C5D36E81BF.quest_desc: ["Face the monitor outward and close the cube. The display identifies the final product of the current job."]
+	quest.4E5F2986E39231EE.title: "Second Queue"
+	quest.4E5F2986E39231EE.quest_subtitle: "Obtain 4k Crafting Storage"
+	quest.4E5F2986E39231EE.quest_desc: ["Set a small CPU apart from the first cuboid. Connect both with cable so a quick order can run alongside a long one."]
+	quest.49006815F29A2AA9.title: "One Large Order"
+	quest.49006815F29A2AA9.quest_subtitle: "Obtain 64k Crafting Storage"
+	quest.49006815F29A2AA9.quest_desc: ["Compare the bytes shown in the crafting preview with the memory in one CPU. A single order cannot pool memory from two separate CPUs."]
+	image.4DA8112EA3D12950.title: "&bPattern Tower\n&rAlternate providers and assemblers like a checkerboard.\nConnect the array to a CPU and put a recipe in each provider."
+	quest.40848C3D436CC9E4.title: "Three Recipe Banks"
+	quest.40848C3D436CC9E4.quest_subtitle: "Gather 3 x ME Pattern Provider"
+	quest.40848C3D436CC9E4.quest_desc: ["Place two providers on opposite corners of the lower row with one in the center of the upper row. Leave their neighbors for assemblers."]
+	quest.4AFBD997DA663ECA.title: "Shared Workspaces"
+	quest.4AFBD997DA663ECA.quest_subtitle: "Gather 3 x Molecular Assembler"
+	quest.4AFBD997DA663ECA.quest_desc: ["Fill the remaining three spots with assemblers. Each provider can now reach more than one crafting machine."]
+	quest.4260A61DC2D2C15C.title: "Start Small"
+	quest.4260A61DC2D2C15C.quest_subtitle: "Gather 8 x Blank Pattern"
+	quest.4260A61DC2D2C15C.quest_desc: ["Encode one ordinary crafting recipe first. Put its pattern in the provider, order one result and check the crafting status."]
+	quest.418D22FA73082EA8.title: "Faster Assembly"
+	quest.418D22FA73082EA8.quest_subtitle: "Gather 5 x Acceleration Card"
+	quest.418D22FA73082EA8.quest_desc: ["Fit acceleration cards into the busiest assembler. Compare the same batch before and after the upgrade."]
+	quest.4820CA4F1BD217E0.title: "Find a Pattern"
+	quest.4820CA4F1BD217E0.quest_subtitle: "Obtain ME Pattern Access Terminal"
+	quest.4820CA4F1BD217E0.quest_desc: ["Use the access terminal to locate a provider without opening the wall. Keep processing patterns with the machines that can run them."]
+	image.49A8EA30D015757B.title: "&bMatrix Cutaway\n&rExtendedAE guide example, six by four by five.\nThe missing faces reveal the cores. Close every face to run it."
+	quest.419FF0316E88AC11.title: "Scale the Frame"
+	quest.419FF0316E88AC11.quest_subtitle: "Gather 44 x Assembler Matrix Frame"
+	quest.419FF0316E88AC11.quest_desc: ["For a 6 by 4 by 5 shell, count eight corners and four runs each of four, two and three more edge blocks. That makes 44 frames in total."]
+	quest.402CB8126C0189B5.title: "Seal the Faces"
+	quest.402CB8126C0189B5.quest_subtitle: "Gather 52 x Assembler Matrix Wall"
+	quest.402CB8126C0189B5.quest_desc: ["Cover the 52 face spaces outside the frame with walls or glass. The drawing opens the top and sides for visibility only."]
+	quest.4354BC04C0E6D892.title: "Speed Limit"
+	quest.4354BC04C0E6D892.quest_subtitle: "Gather 5 x Assembler Matrix Speed Core"
+	quest.4354BC04C0E6D892.quest_desc: ["Five Speed Cores provide the full speed bonus. Use the other internal positions for pattern storage and crafting capacity."]
+	quest.49DC6D83610D7354.title: "Crafting Capacity"
+	quest.49DC6D83610D7354.quest_subtitle: "Gather 3 x Assembler Matrix Craft Core"
+	quest.49DC6D83610D7354.quest_desc: ["The guide build uses three Craft Cores. Each can handle eight crafting jobs at a time. Supply the matrix with enough crafting CPUs and co-processors."]
+	quest.41684AFED633F758.title: "Complete the Interior"
+	quest.41684AFED633F758.quest_subtitle: "Gather 16 x Assembler Matrix Pattern Core"
+	quest.41684AFED633F758.quest_desc: ["The example uses 16 Pattern Cores, three Craft Cores and five Speed Cores. That fills the 24 spaces inside. Close the faces and connect the network."]
+	image.4593DDEC679AEF44.title: "&6Water Mill\n&rFlow water past one side of the wheel.\nA vertical gearbox turns the horizontal shaft up into a millstone."
+	quest.451D009AB9FEA0FD.title: "A Falling Stream"
+	quest.451D009AB9FEA0FD.quest_subtitle: "Obtain Water Bucket"
+	quest.451D009AB9FEA0FD.quest_desc: ["Build a channel beside the rim. Let the stream fall past one side of the wheel and leave a clear drain below."]
+	quest.49A024825F11B3B3.title: "Turn Upward"
+	quest.49A024825F11B3B3.quest_subtitle: "Obtain Vertical Gearbox"
+	quest.49A024825F11B3B3.quest_desc: ["Craft the vertical form from a gearbox. Rotate it to expose a shaft toward the wheel and another toward the millstone above."]
+	quest.4178BA9E806F853F.title: "Through the Wall"
+	quest.4178BA9E806F853F.quest_subtitle: "Gather 8 x Shaft"
+	quest.4178BA9E806F853F.quest_desc: ["Extend the axle straight out of the hub. Shafts transmit speed unchanged. Use a wrench to recover misplaced parts."]
+	quest.4AE852FFC12A210D.title: "Feed the Hopper"
+	quest.4AE852FFC12A210D.quest_subtitle: "Gather 16 x Wheat Crops"
+	quest.4AE852FFC12A210D.quest_desc: ["Drop wheat into a spinning millstone from above. Check the output by hand before adding storage underneath."]
+	quest.47DA0E2535A347D6.title: "First Flour"
+	quest.47DA0E2535A347D6.quest_subtitle: "Gather 8 x Wheat Flour"
+	quest.47DA0E2535A347D6.quest_desc: ["Mill wheat for flour. Move a small batch over to the washing setup to see how a fan changes the product."]
+	image.42B75B2B9C10437A.title: "&6Sheet Press\n&rPut the press two blocks above a depot, leaving one gap.\nTurn the crank on a vertical gearbox facing the press axle."
+	quest.4DB1A85F3847E8D8.title: "One Turn at a Time"
+	quest.4DB1A85F3847E8D8.quest_subtitle: "Obtain Hand Crank"
+	quest.4DB1A85F3847E8D8.quest_desc: ["Fit the crank on top of the vertical gearbox. Stand where you can reach it without obstructing the press head."]
+	quest.46DEED2D9A1E5EF8.title: "A Place to Work"
+	quest.46DEED2D9A1E5EF8.quest_subtitle: "Gather 2 x Depot"
+	quest.46DEED2D9A1E5EF8.quest_desc: ["Place one depot beneath the press and save another for the next machine. Leave one block of air between press and depot."]
+	quest.46FFC2ACC5FF70F3.title: "Iron Blanks"
+	quest.46FFC2ACC5FF70F3.quest_subtitle: "Gather 8 x Iron Sheet"
+	quest.46FFC2ACC5FF70F3.quest_desc: ["Lay iron ingots on the depot and turn the press until the head descends. Collect the sheets before changing metals."]
+	quest.460DFBF7445FAB07.title: "Copper Blanks"
+	quest.460DFBF7445FAB07.quest_subtitle: "Gather 8 x Copper Sheet"
+	quest.460DFBF7445FAB07.quest_desc: ["Press copper ingots on the same depot. Keep these sheets for the pipework beside your filling station."]
+	quest.49D37E5B306D0BA6.title: "A Delicate Blank"
+	quest.49D37E5B306D0BA6.quest_subtitle: "Gather 4 x Golden Sheet"
+	quest.49D37E5B306D0BA6.quest_desc: ["Press gold ingots into sheets. Save them for the three deployers on the precision line."]
+	image.428923073B71E019.title: "&6Bulk Washing\n&rBlow through water toward a depot one level below.\nContain the water and keep the air path open."
+	quest.4BBCEAB28D3F517A.title: "A Test Batch"
+	quest.4BBCEAB28D3F517A.quest_subtitle: "Gather 4 x Gravel"
+	quest.4BBCEAB28D3F517A.quest_desc: ["Start with gravel on a depot. Washing can recover iron nuggets and flint. Try a stack before deciding which outputs need filters."]
+	quest.45DFDFA748995EC7.title: "A Window in the Sides"
+	quest.45DFDFA748995EC7.quest_subtitle: "Obtain Glass"
+	quest.45DFDFA748995EC7.quest_desc: ["Use glass along the sides of the channel to contain the water. Keep the fan face and the stream toward the items clear."]
+	quest.407A211A7CBF7E8B.title: "Flour and Water"
+	quest.407A211A7CBF7E8B.quest_subtitle: "Gather 8 x Dough"
+	quest.407A211A7CBF7E8B.quest_desc: ["Put flour into the wet air stream to make dough. Retrieve it before moving the batch to a smoking line."]
+	quest.402F6E8BF4E1AE72.title: "From Mill to Bakery"
+	quest.402F6E8BF4E1AE72.quest_subtitle: "Gather 16 x Bread"
+	quest.402F6E8BF4E1AE72.quest_desc: ["Use a second fan blowing through a lit campfire to smoke dough into bread. Give the two processes separate outputs."]
+	quest.4FF52088C21DF733.title: "Unload the Depot"
+	quest.4FF52088C21DF733.quest_subtitle: "Obtain Andesite Funnel"
+	quest.4FF52088C21DF733.quest_desc: ["Take finished products to storage. Keep raw inputs from escaping early by filtering extraction or controlling it with redstone."]
+	image.4B2E7CFD4DB16992.title: "&6Heated Mixing\n&rBasin above a burner, one gap, then the mixer.\nMesh a small cog into the mixer and supply enough speed."
+	quest.43EA04D7769A1166.title: "Keep a Spare Burner"
+	quest.43EA04D7769A1166.quest_subtitle: "Gather 2 x Blaze Burner"
+	quest.43EA04D7769A1166.quest_desc: ["Use an empty burner on a Blaze. Put one filled burner directly underneath the basin and reserve the other for a boiler."]
+	quest.4204E1D8618995E9.title: "Drive from the Side"
+	quest.4204E1D8618995E9.quest_subtitle: "Gather 4 x Cogwheel"
+	quest.4204E1D8618995E9.quest_desc: ["Mesh a small cog with the mixer at the same height. A slow wheel may need gearing up before the whisk starts."]
+	quest.4F8D71CCC4719B95.title: "Prepare the Alloy"
+	quest.4F8D71CCC4719B95.quest_subtitle: "Gather 8 x Zinc Ingot"
+	quest.4F8D71CCC4719B95.quest_desc: ["Smelt the zinc first. Combine one zinc ingot and one copper ingot per pair in the basin."]
+	quest.404EAECCAFD39F3E.title: "Liquid Gold"
+	quest.404EAECCAFD39F3E.quest_subtitle: "Gather 16 x Brass Ingot"
+	quest.404EAECCAFD39F3E.quest_desc: ["Feed the burner and run the mixer. Check the basin contents and burner heat when the whisk stops."]
+	quest.44A7F80A3DE7DB72.title: "Finish at the Press"
+	quest.44A7F80A3DE7DB72.quest_subtitle: "Gather 8 x Brass Sheet"
+	quest.44A7F80A3DE7DB72.quest_desc: ["Run brass ingots under the press. Keep a few sheets ready for filters, precision handling and the next round of upgrades."]
+	image.45C573E6FF3B1DB6.title: "&6Crafter Wall\n&rFace nine crafters the same way in a three by three wall.\nPoint the recipe toward one exit and collect it on the depot."
+	quest.4DAB605BFFF0A1E7.title: "A Workbench on the Wall"
+	quest.4DAB605BFFF0A1E7.quest_subtitle: "Gather 9 x Mechanical Crafter"
+	quest.4DAB605BFFF0A1E7.quest_desc: ["Align all nine faces. Feed rotation through a cog at the edge and make sure every crafter turns."]
+	quest.4E17547E12A2CF9E.title: "Fill Every Slot"
+	quest.4E17547E12A2CF9E.quest_subtitle: "Gather 9 x Iron Ingot"
+	quest.4E17547E12A2CF9E.quest_desc: ["Try nine iron ingots first. This recipe uses the full square so empty positions cannot stall your test."]
+	quest.4B4AAEFBA7AD1EC5.title: "Follow the Arrows"
+	quest.4B4AAEFBA7AD1EC5.quest_subtitle: "Obtain Block of Iron"
+	quest.4B4AAEFBA7AD1EC5.quest_desc: ["Use the wrench to route every row toward one column, then toward the exit. Check for loops if the parts stop moving."]
+	quest.4513D9DD0BB2F1E6.title: "Leave a Blank"
+	quest.4513D9DD0BB2F1E6.quest_subtitle: "Gather 3 x Crafter Slot Cover"
+	quest.4513D9DD0BB2F1E6.quest_desc: ["Cover positions that are empty in the recipe. Take the covers off again before loading another full square."]
+	quest.42CAEC2141070D60.title: "Beyond the Square"
+	quest.42CAEC2141070D60.quest_subtitle: "Gather 21 x Mechanical Crafter"
+	quest.42CAEC2141070D60.quest_desc: ["Lay out the larger crushing wheel recipe from JEI. Follow its outline and point all the ingredients toward one final output."]
+	image.4D7A34A9101400B1.title: "&6Steam Plant\n&rHeat the tank from below and pump water into the boiler.\nLeave one gap from the engine to the perpendicular shaft."
+	quest.4B1B203B4EE07178.title: "A Boiler Shell"
+	quest.4B1B203B4EE07178.quest_subtitle: "Gather 12 x Fluid Tank"
+	quest.4B1B203B4EE07178.quest_desc: ["Build a two by two footprint three tanks high. Fit the steam engine to a side face. The tanks should form a single boiler."]
+	quest.4E5D2D907018BEDA.title: "Four Heat Sources"
+	quest.4E5D2D907018BEDA.quest_subtitle: "Gather 4 x Blaze Burner"
+	quest.4E5D2D907018BEDA.quest_desc: ["Put one burner below each corner of the footprint. Fuel them evenly and watch the heat indicator with goggles."]
+	quest.479D431C34509093.title: "Prime the Feed"
+	quest.479D431C34509093.quest_subtitle: "Gather 2 x Mechanical Pump"
+	quest.479D431C34509093.quest_desc: ["Start the water supply from an independent drive. Point the pump toward the boiler and confirm that water reaches it before relying on steam."]
+	quest.44011E2CCD2780AE.title: "Catch the Piston"
+	quest.44011E2CCD2780AE.quest_subtitle: "Gather 4 x Shaft"
+	quest.44011E2CCD2780AE.quest_desc: ["Place the output shaft two blocks out from the engine, perpendicular to the piston. Look for the connecting arm."]
+	quest.4BB47CD749C92E4C.title: "Measure the Output"
+	quest.4BB47CD749C92E4C.quest_subtitle: "Obtain Speedometer"
+	quest.4BB47CD749C92E4C.quest_desc: ["Put a speedometer on the driven line. Compare boiler size, heat and water in the goggles to find the limiting factor."]
+	image.41ECD227F351D102.title: "&6Crushing Pair\n&rLeave one block between parallel crushing wheels.\nTurn both inward at the top. Collect below the gap."
+	quest.4A4A9947C096105F.title: "Two Rollers"
+	quest.4A4A9947C096105F.quest_subtitle: "Gather 2 x Crushing Wheel"
+	quest.4A4A9947C096105F.quest_desc: ["Face both shafts along the same axis. The centers belong two blocks apart with the processing space between."]
+	quest.4CC9D75589001184.title: "Counter Rotation"
+	quest.4CC9D75589001184.quest_subtitle: "Gather 2 x Large Cogwheel"
+	quest.4CC9D75589001184.quest_desc: ["Give each roller a drive. Check both inner edges travel down. Reverse one input if items are thrown back up."]
+	quest.42B89B6CBAB06E26.title: "Catch the Drops"
+	quest.42B89B6CBAB06E26.quest_subtitle: "Gather 2 x Chute"
+	quest.42B89B6CBAB06E26.quest_desc: ["Put a chute directly below the middle space. Use the second chute to feed the center from above."]
+	quest.4E28E2A79B582525.title: "Test the Gap"
+	quest.4E28E2A79B582525.quest_subtitle: "Gather 16 x Cobblestone"
+	quest.4E28E2A79B582525.quest_desc: ["Drop a few blocks in from above. Watch the first batch pass before filling the hopper."]
+	quest.487E8C1E46DBC2E6.title: "Stock the Washer"
+	quest.487E8C1E46DBC2E6.quest_subtitle: "Gather 16 x Gravel"
+	quest.487E8C1E46DBC2E6.quest_desc: ["Collect gravel from crushing cobblestone. Send it to a washing fan for a compact early resource line."]
+	image.47F788B93595DF13.title: "&6Precision Line\n&rThree downward deployers sit two blocks above the belt.\nSmall cog, large cog, iron nugget. Repeat five times."
+	quest.42F3FB6694D5ED7B.title: "Three Stations"
+	quest.42F3FB6694D5ED7B.quest_subtitle: "Gather 3 x Deployer"
+	quest.42F3FB6694D5ED7B.quest_desc: ["Mount the hands pointing down. Leave an air block between each deployer and the belt. Supply rotation to the rear shafts."]
+	quest.4F22AFA52D2DF14F.title: "First Hand"
+	quest.4F22AFA52D2DF14F.quest_subtitle: "Gather 5 x Cogwheel"
+	quest.4F22AFA52D2DF14F.quest_desc: ["Start with a gold sheet and load regular cogwheels into the first deployer. Reserve five for one full attempt."]
+	quest.41BFCA9BC6BC1FF4.title: "Second Hand"
+	quest.41BFCA9BC6BC1FF4.quest_subtitle: "Gather 5 x Large Cogwheel"
+	quest.41BFCA9BC6BC1FF4.quest_desc: ["Supply the second deployer with large cogwheels. Keep the two sizes in separate input inventories."]
+	quest.4AB33EF2382F8105.title: "Third Hand"
+	quest.4AB33EF2382F8105.quest_subtitle: "Gather 5 x Iron Nugget"
+	quest.4AB33EF2382F8105.quest_desc: ["Feed iron nuggets into the last deployer. Return incomplete parts to the start of the belt for the next pass."]
+	quest.4C29287D518C2B04.title: "Sort the Results"
+	quest.4C29287D518C2B04.quest_subtitle: "Gather 2 x Precision Mechanism"
+	quest.4C29287D518C2B04.quest_desc: ["After five passes, collect the result. Filter incomplete parts back to the start and send finished mechanisms and scrap to separate storage."]
+	image.44863A8D2C9D238D.title: "&6Bottle Filler\n&rPipe a tank into the top of a spout through a pump.\nPlace a depot two blocks below the spout."
+	quest.422D0D7E7C036F56.title: "Overhead Feed"
+	quest.422D0D7E7C036F56.quest_subtitle: "Gather 4 x Fluid Pipe"
+	quest.422D0D7E7C036F56.quest_desc: ["Run a pipe up from a tank and across to the spout. Make the last connection directly into its top."]
+	quest.499C362F81E2C785.title: "Check the Arrow"
+	quest.499C362F81E2C785.quest_subtitle: "Obtain Mechanical Pump"
+	quest.499C362F81E2C785.quest_desc: ["The pump should move fluid away from the tank and toward the nozzle. Reverse it with a wrench if the flow is wrong."]
+	quest.48F99B49A26689B8.title: "Prepare the Bottles"
+	quest.48F99B49A26689B8.quest_subtitle: "Gather 8 x Glass Bottle"
+	quest.48F99B49A26689B8.quest_desc: ["Lay an empty bottle on the depot. Watch for the filling animation before feeding the whole stack."]
+	quest.424C0EF1713583C3.title: "Honey on Tap"
+	quest.424C0EF1713583C3.quest_subtitle: "Gather 8 x Honey Bottle"
+	quest.424C0EF1713583C3.quest_desc: ["Supply the spout with liquid honey. Run bottles through one by one and reserve a few full ones for testing the drain."]
+	quest.47E259F59C34B9BE.title: "Recover a Liquid"
+	quest.47E259F59C34B9BE.quest_subtitle: "Obtain Item Drain"
+	quest.47E259F59C34B9BE.quest_desc: ["Place a filled honey bottle on the drain. Pipe recovered honey into a tank and collect the returned glass separately."]
 }

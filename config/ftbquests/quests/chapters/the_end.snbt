@@ -274,15 +274,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 4.826d
+			height: 5.42600d
 			id: "6B136C9B801CCFAA"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.13728d
-			x: 7.5d
-			y: -13.32d
+			width: 3.73728d
+			x: 7.77000d
+			y: -13.41000d
 		}
 		{
 			click_action: "none:"
@@ -293,8 +293,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.13728d
-			x: 7.5d
-			y: -13.32d
+			x: 7.77000d
+			y: -13.41000d
 		}
 	]
 	order_index: 4

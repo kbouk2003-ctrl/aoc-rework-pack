@@ -190,15 +190,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6B1ED34EAE1AE709"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.72533d
-			x: -25.5d
-			y: 0.14d
+			width: 4.40533d
+			x: -25.77000d
+			y: 0.41000d
 		}
 		{
 			click_action: "none:"
@@ -209,20 +209,44 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.72533d
-			x: -25.5d
-			y: 0.14d
+			x: -25.77000d
+			y: 0.41000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 4.25000d
+			id: "7F1E051742795187"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.25000d
+			x: -30.34766d
+			y: 0.41000d
+		}
+		{
+			click_action: "none:"
+			height: 3.40000d
+			id: "7E1E051742795187"
+			image: "kubejs:textures/quest/oathpass/crow_ankh_amulet.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.40000d
+			x: -30.34766d
+			y: 0.41000d
+		}
+		{
+			click_action: "none:"
+			height: 6.77600d
 			id: "6BCFA3392E1DE558"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.66401d
-			x: -24.5d
-			y: -6.14d
+			width: 4.34401d
+			x: -24.50000d
+			y: -6.41000d
 		}
 		{
 			click_action: "none:"
@@ -233,20 +257,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.66401d
-			x: -24.5d
-			y: -6.14d
+			x: -24.50000d
+			y: -6.41000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.49600d
 			id: "6B3AEA70CAE2E259"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.22808d
-			x: -1.0d
-			y: -11.82d
+			width: 4.62808d
+			x: -1.00000d
+			y: -11.91000d
 		}
 		{
 			click_action: "none:"
@@ -257,20 +281,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.22808d
-			x: -1.0d
-			y: -11.82d
+			x: -1.00000d
+			y: -11.91000d
 		}
 		{
 			click_action: "none:"
-			height: 4.655d
+			height: 4.78500d
 			id: "6B2F795D9696AEE5"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.04691d
-			x: 16.0d
-			y: 6.75d
+			width: 3.17691d
+			x: 16.00000d
+			y: 6.75000d
 		}
 		{
 			click_action: "none:"
@@ -281,8 +305,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.04691d
-			x: 16.0d
-			y: 6.75d
+			x: 16.00000d
+			y: 6.75000d
 		}
 		{
 			click_action: "none:"
@@ -298,15 +322,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 5.6515d
+			height: 6.33150d
 			id: "6B91381E79C54076"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.60456d
-			x: -4.12657d
-			y: 18.25d
+			width: 4.28456d
+			x: -4.86995d
+			y: 18.51000d
 		}
 		{
 			click_action: "none:"
@@ -317,20 +341,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.60456d
-			x: -4.12657d
-			y: 18.25d
+			x: -4.86995d
+			y: 18.51000d
 		}
 		{
 			click_action: "none:"
-			height: 5.6515d
+			height: 6.33150d
 			id: "6B16A88079E48CBF"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.61347d
-			x: 0.14888d
-			y: 18.25d
+			width: 5.29347d
+			x: 0.18907d
+			y: 18.51000d
 		}
 		{
 			click_action: "none:"
@@ -341,20 +365,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.61347d
-			x: 0.14888d
-			y: 18.25d
+			x: 0.18907d
+			y: 18.51000d
 		}
 		{
 			click_action: "none:"
-			height: 5.6515d
+			height: 6.33150d
 			id: "6B000827B3B94447"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.22642d
-			x: 4.27545d
-			y: 18.25d
+			width: 3.90642d
+			x: 5.05902d
+			y: 18.51000d
 		}
 		{
 			click_action: "none:"
@@ -365,11 +389,11 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.22642d
-			x: 4.27545d
-			y: 18.25d
+			x: 5.05902d
+			y: 18.51000d
 		}
 	]
-	order_index: 4
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{

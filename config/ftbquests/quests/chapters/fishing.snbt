@@ -214,27 +214,39 @@
 		}
 		{
 			click_action: "none:"
-			height: 2.352d
+			height: 4.77000d
+			id: "7D3DA6DC0DCF40C2"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.77000d
+			x: -15.88662d
+			y: 13.77000d
+		}
+		{
+			click_action: "none:"
+			height: 3.86370d
 			id: "6A3DA6DC0DCF40C2"
 			image: "kubejs:textures/quest/armor/weapon_terrible_blade.png"
 			order: -3
 			position_locked: 1b
 			rotation: 0.0d
-			width: 2.352d
-			x: -14.59749d
-			y: 14.076d
+			width: 3.86370d
+			x: -15.88662d
+			y: 13.64926d
 		}
 		{
 			click_action: "none:"
-			height: 5.448d
+			height: 6.12800d
 			id: "6B2238BBCE72AFD3"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.36525d
-			x: -11.569d
-			y: 13.5d
+			width: 4.04525d
+			x: -11.29900d
+			y: 13.77000d
 		}
 		{
 			click_action: "none:"
@@ -245,20 +257,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.36525d
-			x: -11.569d
-			y: 13.5d
+			x: -11.29900d
+			y: 13.77000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6B8D3770E6BDBC87"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.72443d
-			x: -18.0d
-			y: 6.0d
+			width: 4.40443d
+			x: -18.00000d
+			y: 6.00000d
 		}
 		{
 			click_action: "none:"
@@ -269,8 +281,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.72443d
-			x: -18.0d
-			y: 6.0d
+			x: -18.00000d
+			y: 6.00000d
 		}
 	]
 	order_index: 2

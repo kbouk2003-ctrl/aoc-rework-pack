@@ -142,15 +142,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 5.461d
+			height: 6.14100d
 			id: "6B82AB8209CF021C"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.78594d
-			x: 0.5d
-			y: -2.89d
+			width: 5.46594d
+			x: 0.41000d
+			y: -3.25000d
 		}
 		{
 			click_action: "none:"
@@ -161,20 +161,44 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.78594d
-			x: 0.5d
-			y: -2.89d
+			x: 0.41000d
+			y: -3.25000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 4.00000d
+			id: "7F148A4A79771241"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.00000d
+			x: -4.57297d
+			y: -4.00000d
+		}
+		{
+			click_action: "none:"
+			height: 3.20000d
+			id: "7E148A4A79771241"
+			image: "kubejs:textures/quest/oathpass/blaze_spell_book.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.20000d
+			x: -4.57297d
+			y: -4.00000d
+		}
+		{
+			click_action: "none:"
+			height: 6.77600d
 			id: "6B3901C75B44EC2B"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.55883d
-			x: 12.0d
-			y: 7.14d
+			width: 5.23883d
+			x: 12.00000d
+			y: 7.41000d
 		}
 		{
 			click_action: "none:"
@@ -185,20 +209,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.55883d
-			x: 12.0d
-			y: 7.14d
+			x: 12.00000d
+			y: 7.41000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6BD6A8799A98C597"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.29825d
-			x: -12.0d
-			y: 7.14d
+			width: 4.97825d
+			x: -12.00000d
+			y: 7.41000d
 		}
 		{
 			click_action: "none:"
@@ -209,8 +233,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.29825d
-			x: -12.0d
-			y: 7.14d
+			x: -12.00000d
+			y: 7.41000d
 		}
 	]
 	order_index: 2

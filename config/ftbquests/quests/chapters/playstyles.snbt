@@ -142,15 +142,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 5.6515d
+			height: 6.33150d
 			id: "6B487281800BFE25"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.22053d
-			x: -16.61592d
-			y: 10.0d
+			width: 3.90053d
+			x: -17.84271d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
@@ -161,20 +161,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.22053d
-			x: -16.61592d
-			y: 10.0d
+			x: -17.84271d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
-			height: 5.6515d
+			height: 6.33150d
 			id: "6BE7A6E525EE8B5A"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.70524d
-			x: -12.98924d
-			y: 10.0d
+			width: 4.38524d
+			x: -13.42983d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
@@ -185,20 +185,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.70524d
-			x: -12.98924d
-			y: 10.0d
+			x: -13.42983d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
-			height: 5.6515d
+			height: 6.33150d
 			id: "6BC2CA1FCC609AFD"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.49133d
-			x: -9.25594d
-			y: 10.0d
+			width: 4.17133d
+			x: -8.88154d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
@@ -209,20 +209,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.49133d
-			x: -9.25594d
-			y: 10.0d
+			x: -8.88154d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
-			height: 5.6515d
+			height: 6.33150d
 			id: "6BA761241E0B5EAD"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.63885d
-			x: -5.54878d
-			y: 10.0d
+			width: 4.31885d
+			x: -4.36645d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
@@ -233,8 +233,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.63885d
-			x: -5.54878d
-			y: 10.0d
+			x: -4.36645d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
@@ -250,15 +250,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 5.6515d
+			height: 6.33150d
 			id: "6B6CA8F7F6032ECB"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.3623d
-			x: 5.84208d
-			y: 10.0d
+			width: 5.04230d
+			x: 4.79889d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
@@ -269,20 +269,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.3623d
-			x: 5.84208d
-			y: 10.0d
+			x: 4.79889d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
-			height: 5.45125d
+			height: 6.13125d
 			id: "6B68EF64861C97FB"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.26372d
-			x: 9.79165d
-			y: 10.0d
+			width: 3.94372d
+			x: 9.56190d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
@@ -293,20 +293,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.26372d
-			x: 9.79165d
-			y: 10.0d
+			x: 9.56190d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
-			height: 5.6515d
+			height: 6.33150d
 			id: "6B87B751AB0DC2C3"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.41445d
-			x: 13.36805d
-			y: 10.0d
+			width: 4.09445d
+			x: 13.85098d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
@@ -317,20 +317,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.41445d
-			x: 13.36805d
-			y: 10.0d
+			x: 13.85098d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
-			height: 5.6515d
+			height: 6.33150d
 			id: "6BBD6C74210669A2"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 2.87405d
-			x: 16.74384d
-			y: 10.0d
+			width: 3.55405d
+			x: 17.94523d
+			y: 10.26000d
 		}
 		{
 			click_action: "none:"
@@ -341,8 +341,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 2.87405d
-			x: 16.74384d
-			y: 10.0d
+			x: 17.94523d
+			y: 10.26000d
 		}
 	]
 	order_index: 1

@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "oathbound"
-	group: "2E7DE7DF3538D0B0"
+	group: "3007F5F02BA780CD"
 	icon: {
 		id: "oathboundrelics:oathbound_relic"
 	}
@@ -22,15 +22,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 2.64511d
+			height: 6.25638d
 			id: "6FEA250600000053"
-			image: "kubejs:textures/quest/ref_oathbound.png"
+			image: "kubejs:textures/quest/oathpass/oaths.png"
 			order: -2
 			position_locked: 1b
 			rotation: 0.0d
-			width: 28.5115d
-			x: 0.0d
-			y: -14.5d
+			width: 36.60878d
+			x: 0.00000d
+			y: -17.00000d
 		}
 		{
 			click_action: "none:"
@@ -106,15 +106,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6BB44A18B463677A"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.90991d
-			x: -6.5d
-			y: -7.0d
+			width: 4.58991d
+			x: -6.86000d
+			y: -7.09000d
 		}
 		{
 			click_action: "none:"
@@ -125,20 +125,44 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.90991d
-			x: -6.5d
-			y: -7.0d
+			x: -6.86000d
+			y: -7.09000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 4.25000d
+			id: "7FBC1C0A0CEB4298"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.25000d
+			x: -11.52996d
+			y: -7.09000d
+		}
+		{
+			click_action: "none:"
+			height: 3.40000d
+			id: "7EBC1C0A0CEB4298"
+			image: "kubejs:textures/quest/oathpass/chain_of_the_penitent.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.40000d
+			x: -11.52996d
+			y: -7.09000d
+		}
+		{
+			click_action: "none:"
+			height: 6.77600d
 			id: "6BB50435C0E10382"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.97482d
-			x: 10.0d
-			y: -4.45d
+			width: 4.65482d
+			x: 10.00000d
+			y: -4.27000d
 		}
 		{
 			click_action: "none:"
@@ -149,20 +173,44 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.97482d
-			x: 10.0d
-			y: -4.45d
+			x: 10.00000d
+			y: -4.27000d
 		}
 		{
 			click_action: "none:"
-			height: 5.232d
+			height: 4.25000d
+			id: "7F9DD3A085C34012"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.25000d
+			x: 14.70241d
+			y: -4.27000d
+		}
+		{
+			click_action: "none:"
+			height: 3.40000d
+			id: "7E9DD3A085C34012"
+			image: "kubejs:textures/quest/oathpass/gravebell_locket.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.40000d
+			x: 14.70241d
+			y: -4.27000d
+		}
+		{
+			click_action: "none:"
+			height: 5.36200d
 			id: "6B2CE46D458322F7"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.49635d
-			x: 10.5d
-			y: -10.39d
+			width: 3.62635d
+			x: 10.50000d
+			y: -10.39000d
 		}
 		{
 			click_action: "none:"
@@ -173,11 +221,35 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.49635d
-			x: 10.5d
-			y: -10.39d
+			x: 10.50000d
+			y: -10.39000d
+		}
+		{
+			click_action: "none:"
+			height: 4.25000d
+			id: "7F29956DFAA5BA3B"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.25000d
+			x: 14.68818d
+			y: -10.39000d
+		}
+		{
+			click_action: "none:"
+			height: 3.40000d
+			id: "7E29956DFAA5BA3B"
+			image: "kubejs:textures/quest/oathpass/brandkeepers_mercy.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.40000d
+			x: 14.68818d
+			y: -10.39000d
 		}
 	]
-	order_index: 4
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{

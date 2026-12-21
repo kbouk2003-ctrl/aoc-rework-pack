@@ -142,15 +142,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6B9DB300FCFE63E3"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.77372d
-			x: -14.0d
-			y: 2.0d
+			width: 4.45372d
+			x: -14.09000d
+			y: 2.00000d
 		}
 		{
 			click_action: "none:"
@@ -161,20 +161,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.77372d
-			x: -14.0d
-			y: 2.0d
+			x: -14.09000d
+			y: 2.00000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6B526C1F32615534"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 2.73616d
-			x: 6.0d
-			y: 0.05d
+			width: 3.41616d
+			x: 6.18000d
+			y: 0.32000d
 		}
 		{
 			click_action: "none:"
@@ -185,20 +185,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 2.73616d
-			x: 6.0d
-			y: 0.05d
+			x: 6.18000d
+			y: 0.32000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6BE21B7636528841"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.68524d
-			x: 2.0d
-			y: 1.82d
+			width: 4.36524d
+			x: 2.00000d
+			y: 2.09000d
 		}
 		{
 			click_action: "none:"
@@ -209,8 +209,8 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.68524d
-			x: 2.0d
-			y: 1.82d
+			x: 2.00000d
+			y: 2.09000d
 		}
 	]
 	order_index: 0

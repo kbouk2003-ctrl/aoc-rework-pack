@@ -142,27 +142,39 @@
 		}
 		{
 			click_action: "none:"
-			height: 1.862d
+			height: 3.65000d
+			id: "7D4C8CAAA8792B63"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.65000d
+			x: 4.73446d
+			y: -9.43000d
+		}
+		{
+			click_action: "none:"
+			height: 2.95650d
 			id: "6A4C8CAAA8792B63"
 			image: "kubejs:textures/quest/armor/weapon_draco_arcanus_sword.png"
 			order: -3
 			position_locked: 1b
 			rotation: 0.0d
-			width: 1.862d
-			x: 3.78681d
-			y: -6.544d
+			width: 2.95650d
+			x: 4.73446d
+			y: -9.43000d
 		}
 		{
 			click_action: "none:"
-			height: 4.655d
+			height: 5.33500d
 			id: "6B36EA3206C7F2F0"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 2.87092d
-			x: 1.134d
-			y: -7.0d
+			width: 3.55092d
+			x: 0.95400d
+			y: -7.27000d
 		}
 		{
 			click_action: "none:"
@@ -173,20 +185,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 2.87092d
-			x: 1.134d
-			y: -7.0d
+			x: 0.95400d
+			y: -7.27000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6B1404376D7553F0"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.09534d
-			x: 24.0d
-			y: 0.0d
+			width: 4.77534d
+			x: 24.00000d
+			y: -7.45000d
 		}
 		{
 			click_action: "none:"
@@ -197,11 +209,203 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.09534d
+			x: 24.00000d
+			y: -7.45000d
+		}
+		{
+			click_action: "none:"
+			height: 4.86493d
+			id: "538281751DB6EEB8"
+			image: "kubejs:textures/quest/at4_f1.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.10000d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.02000d
+			id: "584255B7E49D23E5"
+			image: "kubejs:textures/quest/at4_legend_tier_1.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.10000d
+			x: 0.0d
+			y: 2.98d
+		}
+		{
+			click_action: "none:"
+			height: 4.86493d
+			id: "5CD32648461B34E0"
+			image: "kubejs:textures/quest/at4_f2.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.10000d
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.02000d
+			id: "581D995DC4CBB976"
+			image: "kubejs:textures/quest/at4_legend_tier_2.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.10000d
+			x: 6.0d
+			y: 2.98d
+		}
+		{
+			click_action: "none:"
+			height: 4.86493d
+			id: "53B0DA410599A6E8"
+			image: "kubejs:textures/quest/at4_f3.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.10000d
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.02000d
+			id: "5445C0D9C60841AE"
+			image: "kubejs:textures/quest/at4_legend_tier_3.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.10000d
+			x: 12.0d
+			y: 2.98d
+		}
+		{
+			click_action: "none:"
+			height: 4.86493d
+			id: "5C68547BCFD7E212"
+			image: "kubejs:textures/quest/at4_f4.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.10000d
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.02000d
+			id: "57EDC24C3ABF9C61"
+			image: "kubejs:textures/quest/at4_legend_tier_4.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.10000d
+			x: 18.0d
+			y: 2.98d
+		}
+		{
+			click_action: "none:"
+			height: 4.86493d
+			id: "55B9F3CA90A660C0"
+			image: "kubejs:textures/quest/at4_f5.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.10000d
 			x: 24.0d
 			y: 0.0d
 		}
+		{
+			click_action: "none:"
+			height: 1.02000d
+			id: "59E4A21D0035405B"
+			image: "kubejs:textures/quest/at4_legend_tier_5.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.10000d
+			x: 24.0d
+			y: 2.98d
+		}
+		{
+			click_action: "none:"
+			height: 1.45000d
+			id: "5BBCC37B809907C6"
+			image: "kubejs:textures/quest/at4_legend_clibano.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 8.00000d
+			x: -23.0d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			height: 7.64615d
+			id: "5321C3DE74E81AB3"
+			image: "kubejs:textures/quest/api_kiln.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.10000d
+			x: -23.0d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.45000d
+			id: "55B6D92CFE38F7B4"
+			image: "kubejs:textures/quest/at4_legend_the_ritual_floor.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 12.00000d
+			x: -9.0d
+			y: 10.0d
+		}
+		{
+			click_action: "none:"
+			height: 7.59268d
+			id: "52ED1E0FC179DDF4"
+			image: "kubejs:textures/quest/at4_altar.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 12.10000d
+			x: -9.0d
+			y: 14.55d
+		}
+		{
+			click_action: "none:"
+			height: 1.45000d
+			id: "53023309FA02F554"
+			image: "kubejs:textures/quest/at4_legend_prisms.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.00000d
+			x: 6.0d
+			y: 6.4d
+		}
+		{
+			click_action: "none:"
+			height: 1.45000d
+			id: "52372B784E557A99"
+			image: "kubejs:textures/quest/at4_legend_soulcraft.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 8.00000d
+			x: 24.0d
+			y: 6.4d
+		}
 	]
-	order_index: 5
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
@@ -739,8 +943,8 @@
 				item: { count: 1, id: "forbidden_arcanus:ferrognetic_mixture" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 4.0d
+			x: 0.00000d
+			y: 4.85000d
 		}
 		{
 			dependencies: ["7319393FB687804B"]
@@ -1109,8 +1313,8 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:tyr_boots)item(forbidden_arcanus:tyr_helmet)item(forbidden_arcanus:tyr_leggings)item(forbidden_arcanus:tyr_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 21.0d
-			y: 0.0d
+			x: 19.00000d
+			y: -5.30000d
 		}
 		{
 			dependencies: [
@@ -1405,6 +1609,242 @@
 			}]
 			x: 29.85385d
 			y: -14.75d
+		}
+		{
+			dependencies: ["6F4CD5A63F9AD623"]
+			icon: { id: "forbidden_arcanus:hephaestus_forge_tier_5" }
+			icon_scale: 1.35d
+			id: "593C2365534A9840"
+			optional: true
+			rewards: [{ id: "51F07BEF145E1F47", type: "xp", xp: 30 }]
+			shape: "gear"
+			size: 2.1d
+			tasks: [{
+				id: "5DCC7482D26F4C39"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "forbidden_arcanus:hephaestus_forge_tier_5"
+				type: "observation"
+			}]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F4CD5A63F9AD623"]
+			hide_dependency_lines: true
+			icon: { id: "forbidden_arcanus:dark_nether_star" }
+			icon_scale: 1.6d
+			id: "5988E58E7EBF4C64"
+			optional: true
+			rewards: [{ id: "597650688698FE95", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.45d
+			tasks: [{
+				id: "522B5DCBBB5F4254"
+				item: { count: 1, id: "forbidden_arcanus:dark_nether_star" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: -3.3d
+		}
+		{
+			dependencies: ["6F4CD5A63F9AD623"]
+			hide_dependency_lines: true
+			icon: { id: "forbidden_arcanus:stellarite_block" }
+			icon_scale: 1.6d
+			id: "5D5496805FCAA9FF"
+			optional: true
+			rewards: [{ id: "5F3923499565B505", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.45d
+			tasks: [{
+				id: "56E6349912683E09"
+				item: { count: 1, id: "forbidden_arcanus:stellarite_block" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F4CD5A63F9AD623"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:sculk_catalyst" }
+			icon_scale: 1.6d
+			id: "538162DFBD3ACB09"
+			optional: true
+			rewards: [{ id: "59FCB1A98769CE94", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.45d
+			tasks: [{
+				id: "50A2853697B452F4"
+				item: { count: 1, id: "minecraft:sculk_catalyst" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: 3.3d
+		}
+		{
+			dependencies: ["49B91C02CB7637DE"]
+			hide_dependency_lines: true
+			icon: { id: "forbidden_arcanus:clibano_core" }
+			icon_scale: 1.6d
+			id: "5542D2BE2A2B36A4"
+			optional: true
+			rewards: [{ id: "5A33B6C4AE9E3B27", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "5D48B8007082BD34"
+				item: { count: 1, id: "forbidden_arcanus:clibano_core" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["49B91C02CB7637DE"]
+			hide_dependency_lines: true
+			icon: { id: "forbidden_arcanus:artisan_relic" }
+			icon_scale: 1.6d
+			id: "5EBBFE4E6F130C9B"
+			optional: true
+			rewards: [{ id: "5F0164BB91A7C684", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "53488CF171664787"
+				item: { count: 1, id: "forbidden_arcanus:artisan_relic" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["16298962459AA4ED"]
+			hide_dependency_lines: true
+			icon: { id: "forbidden_arcanus:netherite_blacksmith_gavel" }
+			icon_scale: 1.6d
+			id: "57FCB3BD8DA8FB91"
+			optional: true
+			rewards: [{ id: "5C226356A621915C", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "559571440E84F989"
+				item: { count: 1, id: "forbidden_arcanus:netherite_blacksmith_gavel" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["7334D2D2C1844AFD"]
+			hide_dependency_lines: true
+			icon: { id: "forbidden_arcanus:terrastomp_prism" }
+			icon_scale: 1.35d
+			id: "593480FFA9097521"
+			optional: true
+			rewards: [{ id: "5A14E1630CBABD2E", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "5153E39BA1F85D19"
+				item: { count: 1, id: "forbidden_arcanus:terrastomp_prism" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7DE00788798333F8"]
+			hide_dependency_lines: true
+			icon: { id: "forbidden_arcanus:sea_prism" }
+			icon_scale: 1.35d
+			id: "5391536EA681B07D"
+			optional: true
+			rewards: [{ id: "54E5864089895D6E", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "5391220FAEEBB161"
+				item: { count: 1, id: "forbidden_arcanus:sea_prism" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 11.6d
+		}
+		{
+			dependencies: ["7DE00788798333F8"]
+			hide_dependency_lines: true
+			icon: { id: "forbidden_arcanus:whirlwind_prism" }
+			icon_scale: 1.35d
+			id: "5560557CF9FF7D8B"
+			optional: true
+			rewards: [{ id: "510DF4B57D4C0104", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "59D0FCFBD372924B"
+				item: { count: 1, id: "forbidden_arcanus:whirlwind_prism" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7DE00788798333F8"]
+			hide_dependency_lines: true
+			icon: { id: "forbidden_arcanus:quantum_injector" }
+			icon_scale: 1.35d
+			id: "564F7CCAC3D46AC4"
+			optional: true
+			rewards: [{ id: "5DFA73D42D766C56", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "542A3F8DDC4B49F9"
+				item: { count: 1, id: "forbidden_arcanus:quantum_injector" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6F4CD5A63F9AD623"]
+			hide_dependency_lines: true
+			icon: { id: "forbidden_arcanus:soul_binding_crystal" }
+			icon_scale: 1.35d
+			id: "5252776FB557435A"
+			optional: true
+			rewards: [{ id: "50C5C22ACA65C826", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "5D4AB50C59F94C83"
+				item: { count: 1, id: "forbidden_arcanus:soul_binding_crystal" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 11.6d
+		}
+		{
+			dependencies: ["6F4CD5A63F9AD623"]
+			hide_dependency_lines: true
+			icon: { id: "forbidden_arcanus:boss_catcher" }
+			icon_scale: 1.35d
+			id: "5F996E3932072C88"
+			optional: true
+			rewards: [{ id: "5D4B0DEFAE930A17", type: "xp", xp: 30 }]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "53DFB1099D0B9AC2"
+				item: { count: 1, id: "forbidden_arcanus:boss_catcher" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: 9.0d
 		}
 	]
 }

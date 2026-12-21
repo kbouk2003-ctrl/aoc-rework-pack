@@ -1,0 +1,778 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "apothic_spawners"
+	group: "3007F5F02BA780CD"
+	icon: {
+		id: "minecraft:spawner"
+	}
+	id: "46B62E750500D41C"
+	images: [
+		{
+			click_action: "none:"
+			height: 76.80000d
+			id: "44B9B45902478183"
+			image: "kubejs:textures/quest/api_crypt.png"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 128.00000d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 7.75500d
+			id: "45919F96499A2CB3"
+			image: "kubejs:textures/quest/api_spawners.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 23.50000d
+			x: 2.8d
+			y: -16.15d
+		}
+		{
+			click_action: "none:"
+			height: 6.77015d
+			id: "4BB822DA4FFA9782"
+			image: "kubejs:textures/quest/api_cage.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.30000d
+			x: -12.7d
+			y: -16.15d
+		}
+		{
+			click_action: "none:"
+			height: 1.55000d
+			id: "4A3DED8F02E71657"
+			image: "kubejs:textures/quest/api_l_timing.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.00000d
+			x: -1.0d
+			y: -10.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.55000d
+			id: "49D3CB572202708D"
+			image: "kubejs:textures/quest/api_l_control.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 8.50000d
+			x: 15.0d
+			y: -10.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.55000d
+			id: "4FF7421697844E44"
+			image: "kubejs:textures/quest/api_l_spawn_eggs.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.65000d
+			x: -21.8d
+			y: 4.65d
+		}
+		{
+			click_action: "none:"
+			height: 1.55000d
+			id: "4B42E900DFA76793"
+			image: "kubejs:textures/quest/api_l_mob_traits.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 11.00000d
+			x: -1.0d
+			y: 7.4d
+		}
+		{
+			click_action: "none:"
+			height: 1.55000d
+			id: "4EE981BEB78EA53E"
+			image: "kubejs:textures/quest/api_l_trial_chambers.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 14.00000d
+			x: -17.0d
+			y: 12.45d
+		}
+		{
+			click_action: "none:"
+			height: 1.55000d
+			id: "4BEF5F1BDABAE798"
+			image: "kubejs:textures/quest/api_l_mastery.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 9.00000d
+			x: 15.0d
+			y: 7.4d
+		}
+		{
+			click_action: "none:"
+			height: 3.43881d
+			id: "4CB5A0B1B4905C59"
+			image: "kubejs:textures/quest/api_cage.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.20000d
+			x: -1.0d
+			y: 13.4d
+		}
+		{
+			click_action: "none:"
+			height: 3.90000d
+			id: "435F6B007A8334A3"
+			image: "#184a41"
+			order: -8
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.90000d
+			x: -21.0d
+			y: -2.0d
+		}
+		{
+			click_action: "none:"
+			height: 3.62000d
+			id: "4CB63696A03036DE"
+			image: "#76ffc2"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.62000d
+			x: -21.0d
+			y: -2.0d
+		}
+		{
+			click_action: "none:"
+			height: 3.34000d
+			id: "4B490C311C37C8F4"
+			image: "#113930"
+			order: -6
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.34000d
+			x: -21.0d
+			y: -2.0d
+		}
+		{
+			click_action: "none:"
+			height: 3.90000d
+			id: "4765C7AE544F546B"
+			image: "#673815"
+			order: -8
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.90000d
+			x: 15.0d
+			y: 12.0d
+		}
+		{
+			click_action: "none:"
+			height: 3.62000d
+			id: "4020CA2C5AB8FAF2"
+			image: "#ffda70"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.62000d
+			x: 15.0d
+			y: 12.0d
+		}
+		{
+			click_action: "none:"
+			height: 3.34000d
+			id: "47F0C5A9DBBC73CC"
+			image: "#37211a"
+			order: -6
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.34000d
+			x: 15.0d
+			y: 12.0d
+		}
+	]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "minecraft:spawner" }
+			icon_scale: 1.65d
+			id: "499EB42F8FE7FB37"
+			rewards: [{ id: "4761FEABF725553D", type: "xp", xp: 75 }]
+			shape: "gear"
+			size: 2.9d
+			tasks: [{
+				id: "42C29BD2CE0BF042"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:spawner"
+				type: "observation"
+			}]
+			x: -21.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["499EB42F8FE7FB37"]
+			icon: { id: "minecraft:spawner" }
+			icon_scale: 1.65d
+			id: "4F1AC189E77C4F3E"
+			rewards: [{ id: "4D8736E40D9C4938", type: "xp", xp: 75 }]
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [{
+				id: "4826F43222826756"
+				advancement: "apothic_spawners:root"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -15.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4F1AC189E77C4F3E"]
+			icon: { id: "minecraft:amethyst_shard" }
+			icon_scale: 1.65d
+			id: "48C260AFD3D21736"
+			rewards: [{ id: "4380A25FA461384D", type: "xp", xp: 75 }]
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "4B70DA8CFA7CD64B"
+				advancement: "apothic_spawners:modifier"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4F1AC189E77C4F3E"]
+			icon: { id: "minecraft:quartz" }
+			icon_scale: 1.55d
+			id: "452E28E6B18852BC"
+			optional: true
+			rewards: [{ id: "4027A3BC57A823DD", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4B1AAB35E681CBCF"
+				item: { count: 1, id: "minecraft:quartz" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4F1AC189E77C4F3E"]
+			icon: { id: "minecraft:lever" }
+			icon_scale: 1.55d
+			id: "4611F6C1BB2701B4"
+			optional: true
+			rewards: [{ id: "4F82A43965BAE3B7", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4C8690B07DA55451"
+				item: { count: 1, id: "minecraft:lever" }
+				type: "item"
+			}]
+			x: -19.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["48C260AFD3D21736"]
+			icon: { id: "minecraft:comparator" }
+			icon_scale: 1.65d
+			id: "4F53A265414D87C8"
+			rewards: [{ id: "4CC23CAAC37A6A9E", type: "xp", xp: 75 }]
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [{
+				id: "4205AE42F300B78F"
+				advancement: "apothic_spawners:redstone"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["48C260AFD3D21736"]
+			icon: { id: "minecraft:sugar" }
+			icon_scale: 1.55d
+			id: "4EB35B7093F6BC34"
+			optional: true
+			rewards: [{ id: "4CA41EE7315FAF6B", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.9d
+			tasks: [{
+				id: "433794211A16A917"
+				advancement: "apothic_spawners:mindelay"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: -6.2d
+		}
+		{
+			dependencies: ["48C260AFD3D21736"]
+			icon: { id: "minecraft:clock" }
+			icon_scale: 1.55d
+			id: "428AE775B26D9337"
+			optional: true
+			rewards: [{ id: "4A567B863B2574D8", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.9d
+			tasks: [{
+				id: "4DBCAFB06D48DE18"
+				advancement: "apothic_spawners:maxdelay"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: -6.8d
+		}
+		{
+			dependencies: ["4F53A265414D87C8"]
+			icon: { id: "minecraft:fermented_spider_eye" }
+			icon_scale: 1.55d
+			id: "49C027F3FF8F1BA1"
+			optional: true
+			rewards: [{ id: "463E4D500BE4DEC8", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.9d
+			tasks: [{
+				id: "4C82133532C225F9"
+				advancement: "apothic_spawners:spawncount"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: -6.8d
+		}
+		{
+			dependencies: ["48C260AFD3D21736"]
+			icon: { id: "minecraft:ghast_tear" }
+			icon_scale: 1.55d
+			id: "4287B9040E99F876"
+			optional: true
+			rewards: [{ id: "4DF46E98C8E00FFE", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.9d
+			tasks: [{
+				id: "41C08B2DF8D526FA"
+				advancement: "apothic_spawners:nearbyents"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4F53A265414D87C8"]
+			icon: { id: "minecraft:piston" }
+			icon_scale: 1.55d
+			id: "41E2C0788E56CCE5"
+			optional: true
+			rewards: [{ id: "4E5C3F0D224CF7A7", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.9d
+			tasks: [{
+				id: "4EB2EB8E550E676F"
+				advancement: "apothic_spawners:spawnrange"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -1.0d
+			y: 3.6d
+		}
+		{
+			dependencies: ["4F53A265414D87C8"]
+			icon: { id: "minecraft:prismarine_crystals" }
+			icon_scale: 1.55d
+			id: "416132A4AB965FBA"
+			optional: true
+			rewards: [{ id: "43E3D2FEF62F85FA", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.9d
+			tasks: [{
+				id: "40749DFAA597FD48"
+				count: 8L
+				item: { count: 1, id: "minecraft:prismarine_crystals" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 2.6d
+		}
+		{
+			dependencies: ["4F53A265414D87C8"]
+			icon: { id: "minecraft:chorus_fruit" }
+			icon_scale: 1.65d
+			id: "4114EFFD208531DD"
+			optional: true
+			rewards: [{ id: "45A0A84DF9D67288", type: "xp", xp: 25 }]
+			shape: "hexagon"
+			size: 2.3d
+			tasks: [{
+				id: "4A35BBBDBA79E256"
+				advancement: "apothic_spawners:noai"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4114EFFD208531DD"]
+			icon: { id: "minecraft:soul_lantern" }
+			icon_scale: 1.65d
+			id: "43A772D25D78B494"
+			optional: true
+			rewards: [{ id: "4641B8FD069BB047", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 2.1d
+			tasks: [{
+				id: "41C7DB64C05ACF47"
+				advancement: "apothic_spawners:light"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4114EFFD208531DD"]
+			icon: { id: "minecraft:conduit" }
+			icon_scale: 1.65d
+			id: "4FC087F4F04E6CF5"
+			optional: true
+			rewards: [{ id: "4B24E96769BC0A6C", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 2.1d
+			tasks: [{
+				id: "41C994E1396FF2DF"
+				advancement: "apothic_spawners:conditions"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 19.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4114EFFD208531DD"]
+			icon: { id: "minecraft:nether_star" }
+			icon_scale: 1.65d
+			id: "4EFD619FB639ABBF"
+			optional: true
+			rewards: [{ id: "4F6D2D6B8FA4180A", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 2.1d
+			tasks: [{
+				id: "4210A99525379DD0"
+				advancement: "apothic_spawners:players"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4F1AC189E77C4F3E"]
+			icon: { id: "minecraft:creeper_spawn_egg" }
+			icon_scale: 1.65d
+			id: "45CF96B8A28067F4"
+			optional: true
+			rewards: [{ id: "4E026BC8D1AB6A0E", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 2.4d
+			tasks: [{
+				id: "4FF21DBCB1EC4D21"
+				advancement: "apothic_spawners:capturing"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: -15.0d
+			y: 6.7d
+		}
+		{
+			dependencies: ["45CF96B8A28067F4"]
+			icon: { id: "minecraft:zombie_spawn_egg" }
+			icon_scale: 1.55d
+			id: "4A240AE2A2E2CE8A"
+			optional: true
+			rewards: [{ id: "4C34C2F4832DBBEC", type: "xp", xp: 25 }]
+			shape: "hexagon"
+			size: 1.62d
+			tasks: [{
+				id: "4FABBFA30D19E7B5"
+				item: { count: 1, id: "minecraft:zombie_spawn_egg" }
+				type: "item"
+			}]
+			x: -22.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["45CF96B8A28067F4"]
+			icon: { id: "minecraft:skeleton_spawn_egg" }
+			icon_scale: 1.55d
+			id: "41C42A46810ADFFC"
+			optional: true
+			rewards: [{ id: "4ADF4B4F86BA096C", type: "xp", xp: 25 }]
+			shape: "hexagon"
+			size: 1.62d
+			tasks: [{
+				id: "40D511213236EBB7"
+				item: { count: 1, id: "minecraft:skeleton_spawn_egg" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 9.35d
+		}
+		{
+			dependencies: ["45CF96B8A28067F4"]
+			icon: { id: "minecraft:spider_spawn_egg" }
+			icon_scale: 1.55d
+			id: "4DDF518BFAFE908B"
+			optional: true
+			rewards: [{ id: "4EB58AB139787B67", type: "xp", xp: 25 }]
+			shape: "hexagon"
+			size: 1.62d
+			tasks: [{
+				id: "493CDF721A869D83"
+				item: { count: 1, id: "minecraft:spider_spawn_egg" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 9.95d
+		}
+		{
+			dependencies: ["45CF96B8A28067F4"]
+			icon: { id: "minecraft:creeper_spawn_egg" }
+			icon_scale: 1.55d
+			id: "4B72D416B544262B"
+			optional: true
+			rewards: [{ id: "4074C709959819B6", type: "xp", xp: 25 }]
+			shape: "hexagon"
+			size: 1.62d
+			tasks: [{
+				id: "441FFF41F59D565F"
+				item: { count: 1, id: "minecraft:creeper_spawn_egg" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 9.35d
+		}
+		{
+			dependencies: ["45CF96B8A28067F4"]
+			icon: { id: "minecraft:blaze_spawn_egg" }
+			icon_scale: 1.55d
+			id: "41A918610AADF013"
+			optional: true
+			rewards: [{ id: "4CF7AE70E78C1D64", type: "xp", xp: 25 }]
+			shape: "hexagon"
+			size: 1.62d
+			tasks: [{
+				id: "4D0046224538675A"
+				item: { count: 1, id: "minecraft:blaze_spawn_egg" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["48C260AFD3D21736"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:campfire" }
+			icon_scale: 1.55d
+			id: "4ADA6AF349340820"
+			optional: true
+			rewards: [{ id: "4995CCCF3245B6AC", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.8d
+			tasks: [{
+				id: "44DB36CEC74F6512"
+				item: { count: 1, id: "minecraft:campfire" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 9.9d
+		}
+		{
+			dependencies: ["48C260AFD3D21736"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:white_wool" }
+			icon_scale: 1.55d
+			id: "4DB0ED47824B907F"
+			optional: true
+			rewards: [{ id: "42DF610CB805F714", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.8d
+			tasks: [{
+				id: "4390323267D8E8A1"
+				item: { count: 1, id: "minecraft:white_wool" }
+				type: "item"
+			}]
+			x: 2.3286978070330373d
+			y: 12.318440519687684d
+		}
+		{
+			dependencies: ["48C260AFD3D21736"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:echo_shard" }
+			icon_scale: 1.55d
+			id: "46DA17AA12184E02"
+			optional: true
+			rewards: [{ id: "416DF67C614F27FB", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.8d
+			tasks: [{
+				id: "42C21525F356DC18"
+				count: 3L
+				item: { count: 1, id: "minecraft:echo_shard" }
+				type: "item"
+			}]
+			x: 1.0572483830236563d
+			y: 16.231559480312317d
+		}
+		{
+			dependencies: ["48C260AFD3D21736"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:pointed_dripstone" }
+			icon_scale: 1.55d
+			id: "433D2868F557D9F3"
+			optional: true
+			rewards: [{ id: "4928B9ECBB6A1030", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.8d
+			tasks: [{
+				id: "44E58300B8080CBA"
+				count: 16L
+				item: { count: 1, id: "minecraft:pointed_dripstone" }
+				type: "item"
+			}]
+			x: -3.0572483830236554d
+			y: 16.231559480312317d
+		}
+		{
+			dependencies: ["48C260AFD3D21736"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:turtle_egg" }
+			icon_scale: 1.55d
+			id: "4F755876DD2F66F3"
+			optional: true
+			rewards: [{ id: "48A0697B71B3ADB7", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.8d
+			tasks: [{
+				id: "430836970B8B6B44"
+				item: { count: 1, id: "minecraft:turtle_egg" }
+				type: "item"
+			}]
+			x: -4.328697807033038d
+			y: 12.318440519687686d
+		}
+		{
+			icon: { id: "minecraft:trial_spawner" }
+			icon_scale: 1.65d
+			id: "44E64EC3CFCFB8B1"
+			optional: true
+			rewards: [{ id: "4D8D16EF28803F6B", type: "xp", xp: 25 }]
+			shape: "gear"
+			size: 2.3d
+			tasks: [{
+				id: "45527CA26ECED64F"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:trial_spawner"
+				type: "observation"
+			}]
+			x: -21.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["44E64EC3CFCFB8B1"]
+			icon: { id: "minecraft:trial_key" }
+			icon_scale: 1.55d
+			id: "4A0C5F66739B8588"
+			optional: true
+			rewards: [{ id: "40DC32E6AD2FA5BA", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.9d
+			tasks: [{
+				id: "47DD0CBBC18926CB"
+				item: { count: 1, id: "minecraft:trial_key" }
+				type: "item"
+			}]
+			x: -16.8d
+			y: 15.0d
+		}
+		{
+			dependencies: ["4A0C5F66739B8588"]
+			icon: { id: "minecraft:vault" }
+			icon_scale: 1.55d
+			id: "4116C188EE8576F7"
+			optional: true
+			rewards: [{ id: "4942979E65995600", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.9d
+			tasks: [{
+				id: "4D0AD61E156F8ADA"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:vault"
+				type: "observation"
+			}]
+			x: -12.6d
+			y: 15.0d
+		}
+		{
+			dependencies: ["44E64EC3CFCFB8B1"]
+			icon: { id: "minecraft:ominous_trial_key" }
+			icon_scale: 1.55d
+			id: "4167E10B960E3BC2"
+			optional: true
+			rewards: [{ id: "4941F45364E1DA49", type: "xp", xp: 25 }]
+			shape: "circle"
+			size: 1.9d
+			tasks: [{
+				id: "42FEAEEBA2C37506"
+				item: { count: 1, id: "minecraft:ominous_trial_key" }
+				type: "item"
+			}]
+			x: -16.8d
+			y: 18.4d
+		}
+		{
+			dependencies: ["4114EFFD208531DD"]
+			hide_dependency_lines: true
+			icon: { id: "minecraft:nether_star" }
+			icon_scale: 1.65d
+			id: "46452797953C2C62"
+			optional: true
+			rewards: [{ id: "48E9C88418D7B9CF", type: "xp", xp: 25 }]
+			shape: "octagon"
+			size: 3.1d
+			tasks: [{
+				id: "486E07C49BF177DF"
+				advancement: "apothic_spawners:ultimate_spawner"
+				criterion: ""
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: 12.0d
+		}
+	]
+}

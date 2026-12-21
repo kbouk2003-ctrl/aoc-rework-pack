@@ -190,15 +190,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6B9875137A85C723"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.07773d
-			x: -7.75d
-			y: -9.0d
+			width: 3.75773d
+			x: -7.75000d
+			y: -9.00000d
 		}
 		{
 			click_action: "none:"
@@ -209,20 +209,44 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.07773d
-			x: -7.75d
-			y: -9.0d
+			x: -7.75000d
+			y: -9.00000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 4.25000d
+			id: "7F1832C583989ED6"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.25000d
+			x: -12.00387d
+			y: -9.00000d
+		}
+		{
+			click_action: "none:"
+			height: 3.40000d
+			id: "7E1832C583989ED6"
+			image: "kubejs:textures/quest/oathpass/diamond_spell_book.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.40000d
+			x: -12.00387d
+			y: -8.89375d
+		}
+		{
+			click_action: "none:"
+			height: 6.77600d
 			id: "6B3DBFF387BE46AB"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.87169d
-			x: 8.39d
-			y: -9.0d
+			width: 5.55169d
+			x: 8.66000d
+			y: -9.00000d
 		}
 		{
 			click_action: "none:"
@@ -233,20 +257,44 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.87169d
-			x: 8.39d
-			y: -9.0d
+			x: 8.66000d
+			y: -9.00000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 4.25000d
+			id: "7F55E3CB1DF5B3FF"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.25000d
+			x: 13.81085d
+			y: -9.00000d
+		}
+		{
+			click_action: "none:"
+			height: 4.18462d
+			id: "7E55E3CB1DF5B3FF"
+			image: "kubejs:textures/quest/oathpass/enchanted_ward_amulet.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.18462d
+			x: 13.54931d
+			y: -8.86923d
+		}
+		{
+			click_action: "none:"
+			height: 6.77600d
 			id: "6B50F57E1A1BA118"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.21997d
-			x: -7.0d
-			y: 15.0d
+			width: 3.89997d
+			x: -7.27000d
+			y: 15.00000d
 		}
 		{
 			click_action: "none:"
@@ -257,20 +305,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.21997d
-			x: -7.0d
-			y: 15.0d
+			x: -7.27000d
+			y: 15.00000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6B5C771C519C5A6D"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.97387d
-			x: 8.0d
-			y: 15.0d
+			width: 4.65387d
+			x: 8.27000d
+			y: 15.00000d
 		}
 		{
 			click_action: "none:"
@@ -281,20 +329,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.97387d
-			x: 8.0d
-			y: 15.0d
+			x: 8.27000d
+			y: 15.00000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6B9561CE2B61EC3C"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.1546d
-			x: 17.5d
-			y: -1.0d
+			width: 4.83460d
+			x: 17.77000d
+			y: -1.00000d
 		}
 		{
 			click_action: "none:"
@@ -305,8 +353,32 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.1546d
-			x: 17.5d
-			y: -1.0d
+			x: 17.77000d
+			y: -1.00000d
+		}
+		{
+			click_action: "none:"
+			height: 4.25000d
+			id: "7F93752D732E22AA"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.25000d
+			x: 22.56230d
+			y: -1.00000d
+		}
+		{
+			click_action: "none:"
+			height: 3.40000d
+			id: "7E93752D732E22AA"
+			image: "kubejs:textures/quest/oathpass/pendant_of_harmony.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.40000d
+			x: 22.56230d
+			y: -1.00000d
 		}
 	]
 	order_index: 3

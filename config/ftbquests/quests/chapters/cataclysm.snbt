@@ -250,15 +250,15 @@
 		}
 		{
 			click_action: "none:"
-			height: 4.655d
+			height: 5.05500d
 			id: "6BE1A11469264C24"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 2.6076d
-			x: -6.68d
-			y: -12.0d
+			width: 3.00760d
+			x: -5.24000d
+			y: -11.91000d
 		}
 		{
 			click_action: "none:"
@@ -269,20 +269,44 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 2.6076d
-			x: -6.68d
-			y: -12.0d
+			x: -5.24000d
+			y: -11.91000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 4.00000d
+			id: "7FE87989DC3B1E9F"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.00000d
+			x: -8.99380d
+			y: -12.41000d
+		}
+		{
+			click_action: "none:"
+			height: 3.20000d
+			id: "7EE87989DC3B1E9F"
+			image: "kubejs:textures/quest/oathpass/desert_spell_book.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.20000d
+			x: -8.99380d
+			y: -12.41000d
+		}
+		{
+			click_action: "none:"
+			height: 6.77600d
 			id: "6BE0653DD76575AD"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.60426d
-			x: -19.5d
-			y: -8.0d
+			width: 5.28426d
+			x: -19.68000d
+			y: -8.00000d
 		}
 		{
 			click_action: "none:"
@@ -293,20 +317,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.60426d
-			x: -19.5d
-			y: -8.0d
+			x: -19.68000d
+			y: -8.00000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6BD2B2CB1D47B139"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 4.09341d
-			x: 19.0d
-			y: 6.0d
+			width: 4.77341d
+			x: 19.09000d
+			y: 6.09000d
 		}
 		{
 			click_action: "none:"
@@ -317,20 +341,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 4.09341d
-			x: 19.0d
-			y: 6.0d
+			x: 19.09000d
+			y: 6.09000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6B402509D193977D"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.73819d
-			x: 10.0d
-			y: 10.0d
+			width: 4.41819d
+			x: 10.00000d
+			y: 10.00000d
 		}
 		{
 			click_action: "none:"
@@ -341,20 +365,44 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.73819d
-			x: 10.0d
-			y: 10.0d
+			x: 10.00000d
+			y: 10.00000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 4.00000d
+			id: "7F10725FBD162CF3"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.00000d
+			x: 14.45909d
+			y: 10.00000d
+		}
+		{
+			click_action: "none:"
+			height: 3.20000d
+			id: "7E10725FBD162CF3"
+			image: "kubejs:textures/quest/oathpass/abyss_spell_book.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.20000d
+			x: 14.45909d
+			y: 10.00000d
+		}
+		{
+			click_action: "none:"
+			height: 6.77600d
 			id: "6B346C6E64BC92F5"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.83329d
-			x: -12.0d
-			y: 0.18d
+			width: 4.51329d
+			x: -12.63000d
+			y: -0.09000d
 		}
 		{
 			click_action: "none:"
@@ -365,20 +413,20 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.83329d
-			x: -12.0d
-			y: 0.18d
+			x: -12.63000d
+			y: -0.09000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.77600d
 			id: "6B3BBFDAF81EABA8"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.42378d
-			x: -2.5d
-			y: 3.82d
+			width: 4.10378d
+			x: -2.77000d
+			y: 5.08000d
 		}
 		{
 			click_action: "none:"
@@ -389,11 +437,35 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.42378d
-			x: -2.5d
-			y: 3.82d
+			x: -2.77000d
+			y: 5.08000d
+		}
+		{
+			click_action: "none:"
+			height: 4.25000d
+			id: "7FE6A8CD1B646F92"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.25000d
+			x: -7.19689d
+			y: 7.08000d
+		}
+		{
+			click_action: "none:"
+			height: 3.40000d
+			id: "7EE6A8CD1B646F92"
+			image: "kubejs:textures/quest/oathpass/ignis_spell_book.png"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.40000d
+			x: -7.19689d
+			y: 7.08000d
 		}
 	]
-	order_index: 5
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{

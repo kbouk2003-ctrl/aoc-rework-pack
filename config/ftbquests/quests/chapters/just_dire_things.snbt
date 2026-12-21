@@ -142,27 +142,39 @@
 		}
 		{
 			click_action: "none:"
-			height: 2.107d
+			height: 4.77000d
+			id: "7DB45BAF50D4847D"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.77000d
+			x: -5.83150d
+			y: 14.31550d
+		}
+		{
+			click_action: "none:"
+			height: 3.86370d
 			id: "6AB45BAF50D4847D"
 			image: "kubejs:textures/quest/armor/weapon_ferricore_sword.png"
 			order: -3
 			position_locked: 1b
 			rotation: 0.0d
-			width: 2.107d
-			x: -8.90313d
-			y: 9.016d
+			width: 3.86370d
+			x: -5.83150d
+			y: 14.31550d
 		}
 		{
 			click_action: "none:"
-			height: 5.461d
+			height: 6.14100d
 			id: "6B79B4225075EF25"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.27186d
-			x: -6.0115d
-			y: 8.5d
+			width: 3.95186d
+			x: -5.83150d
+			y: 8.68000d
 		}
 		{
 			click_action: "none:"
@@ -173,32 +185,44 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.27186d
-			x: -6.0115d
-			y: 8.5d
+			x: -5.83150d
+			y: 8.68000d
 		}
 		{
 			click_action: "none:"
-			height: 2.352d
+			height: 4.77000d
+			id: "7D5E6C5302977E51"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.77000d
+			x: 9.86776d
+			y: 4.59000d
+		}
+		{
+			click_action: "none:"
+			height: 3.86370d
 			id: "6A5E6C5302977E51"
 			image: "kubejs:textures/quest/armor/weapon_blazegold_sword.png"
 			order: -3
 			position_locked: 1b
 			rotation: 0.0d
-			width: 2.352d
-			x: 8.54664d
-			y: 5.076d
+			width: 3.86370d
+			x: 9.86776d
+			y: 4.59000d
 		}
 		{
 			click_action: "none:"
-			height: 5.88d
+			height: 6.38000d
 			id: "6B5EED69EBFD23DC"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.50752d
-			x: 5.389d
-			y: 4.5d
+			width: 4.00752d
+			x: 5.29900d
+			y: 4.59000d
 		}
 		{
 			click_action: "none:"
@@ -209,32 +233,44 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.50752d
-			x: 5.389d
-			y: 4.5d
+			x: 5.29900d
+			y: 4.59000d
 		}
 		{
 			click_action: "none:"
-			height: 2.352d
+			height: 4.77000d
+			id: "7D2C827B780F50EA"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.77000d
+			x: 17.37311d
+			y: -5.64000d
+		}
+		{
+			click_action: "none:"
+			height: 3.86370d
 			id: "6A2C827B780F50EA"
 			image: "kubejs:textures/quest/armor/weapon_celestigem_sword.png"
 			order: -3
 			position_locked: 1b
 			rotation: 0.0d
-			width: 2.352d
-			x: 16.05101d
-			y: -3.924d
+			width: 3.86370d
+			x: 17.37311d
+			y: -5.64000d
 		}
 		{
 			click_action: "none:"
-			height: 5.88d
+			height: 6.56000d
 			id: "6B822497071A57CB"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.51822d
-			x: 12.889d
-			y: -4.5d
+			width: 4.19822d
+			x: 12.70900d
+			y: -4.68000d
 		}
 		{
 			click_action: "none:"
@@ -245,32 +281,44 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.51822d
-			x: 12.889d
-			y: -4.5d
+			x: 12.70900d
+			y: -4.68000d
 		}
 		{
 			click_action: "none:"
-			height: 2.352d
+			height: 4.77000d
+			id: "7DA47BC8AE1D159E"
+			image: "kubejs:textures/quest/armor/dusk_plate.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.77000d
+			x: 26.30000d
+			y: 0.00000d
+		}
+		{
+			click_action: "none:"
+			height: 3.86370d
 			id: "6AA47BC8AE1D159E"
 			image: "kubejs:textures/quest/armor/weapon_eclipsealloy_sword.png"
 			order: -3
 			position_locked: 1b
 			rotation: 0.0d
-			width: 2.352d
-			x: 23.54491d
-			y: 0.576d
+			width: 3.86370d
+			x: 26.30000d
+			y: 0.00000d
 		}
 		{
 			click_action: "none:"
-			height: 6.096d
+			height: 6.29600d
 			id: "6B0E9EB8478C6317"
 			image: "kubejs:textures/quest/armor/dusk_plate.png"
 			order: -4
 			position_locked: 1b
 			rotation: 0.0d
-			width: 3.63198d
-			x: 20.389d
-			y: 0.0d
+			width: 3.83198d
+			x: 21.80000d
+			y: 0.00000d
 		}
 		{
 			click_action: "none:"
@@ -281,8 +329,104 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 3.63198d
-			x: 20.389d
+			x: 21.80000d
+			y: 0.00000d
+		}
+		{
+			click_action: "none:"
+			height: 3.77836d
+			id: "5BEBD619A30EBB0D"
+			image: "kubejs:textures/quest/at4_goo1.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.05000d
+			x: -15.0d
 			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 3.77836d
+			id: "569057262AD710B2"
+			image: "kubejs:textures/quest/at4_goo2.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.05000d
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 3.77836d
+			id: "519DB0C99C8ED75D"
+			image: "kubejs:textures/quest/at4_goo3.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.05000d
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 3.77836d
+			id: "524665FF701ED9CA"
+			image: "kubejs:textures/quest/at4_goo4.png"
+			order: -7
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.05000d
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.45000d
+			id: "5179755BABCEA8E1"
+			image: "kubejs:textures/quest/at4_legend_automation.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 11.00000d
+			x: -24.0d
+			y: -15.7d
+		}
+		{
+			click_action: "none:"
+			height: 1.45000d
+			id: "588A90FF22FE9A90"
+			image: "kubejs:textures/quest/at4_legend_equipment.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.00000d
+			x: 26.0d
+			y: -15.7d
+		}
+		{
+			click_action: "none:"
+			height: 1.45000d
+			id: "5373B3F2AF7A7B10"
+			image: "kubejs:textures/quest/at4_legend_upgrades.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 9.00000d
+			x: -25.0d
+			y: 3.8d
+		}
+		{
+			click_action: "none:"
+			height: 1.45000d
+			id: "585F6DBF15E58E9B"
+			image: "kubejs:textures/quest/at4_legend_fluid_works.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.00000d
+			x: 26.0d
+			y: 5.1d
 		}
 	]
 	order_index: 7
@@ -1219,6 +1363,813 @@
 			}]
 			x: 18.69712d
 			y: -16.25d
+		}
+		{
+			dependencies: ["386FBBEA3CEB93BC"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:sensort2" }
+			icon_scale: 1.6d
+			id: "583E6EC76514BBA5"
+			optional: true
+			rewards: [{ id: "54C2D7D7F1D99908", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "55D696496178B7B6"
+				item: { count: 1, id: "justdirethings:sensort2" }
+				type: "item"
+			}]
+			x: -24.0d
+			y: -13.600000000000001d
+		}
+		{
+			dependencies: ["386FBBEA3CEB93BC"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:blockbreakert2" }
+			icon_scale: 1.6d
+			id: "5EB2D25F36AE5D10"
+			optional: true
+			rewards: [{ id: "56E7F8B124D2A613", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "5C7BD6648DDC0966"
+				item: { count: 1, id: "justdirethings:blockbreakert2" }
+				type: "item"
+			}]
+			x: -26.1d
+			y: -11.5d
+		}
+		{
+			dependencies: ["386FBBEA3CEB93BC"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:blockplacert2" }
+			icon_scale: 1.6d
+			id: "59AAC15C83CD7441"
+			optional: true
+			rewards: [{ id: "588C624881F2D522", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "56657ECA577DBDAE"
+				item: { count: 1, id: "justdirethings:blockplacert2" }
+				type: "item"
+			}]
+			x: -21.9d
+			y: -11.5d
+		}
+		{
+			dependencies: ["386FBBEA3CEB93BC"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:clickert2" }
+			icon_scale: 1.6d
+			id: "5F9CF082265D0600"
+			optional: true
+			rewards: [{ id: "528014A50BAF4B85", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "55D48CD56F686405"
+				item: { count: 1, id: "justdirethings:clickert2" }
+				type: "item"
+			}]
+			x: -28.2d
+			y: -9.4d
+		}
+		{
+			dependencies: ["386FBBEA3CEB93BC"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:blockswappert2" }
+			icon_scale: 1.6d
+			id: "5B6F26F4A2C24918"
+			optional: true
+			rewards: [{ id: "5443992DBCF9AA6B", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "5C298BD4E01F45F2"
+				item: { count: 1, id: "justdirethings:blockswappert2" }
+				type: "item"
+			}]
+			x: -19.8d
+			y: -9.4d
+		}
+		{
+			dependencies: ["386FBBEA3CEB93BC"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:droppert2" }
+			icon_scale: 1.6d
+			id: "547AFBE5C1A59C3A"
+			optional: true
+			rewards: [{ id: "54A1B19E3DD46C5D", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "52D2696B371D27AE"
+				item: { count: 1, id: "justdirethings:droppert2" }
+				type: "item"
+			}]
+			x: -26.1d
+			y: -7.300000000000001d
+		}
+		{
+			dependencies: ["386FBBEA3CEB93BC"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:fluidcollectort2" }
+			icon_scale: 1.6d
+			id: "5C4DF68158AACA35"
+			optional: true
+			rewards: [{ id: "5F925EFAA016A8C7", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "5FC0A5FD66459F1D"
+				item: { count: 1, id: "justdirethings:fluidcollectort2" }
+				type: "item"
+			}]
+			x: -21.9d
+			y: -7.300000000000001d
+		}
+		{
+			dependencies: ["386FBBEA3CEB93BC"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:fluidplacert2" }
+			icon_scale: 1.6d
+			id: "5FFDEC33C99125E6"
+			optional: true
+			rewards: [{ id: "5130C62CD644BE79", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "53DF69F40E14BB22"
+				item: { count: 1, id: "justdirethings:fluidplacert2" }
+				type: "item"
+			}]
+			x: -24.0d
+			y: -5.2d
+		}
+		{
+			dependencies: ["477B789D93A10796"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:ferricore_helmet" }
+			icon_scale: 1.6d
+			id: "5C690641E6CDDDB1"
+			optional: true
+			rewards: [{ id: "5326FAA78E7846CE", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "53BAB471F898CEAB"
+				item: { count: 1, id: "justdirethings:ferricore_helmet" }
+				type: "item"
+			}]
+			x: 22.9d
+			y: -13.879999999999999d
+		}
+		{
+			dependencies: ["477B789D93A10796"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:ferricore_pickaxe" }
+			icon_scale: 1.6d
+			id: "551F6C8318D20A24"
+			optional: true
+			rewards: [{ id: "51972AE015C0BFCD", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "5E53FD475E90A380"
+				item: { count: 1, id: "justdirethings:ferricore_pickaxe" }
+				type: "item"
+			}]
+			x: 20.9d
+			y: -12.0d
+		}
+		{
+			dependencies: ["477B789D93A10796"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:ferricore_chestplate" }
+			icon_scale: 1.6d
+			id: "51CD64E3C397C285"
+			optional: true
+			rewards: [{ id: "5A3F0D717418DE2A", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "5AF3ED92908E8BCE"
+				item: { count: 1, id: "justdirethings:ferricore_chestplate" }
+				type: "item"
+			}]
+			x: 22.9d
+			y: -12.0d
+		}
+		{
+			dependencies: ["477B789D93A10796"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:bow_ferricore" }
+			icon_scale: 1.6d
+			id: "50EC27BFECEC6BBB"
+			optional: true
+			rewards: [{ id: "56EA3A6CD697B21E", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "58E4AFD90827E9CF"
+				item: { count: 1, id: "justdirethings:bow_ferricore" }
+				type: "item"
+			}]
+			x: 24.9d
+			y: -12.0d
+		}
+		{
+			dependencies: ["477B789D93A10796"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:ferricore_boots" }
+			icon_scale: 1.6d
+			id: "5D3A83A2CEA55A43"
+			optional: true
+			rewards: [{ id: "53F103B79A1B1A09", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "5060CA1289ED324A"
+				item: { count: 1, id: "justdirethings:ferricore_boots" }
+				type: "item"
+			}]
+			x: 22.9d
+			y: -10.120000000000001d
+		}
+		{
+			dependencies: ["229455039B45885C"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:blazegold_helmet" }
+			icon_scale: 1.6d
+			id: "575409116B1D09B4"
+			optional: true
+			rewards: [{ id: "5F1BE8432E66CEFA", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "586DCCBD6C4A3E0E"
+				item: { count: 1, id: "justdirethings:blazegold_helmet" }
+				type: "item"
+			}]
+			x: 29.099999999999998d
+			y: -13.879999999999999d
+		}
+		{
+			dependencies: ["229455039B45885C"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:blazegold_pickaxe" }
+			icon_scale: 1.6d
+			id: "5486C4A96E175B26"
+			optional: true
+			rewards: [{ id: "59D22658C862AA7D", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "5A9CA4E6967629FB"
+				item: { count: 1, id: "justdirethings:blazegold_pickaxe" }
+				type: "item"
+			}]
+			x: 27.099999999999998d
+			y: -12.0d
+		}
+		{
+			dependencies: ["229455039B45885C"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:blazegold_chestplate" }
+			icon_scale: 1.6d
+			id: "5404198181868EBA"
+			optional: true
+			rewards: [{ id: "5CCA72892CE09B58", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "5887453090EDB56B"
+				item: { count: 1, id: "justdirethings:blazegold_chestplate" }
+				type: "item"
+			}]
+			x: 29.099999999999998d
+			y: -12.0d
+		}
+		{
+			dependencies: ["229455039B45885C"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:bow_blazegold" }
+			icon_scale: 1.6d
+			id: "5E048F1895BF3206"
+			optional: true
+			rewards: [{ id: "5F9F618B5696FCCB", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "50B20D425FF126E1"
+				item: { count: 1, id: "justdirethings:bow_blazegold" }
+				type: "item"
+			}]
+			x: 31.099999999999998d
+			y: -12.0d
+		}
+		{
+			dependencies: ["229455039B45885C"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:blazegold_boots" }
+			icon_scale: 1.6d
+			id: "53062303F4AD0490"
+			optional: true
+			rewards: [{ id: "5F5DAED8A2AC9CBC", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "5FD8B8B1C2625ACB"
+				item: { count: 1, id: "justdirethings:blazegold_boots" }
+				type: "item"
+			}]
+			x: 29.099999999999998d
+			y: -10.120000000000001d
+		}
+		{
+			dependencies: ["46D4C5594182D07D"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:celestigem_helmet" }
+			icon_scale: 1.6d
+			id: "514C0B82C41C1B7F"
+			optional: true
+			rewards: [{ id: "5FED7BA21CD37D47", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "5FAE8EC509B81CD4"
+				item: { count: 1, id: "justdirethings:celestigem_helmet" }
+				type: "item"
+			}]
+			x: 22.9d
+			y: -8.48d
+		}
+		{
+			dependencies: ["46D4C5594182D07D"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:celestigem_pickaxe" }
+			icon_scale: 1.6d
+			id: "58ACF2F14E8F57A9"
+			optional: true
+			rewards: [{ id: "54679C5A2CD7F7FB", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "59B4D57000F97E04"
+				item: { count: 1, id: "justdirethings:celestigem_pickaxe" }
+				type: "item"
+			}]
+			x: 20.9d
+			y: -6.6d
+		}
+		{
+			dependencies: ["46D4C5594182D07D"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:celestigem_chestplate" }
+			icon_scale: 1.6d
+			id: "54BCF07F5B014FB5"
+			optional: true
+			rewards: [{ id: "54E8D1F7B6F975ED", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "5706C19D578A1317"
+				item: { count: 1, id: "justdirethings:celestigem_chestplate" }
+				type: "item"
+			}]
+			x: 22.9d
+			y: -6.6d
+		}
+		{
+			dependencies: ["46D4C5594182D07D"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:bow_celestigem" }
+			icon_scale: 1.6d
+			id: "5237995546BFAE95"
+			optional: true
+			rewards: [{ id: "5D15B2A7AC05F4CB", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "5083B01658B85F2C"
+				item: { count: 1, id: "justdirethings:bow_celestigem" }
+				type: "item"
+			}]
+			x: 24.9d
+			y: -6.6d
+		}
+		{
+			dependencies: ["46D4C5594182D07D"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:celestigem_boots" }
+			icon_scale: 1.6d
+			id: "57EF278ECC7261E0"
+			optional: true
+			rewards: [{ id: "54F57F31D493DCE1", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "54A840E2D384AF67"
+				item: { count: 1, id: "justdirethings:celestigem_boots" }
+				type: "item"
+			}]
+			x: 22.9d
+			y: -4.72d
+		}
+		{
+			dependencies: ["477C6BED8D7CA850"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:eclipsealloy_helmet" }
+			icon_scale: 1.6d
+			id: "5538660EA49379A2"
+			optional: true
+			rewards: [{ id: "5C4BE0912EA55AC3", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "59A9EE166EB1A325"
+				item: { count: 1, id: "justdirethings:eclipsealloy_helmet" }
+				type: "item"
+			}]
+			x: 29.099999999999998d
+			y: -8.48d
+		}
+		{
+			dependencies: ["477C6BED8D7CA850"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:eclipsealloy_pickaxe" }
+			icon_scale: 1.6d
+			id: "5B1D00EAF4D49433"
+			optional: true
+			rewards: [{ id: "5A48EA6D140DC1DC", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "516445F4623969BD"
+				item: { count: 1, id: "justdirethings:eclipsealloy_pickaxe" }
+				type: "item"
+			}]
+			x: 27.099999999999998d
+			y: -6.6d
+		}
+		{
+			dependencies: ["477C6BED8D7CA850"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:eclipsealloy_chestplate" }
+			icon_scale: 1.6d
+			id: "50CE13488ACD3B88"
+			optional: true
+			rewards: [{ id: "5076C60B1C5E6588", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "594D844BD21BD45D"
+				item: { count: 1, id: "justdirethings:eclipsealloy_chestplate" }
+				type: "item"
+			}]
+			x: 29.099999999999998d
+			y: -6.6d
+		}
+		{
+			dependencies: ["477C6BED8D7CA850"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:bow_eclipsealloy" }
+			icon_scale: 1.6d
+			id: "5E41739CBA576A0C"
+			optional: true
+			rewards: [{ id: "56BB27FEB6F9D7CB", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "5DB5C9268E5C981F"
+				item: { count: 1, id: "justdirethings:bow_eclipsealloy" }
+				type: "item"
+			}]
+			x: 31.099999999999998d
+			y: -6.6d
+		}
+		{
+			dependencies: ["477C6BED8D7CA850"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:eclipsealloy_boots" }
+			icon_scale: 1.6d
+			id: "5A6911A742F7F095"
+			optional: true
+			rewards: [{ id: "503EB2F10B81207D", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.33d
+			tasks: [{
+				id: "5EC7B5F015ADFBE9"
+				item: { count: 1, id: "justdirethings:eclipsealloy_boots" }
+				type: "item"
+			}]
+			x: 29.099999999999998d
+			y: -4.72d
+		}
+		{
+			dependencies: ["477B789D93A10796"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:upgrade_oreminer" }
+			icon_scale: 1.6d
+			id: "5B8FA9510FD39DA5"
+			optional: true
+			rewards: [{ id: "51F18D96862967CE", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "59FC4BDC58097E16"
+				item: { count: 1, id: "justdirethings:upgrade_oreminer" }
+				type: "item"
+			}]
+			x: -25.8d
+			y: 6.6d
+		}
+		{
+			dependencies: ["477B789D93A10796"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:upgrade_treefeller" }
+			icon_scale: 1.6d
+			id: "56E67D574A22CEF4"
+			optional: true
+			rewards: [{ id: "5A3ADB1156C333FE", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "5CF896477F325C2B"
+				item: { count: 1, id: "justdirethings:upgrade_treefeller" }
+				type: "item"
+			}]
+			x: -27.025000000000002d
+			y: 8.899999999999999d
+		}
+		{
+			dependencies: ["477B789D93A10796"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:upgrade_runspeed" }
+			icon_scale: 1.6d
+			id: "54839EB29D570954"
+			optional: true
+			rewards: [{ id: "53161B81C3627CA7", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "501536A20A9A3567"
+				item: { count: 1, id: "justdirethings:upgrade_runspeed" }
+				type: "item"
+			}]
+			x: -24.575d
+			y: 8.899999999999999d
+		}
+		{
+			dependencies: ["229455039B45885C"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:upgrade_hammer" }
+			icon_scale: 1.6d
+			id: "509B509F596CCBAF"
+			optional: true
+			rewards: [{ id: "56A262A5809071BE", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "5ED4CFA27C829526"
+				item: { count: 1, id: "justdirethings:upgrade_hammer" }
+				type: "item"
+			}]
+			x: -28.25d
+			y: 11.2d
+		}
+		{
+			dependencies: ["46D4C5594182D07D"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:upgrade_homing" }
+			icon_scale: 1.6d
+			id: "5169BFABDC137B53"
+			optional: true
+			rewards: [{ id: "5EB41E0573A10145", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "504FC0665C86130F"
+				item: { count: 1, id: "justdirethings:upgrade_homing" }
+				type: "item"
+			}]
+			x: -25.8d
+			y: 11.2d
+		}
+		{
+			dependencies: ["46D4C5594182D07D"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:upgrade_elytra" }
+			icon_scale: 1.6d
+			id: "551D1BAD8E7B0D8D"
+			optional: true
+			rewards: [{ id: "5C23FD82CF038064", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "5899CE91DFB1D116"
+				item: { count: 1, id: "justdirethings:upgrade_elytra" }
+				type: "item"
+			}]
+			x: -23.35d
+			y: 11.2d
+		}
+		{
+			dependencies: ["46D4C5594182D07D"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:upgrade_dropteleport" }
+			icon_scale: 1.6d
+			id: "51A5F3B2BF9C3D07"
+			optional: true
+			rewards: [{ id: "54E7C24E3E1AB7E1", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "51786A65C4AC808D"
+				item: { count: 1, id: "justdirethings:upgrade_dropteleport" }
+				type: "item"
+			}]
+			x: -29.475d
+			y: 13.5d
+		}
+		{
+			dependencies: ["477C6BED8D7CA850"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:upgrade_orexray" }
+			icon_scale: 1.6d
+			id: "51FCEE415DE9C673"
+			optional: true
+			rewards: [{ id: "59C8AA16A799F0C8", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "55FE6D7A85666F6A"
+				item: { count: 1, id: "justdirethings:upgrade_orexray" }
+				type: "item"
+			}]
+			x: -27.025000000000002d
+			y: 13.5d
+		}
+		{
+			dependencies: ["477C6BED8D7CA850"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:upgrade_flight" }
+			icon_scale: 1.6d
+			id: "5EFF150BFC24A903"
+			optional: true
+			rewards: [{ id: "59F59AFEC624ADCA", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "54B629D4BFEBF188"
+				item: { count: 1, id: "justdirethings:upgrade_flight" }
+				type: "item"
+			}]
+			x: -24.575d
+			y: 13.5d
+		}
+		{
+			dependencies: ["477C6BED8D7CA850"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:upgrade_phase" }
+			icon_scale: 1.6d
+			id: "5FCC872CD8E6A018"
+			optional: true
+			rewards: [{ id: "5D0398D50CA4326F", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "5B335C1D6FA1A608"
+				item: { count: 1, id: "justdirethings:upgrade_phase" }
+				type: "item"
+			}]
+			x: -22.125d
+			y: 13.5d
+		}
+		{
+			dependencies: ["229455039B45885C"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:unrefined_t2_fluid_bucket" }
+			icon_scale: 1.35d
+			id: "599283E5F79F1CD5"
+			optional: true
+			rewards: [{ id: "5F8A51AD0055BC7D", type: "xp", xp: 30 }]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "5E8C906C0C1D581F"
+				item: { count: 1, id: "justdirethings:unrefined_t2_fluid_bucket" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["599283E5F79F1CD5"]
+			icon: { id: "justdirethings:refined_t2_fluid_bucket" }
+			icon_scale: 1.35d
+			id: "591EEAEA042B5A88"
+			optional: true
+			rewards: [{ id: "5F69B4F97B61E653", type: "xp", xp: 30 }]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "5ED20DFA5F4D41C8"
+				item: { count: 1, id: "justdirethings:refined_t2_fluid_bucket" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["46D4C5594182D07D"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:unrefined_t3_fluid_bucket" }
+			icon_scale: 1.35d
+			id: "564E57187CC9B755"
+			optional: true
+			rewards: [{ id: "574CE486A4000110", type: "xp", xp: 30 }]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "5D5FD43478226C9D"
+				item: { count: 1, id: "justdirethings:unrefined_t3_fluid_bucket" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["564E57187CC9B755"]
+			icon: { id: "justdirethings:refined_t3_fluid_bucket" }
+			icon_scale: 1.35d
+			id: "54A5FFA700AAA074"
+			optional: true
+			rewards: [{ id: "5C0A476C493AD5FF", type: "xp", xp: 30 }]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "537FB620D05C5D74"
+				item: { count: 1, id: "justdirethings:refined_t3_fluid_bucket" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["477C6BED8D7CA850"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:unrefined_t4_fluid_bucket" }
+			icon_scale: 1.35d
+			id: "595DAECCFC68A5B5"
+			optional: true
+			rewards: [{ id: "59C588A4939958EF", type: "xp", xp: 30 }]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "5EAE820D92BA6F16"
+				item: { count: 1, id: "justdirethings:unrefined_t4_fluid_bucket" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["595DAECCFC68A5B5"]
+			icon: { id: "justdirethings:refined_t4_fluid_bucket" }
+			icon_scale: 1.35d
+			id: "578A1AF4102E3806"
+			optional: true
+			rewards: [{ id: "569E5BE8CA198755", type: "xp", xp: 30 }]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "5471DB9325F6FFA4"
+				item: { count: 1, id: "justdirethings:refined_t4_fluid_bucket" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["3198C9E871CC9300"]
+			hide_dependency_lines: true
+			icon: { id: "justdirethings:time_fluid_bucket" }
+			icon_scale: 1.6d
+			id: "50984B014B7FF1E4"
+			optional: true
+			rewards: [{ id: "595B5057691D4921", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "5245D692AB6B3478"
+				item: { count: 1, id: "justdirethings:time_fluid_bucket" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 15.5d
 		}
 	]
 }
