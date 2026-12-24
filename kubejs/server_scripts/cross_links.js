@@ -12,6 +12,10 @@
 
   ServerEvents.tags('item', e => {
     if (Item.exists('netherexp:black_ice')) e.add('irons_spellbooks:ice_focus', 'netherexp:black_ice') // ice from the Nether makes an ice rune too
+    // Nature -> magic: a scale carries its dragon's element, so it makes that rune
+    ;[['fire', 'monstrousnightmare'], ['lightning', 'skrill'], ['nature', 'hideouszippleback']].forEach(f => {
+      if (Item.exists('bookofdragons:' + f[1] + '_scales')) e.add('irons_spellbooks:' + f[0] + '_focus', 'bookofdragons:' + f[1] + '_scales')
+    })
     // Repairs: these tags name items that do not exist, and a tag with a bad entry can fail to load as a whole.
     let bad = {
       'kaleidoscope_nether:mod_items': ['soup', 'pudding', 'kabob', 'salad'].map(i => 'kaleidoscope_nether:glowing_' + i),

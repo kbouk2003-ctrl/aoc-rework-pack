@@ -105,6 +105,18 @@
      }
     }
    }
+  },
+  {
+   "type": "puffish_skills:criterion",
+   "data": {
+    "experience": "150",
+    "criterion": {
+     "trigger": "bookofdragons:dragon",
+     "conditions": {
+      "event": "tamed"
+     }
+    }
+   }
   }
  ]
 }

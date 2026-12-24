@@ -30,7 +30,7 @@
   let landing = {} // players floating down from Skyreach: the slow fall ends when they land
   ServerEvents.tick(event => {
     let server = event.server
-    if (server.tickCount % 20 == 0) Object.keys(landing).forEach(n => { let p = server.getPlayer(n); if (!p || p.onGround() || p.isInWater()) { delete landing[n]; if (p) server.runCommandSilent(`effect clear ${n} minecraft:slow_falling`) } })
+    if (server.tickCount % 20 == 0) Object.keys(landing).forEach(n => { let p = copy(server.players).find(x => x.username == n); if (!p || p.onGround() || p.isInWater()) { delete landing[n]; if (p) server.runCommandSilent(`effect clear ${n} minecraft:slow_falling`) } })
     let quiet = server.tickCount % 10 // ships every 10 ticks; a falling player every tick, or void damage (from -128) kills them first
     LINKS.forEach(l => {
       let here = server.getLevel(l.from), there = server.getLevel(l.to)

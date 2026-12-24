@@ -1056,7 +1056,7 @@
 			y: -3.13d
 		}
 		{
-			dependencies: ["1CF35CDCCEE3A179"]
+			dependencies: ["3106334C803140F2"]
 			icon: {
 				id: "deeperdarker:heart_of_the_deep"
 			}

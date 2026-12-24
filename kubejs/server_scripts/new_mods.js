@@ -27,6 +27,15 @@
     AOC.gate(e, 'paraglider:paraglider', j => { j.pattern[1] = j.pattern[1].slice(0, 1) + 'A' + j.pattern[1].slice(2); j.key.A = { item: 'create:andesite_alloy' } })
     AOC.expect('T1', 1, ['paraglider:paraglider'])
   })
+  // Book of Dragons (Kole, Dec 23): the Naturalist and Magic way to fly, next to the Create aircraft. No Create part anywhere in it.
+  AOC.recipes('book of dragons', ['bookofdragons', 'irons_spellbooks', 'hexerei'], e => {
+    // The book had no recipe: only a trader sells it, and that trader shows up once, at your first iron ingot.
+    AOC.add(e, 'kubejs:book_of_dragons', AOC.shapeless('bookofdragons:book_of_dragons', 1, [{ item: 'minecraft:book' }, { item: 'minecraft:leather' }, { item: 'irons_spellbooks:common_ink' }]))
+    // The two tools that command dragons were bones and iron nuggets. Now they take a little magic.
+    AOC.gate(e, 'bookofdragons:dragon_whistle', j => { j.pattern = ['B', 'E', 'N']; j.key.E = { item: 'irons_spellbooks:arcane_essence' } })
+    AOC.gate(e, 'bookofdragons:rattlestaff', j => { j.key.N = { item: 'hexerei:selenite_shard' } })
+    AOC.expect('T1', 1, ['bookofdragons:book_of_dragons', 'bookofdragons:dragon_whistle', 'bookofdragons:rattlestaff'])
+  })
   AOC.recipes('eternal_starlight', ['eternal_starlight'], e => {
     // No 8-for-8 swaps between its gems and vanilla gold and diamonds. (Its cheap netherite is in rule_breakers.js.)
     AOC.remove(e, ['gold_from_malarite', 'malarite_from_gold', 'diamond_from_starlit_diamond', 'starlit_diamond_from_diamond'].map(i => 'eternal_starlight:alloy/' + i))

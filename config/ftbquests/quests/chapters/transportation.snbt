@@ -548,6 +548,90 @@
 			x: 11.2884d
 			y: -19.0d
 		}
+		{
+			click_action: "none:"
+			height: 1.85d
+			id: "6AD2A6000000002F"
+			image: "kubejs:textures/quest/ac_ch_20_dragons.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.1918d
+			x: 26.0d
+			y: -0.4d
+		}
+		{
+			click_action: "none:"
+			height: 2.57d
+			id: "6AD2A60000000030"
+			image: "#123C39"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.57d
+			x: 26.0d
+			y: 3.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.25d
+			id: "6AD2A60000000031"
+			image: "#63FFCA"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 2.25d
+			x: 26.0d
+			y: 3.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.94d
+			id: "6AD2A60000000032"
+			image: "#125C50"
+			order: -5
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.94d
+			x: 26.0d
+			y: 3.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.84d
+			id: "6AD2A60000000033"
+			image: "#4D2918"
+			order: -8
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.84d
+			x: 26.0d
+			y: 15.2d
+		}
+		{
+			click_action: "none:"
+			height: 1.6d
+			id: "6AD2A60000000034"
+			image: "#FFCB51"
+			order: -7
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.6d
+			x: 26.0d
+			y: 15.2d
+		}
+		{
+			click_action: "none:"
+			height: 1.39d
+			id: "6AD2A60000000035"
+			image: "#30201C"
+			order: -6
+			position_locked: 1b
+			rotation: 45.0d
+			width: 1.39d
+			x: 26.0d
+			y: 15.2d
+		}
 	]
 	order_index: 2
 	quest_links: [ ]
@@ -2409,6 +2493,7 @@
 				"6CF619D1C9913B8A"
 				"6CA4E91465378A54"
 				"6C8ACF2C4A1EF412"
+				"6AD2A6000000000B"
 			]
 			hide_dependency_lines: true
 			icon: {
@@ -2437,6 +2522,352 @@
 			]
 			x: 11.2884d
 			y: -19.0d
+		}
+		{
+			id: "6AD2A60000000001"
+			rewards: [
+				{
+					id: "6AD2A6000000000C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AD2A6000000000D"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.94d
+			tasks: [{
+				id: "6AD2A6000000000E"
+				item: { count: 1, id: "bookofdragons:book_of_dragons" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6AD2A60000000001"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "6AD2A60000000002"
+			rewards: [
+				{
+					id: "6AD2A6000000000F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AD2A60000000010"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.62d
+			tasks: [{
+				advancement: "bookofdragons:we_have_dragons"
+				criterion: ""
+				id: "6AD2A60000000011"
+				type: "advancement"
+			}]
+			x: 26.0d
+			y: 6.3d
+		}
+		{
+			dependencies: ["6AD2A60000000002"]
+			icon: {
+				id: "minecraft:saddle"
+			}
+			id: "6AD2A60000000003"
+			rewards: [
+				{
+					id: "6AD2A60000000012"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AD2A60000000013"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [{
+				advancement: "bookofdragons:dragon_rider"
+				criterion: ""
+				id: "6AD2A60000000014"
+				type: "advancement"
+			}]
+			x: 29.6d
+			y: 6.3d
+		}
+		{
+			dependencies: ["6AD2A60000000002"]
+			icon: {
+				id: "minecraft:hay_block"
+			}
+			id: "6AD2A60000000004"
+			optional: true
+			rewards: [
+				{
+					id: "6AD2A60000000015"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AD2A60000000016"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [{
+				advancement: "bookofdragons:roost_discoverer"
+				criterion: ""
+				id: "6AD2A60000000017"
+				type: "advancement"
+			}]
+			x: 22.6d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6AD2A60000000002"]
+			icon: {
+				id: "bookofdragons:nightfury_scales"
+			}
+			id: "6AD2A60000000005"
+			rewards: [
+				{
+					id: "6AD2A60000000018"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AD2A60000000019"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.45d
+			tasks: [{
+				advancement: "bookofdragons:dragon_tamer"
+				criterion: ""
+				id: "6AD2A6000000001A"
+				type: "advancement"
+			}]
+			x: 26.0d
+			y: 9.7d
+		}
+		{
+			dependencies: ["6AD2A60000000005"]
+			id: "6AD2A60000000006"
+			rewards: [
+				{
+					id: "6AD2A6000000001B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AD2A6000000001C"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [{
+				id: "6AD2A6000000001D"
+				item: { count: 1, id: "bookofdragons:dragon_whistle" }
+				type: "item"
+			}]
+			x: 29.6d
+			y: 9.7d
+		}
+		{
+			dependencies: ["6AD2A60000000005"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "6AD2A60000000007"
+			rewards: [
+				{
+					id: "6AD2A6000000001E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AD2A6000000001F"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [{
+				advancement: "bookofdragons:nice_and_slow"
+				criterion: ""
+				id: "6AD2A60000000020"
+				type: "advancement"
+			}]
+			x: 23.6d
+			y: 12.4d
+		}
+		{
+			dependencies: ["6AD2A60000000005"]
+			icon: {
+				id: "bookofdragons:gronckle_scales"
+			}
+			id: "6AD2A60000000008"
+			rewards: [
+				{
+					id: "6AD2A60000000021"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AD2A60000000022"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [{
+				id: "6AD2A60000000023"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(bookofdragons:dragon_scales)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 28.4d
+			y: 12.4d
+		}
+		{
+			dependencies: ["6AD2A60000000007"]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "6AD2A60000000009"
+			rewards: [
+				{
+					id: "6AD2A60000000024"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AD2A60000000025"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.45d
+			tasks: [{
+				advancement: "bookofdragons:true_bond"
+				criterion: ""
+				id: "6AD2A60000000026"
+				type: "advancement"
+			}]
+			x: 21.0d
+			y: 14.6d
+		}
+		{
+			dependencies: ["6AD2A60000000009"]
+			icon: {
+				id: "bookofdragons:book_of_dragons"
+			}
+			id: "6AD2A6000000000A"
+			optional: true
+			rewards: [
+				{
+					id: "6AD2A60000000027"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 4
+					id: "6AD2A60000000028"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [{
+				advancement: "bookofdragons:dragon_master"
+				criterion: ""
+				id: "6AD2A60000000029"
+				type: "advancement"
+			}]
+			x: 17.5d
+			y: 14.6d
+		}
+		{
+			dependencies: [
+				"6AD2A60000000001"
+				"6AD2A60000000002"
+				"6AD2A60000000003"
+				"6AD2A60000000005"
+				"6AD2A60000000006"
+				"6AD2A60000000007"
+				"6AD2A60000000008"
+				"6AD2A60000000009"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "6AD2A6000000000B"
+			rewards: [
+				{
+					id: "6AD2A6000000002A"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					count: 2
+					id: "6AD2A6000000002B"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6AD2A6000000002C"
+					item: {
+						count: 1
+						id: "apotheosis:timeworn_fabric"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6AD2A6000000002D"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.52d
+			tasks: [{
+				id: "6AD2A6000000002E"
+				item: { count: 1, id: "minecraft:shears" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 15.2d
 		}
 	]
 }

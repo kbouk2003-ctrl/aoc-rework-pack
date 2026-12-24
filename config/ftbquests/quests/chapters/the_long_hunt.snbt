@@ -957,6 +957,78 @@
 			x: 13.00000d
 			y: 465.46000d
 		}
+		{
+			click_action: "none:"
+			height: 116.9d
+			id: "5A1711E0000000B3"
+			image: "kubejs:textures/quest/long_hunt/crypt_0.png"
+			order: -90
+			position_locked: 1b
+			rotation: 0.0d
+			width: 233.33333d
+			x: 0.0d
+			y: -6.3d
+		}
+		{
+			click_action: "none:"
+			height: 116.9d
+			id: "5A1711E0000000B4"
+			image: "kubejs:textures/quest/long_hunt/crypt_1.png"
+			order: -90
+			position_locked: 1b
+			rotation: 0.0d
+			width: 233.33333d
+			x: 0.0d
+			y: 93.7d
+		}
+		{
+			click_action: "none:"
+			height: 116.9d
+			id: "5A1711E0000000B5"
+			image: "kubejs:textures/quest/long_hunt/crypt_0.png"
+			order: -90
+			position_locked: 1b
+			rotation: 0.0d
+			width: 233.33333d
+			x: 0.0d
+			y: 193.7d
+		}
+		{
+			click_action: "none:"
+			height: 116.9d
+			id: "5A1711E0000000B6"
+			image: "kubejs:textures/quest/long_hunt/crypt_1.png"
+			order: -90
+			position_locked: 1b
+			rotation: 0.0d
+			width: 233.33333d
+			x: 0.0d
+			y: 293.7d
+		}
+		{
+			click_action: "none:"
+			height: 116.9d
+			id: "5A1711E0000000B7"
+			image: "kubejs:textures/quest/long_hunt/crypt_0.png"
+			order: -90
+			position_locked: 1b
+			rotation: 0.0d
+			width: 233.33333d
+			x: 0.0d
+			y: 393.7d
+		}
+		{
+			click_action: "none:"
+			height: 116.9d
+			id: "5A1711E0000000B8"
+			image: "kubejs:textures/quest/long_hunt/crypt_1.png"
+			order: -90
+			position_locked: 1b
+			rotation: 0.0d
+			width: 233.33333d
+			x: 0.0d
+			y: 493.7d
+		}
 	]
 	order_index: 5
 	quest_links: [ ]

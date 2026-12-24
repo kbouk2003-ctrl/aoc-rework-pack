@@ -37,6 +37,9 @@
     AOC.gate(e, 'productivebees:centrifuge/honeycomb_sculk', j => { j.outputs = j.outputs.filter(o => o.item.item !== 'minecraft:echo_shard') })
     AOC.gate(e, 'productivebees:centrifuge/raw_materials/honeycomb_netherite', j => { j.outputs[0].chance = 0.01 })
     AOC.gate(e, 'productivebees:centrifuge/raw_materials/honeycomb_mithril', j => { j.outputs[0].chance = 0.1 }) // the ore needs a netherite pickaxe, the bee did not
+    // The top two tech metals came out of a hive without end. The bees stay, but they are a trickle now (were 40% and 20%).
+    AOC.gate(e, 'productivebees:centrifuge/justdirethings/honeycomb_celestigem', j => { j.outputs[0].chance = 0.05 })
+    AOC.gate(e, 'productivebees:centrifuge/justdirethings/honeycomb_eclipsealloy', j => { j.outputs[0].chance = 0.02 })
     // Kole, Dec 18: the stellarite bee costs 2 Eternal Stella, then made more of it forever. It keeps its combs (stellarite, a tier below).
     AOC.gate(e, 'productivebees:bee_produce/forbidden_arcanus/stellarite_bee', j => { j.results = j.results.filter(r => r.item.item !== 'forbidden_arcanus:eternal_stella') })
   })

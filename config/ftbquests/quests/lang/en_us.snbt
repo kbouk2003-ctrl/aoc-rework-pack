@@ -1439,7 +1439,7 @@
 	quest.1CC8D18836A97ED4.quest_desc: [
 		"This world is meant to be crossed, not skipped."
 		""
-		"&eTop half:&r walk, ride, sail, trains and airships. They carry you and your cargo."
+		"&eTop half:&r walk, ride, sail, trains, airships and dragons. They carry you and your cargo."
 		"&eBottom half:&r gateways you find, and portal tools from tier 5."
 		""
 		"&cThere is no cheap teleport.&r Every item that opens a door takes tier 5 or 6 materials."
@@ -1923,7 +1923,7 @@
 		"Its fragment hides in End cities and the ice boxes of ancient cities."
 	]
 	quest.219440C398E17FD2.quest_subtitle: "Tier 6, Deeper Dark soul crystal"
-	quest.219440C398E17FD2.title: "&4Maliketh"
+	quest.219440C398E17FD2.title: "&4Oath of Ash"
 	quest.21F45F80DAEAEE37.quest_desc: [
 		"If one tank is full, the tower stops. Send extra fluid here to keep it running."
 	]
@@ -1984,8 +1984,8 @@
 	quest.227A1CE36922603B.quest_desc: [
 		"10% faster attacks. Hits right after you get hurt heal you."
 	]
-	quest.227A1CE36922603B.quest_subtitle: "Tier 4, Undergarden utherium"
-	quest.227A1CE36922603B.title: "&cMalenia"
+	quest.227A1CE36922603B.quest_subtitle: "Tier 5, Undergarden utherium"
+	quest.227A1CE36922603B.title: "&cScarlet Petal"
 	quest.227D8B17E7004F3A.quest_desc: [
 		"Cables carry FE to your Ion Thrusters. One craft makes four."
 		"The relay is made of cables around a Platinum Casing."
@@ -2418,6 +2418,7 @@
 	quest.27C0286426454603.quest_desc: [
 		"Make a fishing rod, a hoe or a spyglass. Any of them is a good start."
 		"Next: the &aCollections&r, &eBees and Breeding&r and &eHexerei&r chapters."
+		"Want to fly? Tame a dragon. See &eDragons&r on the &bTransportation&r page."
 	]
 	quest.27C0286426454603.quest_subtitle: "You like animals, plants and quiet places"
 	quest.27C0286426454603.title: "&aNaturalist"
@@ -3746,7 +3747,7 @@
 	quest.3733D6F06E8BE845.title: "&cTest Tube"
 	quest.376143A38DDDC0B6.quest_desc: [
 		"These have no other recipe in the pack."
-		"&cCrimson Stag&r armor: netherite armor, corrupted cloth and liquid malice, plus blood from the bowl."
+		"&cCrimson Oracle&r armor: netherite armor, corrupted cloth and liquid malice, plus blood from the bowl."
 		"&6Spell books:&r Diary of Decay, Stormweaver's Spell Tome, Frozen Folios and Guardian's Guidebook start from an Apprentice's Spell Book."
 		"&eKing's Visage&r from a Totem of Undying, &dForlorn Rapier&r from a netherite sword, &bSheath of The Razor&r from a Frostbourne Sheath."
 		"Most rituals take 30 seconds. Press &eU&r on the core to see them all."
@@ -4335,7 +4336,7 @@
 		"+3 attack damage. His greatsword can slow targets hard."
 	]
 	quest.3EBE02B5BBC3E9FB.quest_subtitle: "Tier 4, Undergarden froststeel"
-	quest.3EBE02B5BBC3E9FB.title: "&bBlaidd"
+	quest.3EBE02B5BBC3E9FB.title: "&bFrostfang Warden"
 	quest.3ED0226315017D8D.quest_desc: [
 		"Each redstone pulse switches it: hold on, then let go."
 		"Use it to pick a block up in one place and leave it in another."
@@ -6409,10 +6410,10 @@
 	quest.5661DFADCF2EF5F1.title: "Redstone Equipments"
 	quest.56659EAA2F457581.quest_desc: [
 		"Two sets share the same scale from stronghold armories."
-		"The tree-marked one (tier 3, froststeel) gives Fire Resistance. The plain one (tier 4, forgotten metal) gives Resistance."
+		"&fBriarhart Strider&r uses leather and tree bark. &fSteamwright Bulwark&r uses steel and brass. Both need a Forgotten Ingot."
 	]
-	quest.56659EAA2F457581.quest_subtitle: "Tier 3 or 4, Undergarden metal"
-	quest.56659EAA2F457581.title: "&cCrucible Knight"
+	quest.56659EAA2F457581.quest_subtitle: "Tier 4, one tech set and one nature set"
+	quest.56659EAA2F457581.title: "&cSteamwright and Briarhart"
 	quest.56723AE661B61F88.quest_desc: [
 		"1. Glue the part that must turn and place it in front of the bearing."
 		"2. Turn the cogwheel on the bearing. The part becomes loose and turns with it."
@@ -6527,7 +6528,7 @@
 		"15% faster movement. Crouch to turn invisible. A hit from hiding deals extra damage."
 	]
 	quest.5798B68E3AC6DB10.quest_subtitle: "Tier 4, echo shard"
-	quest.5798B68E3AC6DB10.title: "&8Black Knife"
+	quest.5798B68E3AC6DB10.title: "&8Veilknife"
 	quest.57CB1AAD3B149C92.quest_subtitle: "Every section of this page"
 	quest.57CB1AAD3B149C92.title: "&6&lPage Complete"
 	quest.57D274AFA89A65C2.quest_desc: [
@@ -6805,8 +6806,8 @@
 	quest.5AE3A99069B0696B.quest_desc: [
 		"Landing from 4 or more blocks sends out a shockwave. The Starscourge Greatsword chains three slashes."
 	]
-	quest.5AE3A99069B0696B.quest_subtitle: "Tier 5, shulker shell"
-	quest.5AE3A99069B0696B.title: "&6Radahn"
+	quest.5AE3A99069B0696B.quest_subtitle: "Tier 6, shulker shell"
+	quest.5AE3A99069B0696B.title: "&6Gravity Sovereign"
 	quest.5AF735C1F85283BC.quest_desc: [
 		"Crafting table: three polished deepslate on top, crying obsidian in the middle and along the bottom."
 		"1. Put in &dink&r, &fpaper&r and a &efocus item&r."
@@ -7278,7 +7279,7 @@
 	quest.60A5B126E7FAC9A8.quest_subtitle: "Run redstone over &6Cables&r on an assembled ship instead of long redstone lines"
 	quest.60A5B126E7FAC9A8.title: "&6Drive-by-Wire"
 	quest.60D0A8B123FB02AD.quest_desc: [
-		"Craft the pieces from infused fabric and wear the whole set."
+		"The hat needs wool, leather and sage. Craft the other pieces from infused fabric and wear the whole set."
 	]
 	quest.60D0A8B123FB02AD.quest_subtitle: "The full set gives perks. Each piece can be dyed"
 	quest.60D0A8B123FB02AD.title: "&5Witch's Attire"
@@ -7311,8 +7312,8 @@
 	quest.611138D5FE7F2329.quest_desc: [
 		"20% faster movement. At night you also see in the dark."
 	]
-	quest.611138D5FE7F2329.quest_subtitle: "Tier 2, phantom membrane"
-	quest.611138D5FE7F2329.title: "&8Night Rider"
+	quest.611138D5FE7F2329.quest_subtitle: "Tier 2, black wool"
+	quest.611138D5FE7F2329.title: "&8Gloam Rider"
 	quest.611B4504F9406042.quest_desc: [
 		"Put in a &fNether Star&r, 4 Obsidiansteel, 2 Stellarite Pieces, 1 Shadow Steel and 2 Celestigem."
 		"It takes a minute at 64 RPM. Faster rotation is faster, up to twice as fast at 256 RPM."
@@ -8075,6 +8076,76 @@
 	]
 	quest.6ACC1C26893B70B1.quest_subtitle: "Calls wild bees and calms angry ones"
 	quest.6ACC1C26893B70B1.title: "&eHoney Treat"
+	quest.6AD2A60000000001.quest_desc: [
+		"The nature and magic way to travel. No Create part is needed anywhere in this section."
+		"Craft the book from a &fBook&r, &fLeather&r and &fCommon Ink&r. It fills in as you meet dragons and tells you how each kind likes to be treated."
+	]
+	quest.6AD2A60000000001.quest_subtitle: "Fly without an engine"
+	quest.6AD2A60000000001.title: "&l&eThe Book of Dragons"
+	quest.6AD2A60000000002.quest_desc: [
+		"Find a dragon in the &aOverworld&r."
+		"&eRare kinds need an older world.&r The Night Fury comes last, after about 20 days."
+	]
+	quest.6AD2A60000000002.quest_subtitle: "Look up"
+	quest.6AD2A60000000002.title: "&6We Have Dragons"
+	quest.6AD2A60000000003.quest_desc: [
+		"Climb on a wild dragon and stay on until it stops bucking."
+		"&cStay low.&r It is a long way down."
+	]
+	quest.6AD2A60000000003.quest_subtitle: "Eight seconds, or so"
+	quest.6AD2A60000000003.title: "&6Hold On"
+	quest.6AD2A60000000004.quest_desc: [
+		"Find a roost and walk in. There are five kinds: cliff, cave, glade, barrens and wetland."
+		"&eThey are far apart and only appear in land nobody has visited yet.&r"
+	]
+	quest.6AD2A60000000004.quest_subtitle: "Optional"
+	quest.6AD2A60000000004.title: "&6Dragon Roost"
+	quest.6AD2A60000000005.quest_desc: [
+		"Every kind has its own steps, like food, patience or a fair fight. The book shows the next one."
+		"&aNaturalist:&r taming a dragon earns skill XP."
+	]
+	quest.6AD2A60000000005.quest_subtitle: "Read its page first"
+	quest.6AD2A60000000005.title: "&aDragon Tamer"
+	quest.6AD2A60000000006.quest_desc: [
+		"Bone, &dArcane Essence&r and an iron nugget."
+		"It calls your dragon to you. It only works outdoors in the Overworld."
+	]
+	quest.6AD2A60000000006.quest_subtitle: "Call it back"
+	quest.6AD2A60000000006.title: "&6Dragon Whistle"
+	quest.6AD2A60000000007.quest_desc: [
+		"Take off on your dragon."
+		"Fly above &eY 500&r and you both arrive in &bSkyreach&r."
+	]
+	quest.6AD2A60000000007.quest_subtitle: "No fuel, no propeller"
+	quest.6AD2A60000000007.title: "&bNice and Slow"
+	quest.6AD2A60000000008.quest_desc: [
+		"A tame dragon sheds scales. Use &fShears&r on it to take them."
+		"Scales count as found materials, from tier 2 (Terrible Terror) to tier 5 (Night Fury, Skrill)."
+		"&dRunes:&r Monstrous Nightmare makes fire, Skrill makes lightning, Hideous Zippleback makes nature."
+	]
+	quest.6AD2A60000000008.quest_subtitle: "Bring shears"
+	quest.6AD2A60000000008.title: "&6Shed Scales"
+	quest.6AD2A60000000009.quest_desc: [
+		"Feed it, fly it and fight next to it until it bonds with you."
+	]
+	quest.6AD2A60000000009.quest_subtitle: "It trusts you now"
+	quest.6AD2A60000000009.title: "&dTrue Bond"
+	quest.6AD2A6000000000A.quest_desc: [
+		"Fill every dragon's page in the book."
+	]
+	quest.6AD2A6000000000A.quest_subtitle: "Optional, and a long road"
+	quest.6AD2A6000000000A.title: "&6&lDragon Master"
+	quest.6AD2A6000000000B.quest_desc: [
+		"&eFinish all 8&r, then meet the task below to collect your reward."
+		""
+		"&7- The Book of Dragons   - We Have Dragons   - Hold On"
+		"&7- Dragon Tamer   - Dragon Whistle   - Nice and Slow"
+		"&7- Shed Scales   - True Bond"
+		""
+		"&eRequirement&r  Carry 1 x Shears"
+	]
+	quest.6AD2A6000000000B.quest_subtitle: "The reward for this section"
+	quest.6AD2A6000000000B.title: "&6Finished: Dragons"
 	quest.6AE9AF77572C3F74.quest_desc: [
 		"Right-click two corners. Everything inside that box moves together."
 		"To remove a box, hit it with the glue in your hand."
@@ -8941,10 +9012,10 @@
 	quest.6C8FCA2F3E107A81.quest_subtitle: "Any 16 quests of this chapter"
 	quest.6C8FCA2F3E107A81.title: "&6One Third Done"
 	quest.6C951736BA86F96E.quest_desc: [
-		"&eTier 2:&r pillager outposts and ruined portals (Night Rider), Ghasts (Ronin)."
-		"&eTier 3:&r bastions and desert pyramids (Tree Sentinel), stronghold armories (Crucible)."
-		"&eTier 4:&r mansions and ancient cities (Blaidd), jungle temples (Malenia), fortresses and stronghold treasure rooms (Black Knife)."
-		"&eTier 5 and 6:&r End cities, bastion treasure and ancient city ice boxes (Radahn, Maliketh)."
+		"&eTier 2:&r pillager outposts and ruined portals (Gloam Rider), Ghasts (Reedblade Wanderer)."
+		"&eTier 3:&r bastions and desert pyramids (Canopy Sentinel)."
+		"&eTier 4:&r mansions and ancient cities (Frostfang Warden), fortresses and stronghold treasure rooms (Veilknife), stronghold armories (Steamwright, Briarhart)."
+		"&eTier 5 and 6:&r jungle temples (Scarlet Petal), End cities, bastion treasure and ancient city ice boxes (Gravity Sovereign, Oath of Ash)."
 	]
 	quest.6C951736BA86F96E.quest_subtitle: "Check the tooltip: it says where it came from"
 	quest.6C951736BA86F96E.title: "&eYour First Relic"
@@ -9099,7 +9170,7 @@
 		"Blocking a hit with a shield gives Strength for 4 seconds."
 	]
 	quest.6CB6F9C73A4C8C99.quest_subtitle: "Tier 2, bamboo"
-	quest.6CB6F9C73A4C8C99.title: "&7Ronin"
+	quest.6CB6F9C73A4C8C99.title: "&7Reedblade Wanderer"
 	quest.6CB78962003A44AB.quest_desc: [
 		"&eFinish 15 of these 29 quests.&r Leave out the ones you do not like."
 		""
@@ -10752,7 +10823,7 @@
 		"Absorption that comes back every 10 seconds. The halberd and the shield need the same crest."
 	]
 	quest.79F498BA7377C2B7.quest_subtitle: "Tier 3, Deep Aether skyjade"
-	quest.79F498BA7377C2B7.title: "&6Tree Sentinel"
+	quest.79F498BA7377C2B7.title: "&6Canopy Sentinel"
 	quest.7A075CED67D93919.quest_desc: [
 		"Set a Deployer holding Sturdy Sheets over a depot with Unstable Noctite Ingots."
 		"Noctite is used in almost every rift machine."
@@ -10794,7 +10865,7 @@
 	quest.7A2B533C6FB786D6.quest_desc: [
 		"&6Tech&r: machines, trains, airships, oil, and AE2 storage at the end."
 		"&dMagic&r: spell books, summons, rituals and enchanting."
-		"&aNaturalist&r: bees, birds, plants, farms and food."
+		"&aNaturalist&r: bees, birds, dragons, plants, farms and food."
 		"&cAdventurer&r: dungeons, bosses, gear and treasure."
 		""
 		"The paths feed each other."
@@ -11491,6 +11562,7 @@
 	task.5A6DF1C263F0DCAD.title: "Any Axes"
 	task.5CF0BEBD0271D7AA.title: "Look at a Budding Time Crystal"
 	task.6A64112F92690241.title: "Click me!"
+	task.6AD2A60000000023.title: "Any dragon scale"
 	task.7032FA57AD77F6DF.title: "Welcome"
 	task.74C85348A8B837EB.title: "Click me!"
 	task.75F4C77DFA0E90EC.title: "Any Train Track"
@@ -12852,7 +12924,7 @@
 	quest.47E259F59C34B9BE.quest_subtitle: "Obtain Item Drain"
 	quest.47E259F59C34B9BE.quest_desc: ["Place a filled honey bottle on the drain. Pipe recovered honey into a tank and collect the returned glass separately."]
 	chapter.5A1711E000000000.title: " &6The Long Hunt"
-	image.5A1711E000000075.title: "&cLost & Found\n&rA torn corner shows a collar, three little\npaw prints and a note in a child's hand.\nThe name has been rubbed away.\n&7The lady at the tollgate swears she has seen\n&7that cat die eight times."
+	image.5A1711E000000075.title: "&cLost \\& Found\n&rA torn corner shows a collar, three little\npaw prints and a note in a child's hand.\nThe name has been rubbed away.\n&7The lady at the tollgate swears she has seen\n&7that cat die eight times."
 	image.5A1711E000000076.title: "&bOne plus one\n&rA beggar has scratched a little equation\ninto the stone. Every coin here casts two\nshadows.\n&7Someone has already tried to spend the\n&7shadows."
 	image.5A1711E000000077.title: "&cThe first offering\n&rAbel's little fire burns straight up.\nCain's smoke crawls along the ground and\ndisappears beneath the floor.\n&7Follow the smoke. There's a hollow sound\n&7behind the stone."
 	image.5A1711E000000078.title: "&bThe ram\n&rA length of rope, a knife and a ram caught\nin the bushes. The child has drawn himself\nrunning home.\n&7The knife was left on the hill."
@@ -12889,7 +12961,7 @@
 	image.5A1711E000000097.title: "&6Dead Gladiator\n&7Fantasy Armor\n&bOminous Trial"
 	image.5A1711E000000098.title: "&6Blazegold\n&7Just Dire Things\n&bBlazegold"
 	image.5A1711E000000099.title: "&6Cursium\n&7L_Ender's Cataclysm\n&bMaledictus"
-	image.5A1711E00000009A.title: "&6Blaidd's\n&7Tarnished Legacy\n&bBlaidd & Malenia"
+	image.5A1711E00000009A.title: "&6Blaidd's\n&7Tarnished Legacy\n&bBlaidd \\& Malenia"
 	image.5A1711E00000009B.title: "&6Pyromancer\n&7Iron's Spells 'n Spellbooks\n&bFire Scroll"
 	image.5A1711E00000009C.title: "&6Celestigem\n&7Just Dire Things\n&bHunter's Bow"
 	image.5A1711E00000009D.title: "&cUnder the knife\n&rA kitchen knife is pinned to the chapel\nwall. The point always turns toward the\nnearest monster.\n&7A child has written 'don't tell her'\n&7underneath."
@@ -12911,7 +12983,7 @@
 	image.5A1711E0000000AD.title: "&6Eclipse Alloy\n&7Just Dire Things\n&bEclipse Alloy"
 	image.5A1711E0000000AE.title: "&6Bone Reptile\n&7L_Ender's Cataclysm\n&bAncient Remnant"
 	image.5A1711E0000000AF.title: "&6Redeemer\n&7Fantasy Armor\n&bFive Sins"
-	image.5A1711E0000000B0.title: "&6Radahn's\n&7Tarnished Legacy\n&bRadahn & Maliketh"
+	image.5A1711E0000000B0.title: "&6Radahn's\n&7Tarnished Legacy\n&bRadahn \\& Maliketh"
 	image.5A1711E0000000B1.title: "&6Tyros\n&7Hazen N Stuff\n&bTyros"
 	image.5A1711E0000000B2.title: "&6Ignitium\n&7L_Ender's Cataclysm\n&bIgnis"
 	quest.5A1711E0000003E8.title: "&6Haven Outpost"
@@ -12961,7 +13033,7 @@
 	quest.5A1711E0000003ED.quest_desc: [
 		"&7Craft a backpack. Sneak-right-click to place it, use the backpack key to open it while wearing it."
 		"&6Field journal &7(related quests)"
-		"&eStorage & Comfort&r  /  Backpack"
+		"&eStorage \\& Comfort&r  /  Backpack"
 		"&eMain Progression&r  /  Backpack"
 	]
 	quest.5A1711E0000003EE.title: "&bCoin Purse"
@@ -13080,7 +13152,7 @@
 		"&eField challenge &7(optional)"
 		"A coin for the ferryman — Bring a compass and one coin from a villager trade to the river crossing."
 		"&dMarks on the wall"
-		"&eLost & Found&r  /  A torn corner shows a collar, three little paw prints and a note in a child's hand. The name has been rubbed away. The lady at the tollgate swears she has seen that cat die eight times."
+		"&eLost \\& Found&r  /  A torn corner shows a collar, three little paw prints and a note in a child's hand. The name has been rubbed away. The lady at the tollgate swears she has seen that cat die eight times."
 		"&eOne plus one&r  /  A beggar has scratched a little equation into the stone. Every coin here casts two shadows. Someone has already tried to spend the shadows."
 	]
 	quest.5A1711E0000003FE.title: "&bWitch Woods"
@@ -13099,12 +13171,12 @@
 		"&6Field journal &7(related quests)"
 		"&eHexerei&r  /  Witch's Herbs, Roots and Leaves, Sage Seeds, Sage Harvest"
 	]
-	quest.5A1711E000000400.title: "&bRope & Nail"
+	quest.5A1711E000000400.title: "&bRope \\& Nail"
 	quest.5A1711E000000400.quest_subtitle: "Haven  /  Armory"
 	quest.5A1711E000000400.quest_desc: [
 		"&7A sleeping bag skips the night without setting your spawn. A hammock skips the day."
 		"&6Field journal &7(related quests)"
-		"&eStorage & Comfort&r  /  Creature Comforts, Rope and Nail"
+		"&eStorage \\& Comfort&r  /  Creature Comforts, Rope and Nail"
 	]
 	quest.5A1711E000000401.title: "&bWanderer"
 	quest.5A1711E000000401.quest_subtitle: "Haven  /  Armory"
@@ -13304,7 +13376,7 @@
 	quest.5A1711E000000419.quest_desc: [
 		"&7Most animals follow the food they like. Check the page in your Field Guide."
 		"&6Field journal &7(related quests)"
-		"&eCollections&r  /  Animals, Deer, Hedgehog, Little Critters, Critters  & Companions"
+		"&eCollections&r  /  Animals, Deer, Hedgehog, Little Critters, Critters  \\& Companions"
 	]
 	quest.5A1711E00000041A.title: "&bOdd Friends"
 	quest.5A1711E00000041A.quest_subtitle: "Haven  /  Treasure"
@@ -13505,9 +13577,9 @@
 	quest.5A1711E000000433.quest_desc: [
 		"&7Combine a backpack with metal ingots to upgrade it in place. It keeps its items."
 		"&6Field journal &7(related quests)"
-		"&eStorage & Comfort&r  /  Bigger Backpacks, Backpack Upgrades"
+		"&eStorage \\& Comfort&r  /  Bigger Backpacks, Backpack Upgrades"
 	]
-	quest.5A1711E000000434.title: "&bTack & Line"
+	quest.5A1711E000000434.title: "&bTack \\& Line"
 	quest.5A1711E000000434.quest_subtitle: "Frontier  /  Armory"
 	quest.5A1711E000000434.quest_desc: [
 		"&7Two string on top, two copper ingots in the middle, two planks at the bottom."
@@ -13822,12 +13894,12 @@
 		"&6Field journal &7(related quests)"
 		"&eGone Fishing&r  /  Lavaproof Hook, Fishing in Lava"
 	]
-	quest.5A1711E00000045C.title: "&bPick & Magnet"
+	quest.5A1711E00000045C.title: "&bPick \\& Magnet"
 	quest.5A1711E00000045C.quest_subtitle: "Frontier  /  Armory"
 	quest.5A1711E00000045C.quest_desc: [
 		"&7Pickup grabs items you walk over, Magnet pulls them from a distance."
 		"&6Field journal &7(related quests)"
-		"&eStorage & Comfort&r  /  Pickup  & Magnet, Handy Upgrades, Stack Upgrade"
+		"&eStorage \\& Comfort&r  /  Pickup  \\& Magnet, Handy Upgrades, Stack Upgrade"
 	]
 	quest.5A1711E00000045D.title: "&6Moa Feed"
 	quest.5A1711E00000045D.quest_subtitle: "Frontier  /  Gold trail"
@@ -14505,7 +14577,7 @@
 		"&6Field journal &7(related quests)"
 		"&eGone Fishing&r  /  Rune of the Storm"
 	]
-	quest.5A1711E0000004B5.title: "&bGavel & Souls"
+	quest.5A1711E0000004B5.title: "&bGavel \\& Souls"
 	quest.5A1711E0000004B5.quest_subtitle: "Ascent  /  Explore"
 	quest.5A1711E0000004B5.quest_desc: [
 		"&7Craft a glass bottle and a Rune together."
@@ -14819,7 +14891,7 @@
 		"&eL_Ender's Cataclysm&r  /  Maledictus"
 		"&eAdventurer Overview&r  /  Maledictus"
 	]
-	quest.5A1711E0000004DC.title: "&bBlaidd & Malenia"
+	quest.5A1711E0000004DC.title: "&bBlaidd \\& Malenia"
 	quest.5A1711E0000004DC.quest_subtitle: "The Crossing  /  Armory"
 	quest.5A1711E0000004DC.quest_desc: [
 		"&7+3 attack damage. His greatsword can slow targets hard."
@@ -16227,7 +16299,7 @@
 		"&6Field journal &7(related quests)"
 		"&eOaths&r  /  A Sin Weapon"
 	]
-	quest.5A1711E00000058D.title: "&bRadahn & Maliketh"
+	quest.5A1711E00000058D.title: "&bRadahn \\& Maliketh"
 	quest.5A1711E00000058D.quest_subtitle: "Pinnacle  /  Armory"
 	quest.5A1711E00000058D.quest_desc: [
 		"&7The strongest set: +6 attack damage. The Black Blade withers what it hits."

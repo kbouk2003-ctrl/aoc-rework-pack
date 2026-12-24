@@ -5,22 +5,24 @@
 // Plastic is a bucket, and the empty bucket comes back.
 // Blocks stand where one piece costs far less than the other materials of its tier (testing/reach.py shows the prices).
 // Found materials only count in the together recipe, so a lucky chest helps but cannot skip a tier.
+// Dragon scales are the Naturalist's materials: a tamed dragon sheds them (shears). The rarer the dragon, the higher the tier.
 // The page, the vault note Concept/Progression and the quests (questbook/config.js) use these same lists.
 (function () {
   let AOC = global.AOC_BOX.AOC
   let TIERS = {
     2: { tech: ['create:brass_ingot', 'justdirethings:ferricore_ingot', 'createpropulsion:platinum_ingot'],
       magic: ['irons_spellbooks:arcane_ingot', 'forbidden_arcanus:arcane_crystal'],
-      found: ['apotheosis:timeworn_fabric'] },
+      found: ['apotheosis:timeworn_fabric', 'bookofdragons:terrible_terror_scales', 'bookofdragons:hobgobbler_scales'] },
     3: { tech: ['petrochem:steel_ingot', 'justdirethings:blazegold_ingot', 'createcraftedbeginning:airtight_sheet_block'],
       magic: ['forbidden_arcanus:deorum_ingot', 'tempad:time_steel'],
-      found: ['apotheosis:luminous_crystal_shard', 'cataclysm:ancient_metal_ingot', 'aether:zanite_gemstone', 'deep_aether:skyjade', 'aether:enchanted_gravitite'] },
+      found: ['apotheosis:luminous_crystal_shard', 'cataclysm:ancient_metal_ingot', 'aether:zanite_gemstone', 'deep_aether:skyjade', 'aether:enchanted_gravitite',
+        'bookofdragons:gronckle_scales', 'bookofdragons:deadlynadder_scales', 'bookofdragons:hideouszippleback_scales', 'bookofdragons:speed_stinger_scales'] },
     4: { tech: ['petrochem:plastic_bucket', 'createcraftedbeginning:end_alloy_block', 'createcasing:chorium_ingot'],
       magic: ['irons_spellbooks:mithril_ingot', 'forbidden_arcanus:obsidiansteel_ingot'],
-      found: ['apotheosis:arcane_sands', 'minecraft:echo_shard', 'undergarden:forgotten_ingot', 'cataclysm:cursium_ingot', 'cataclysm:essence_of_the_storm', 'hazennstuff:chlorophyte_ingot', 'hazennstuff:dreadstone', 'hazennstuff:solar_core', 'undergarden:cloggrum_ingot', 'undergarden:froststeel_ingot', 'undergarden:utherium_crystal'] },
+      found: ['bookofdragons:monstrousnightmare_scales', 'bookofdragons:whisperingdeath_scales', 'bookofdragons:fireproof_scalemail', 'bookofdragons:gronckle_iron', 'apotheosis:arcane_sands', 'minecraft:echo_shard', 'undergarden:forgotten_ingot', 'cataclysm:cursium_ingot', 'cataclysm:essence_of_the_storm', 'hazennstuff:chlorophyte_ingot', 'hazennstuff:dreadstone', 'hazennstuff:solar_core', 'undergarden:cloggrum_ingot', 'undergarden:froststeel_ingot', 'undergarden:utherium_crystal'] },
     5: { tech: ['justdirethings:celestigem_block', 'create_riftborne:noctite_ingot'],
       magic: ['forbidden_arcanus:stellarite_piece'],
-      found: ['apotheosis:godforged_pearl', 'cataclysm:witherite_block', 'deeperdarker:soul_crystal', 'cataclysm:abyssal_egg', 'deeperdarker:resonarium', 'deeperdarker:warden_carapace'] },
+      found: ['apotheosis:godforged_pearl', 'cataclysm:witherite_block', 'deeperdarker:soul_crystal', 'cataclysm:abyssal_egg', 'deeperdarker:resonarium', 'deeperdarker:warden_carapace', 'bookofdragons:skrill_scales', 'bookofdragons:nightfury_scales'] },
     6: { tech: ['justdirethings:eclipsealloy_block', 'create:shadow_steel', 'create:refined_radiance'],
       magic: ['forbidden_arcanus:eternal_stella'],
       found: ['irons_spellbooks:pyrium_ingot', 'discerning_the_eldritch:starmetal_ingot', 'cataclysm:ignitium_ingot', 'cataclysm:monstrous_horn', 'cataclysm:sandstorm_in_a_bottle',
