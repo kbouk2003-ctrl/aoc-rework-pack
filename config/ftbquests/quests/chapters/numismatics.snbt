@@ -850,40 +850,6 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["4E16C29FFBD5E4E3"]
-			id: "13859FBCDC7F5F99"
-			rewards: [
-				{
-					id: "4B092EE9D6DD6542"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "51D54E263472006A"
-					table_id: 5249651026717322459L
-					type: "random"
-				}
-				{
-					count: 3
-					id: "6B241D3BB53AAE2D"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-			]
-			shape: "circle"
-			size: 1.22d
-			tasks: [{
-				id: "3ADBCACFAC3D3663"
-				item: { count: 1, id: "stockmarket:market_terminal" }
-				type: "item"
-			}]
-			x: 11.0d
-			y: 5.0d
-		}
-		{
 			dependencies: [
 				"30283541435B3BDF"
 				"2D5125F1DDD2258F"
@@ -1068,7 +1034,6 @@
 				"3FE9072724146BAB"
 				"7E7F041B68945122"
 				"4E16C29FFBD5E4E3"
-				"13859FBCDC7F5F99"
 			]
 			hide_dependency_lines: true
 			icon: {
@@ -1145,14 +1110,13 @@
 				"3FE9072724146BAB"
 				"7E7F041B68945122"
 				"4E16C29FFBD5E4E3"
-				"13859FBCDC7F5F99"
 			]
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:nether_star"
 			}
 			id: "6C4BC754D09B8491"
-			min_required_dependencies: 21
+			min_required_dependencies: 20
 			progression_mode: "linear"
 			rewards: [
 				{

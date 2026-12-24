@@ -19,7 +19,6 @@ Windy_NeoForge-1.21.1-v1.2.1.1.jar
 aero_cam_sync-1.4.0.jar
 astoutline-3.6.0+mc1.21.1.jar
 boatiview-neoforge-0.0.6-1.21.1.jar
-borderless-neoforge-1.21.1-1.7.5_1-all.jar
 chat_heads-0.15.7-neoforge-1.21.jar
 clientcrafting-1.21-2.1.jar
 colorwheel-neoforge-1.3.2+mc1.21.1.jar

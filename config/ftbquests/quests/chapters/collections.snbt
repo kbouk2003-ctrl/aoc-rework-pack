@@ -286,78 +286,6 @@
 		}
 		{
 			click_action: "none:"
-			height: 2.57d
-			id: "71DB94631A504023"
-			image: "#123C39"
-			order: -7
-			position_locked: 1b
-			rotation: 45.0d
-			width: 2.57d
-			x: 16.0d
-			y: -16.0d
-		}
-		{
-			click_action: "none:"
-			height: 2.25d
-			id: "71DB94631A504024"
-			image: "#63FFCA"
-			order: -6
-			position_locked: 1b
-			rotation: 45.0d
-			width: 2.25d
-			x: 16.0d
-			y: -16.0d
-		}
-		{
-			click_action: "none:"
-			height: 1.94d
-			id: "71DB94631A504025"
-			image: "#125C50"
-			order: -5
-			position_locked: 1b
-			rotation: 45.0d
-			width: 1.94d
-			x: 16.0d
-			y: -16.0d
-		}
-		{
-			click_action: "none:"
-			height: 1.84d
-			id: "71DB94631A504026"
-			image: "#4D2918"
-			order: -8
-			position_locked: 1b
-			rotation: 45.0d
-			width: 1.84d
-			x: 16.0d
-			y: -5.0d
-		}
-		{
-			click_action: "none:"
-			height: 1.6d
-			id: "71DB94631A504027"
-			image: "#FFCB51"
-			order: -7
-			position_locked: 1b
-			rotation: 45.0d
-			width: 1.6d
-			x: 16.0d
-			y: -5.0d
-		}
-		{
-			click_action: "none:"
-			height: 1.39d
-			id: "71DB94631A504028"
-			image: "#30201C"
-			order: -6
-			position_locked: 1b
-			rotation: 45.0d
-			width: 1.39d
-			x: 16.0d
-			y: -5.0d
-		}
-		{
-			click_action: "none:"
 			height: 8.65d
 			id: "71DB94631A504029"
 			image: "kubejs:textures/quest/ac_codex.png"
@@ -461,7 +389,7 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 11.6d
-			x: -13.0d
+			x: -6.5d
 			y: 12.0d
 		}
 		{
@@ -473,31 +401,7 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 5.7d
-			x: -13.0d
-			y: 14.68d
-		}
-		{
-			click_action: "none:"
-			height: 8.65d
-			id: "71DB94631A504039"
-			image: "kubejs:textures/quest/ac_codex.png"
-			order: -9
-			position_locked: 1b
-			rotation: 0.0d
-			width: 11.6d
-			x: 0.0d
-			y: 12.0d
-		}
-		{
-			click_action: "none:"
-			height: 1.3d
-			id: "71DB94631A504040"
-			image: "kubejs:textures/quest/ac_ch_4_clutter.png"
-			order: -2
-			position_locked: 1b
-			rotation: 0.0d
-			width: 4.5d
-			x: 0.0d
+			x: -6.5d
 			y: 14.68d
 		}
 		{
@@ -509,7 +413,7 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 11.6d
-			x: 13.0d
+			x: 6.5d
 			y: 12.0d
 		}
 		{
@@ -521,7 +425,7 @@
 			position_locked: 1b
 			rotation: 0.0d
 			width: 7.5d
-			x: 13.0d
+			x: 6.5d
 			y: 14.68d
 		}
 		{
@@ -872,30 +776,6 @@
 			y: -15.0d
 		}
 		{
-			dependencies: ["7AE1F9284B56FDA8"]
-			icon: {
-				id: "clutterbestiary:woodpecker_spawn_egg"
-			}
-			id: "144B070D87D798F2"
-			rewards: [{
-				id: "2243DB49FFEFD41C"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "circle"
-			size: 1.22d
-			tasks: [{
-				id: "412B98748FC5A67F"
-				observation_type: "entity_type"
-				observe_type: 5
-				timer: 0L
-				to_observe: "clutterbestiary:woodpecker"
-				type: "observation"
-			}]
-			x: -9.0d
-			y: -15.0d
-		}
-		{
 			dependencies: ["2944BF3CBEA3FAD8"]
 			icon: {
 				id: "crittersandcompanions:shima_enaga_spawn_egg"
@@ -917,30 +797,6 @@
 				type: "observation"
 			}]
 			x: -13.0d
-			y: -12.0d
-		}
-		{
-			dependencies: ["6A36F910E9BC1B12"]
-			icon: {
-				id: "clutterbestiary:kiwi_bird_spawn_egg"
-			}
-			id: "6F4A2FB028A25544"
-			rewards: [{
-				id: "55904C3562635265"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "circle"
-			size: 1.22d
-			tasks: [{
-				id: "4B159CB88FF50E49"
-				observation_type: "entity_type"
-				observe_type: 5
-				timer: 0L
-				to_observe: "clutterbestiary:kiwi_bird"
-				type: "observation"
-			}]
-			x: -10.0d
 			y: -12.0d
 		}
 		{
@@ -1462,9 +1318,7 @@
 				"423E5F41B832298F"
 				"1C216545E01CC13C"
 				"7AE1F9284B56FDA8"
-				"144B070D87D798F2"
 				"6A36F910E9BC1B12"
-				"6F4A2FB028A25544"
 				"51FD7079FAC54CF5"
 				"2F868DBD55E295DF"
 			]
@@ -1708,9 +1562,7 @@
 				"423E5F41B832298F"
 				"1C216545E01CC13C"
 				"7AE1F9284B56FDA8"
-				"144B070D87D798F2"
 				"6A36F910E9BC1B12"
-				"6F4A2FB028A25544"
 				"51FD7079FAC54CF5"
 				"2F868DBD55E295DF"
 				"1929E9D904319109"
@@ -1744,7 +1596,7 @@
 				id: "minecraft:nether_star"
 			}
 			id: "6C4BC203435E9C08"
-			min_required_dependencies: 35
+			min_required_dependencies: 33
 			progression_mode: "linear"
 			rewards: [
 				{
@@ -3072,7 +2924,7 @@
 					type: "observation"
 				}
 			]
-			x: -15.7d
+			x: -9.2d
 			y: 11.25d
 		}
 		{
@@ -3123,236 +2975,7 @@
 					type: "observation"
 				}
 			]
-			x: -10.3d
-			y: 11.25d
-		}
-		{
-			dependencies: ["1DF94D340DBB5C04"]
-			hide_dependency_lines: true
-			icon: {
-				id: "clutterbestiary:beaver_spawn_egg"
-			}
-			id: "64E036CE9A1A7C4D"
-			rewards: [
-				{
-					id: "25305B6A3DA38A2C"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "25F49A6F414CC8C0"
-					table_id: 7750418719788660945L
-					type: "random"
-				}
-				{
-					count: 3
-					id: "6B48AF1B5167EFFB"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-			]
-			shape: "hexagon"
-			size: 1.32d
-			tasks: [
-				{
-					id: "5F02C7D4997AEC80"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:beaver"
-					type: "observation"
-				}
-				{
-					id: "485EE85342025C15"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:chameleon"
-					type: "observation"
-				}
-				{
-					id: "6CE616D2F94D7691"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:kiwi_bird"
-					type: "observation"
-				}
-				{
-					id: "501891AB64CF5797"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:emperor_penguin"
-					type: "observation"
-				}
-			]
-			x: -3.76d
-			y: 10.295d
-		}
-		{
-			dependencies: ["64E036CE9A1A7C4D"]
-			hide_dependency_lines: true
-			icon: {
-				id: "clutterbestiary:seahorse_spawn_egg"
-			}
-			id: "3B4651D6EB774625"
-			rewards: [{
-				id: "6EAA3C8D3819442B"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "hexagon"
-			size: 1.32d
-			tasks: [
-				{
-					id: "1FB8625731CA231C"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:seahorse"
-					type: "observation"
-				}
-				{
-					id: "5F27F7A2AA9F5BE2"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:manta_ray"
-					type: "observation"
-				}
-				{
-					id: "240ABA0E1784EC81"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:river_turtle"
-					type: "observation"
-				}
-			]
-			x: -1.64d
-			y: 10.295d
-		}
-		{
-			dependencies: ["64E036CE9A1A7C4D"]
-			hide_dependency_lines: true
-			icon: {
-				id: "clutterbestiary:coati_spawn_egg"
-			}
-			id: "10EFF7EBE5E6EC89"
-			rewards: [{
-				id: "286BD4C0CEED2A31"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "hexagon"
-			size: 1.32d
-			tasks: [
-				{
-					id: "45AD562224827C1A"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:coati"
-					type: "observation"
-				}
-				{
-					id: "4C6A74A2D9178C9E"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:stoat"
-					type: "observation"
-				}
-				{
-					id: "315C98B9083ADDE2"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:woodpecker"
-					type: "observation"
-				}
-				{
-					id: "6AAB3B94F21DE66A"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:crocodile"
-					type: "observation"
-				}
-			]
-			x: -2.7d
-			y: 12.205d
-		}
-		{
-			dependencies: ["64E036CE9A1A7C4D"]
-			hide_dependency_lines: true
-			icon: {
-				id: "clutterbestiary:crimson_newt_spawn_egg"
-			}
-			id: "461430091DFF58F9"
-			rewards: [{
-				id: "55F1985616A14B8E"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "hexagon"
-			size: 1.32d
-			tasks: [
-				{
-					id: "2E65CD960C8316D4"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:crimson_newt"
-					type: "observation"
-				}
-				{
-					id: "4B1373097CE061BD"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:warped_newt"
-					type: "observation"
-				}
-				{
-					id: "43B88566A5DFE4C8"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "clutterbestiary:ember_tortoise"
-					type: "observation"
-				}
-			]
-			x: 1.64d
-			y: 11.25d
-		}
-		{
-			dependencies: ["461430091DFF58F9"]
-			hide_dependency_lines: true
-			icon: {
-				id: "clutterbestiary:chorus_beetle_spawn_egg"
-			}
-			id: "1E9A1E30B1B49EAD"
-			rewards: [{
-				id: "69148DBD1C27ED56"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "hexagon"
-			size: 1.32d
-			tasks: [{
-				id: "4B8E3D3D93072BBE"
-				observation_type: "entity_type"
-				observe_type: 5
-				timer: 0L
-				to_observe: "clutterbestiary:chorus_beetle"
-				type: "observation"
-			}]
-			x: 3.76d
+			x: -3.8d
 			y: 11.25d
 		}
 		{
@@ -3382,7 +3005,7 @@
 				item: { count: 1, id: "minecraft:lily_pad" }
 				type: "item"
 			}]
-			x: 9.24d
+			x: 2.74d
 			y: 11.25d
 		}
 		{
@@ -3404,7 +3027,7 @@
 				to_observe: "ribbits:ribbit"
 				type: "observation"
 			}]
-			x: 11.36d
+			x: 4.86d
 			y: 11.25d
 		}
 		{
@@ -3439,7 +3062,7 @@
 					type: "observation"
 				}
 			]
-			x: 14.64d
+			x: 8.14d
 			y: 11.25d
 		}
 		{
@@ -3482,7 +3105,7 @@
 					type: "observation"
 				}
 			]
-			x: 16.76d
+			x: 10.26d
 			y: 11.25d
 		}
 		{
@@ -3514,11 +3137,6 @@
 				"4DD60D433D2EB370"
 				"71C5BAB03723DA6D"
 				"7843D0CDF70D7B87"
-				"64E036CE9A1A7C4D"
-				"3B4651D6EB774625"
-				"10EFF7EBE5E6EC89"
-				"461430091DFF58F9"
-				"1E9A1E30B1B49EAD"
 				"1EB0E47EF79CEF7F"
 				"1FBC281AE1413288"
 				"1AA9079A4F9BD9A4"
@@ -3529,7 +3147,7 @@
 				id: "minecraft:gold_block"
 			}
 			id: "6C30EC00BAB56986"
-			min_required_dependencies: 12
+			min_required_dependencies: 10
 			progression_mode: "linear"
 			rewards: [
 				{
@@ -3605,11 +3223,6 @@
 				"4DD60D433D2EB370"
 				"71C5BAB03723DA6D"
 				"7843D0CDF70D7B87"
-				"64E036CE9A1A7C4D"
-				"3B4651D6EB774625"
-				"10EFF7EBE5E6EC89"
-				"461430091DFF58F9"
-				"1E9A1E30B1B49EAD"
 				"1EB0E47EF79CEF7F"
 				"1FBC281AE1413288"
 				"1AA9079A4F9BD9A4"
@@ -3620,7 +3233,7 @@
 				id: "minecraft:gold_block"
 			}
 			id: "6CE019F10BC11116"
-			min_required_dependencies: 24
+			min_required_dependencies: 21
 			progression_mode: "linear"
 			rewards: [
 				{
@@ -3696,11 +3309,6 @@
 				"4DD60D433D2EB370"
 				"71C5BAB03723DA6D"
 				"7843D0CDF70D7B87"
-				"64E036CE9A1A7C4D"
-				"3B4651D6EB774625"
-				"10EFF7EBE5E6EC89"
-				"461430091DFF58F9"
-				"1E9A1E30B1B49EAD"
 				"1EB0E47EF79CEF7F"
 				"1FBC281AE1413288"
 				"1AA9079A4F9BD9A4"
@@ -3711,7 +3319,7 @@
 				id: "minecraft:nether_star"
 			}
 			id: "6CCF0A74FF1C2B60"
-			min_required_dependencies: 33
+			min_required_dependencies: 28
 			progression_mode: "linear"
 			rewards: [
 				{
@@ -3764,459 +3372,6 @@
 			y: 19.0d
 		}
 		{
-			icon: {
-				id: "unusual_prehistory:fossilized_skull"
-			}
-			icon_scale: 2.0d
-			id: "588126E989FE5DAD"
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "6ABBB36579BBBABA"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "506CB33F572DDBF7"
-					table_id: 7750418719788660945L
-					type: "random"
-				}
-				{
-					id: "7C434109320ED813"
-					item: {
-						count: 1
-						id: "minecraft:brush"
-					}
-					type: "item"
-				}
-			]
-			shape: "hexagon"
-			size: 1.94d
-			tasks: [{
-				id: "34072A3E700987F3"
-				item: { count: 1, id: "minecraft:iron_pickaxe" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: -16.0d
-		}
-		{
-			dependencies: ["588126E989FE5DAD"]
-			icon: {
-				id: "unusual_prehistory:common_fossil_bed"
-			}
-			id: "38EBD7ABD9576794"
-			rewards: [{
-				id: "64C74FABC870C18C"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "circle"
-			size: 1.22d
-			tasks: [{
-				id: "392C76070341FC18"
-				observation_type: "block_entity_type"
-				observe_type: 4
-				timer: 0L
-				to_observe: "unusual_prehistory:fossil_bed_block_entity"
-				type: "observation"
-			}]
-			x: 13.0d
-			y: -13.0d
-		}
-		{
-			dependencies: ["38EBD7ABD9576794"]
-			icon: {
-				id: "unusual_prehistory:gravel_matrix"
-			}
-			icon_scale: 2.0d
-			id: "7AAD2D2E87F59D35"
-			rewards: [{
-				id: "5F1DB8474E6DD530"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "hexagon"
-			size: 1.45d
-			tasks: [{
-				id: "159909716191684F"
-				observation_type: "block_entity_type"
-				observe_type: 4
-				timer: 0L
-				to_observe: "unusual_prehistory:matrix_block_entity"
-				type: "observation"
-			}]
-			x: 13.0d
-			y: -10.0d
-		}
-		{
-			dependencies: ["7AAD2D2E87F59D35"]
-			id: "196C6B8C73861819"
-			rewards: [{
-				id: "1CCEF6B64D671F45"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "circle"
-			size: 1.22d
-			tasks: [{
-				id: "5B98E77D7C9834DF"
-				item: { count: 1, id: "unusual_prehistory:spiral_fossil" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: -8.0d
-		}
-		{
-			dependencies: ["196C6B8C73861819"]
-			id: "1E76576DFEEDC784"
-			rewards: [
-				{
-					id: "5A2655F88AF7CF65"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "3E84B252B7AFB592"
-					table_id: 7750418719788660945L
-					type: "random"
-				}
-				{
-					count: 4
-					id: "58631657913902B2"
-					item: {
-						count: 1
-						id: "unusual_prehistory:organic_ooze"
-					}
-					type: "item"
-				}
-				{
-					count: 3
-					id: "6B77E0C7B99A99C8"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-			]
-			shape: "circle"
-			size: 1.22d
-			tasks: [
-				{
-					id: "6DC1B442F8401261"
-					item: { count: 1, id: "unusual_prehistory:transmogrifier" }
-					type: "item"
-				}
-				{
-					id: "459934928A0CFF12"
-					item: { count: 1, id: "unusual_prehistory:organic_ooze" }
-					type: "item"
-				}
-			]
-			x: 19.0d
-			y: -8.0d
-		}
-		{
-			dependencies: ["1E76576DFEEDC784"]
-			icon: {
-				id: "unusual_prehistory:ammonite_spawn_egg"
-			}
-			id: "6A0C1772EA946F4C"
-			rewards: [{
-				id: "4F71F2491B54F35F"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "circle"
-			size: 1.22d
-			tasks: [{
-				id: "2CEB42D6BE088DFC"
-				observation_type: "entity_type"
-				observe_type: 5
-				timer: 0L
-				to_observe: "unusual_prehistory:ammonite"
-				type: "observation"
-			}]
-			x: 22.0d
-			y: -8.0d
-		}
-		{
-			dependencies: ["7AAD2D2E87F59D35"]
-			id: "62847191FAFD8FAE"
-			rewards: [{
-				id: "65BB1C0B6D17AFE3"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "circle"
-			size: 1.22d
-			tasks: [{
-				id: "40B1B429ABE7572B"
-				item: { count: 1, id: "unusual_prehistory:gargantuan_fossil" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: -10.0d
-		}
-		{
-			dependencies: ["588126E989FE5DAD"]
-			id: "20C8CEC028999859"
-			rewards: [{
-				id: "1735A788FAC6C1E9"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "circle"
-			size: 1.22d
-			tasks: [
-				{
-					id: "7B6C62C9E23B161E"
-					item: { count: 1, id: "pelagic_prehistory:ancient_sediment" }
-					type: "item"
-				}
-				{
-					id: "36F0F4AB5FD17B95"
-					item: { count: 1, id: "pelagic_prehistory:ancient_sediment_fossil" }
-					type: "item"
-				}
-			]
-			x: 19.0d
-			y: -16.0d
-		}
-		{
-			dependencies: ["20C8CEC028999859"]
-			id: "536C6497DBDF9F81"
-			rewards: [
-				{
-					id: "1154B761D9AAA418"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "3AE575243CF383A2"
-					table_id: 7750418719788660945L
-					type: "random"
-				}
-				{
-					count: 4
-					id: "4F643E898C1AD6B1"
-					item: {
-						count: 1
-						id: "pelagic_prehistory:ancient_sediment_fossil"
-					}
-					type: "item"
-				}
-				{
-					count: 3
-					id: "6BD0F0E32F3A4007"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-			]
-			shape: "circle"
-			size: 1.22d
-			tasks: [
-				{
-					id: "457A234CB0F349AA"
-					item: { count: 1, id: "pelagic_prehistory:analyzer" }
-					type: "item"
-				}
-				{
-					id: "3A19DECFA1AAB7A0"
-					item: { count: 1, id: "pelagic_prehistory:fossil" }
-					type: "item"
-				}
-			]
-			x: 22.0d
-			y: -14.0d
-		}
-		{
-			dependencies: ["536C6497DBDF9F81"]
-			id: "50B6EF6B44D4CDEF"
-			rewards: [{
-				id: "6606549FE0CE3007"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "circle"
-			size: 1.22d
-			tasks: [{
-				id: "50797D26E52B7524"
-				item: { components: { "ftbfiltersystem:filter": "or(item(pelagic_prehistory:dunkleosteus_vial)item(pelagic_prehistory:plesiosaurus_vial)item(pelagic_prehistory:pliosaurus_vial)item(pelagic_prehistory:spinosaurus_vial)item(pelagic_prehistory:henodus_vial)item(pelagic_prehistory:lepidotes_vial)item(pelagic_prehistory:cladoselache_vial)item(pelagic_prehistory:shonisaurus_vial))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 22.0d
-			y: -11.0d
-		}
-		{
-			dependencies: ["50B6EF6B44D4CDEF"]
-			id: "48B3B960BFEB85C3"
-			rewards: [
-				{
-					id: "5754C4FBC61381C9"
-					type: "xp"
-					xp: 150
-				}
-				{
-					id: "3EA56004BA27DE94"
-					table_id: 7750418719788660945L
-					type: "random"
-				}
-				{
-					count: 3
-					id: "6BEADC5E745B3D49"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-			]
-			shape: "circle"
-			size: 1.22d
-			tasks: [{
-				id: "170FE175D8C561FF"
-				item: { count: 1, id: "pelagic_prehistory:infuser" }
-				type: "item"
-			}]
-			x: 19.0d
-			y: -11.0d
-		}
-		{
-			dependencies: ["48B3B960BFEB85C3"]
-			icon: {
-				id: "pelagic_prehistory:dunkleosteus_spawn_egg"
-			}
-			id: "5915C161D8B8A9E0"
-			rewards: [
-				{
-					id: "55F0781736847E92"
-					type: "xp"
-					xp: 300
-				}
-				{
-					id: "521C428818156781"
-					table_id: 7750418719788660945L
-					type: "random"
-				}
-				{
-					id: "3134CD81DD949550"
-					item: {
-						count: 1
-						id: "minecraft:heart_of_the_sea"
-					}
-					type: "item"
-				}
-				{
-					id: "6B43FC841BF8781C"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
-				}
-			]
-			shape: "circle"
-			size: 1.22d
-			tasks: [
-				{
-					id: "6EC3C012AE7B76B1"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "pelagic_prehistory:dunkleosteus"
-					type: "observation"
-				}
-				{
-					id: "616275A63E9BDDE7"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "pelagic_prehistory:plesiosaurus"
-					type: "observation"
-				}
-			]
-			x: 16.0d
-			y: -12.0d
-		}
-		{
-			dependencies: [
-				"588126E989FE5DAD"
-				"38EBD7ABD9576794"
-				"7AAD2D2E87F59D35"
-				"196C6B8C73861819"
-				"1E76576DFEEDC784"
-				"6A0C1772EA946F4C"
-				"62847191FAFD8FAE"
-				"20C8CEC028999859"
-				"536C6497DBDF9F81"
-				"50B6EF6B44D4CDEF"
-				"48B3B960BFEB85C3"
-				"5915C161D8B8A9E0"
-			]
-			hide_dependency_lines: true
-			icon: {
-				id: "minecraft:nether_star"
-			}
-			id: "6C7231254C2F110B"
-			min_required_dependencies: 11
-			progression_mode: "linear"
-			rewards: [
-				{
-					id: "6C9EC60903AB178E"
-					type: "xp_levels"
-					xp_levels: 9
-				}
-				{
-					count: 6
-					id: "6CF30CDB97176F69"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
-				}
-				{
-					count: 5
-					id: "6C6B023B487CCBB5"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
-					type: "item"
-				}
-				{
-					count: 12
-					id: "6C2BD5998EA29E38"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
-				}
-				{
-					id: "6C1FD88A996CC7C4"
-					table_id: 7813860709106632286L
-					team_reward: false
-					type: "choice"
-				}
-			]
-			shape: "diamond"
-			size: 1.52d
-			tasks: [{
-				count: 4L
-				id: "6C7DDF9CC8AC53F8"
-				item: { count: 1, id: "minecraft:bone_block" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: -5.0d
-		}
-		{
 			dependencies: [
 				"6CC8B02D2399F5E7"
 				"6CC8E82683581F92"
@@ -4224,7 +3379,6 @@
 				"6C86227D21EC9DF7"
 				"6C4BC203435E9C08"
 				"6CCF0A74FF1C2B60"
-				"6C7231254C2F110B"
 			]
 			hide_dependency_lines: true
 			icon: {

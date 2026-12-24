@@ -120,7 +120,7 @@
 			click_action: "none:"
 			height: 1.65d
 			id: "739F5C1A92243009"
-			image: "kubejs:textures/quest/ac_path_3_5__otherside.png"
+			image: "kubejs:textures/quest/ac_path_3_5__outer_end.png"
 			order: -2
 			position_locked: 1b
 			rotation: 0.0d
@@ -1056,9 +1056,9 @@
 			y: -3.13d
 		}
 		{
-			dependencies: ["3106334C803140F2"]
+			dependencies: ["6FEC434574AD9590"]
 			icon: {
-				id: "deeperdarker:heart_of_the_deep"
+				id: "minecraft:shulker_shell"
 			}
 			icon_scale: 2.0d
 			id: "2C47A036AF85B9DC"
@@ -1094,9 +1094,10 @@
 			shape: "gear"
 			size: 1.65d
 			tasks: [{
-				dimension: "deeperdarker:otherside"
+				advancement: "minecraft:end/enter_end_gateway"
+				criterion: ""
 				id: "39B26F0C397EDED0"
-				type: "dimension"
+				type: "advancement"
 			}]
 			x: 3.0d
 			y: -3.9d

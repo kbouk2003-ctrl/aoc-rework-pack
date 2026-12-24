@@ -1,0 +1,13 @@
+name = "Dragonlift"
+filename = "dragonlift-1.0.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/H0zZyJuB/versions/57csV6tr/dragonlift-1.0.8.jar"
+hash-format = "sha512"
+hash = "b607d850636a78be95139847d834871c5babc93e04c7334ace10c2dead52ad298e55b122f951e009ca9c5df7ab22de69760cd40b23051c4b491bb4ca46fdd7f4"
+
+[update]
+[update.modrinth]
+mod-id = "H0zZyJuB"
+version = "57csV6tr"

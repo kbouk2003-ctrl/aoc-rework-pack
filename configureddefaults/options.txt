@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","mod_resources","file/createadvancementplague.zip","file/Create_Addons_Fix_v1.zip","file/Create_FTBQuests.zip","file/guiretextures-1.11.zip","file/Create_UI_1.21.zip","moonlight:merged_pack","file/AOC Resources.zip","file/Stay_True_1.21.zip","file/NoBushyLeaves.zip","file/Create Immersive Aircrafts Resource Pack 1.21.1 - 3.0.zip","file/Create Touch-Ups v1.0.zip","file/Create_Style_Hopper_24_5_29.zip","file/CU - 3d Wrench.zip","file/Refined Buckets 3.0.zip","file/ar_sa_translations_v1.zip","file/The Brazilian Project [1.21.1-1.4.0].zip","file/Fluid & Foolish 1.0.1.zip","file/Fragrant-Flowers-Expanded-1.1.2.zip"]
+resourcePacks:["vanilla","fabric","mod_resources","file/createadvancementplague.zip","file/Create_Addons_Fix_v1.zip","file/Create_FTBQuests.zip","file/guiretextures-1.11.zip","file/Create_UI_1.21.zip","moonlight:merged_pack","file/AOC Resources.zip","file/Stay_True_1.21.zip","file/xali's Enhanced Vanilla -1.11.2b-rev.54d51d4.zip","file/xali's Bushy Leaves v3.5.0.zip","file/xali's enchanted book v1.0.0.zip","file/xali's potion v1.2.0.zip","file/Create Immersive Aircrafts Resource Pack 1.21.1 - 3.0.zip","file/Create Touch-Ups v1.0.zip","file/Create_Style_Hopper_24_5_29.zip","file/CU - 3d Wrench.zip","file/Refined Buckets 3.0.zip","file/ar_sa_translations_v1.zip","file/The Brazilian Project [1.21.1-1.4.0].zip","file/Fluid & Foolish 1.0.1.zip","file/Fragrant-Flowers-Expanded-1.1.2.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -339,8 +339,6 @@ key_key.curios.open.desc:key.keyboard.e:ALT
 key_key.deep_aether.slider_eye_ability:key.keyboard.g
 key_key.deep_aether.stratus_dash_ability.desc:key.keyboard.n
 key_key.deep_aether.toggle_skyjade_transparency:key.keyboard.g
-key_key.deeperdarker.boost:key.keyboard.n
-key_key.deeperdarker.transmit:key.keyboard.g
 key_key.embersatlas.enlarge_minimap:key.keyboard.comma:ALT
 key_key.embersatlas.marker_list:key.keyboard.u
 key_key.embersatlas.new_marker:key.keyboard.m:ALT
@@ -375,7 +373,7 @@ key_key.punchy_moves.camera_editor:key.keyboard.unknown
 key_key.punchy_moves.camera_toggle_v:key.keyboard.unknown
 key_key.punchy_moves.emote_menu:key.keyboard.t:ALT
 key_key.punchy_moves.free_camera:key.keyboard.unknown
-key_key.sable_player_ragdoll.ragdoll:key.keyboard.v:ALT
+key_key.dragonlift.catch:key.keyboard.v:ALT
 key_key.simplytooltips.capture_gif:key.keyboard.unknown
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.period
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b

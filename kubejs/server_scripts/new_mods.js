@@ -34,6 +34,9 @@
     // The two tools that command dragons were bones and iron nuggets. Now they take a little magic.
     AOC.gate(e, 'bookofdragons:dragon_whistle', j => { j.pattern = ['B', 'E', 'N']; j.key.E = { item: 'irons_spellbooks:arcane_essence' } })
     AOC.gate(e, 'bookofdragons:rattlestaff', j => { j.key.N = { item: 'hexerei:selenite_shard' } })
+    // Eight scales of any dragon and a slime ball made it, so tier 2 scales led to full fire and lava immunity (Berk's Forge armor).
+    AOC.gate(e, 'bookofdragons:fireproof_scalemail', j => { j.key.C = { item: 'minecraft:netherite_scrap' } })
+    AOC.expect('T4', 1, ['bookofdragons:fireproof_scalemail'])
     AOC.expect('T1', 1, ['bookofdragons:book_of_dragons', 'bookofdragons:dragon_whistle', 'bookofdragons:rattlestaff'])
   })
   AOC.recipes('eternal_starlight', ['eternal_starlight'], e => {
@@ -43,17 +46,6 @@
     AOC.remove(e, ['deepsilver_from_iron', 'iron_from_deepsilver'].map(i => 'eternal_starlight:alloy/' + i))
     // No extra Orb of Prophecy recipe: Starlight is the T5-T6 world. The Gatekeeper at a Portal Ruin drops or trades the first Orb,
     // and the travel lock in Arcane Creation decides who may enter.
-  })
-  AOC.recipes('dimensional dungeons', ['dimdungeons', 'create_riftborne'], e => {
-    // The "Rift Key" of the quests: Rift material instead of a blaze rod. The key stacks to 1, so 1 key.
-    // Kole, Dec 18: the mod's own name tag + blaze rod key skipped this, so it goes. Dungeon loot keys stay.
-    AOC.add(e, 'kubejs:rift_key', AOC.shapeless('dimdungeons:item_portal_key', 1, [{ item: 'create_riftborne:primordium' }, { item: 'minecraft:name_tag' }, t(3, 'any')]))
-    AOC.remove(e, ['dimdungeons:recipe_item_blank_key'])
-    AOC.expect('T3', 1, ['dimdungeons:item_portal_key'])
-    // The teleporter key had no recipe, only dungeon loot. Now T4, next to the Build Key.
-    AOC.add(e, 'kubejs:teleporter_key', AOC.shapeless('dimdungeons:item_blank_teleporter_key', 1,
-      [{ item: 'dimdungeons:item_homeward_pearl' }, { item: 'minecraft:echo_shard' }, { item: 'minecraft:ender_pearl' }, t(4, 'any')]))
-    AOC.expect('T4', null, ['dimdungeons:item_blank_teleporter_key'])
   })
   AOC.recipes('hazen first sets', ['hazennstuff', 'irons_spellbooks', 'create'], e => {
     // The Divine Mold, needed for every first set, also took a Divine Soulshard, pyrium and dragonskin (T6 and the Ender Dragon).

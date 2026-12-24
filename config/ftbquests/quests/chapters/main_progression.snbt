@@ -2854,23 +2854,6 @@
 			y: -1.0d
 		}
 		{
-			id: "03795968E7FA18BA"
-			rewards: [{
-				id: "6B7CE4A046D30246"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "circle"
-			size: 1.28d
-			tasks: [{
-				id: "23E8F5B36871FD71"
-				item: { count: 1, id: "stockmarket:market_terminal" }
-				type: "item"
-			}]
-			x: -17.0d
-			y: -1.0d
-		}
-		{
 			dependencies: [
 				"5D99B907F239A2D4"
 				"7EF25553EDC1E2F4"

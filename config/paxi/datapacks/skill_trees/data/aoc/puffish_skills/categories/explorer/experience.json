@@ -1467,78 +1467,6 @@
     "criterion": {
      "trigger": "minecraft:player_generates_container_loot",
      "conditions": {
-      "loot_table": "deeperdarker:chests/ancient_temple_apex"
-     }
-    }
-   }
-  },
-  {
-   "type": "puffish_skills:criterion",
-   "data": {
-    "experience": "30",
-    "criterion": {
-     "trigger": "minecraft:player_generates_container_loot",
-     "conditions": {
-      "loot_table": "deeperdarker:chests/ancient_temple_basement"
-     }
-    }
-   }
-  },
-  {
-   "type": "puffish_skills:criterion",
-   "data": {
-    "experience": "30",
-    "criterion": {
-     "trigger": "minecraft:player_generates_container_loot",
-     "conditions": {
-      "loot_table": "deeperdarker:chests/ancient_temple_fountain"
-     }
-    }
-   }
-  },
-  {
-   "type": "puffish_skills:criterion",
-   "data": {
-    "experience": "30",
-    "criterion": {
-     "trigger": "minecraft:player_generates_container_loot",
-     "conditions": {
-      "loot_table": "deeperdarker:chests/ancient_temple_secret"
-     }
-    }
-   }
-  },
-  {
-   "type": "puffish_skills:criterion",
-   "data": {
-    "experience": "30",
-    "criterion": {
-     "trigger": "minecraft:player_generates_container_loot",
-     "conditions": {
-      "loot_table": "deeperdarker:chests/ancient_temple_storage"
-     }
-    }
-   }
-  },
-  {
-   "type": "puffish_skills:criterion",
-   "data": {
-    "experience": "30",
-    "criterion": {
-     "trigger": "minecraft:player_generates_container_loot",
-     "conditions": {
-      "loot_table": "deeperdarker:chests/crystallized_amber"
-     }
-    }
-   }
-  },
-  {
-   "type": "puffish_skills:criterion",
-   "data": {
-    "experience": "30",
-    "criterion": {
-     "trigger": "minecraft:player_generates_container_loot",
-     "conditions": {
       "loot_table": "discerning_the_eldritch:chests/blood_cultist_hut/bloody_chest"
      }
     }
@@ -5944,18 +5872,6 @@
      "trigger": "minecraft:player_generates_container_loot",
      "conditions": {
       "loot_table": "undergarden:chests/depleted_mine/normal"
-     }
-    }
-   }
-  },
-  {
-   "type": "puffish_skills:criterion",
-   "data": {
-    "experience": "30",
-    "criterion": {
-     "trigger": "minecraft:player_generates_container_loot",
-     "conditions": {
-      "loot_table": "unusual_prehistory:chests/abandoned_lab"
      }
     }
    }

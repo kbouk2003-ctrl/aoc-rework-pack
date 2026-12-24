@@ -708,42 +708,6 @@
 			y: -13.0d
 		}
 		{
-			dependencies: ["39788E00C780C660"]
-			id: "773238EDB51F151D"
-			rewards: [{
-				id: "34949A50FE1EDFEF"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "circle"
-			size: 1.22d
-			tasks: [{
-				id: "663AED022851141C"
-				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscope_orchard:strawberry)item(kaleidoscope_orchard:blueberry)item(kaleidoscope_orchard:orange)item(kaleidoscope_orchard:lemon)item(kaleidoscope_orchard:kiwi))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -23.0d
-			y: -11.0d
-		}
-		{
-			dependencies: ["773238EDB51F151D"]
-			id: "5091D15816EF1172"
-			rewards: [{
-				id: "6A6CB82AE158F563"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "circle"
-			size: 1.22d
-			tasks: [{
-				id: "49D1798ECF6804B8"
-				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscope_orchard:strawberry_cake)item(kaleidoscope_orchard:blueberry_cake)item(kaleidoscope_orchard:orange_cake)item(kaleidoscope_orchard:lemon_cake)item(kaleidoscope_orchard:kiwi_cake))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -23.0d
-			y: -8.0d
-		}
-		{
 			dependencies: ["4D9B72A89A37F41F"]
 			id: "2F0B44364A78795E"
 			rewards: [{
@@ -1175,8 +1139,6 @@
 				"2561E1A18098D664"
 				"38416459A1090598"
 				"71635EA284D73781"
-				"773238EDB51F151D"
-				"5091D15816EF1172"
 				"2F0B44364A78795E"
 				"7CDAC4CC5FB9E291"
 				"56AEF057F55558EC"
@@ -1200,7 +1162,7 @@
 				id: "minecraft:diamond_block"
 			}
 			id: "6CF9C4119727B0B4"
-			min_required_dependencies: 27
+			min_required_dependencies: 23
 			progression_mode: "linear"
 			rewards: [
 				{
@@ -2977,24 +2939,6 @@
 			y: 16.0d
 		}
 		{
-			dependencies: ["3A575A5853D61529"]
-			id: "533C58555E4F1616"
-			rewards: [{
-				id: "6B0C282D415A3EBC"
-				table_id: 5001068052608706388L
-				type: "random"
-			}]
-			shape: "circle"
-			size: 1.22d
-			tasks: [{
-				id: "0583E49AD70313BF"
-				item: { count: 1, id: "create_chocolate_fountain:chocolate_fountain" }
-				type: "item"
-			}]
-			x: 19.0d
-			y: 11.0d
-		}
-		{
 			id: "3F5C0F8E1B705059"
 			rewards: [{
 				id: "6B24510CCF3A4875"
@@ -3030,7 +2974,6 @@
 				"014BDCB9922886EF"
 				"3B64BED389B2CF9F"
 				"1E3081292571CD31"
-				"533C58555E4F1616"
 				"3F5C0F8E1B705059"
 			]
 			hide_dependency_lines: true
@@ -3038,7 +2981,7 @@
 				id: "minecraft:diamond_block"
 			}
 			id: "6CD886FF5BD83668"
-			min_required_dependencies: 19
+			min_required_dependencies: 17
 			progression_mode: "linear"
 			rewards: [
 				{

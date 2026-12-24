@@ -29,7 +29,6 @@ earlyWindowSquir = false
 #Using dependency overrides can cause issues. Use at your own risk.
 #Example dependency override for the mod with the id 'targetMod': dependency constraints (incompatibility clauses or restrictive version ranges) against mod 'dep1' are removed, and the mod will now load after the mod 'dep2'
 #dependencyOverrides.targetMod = ["-dep1", "+dep2"]
-dependencyOverrides.kaleidoscope_orchard = ["+kaleidoscope_tavern"] # Orchard uses a Tavern item while loading without declaring it
 # These client setup handlers write to the same entity renderer map.
 # Keep them apart during parallel loading. Zeta also dispatches through Supplementaries.
 dependencyOverrides.tempad = ["+the_beyond"]

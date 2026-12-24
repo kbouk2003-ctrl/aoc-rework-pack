@@ -2869,5 +2869,120 @@
 			x: 26.0d
 			y: 15.2d
 		}
+		{
+			dependencies: ["6AD2A60000000008"]
+			icon: {
+				id: "berksforge:dragon_scale_chestplate"
+			}
+			id: "6AD2A600000000C0"
+			rewards: [
+				{
+					id: "6AD2A60000000040"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AD2A60000000041"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [{
+				id: "6AD2A60000000042"
+				item: { components: { "ftbfiltersystem:filter": "or(item(berksforge:dragon_scale_helmet)item(berksforge:dragon_scale_chestplate)item(berksforge:dragon_scale_leggings)item(berksforge:dragon_scale_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 30.9d
+			y: 11.9d
+		}
+		{
+			dependencies: ["6AD2A60000000008"]
+			icon: {
+				id: "berksforge:gronckle_iron_pickaxe"
+			}
+			id: "6AD2A600000000C1"
+			rewards: [
+				{
+					id: "6AD2A60000000043"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AD2A60000000044"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [{
+				id: "6AD2A60000000045"
+				item: { components: { "ftbfiltersystem:filter": "or(item(berksforge:gronckle_iron_sword)item(berksforge:gronckle_iron_pickaxe)item(berksforge:gronckle_iron_axe)item(berksforge:gronckle_iron_shovel)item(berksforge:gronckle_iron_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 14.8d
+		}
+		{
+			dependencies: ["6AD2A600000000C1"]
+			icon: {
+				id: "berksforge:nightmare_gourd"
+			}
+			id: "6AD2A600000000C2"
+			optional: true
+			rewards: [
+				{
+					id: "6AD2A60000000046"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AD2A60000000047"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [{
+				advancement: "berksforge:gel_harvest"
+				criterion: ""
+				id: "6AD2A60000000048"
+				type: "advancement"
+			}]
+			x: 31d
+			y: 16.6d
+		}
+		{
+			dependencies: ["6AD2A60000000007"]
+			icon: {
+				id: "beyondthebond:playful_root"
+			}
+			id: "6AD2A600000000C3"
+			optional: true
+			rewards: [
+				{
+					id: "6AD2A60000000049"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6AD2A6000000004A"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.22d
+			tasks: [{
+				id: "6AD2A6000000004B"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(beyondthebond:personality_roots)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 21d
+			y: 11.2d
+		}
 	]
 }

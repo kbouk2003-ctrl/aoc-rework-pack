@@ -1,0 +1,2466 @@
+{
+	autofocus_id: "5A1711E0000004BE"
+	default_hide_dependency_lines: true
+	default_quest_shape: "none"
+	filename: "long_hunt_4_the_crossing"
+	group: "5A1711E00000EA60"
+	icon: {
+		id: "minecraft:soul_campfire"
+	}
+	id: "5A1711E00000EA63"
+	images: [
+		{
+			click_action: "none:"
+			height: 1.84333d
+			id: "5A1711E00000EC20"
+			image: "kubejs:textures/quest/long_hunt/rim_4_top.png"
+			order: -50
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.88d
+			x: 0.0d
+			y: -7.03d
+		}
+		{
+			click_action: "none:"
+			height: 1.84333d
+			id: "5A1711E00000EC21"
+			image: "kubejs:textures/quest/long_hunt/rim_4_bottom.png"
+			order: -50
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.88d
+			x: 0.0d
+			y: 70.35d
+		}
+		{
+			click_action: "none:"
+			height: 29.61d
+			id: "5A1711E00000EC22"
+			image: "kubejs:textures/quest/long_hunt/rim_4_r0.png"
+			order: -50
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.84333d
+			x: 16.73d
+			y: 6.35d
+		}
+		{
+			click_action: "none:"
+			height: 29.63333d
+			id: "5A1711E00000EC23"
+			image: "kubejs:textures/quest/long_hunt/rim_4_r1.png"
+			order: -50
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.84333d
+			x: 16.73d
+			y: 31.66d
+		}
+		{
+			click_action: "none:"
+			height: 29.61d
+			id: "5A1711E00000EC24"
+			image: "kubejs:textures/quest/long_hunt/rim_4_r2.png"
+			order: -50
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.84333d
+			x: 16.73d
+			y: 56.97d
+		}
+		{
+			click_action: "none:"
+			height: 29.61d
+			id: "5A1711E00000EC25"
+			image: "kubejs:textures/quest/long_hunt/rim_4_l0.png"
+			order: -50
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.84333d
+			x: -16.73d
+			y: 6.35d
+		}
+		{
+			click_action: "none:"
+			height: 29.63333d
+			id: "5A1711E00000EC26"
+			image: "kubejs:textures/quest/long_hunt/rim_4_l1.png"
+			order: -50
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.84333d
+			x: -16.73d
+			y: 31.66d
+		}
+		{
+			click_action: "none:"
+			height: 29.61d
+			id: "5A1711E00000EC27"
+			image: "kubejs:textures/quest/long_hunt/rim_4_l2.png"
+			order: -50
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.84333d
+			x: -16.73d
+			y: 56.97d
+		}
+		{
+			click_action: "none:"
+			height: 116.9d
+			id: "5A1711E00000EB2E"
+			image: "kubejs:textures/quest/long_hunt/crypt_1.png"
+			order: -90
+			position_locked: 1b
+			rotation: 0.0d
+			width: 233.33333d
+			x: 0.0d
+			y: -56.3d
+		}
+		{
+			click_action: "none:"
+			height: 116.9d
+			id: "5A1711E00000EB2F"
+			image: "kubejs:textures/quest/long_hunt/crypt_0.png"
+			order: -90
+			position_locked: 1b
+			rotation: 0.0d
+			width: 233.33333d
+			x: 0.0d
+			y: 43.7d
+		}
+		{
+			click_action: "none:"
+			height: 29.56333d
+			id: "5A1711E00000EACD"
+			image: "kubejs:textures/quest/long_hunt/hunt_4_0.png"
+			order: -40
+			position_locked: 1b
+			rotation: 0.0d
+			width: 37.33333d
+			x: 0.0d
+			y: 6.35d
+		}
+		{
+			click_action: "none:"
+			height: 29.58667d
+			id: "5A1711E00000EACE"
+			image: "kubejs:textures/quest/long_hunt/hunt_4_1.png"
+			order: -40
+			position_locked: 1b
+			rotation: 0.0d
+			width: 37.33333d
+			x: 0.0d
+			y: 31.66d
+		}
+		{
+			click_action: "none:"
+			height: 29.56333d
+			id: "5A1711E00000EACF"
+			image: "kubejs:textures/quest/long_hunt/hunt_4_2.png"
+			order: -40
+			position_locked: 1b
+			rotation: 0.0d
+			width: 37.33333d
+			x: 0.0d
+			y: 56.97d
+		}
+		{
+			click_action: "open_quest:5A1711E0000004D3"
+			height: 4.10667d
+			id: "5A1711E000000093"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.15333d
+			x: -9.18d
+			y: 18.94d
+		}
+		{
+			click_action: "open_quest:5A1711E0000004D3"
+			height: 4.10667d
+			id: "5A1711E000000094"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.15333d
+			x: 8.62d
+			y: 18.74d
+		}
+		{
+			click_action: "open_quest:5A1711E0000004EE"
+			height: 4.10667d
+			id: "5A1711E000000095"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.15333d
+			x: -9.18d
+			y: 43.58d
+		}
+		{
+			click_action: "open_quest:5A1711E0000004EE"
+			height: 4.10667d
+			id: "5A1711E000000096"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.15333d
+			x: 8.62d
+			y: 43.38d
+		}
+		{
+			click_action: "open_quest:5A1711E0000004C9"
+			height: 7.88667d
+			id: "5A1711E000000097"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.04d
+			x: -13.0d
+			y: 8.62d
+		}
+		{
+			click_action: "open_quest:5A1711E0000004CB"
+			height: 7.88667d
+			id: "5A1711E000000098"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.04d
+			x: 13.0d
+			y: 5.22d
+		}
+		{
+			click_action: "open_quest:5A1711E0000004DB"
+			height: 7.88667d
+			id: "5A1711E000000099"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.04d
+			x: -13.28d
+			y: 37.04d
+		}
+		{
+			click_action: "open_quest:5A1711E0000004DC"
+			height: 7.88667d
+			id: "5A1711E00000009A"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.04d
+			x: 13.0d
+			y: 41.24d
+		}
+		{
+			click_action: "open_quest:5A1711E0000004EF"
+			height: 7.88667d
+			id: "5A1711E00000009B"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.04d
+			x: -13.0d
+			y: 54.3d
+		}
+		{
+			click_action: "open_quest:5A1711E0000004FB"
+			height: 7.88667d
+			id: "5A1711E00000009C"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.04d
+			x: 13.0d
+			y: 53.9d
+		}
+		{
+			click_action: "none:"
+			height: 0.79333d
+			id: "5A1711E00000C393"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.23333d
+			x: 0.0d
+			y: -4.34d
+		}
+		{
+			click_action: "none:"
+			height: 4.10667d
+			id: "5A1711E00000C394"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.59333d
+			x: -13.04d
+			y: 64.78d
+		}
+		{
+			click_action: "none:"
+			height: 4.10667d
+			id: "5A1711E00000C395"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.59333d
+			x: 13.04d
+			y: 64.78d
+		}
+		{
+			click_action: "none:"
+			height: 2.63667d
+			id: "5A1711E00000C396"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.49d
+			x: 8.2d
+			y: -1.9d
+		}
+		{
+			click_action: "none:"
+			height: 2.52d
+			id: "5A1711E00000C397"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.01333d
+			x: -13.52d
+			y: 68.26d
+		}
+		{
+			click_action: "none:"
+			height: 2.52d
+			id: "5A1711E00000C398"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.01333d
+			x: 13.52d
+			y: 68.26d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C399"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: -12.88d
+			y: 2.7d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C39A"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: 13.44d
+			y: 0.3d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C39B"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: -13.16d
+			y: 13.42d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C39C"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: 12.88d
+			y: 11.02d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C39D"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: -12.88d
+			y: 20.94d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C39E"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: 12.88d
+			y: 20.94d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C39F"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: -12.88d
+			y: 30.46d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C3A0"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: 12.88d
+			y: 28.26d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C3A1"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: -12.88d
+			y: 41.98d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C3A2"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: 12.88d
+			y: 36.38d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C3A3"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: -13.16d
+			y: 49.5d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C3A4"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: 13.16d
+			y: 49.1d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C3A5"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: -12.88d
+			y: 59.22d
+		}
+		{
+			click_action: "none:"
+			height: 2.8d
+			id: "5A1711E00000C3A6"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.82667d
+			x: 12.88d
+			y: 60.82d
+		}
+		{
+			click_action: "open_quest:5A1711E00000EA64"
+			height: 1.91333d
+			id: "5A1711E00000EB8F"
+			image: "kubejs:textures/quest/long_hunt/note.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.82333d
+			x: 0.0d
+			y: 68.78d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"5A1711E0000004BB"
+				"5A1711E0000004BC"
+				"5A1711E0000004BD"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:soul_campfire"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004BE"
+			optional: true
+			shape: "none"
+			size: 1.38d
+			tasks: [{
+				id: "5A1711E00000102C"
+				item: { count: 1, id: "minecraft:diamond_sword" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5A1711E0000004BE"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:sniffer_egg"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004BF"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001036"
+				item: {
+					count: 1
+					id: "minecraft:sniffer_egg"
+				}
+				type: "item"
+			}]
+			x: -8.88d
+			y: 1.18d
+		}
+		{
+			dependencies: ["5A1711E0000004BE"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:spawner"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004C0"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				advancement: "apothic_spawners:root"
+				criterion: ""
+				id: "5A1711E000001040"
+				type: "advancement"
+			}]
+			x: -4.36d
+			y: 0.88d
+		}
+		{
+			dependencies: ["5A1711E0000004BE"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "cataclysm:cursed_eye"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004C1"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E00000104A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(cataclysm:desert_eye)item(cataclysm:cursed_eye)item(cataclysm:mech_eye)item(cataclysm:abyss_eye)item(cataclysm:storm_eye)item(cataclysm:monstrous_eye)item(cataclysm:flame_eye)item(cataclysm:void_eye))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -0.54d
+			y: 1.14d
+		}
+		{
+			dependencies: ["5A1711E0000004BE"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "cataclysm:black_steel_ingot"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004C2"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				count: 2L
+				id: "5A1711E000001054"
+				item: { count: 1, id: "cataclysm:black_steel_ingot" }
+				type: "item"
+			}]
+			x: 7.38d
+			y: 0.92d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004BF"
+				"5A1711E0000004C0"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "cataclysm:cursed_eye"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004C3"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				advancement: "cataclysm:find_frosted_prison"
+				criterion: ""
+				id: "5A1711E00000105E"
+				type: "advancement"
+			}]
+			x: -7.94d
+			y: 4.4d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004C0"
+				"5A1711E0000004C1"
+				"5A1711E0000004C2"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:spawner"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004C4"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001068"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:spawner"
+				type: "observation"
+			}]
+			x: 0.06d
+			y: 4.66d
+		}
+		{
+			dependencies: ["5A1711E0000004C2"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:moss_block"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004C5"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001072"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:sniffer"
+				type: "observation"
+			}]
+			x: 7.9d
+			y: 4.44d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004C3"
+				"5A1711E0000004C4"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "cataclysm:strange_key"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004C6"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E00000107C"
+				item: { count: 1, id: "cataclysm:strange_key" }
+				type: "item"
+			}]
+			x: -6.92d
+			y: 8.2d
+		}
+		{
+			dependencies: ["5A1711E0000004C4"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:trial_spawner"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004C7"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001086"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:trial_spawner"
+				type: "observation"
+			}]
+			x: -0.34d
+			y: 7.94d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004C4"
+				"5A1711E0000004C5"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:torchflower_seeds"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004C8"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001090"
+				item: {
+					count: 1
+					id: "minecraft:torchflower_seeds"
+				}
+				type: "item"
+			}]
+			x: 4.44d
+			y: 8.14d
+		}
+		{
+			dependencies: ["5A1711E0000004C5"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:ominous_trial_key"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004C9"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E00000109A"
+				item: { count: 1, id: "minecraft:ominous_trial_key" }
+				type: "item"
+			}]
+			x: 9.26d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5A1711E0000004C6"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "apothic_enchanting:hellshelf"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004CA"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000010A4"
+				item: { components: { "ftbfiltersystem:filter": "or(item(apothic_enchanting:hellshelf)item(apothic_enchanting:seashelf))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -9.42d
+			y: 11.46d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004C6"
+				"5A1711E0000004C7"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "justdirethings:blazegold_helmet"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004CB"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000010AE"
+				item: { count: 1, id: "justdirethings:gooblock_tier2" }
+				type: "item"
+			}]
+			x: -4.34d
+			y: 11.68d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004C7"
+				"5A1711E0000004C8"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004CC"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000010B8"
+				item: { count: 1, id: "minecraft:trial_key" }
+				type: "item"
+			}]
+			x: -0.18d
+			y: 11.52d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004C8"
+				"5A1711E0000004C9"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:comparator"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004CD"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				advancement: "apothic_spawners:redstone"
+				criterion: ""
+				id: "5A1711E0000010C2"
+				type: "advancement"
+			}]
+			x: 4.44d
+			y: 11.62d
+		}
+		{
+			dependencies: ["5A1711E0000004C9"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:pitcher_pod"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004CE"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000010CC"
+				item: {
+					count: 1
+					id: "minecraft:pitcher_pod"
+				}
+				type: "item"
+			}]
+			x: 9.48d
+			y: 11.58d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004CA"
+				"5A1711E0000004CB"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "undergarden:forgotten_ingot"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004CF"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000010D6"
+				structure: "undergarden:forgotten_vestige"
+				type: "structure"
+			}]
+			x: -8.92d
+			y: 15.2d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004CB"
+				"5A1711E0000004CC"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "justdirethings:upgrade_runspeed"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004D0"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000010E0"
+				item: { components: { "ftbfiltersystem:filter": "or(item(justdirethings:upgrade_mobscanner)item(justdirethings:upgrade_hammer)item(justdirethings:upgrade_orescanner))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.76d
+			y: 15.02d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004CC"
+				"5A1711E0000004CD"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:fermented_spider_eye"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004D1"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				advancement: "apothic_spawners:spawncount"
+				criterion: ""
+				id: "5A1711E0000010EA"
+				type: "advancement"
+			}]
+			x: 0.44d
+			y: 15.14d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004CD"
+				"5A1711E0000004CE"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "apothic_enchanting:heart_seashelf"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004D2"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000010F4"
+				item: { count: 1, id: "apothic_enchanting:infused_seashelf" }
+				type: "item"
+			}]
+			x: 7.2d
+			y: 15.08d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004CF"
+				"5A1711E0000004D0"
+				"5A1711E0000004D1"
+				"5A1711E0000004D2"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:lantern"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004D3"
+			optional: true
+			rewards: [{
+				id: "5A1711E000002413"
+				team_reward: false
+				type: "xp"
+				xp: 35
+			}]
+			shape: "none"
+			size: 1.38d
+			tasks: [{
+				id: "5A1711E0000010FE"
+				item: { count: 1, id: "minecraft:trial_key" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 18.62d
+		}
+		{
+			dependencies: ["5A1711E0000004D3"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "hexerei:crystal_ball"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004D4"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001108"
+				item: { count: 1, id: "hexerei:crystal_ball" }
+				type: "item"
+			}]
+			x: -7.92d
+			y: 22.2d
+		}
+		{
+			dependencies: ["5A1711E0000004D3"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:chorus_fruit"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004D5"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				advancement: "apothic_spawners:noai"
+				criterion: ""
+				id: "5A1711E000001112"
+				type: "advancement"
+			}]
+			x: -0.02d
+			y: 22.1d
+		}
+		{
+			dependencies: ["5A1711E0000004D3"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "forbidden_arcanus:obsidiansteel_ingot"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004D6"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				count: 4L
+				id: "5A1711E00000111C"
+				item: { count: 1, id: "forbidden_arcanus:obsidiansteel_ingot" }
+				type: "item"
+			}]
+			x: 7.94d
+			y: 22.14d
+		}
+		{
+			dependencies: ["5A1711E0000004D4"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:zombie_spawn_egg"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004D7"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001126"
+				item: { count: 1, id: "minecraft:zombie_spawn_egg" }
+				type: "item"
+			}]
+			x: -8.72d
+			y: 25.62d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004D4"
+				"5A1711E0000004D5"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "justdirethings:totem_of_death_recall"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004D8"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001130"
+				item: { count: 1, id: "justdirethings:totem_of_death_recall" }
+				type: "item"
+			}]
+			x: -4.64d
+			y: 25.68d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004D5"
+				"5A1711E0000004D6"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004D9"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				count: 3L
+				id: "5A1711E00000113A"
+				item: { count: 1, id: "minecraft:echo_shard" }
+				type: "item"
+			}]
+			x: -0.2d
+			y: 25.68d
+		}
+		{
+			dependencies: ["5A1711E0000004D6"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "forbidden_arcanus:hephaestus_forge_tier_1"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004DA"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				count: 9L
+				id: "5A1711E000001144"
+				item: { count: 1, id: "forbidden_arcanus:gilded_chiseled_polished_darkstone" }
+				type: "item"
+			}]
+			x: 7.48d
+			y: 25.6d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004D7"
+				"5A1711E0000004D8"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "cataclysm:cursium_ingot"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004DB"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				advancement: "cataclysm:kill_maledictus"
+				criterion: ""
+				id: "5A1711E00000114E"
+				type: "advancement"
+			}]
+			x: -9.44d
+			y: 29.2d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004D8"
+				"5A1711E0000004D9"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "soulscraft_tarnished_legacy:blaidd_chestplate"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004DC"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001158"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:blaidd_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.34d
+			y: 29.18d
+		}
+		{
+			dependencies: ["5A1711E0000004D9"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:heavy_core"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004DD"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001162"
+				item: {
+					count: 1
+					id: "minecraft:heavy_core"
+				}
+				type: "item"
+			}]
+			x: -0.1d
+			y: 29.14d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004D9"
+				"5A1711E0000004DA"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "fieldguide:lens"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004DE"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E00000116C"
+				item: {
+					count: 1
+					id: "fieldguide:lens"
+				}
+				type: "item"
+			}]
+			x: 4.4d
+			y: 29.26d
+		}
+		{
+			dependencies: ["5A1711E0000004DA"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004DF"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				advancement: "apothic_spawners:ultimate_spawner"
+				criterion: ""
+				id: "5A1711E000001176"
+				type: "advancement"
+			}]
+			x: 9.48d
+			y: 29.08d
+		}
+		{
+			dependencies: ["5A1711E0000004DF"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004E0"
+			optional: true
+			shape: "none"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A1711E000001180"
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "5A1711E000001181"
+					item: { count: 1, id: "minecraft:iron_nugget" }
+					type: "item"
+				}
+			]
+			x: 12.8d
+			y: 30.88d
+		}
+		{
+			dependencies: ["5A1711E0000004DB"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004E1"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E00000118A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:whale"
+				type: "observation"
+			}]
+			x: -8.88d
+			y: 32.7d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004DB"
+				"5A1711E0000004DC"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:conduit"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004E2"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				advancement: "apothic_spawners:conditions"
+				criterion: ""
+				id: "5A1711E000001194"
+				type: "advancement"
+			}]
+			x: -4.78d
+			y: 32.66d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004DC"
+				"5A1711E0000004DD"
+				"5A1711E0000004DE"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "cataclysm:storm_eye"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004E3"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				advancement: "cataclysm:find_acropolis"
+				criterion: ""
+				id: "5A1711E00000119E"
+				type: "advancement"
+			}]
+			x: 0.38d
+			y: 32.76d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004DE"
+				"5A1711E0000004DF"
+				"5A1711E0000004E0"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "cataclysm_spellbooks:frozen_tablet"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004E4"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000011A8"
+				item: { count: 1, id: "cataclysm:cursium_chestplate" }
+				type: "item"
+			}]
+			x: 7.24d
+			y: 32.6d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004E1"
+				"5A1711E0000004E2"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:shield"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004E5"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000011B2"
+				item: { count: 1, id: "minecraft:shield" }
+				type: "item"
+			}]
+			x: -9.16d
+			y: 36.2d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004E2"
+				"5A1711E0000004E3"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:charcoal"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004E6"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [
+				{
+					id: "5A1711E0000011BC"
+					item: { count: 1, id: "minecraft:charcoal" }
+					type: "item"
+				}
+				{
+					id: "5A1711E0000011BD"
+					item: { count: 1, id: "minecraft:blaze_powder" }
+					type: "item"
+				}
+				{
+					id: "5A1711E0000011BE"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+			]
+			x: -4.4d
+			y: 36.28d
+		}
+		{
+			dependencies: ["5A1711E0000004E3"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "soulscraft_tarnished_legacy:black_knife_chestplate"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004E7"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000011C6"
+				item: { components: { "ftbfiltersystem:filter": "or(item(soulscraft_tarnished_legacy:black_knife_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -0.54d
+			y: 36.14d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004E3"
+				"5A1711E0000004E4"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:lever"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004E8"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [
+				{
+					advancement: "apothic_spawners:modifier"
+					criterion: ""
+					id: "5A1711E0000011D0"
+					type: "advancement"
+				}
+				{
+					id: "5A1711E0000011D1"
+					item: { count: 1, id: "minecraft:lever" }
+					type: "item"
+				}
+			]
+			x: 4.72d
+			y: 36.34d
+		}
+		{
+			dependencies: ["5A1711E0000004E4"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:turtle_egg"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004E9"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				advancement: "apothic_spawners:capturing"
+				criterion: ""
+				id: "5A1711E0000011DA"
+				type: "advancement"
+			}]
+			x: 9.34d
+			y: 36.08d
+		}
+		{
+			dependencies: ["5A1711E0000004E5"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004EA"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000011E4"
+				item: { count: 1, id: "kaleidoscope_tavern:shaker" }
+				type: "item"
+			}]
+			x: -9.2d
+			y: 39.78d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004E5"
+				"5A1711E0000004E6"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "forbidden_arcanus:hephaestus_forge_tier_2"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004EB"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000011EE"
+				item: { count: 1, id: "forbidden_arcanus:smelter_prism" }
+				type: "item"
+			}]
+			x: -4.56d
+			y: 39.66d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004E6"
+				"5A1711E0000004E7"
+				"5A1711E0000004E8"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:campfire"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004EC"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000011F8"
+				item: { count: 1, id: "minecraft:creeper_spawn_egg" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 39.84d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004E8"
+				"5A1711E0000004E9"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "forbidden_arcanus:arcane_crystal_block"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004ED"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				count: 2L
+				id: "5A1711E000001202"
+				item: { count: 1, id: "forbidden_arcanus:arcane_crystal_block" }
+				type: "item"
+			}]
+			x: 6.96d
+			y: 39.62d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004EA"
+				"5A1711E0000004EB"
+				"5A1711E0000004EC"
+				"5A1711E0000004ED"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004EE"
+			optional: true
+			rewards: [{
+				id: "5A1711E00000242E"
+				team_reward: false
+				type: "xp"
+				xp: 35
+			}]
+			shape: "none"
+			size: 1.38d
+			tasks: [
+				{
+					id: "5A1711E00000120C"
+					item: { count: 1, id: "minecraft:soul_lantern" }
+					type: "item"
+				}
+				{
+					id: "5A1711E00000120D"
+					item: { count: 1, id: "cataclysm:strange_key" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 43.26d
+		}
+		{
+			dependencies: ["5A1711E0000004EE"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "irons_spellbooks:scroll_forge"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004EF"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001216"
+				item: { count: 1, id: "irons_spellbooks:scroll_forge" }
+				type: "item"
+			}]
+			x: -9.46d
+			y: 46.86d
+		}
+		{
+			dependencies: ["5A1711E0000004EE"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "irons_spellbooks:ice_rune"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004F0"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001220"
+				item: { count: 1, id: "irons_spellbooks:ice_rune" }
+				type: "item"
+			}]
+			x: -4.36d
+			y: 46.66d
+		}
+		{
+			dependencies: ["5A1711E0000004EE"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "irons_spellbooks:lightning_rune"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004F1"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E00000122A"
+				item: { count: 1, id: "irons_spellbooks:lightning_rune" }
+				type: "item"
+			}]
+			x: -0.02d
+			y: 46.92d
+		}
+		{
+			dependencies: ["5A1711E0000004EE"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "irons_spellbooks:holy_rune"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004F2"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001234"
+				item: { count: 1, id: "irons_spellbooks:holy_rune" }
+				type: "item"
+			}]
+			x: 4.38d
+			y: 46.64d
+		}
+		{
+			dependencies: ["5A1711E0000004EE"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "forbidden_arcanus:soul_binding_crystal"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004F3"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E00000123E"
+				item: { count: 1, id: "forbidden_arcanus:quantum_catcher" }
+				type: "item"
+			}]
+			x: 9.46d
+			y: 46.94d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004EF"
+				"5A1711E0000004F0"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:bookshelf"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004F4"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001248"
+				item: { count: 1, id: "apotheosis:augmenting_table" }
+				type: "item"
+			}]
+			x: -8.84d
+			y: 50.2d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004F0"
+				"5A1711E0000004F1"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "apothic_enchanting:bow_tome"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004F5"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001252"
+				item: { count: 1, id: "apothic_enchanting:bow_tome" }
+				type: "item"
+			}]
+			x: -4.78d
+			y: 50.42d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004F1"
+				"5A1711E0000004F2"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "forbidden_arcanus:artisan_relic"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004F6"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E00000125C"
+				item: { count: 1, id: "forbidden_arcanus:artisan_relic" }
+				type: "item"
+			}]
+			x: 0.32d
+			y: 50.16d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004F2"
+				"5A1711E0000004F3"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "apothic_enchanting:improved_scrap_tome"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004F7"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001266"
+				item: { count: 1, id: "apothic_enchanting:improved_scrap_tome" }
+				type: "item"
+			}]
+			x: 7.28d
+			y: 50.46d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004F4"
+				"5A1711E0000004F5"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "irons_spellbooks:portal_frame"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004F8"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001270"
+				item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:portal_frame)item(tempad:timedoor_projector))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.7d
+			y: 53.94d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004F5"
+				"5A1711E0000004F6"
+				"5A1711E0000004F7"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "immersive_gateways:gateway"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004F9"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				count: 2L
+				id: "5A1711E00000127A"
+				item: { count: 1, id: "minecraft:ender_pearl" }
+				type: "item"
+			}]
+			x: 0.44d
+			y: 53.68d
+		}
+		{
+			dependencies: ["5A1711E0000004F7"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "hexerei:blood_sigil"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004FA"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001284"
+				item: { count: 1, id: "hexerei:blood_sigil" }
+				type: "item"
+			}]
+			x: 7.44d
+			y: 53.98d
+		}
+		{
+			dependencies: ["5A1711E0000004F8"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "justdirethings:celestigem_helmet"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004FB"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E00000128E"
+				item: { count: 1, id: "justdirethings:celestigem_helmet" }
+				type: "item"
+			}]
+			x: -9.16d
+			y: 57.2d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004F8"
+				"5A1711E0000004F9"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "supplementaries:sconce"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004FC"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E000001298"
+				item: { components: { "ftbfiltersystem:filter": "or(item(supplementaries:sconce)item(supplementaries:candle_holder)item(buzzier_bees:soul_candle))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.6d
+			y: 57.48d
+		}
+		{
+			dependencies: ["5A1711E0000004F9"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "hephaestus_tools:broad_axe"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004FD"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000012A2"
+				item: { count: 1, id: "hephaestus:molten_blaze_bucket" }
+				type: "item"
+			}]
+			x: 0.52d
+			y: 57.18d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004F9"
+				"5A1711E0000004FA"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "irons_spellbooks:mithril_ingot"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004FE"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000012AC"
+				item: { count: 1, id: "irons_spellbooks:mithril_ingot" }
+				type: "item"
+			}]
+			x: 6.98d
+			y: 57.5d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004FB"
+				"5A1711E0000004FC"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "cataclysm:astrape"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E0000004FF"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000012B6"
+				item: { components: { "ftbfiltersystem:filter": "or(item(cataclysm:astrape)item(cataclysm:ceraunus))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -6.94d
+			y: 61.0d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004FC"
+				"5A1711E0000004FD"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E000000500"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000012C0"
+				item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+				type: "item"
+			}]
+			x: -0.14d
+			y: 60.7d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004FD"
+				"5A1711E0000004FE"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E000000501"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [{
+				id: "5A1711E0000012CA"
+				structure: "minecraft:mansion"
+				type: "structure"
+			}]
+			x: 4.32d
+			y: 61.02d
+		}
+		{
+			dependencies: ["5A1711E0000004FE"]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E000000502"
+			optional: true
+			shape: "none"
+			size: 1.24d
+			tasks: [
+				{
+					count: 3L
+					id: "5A1711E0000012D4"
+					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5A1711E0000012D5"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+			]
+			x: 9.28d
+			y: 60.7d
+		}
+		{
+			dependencies: [
+				"5A1711E0000004FF"
+				"5A1711E000000500"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:trident"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E000000503"
+			optional: true
+			rewards: [{
+				id: "5A1711E000002443"
+				team_reward: false
+				type: "xp"
+				xp: 75
+			}]
+			shape: "none"
+			size: 1.78d
+			tasks: [{
+				entity: "cataclysm:scylla"
+				id: "5A1711E0000012DE"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.28d
+			y: 65.1d
+		}
+		{
+			dependencies: [
+				"5A1711E000000500"
+				"5A1711E000000501"
+				"5A1711E000000502"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			icon_scale: 1.5d
+			id: "5A1711E000000504"
+			optional: true
+			rewards: [{
+				id: "5A1711E000002444"
+				team_reward: false
+				type: "xp"
+				xp: 75
+			}]
+			shape: "none"
+			size: 1.78d
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "5A1711E0000012E8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.4d
+			y: 65.42d
+		}
+	]
+}

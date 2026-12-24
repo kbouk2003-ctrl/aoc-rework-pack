@@ -62,7 +62,7 @@
     // Magic helps magic: essence instead of waiting for phantoms
     AOC.add(e, k('mundabitur_dust_essence'), AOC.shapeless('forbidden_arcanus:mundabitur_dust', 4, ['forbidden_arcanus:arcane_crystal_dust', 'minecraft:redstone', 'minecraft:blaze_powder', 'minecraft:bone_meal', 'irons_spellbooks:arcane_essence', 'minecraft:gunpowder'].map(it)))
 
-    // Seven more links between mods that shared nothing (ideas from the modpack-engineer review)
+    // Six more links between mods that shared nothing (ideas from the modpack-engineer review)
     let water = { type: 'neoforge:single', amount: 250, fluid: 'minecraft:water' }
     AOC.add(e, k('blank_rune_cauldron'), { type: 'hexerei:mixingcauldron', fluid: { id: 'minecraft:water', amount: 250 }, // sure, next to the assembly line that fails sometimes
       ingredients: [].concat(x(4, it('minecraft:tuff')), x(2, it('irons_spellbooks:arcane_essence')), x(2, it('hexerei:selenite_shard'))), output: { id: 'irons_spellbooks:blank_rune', count: 1 } })
@@ -70,7 +70,6 @@
     AOC.add(e, k('prismarine_alloy_fin'), { type: 'create:mixing', ingredients: [it('aquamirae:fin'), it('create:copper_nugget'), it('create:copper_nugget')], results: [out('create_aquatic_ambitions:prismarine_alloy', 2)] })
     AOC.add(e, k('honey_glue_wax'), { type: 'create:compacting', ingredients: x(4, it('productivebees:wax')).concat([tag('c:plates/iron')]), results: [{ id: 'simulated:honey_glue' }] })
     AOC.add(e, k('railway_casing_black_steel'), { type: 'create:item_application', ingredients: [it('create:brass_casing'), it('cataclysm:black_steel_ingot')], results: [{ id: 'create:railway_casing' }] })
-    AOC.add(e, k('precision_mechanism_resonarium'), { type: 'create:deploying', ingredients: [it('create:golden_sheet'), it('deeperdarker:resonarium')], results: [{ id: 'create:precision_mechanism' }] })
     AOC.add(e, k('end_alloy_void_crystal'), { type: 'create:mixing', heat_requirement: 'superheated', ingredients: [it('the_beyond:void_crystal'), tag('c:plates/brass'), tag('c:plates/obsidian'), tag('c:ender_pearls')], results: [out('createcraftedbeginning:end_alloy', 3)] })
 
     // Islands that shared nothing (ideas from the fourth modpack-engineer review)

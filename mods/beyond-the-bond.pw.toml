@@ -1,0 +1,13 @@
+name = "Beyond the Bond"
+filename = "beyond-the-bond-0.1.4-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "35d82ab7fb8ac902ea4b0f86759b3b071fd7da2c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9953783
+project-id = 1831857

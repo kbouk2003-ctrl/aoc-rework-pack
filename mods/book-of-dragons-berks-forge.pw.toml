@@ -1,0 +1,13 @@
+name = "Book of Dragons: Berk's Forge"
+filename = "berksforge-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f730ba89123cecbbf266b87b3415e524d2915a2a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10507117
+project-id = 1769733

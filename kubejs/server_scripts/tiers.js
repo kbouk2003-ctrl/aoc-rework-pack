@@ -22,7 +22,7 @@
       found: ['bookofdragons:monstrousnightmare_scales', 'bookofdragons:whisperingdeath_scales', 'bookofdragons:fireproof_scalemail', 'bookofdragons:gronckle_iron', 'apotheosis:arcane_sands', 'minecraft:echo_shard', 'undergarden:forgotten_ingot', 'cataclysm:cursium_ingot', 'cataclysm:essence_of_the_storm', 'hazennstuff:chlorophyte_ingot', 'hazennstuff:dreadstone', 'hazennstuff:solar_core', 'undergarden:cloggrum_ingot', 'undergarden:froststeel_ingot', 'undergarden:utherium_crystal'] },
     5: { tech: ['justdirethings:celestigem_block', 'create_riftborne:noctite_ingot'],
       magic: ['forbidden_arcanus:stellarite_piece'],
-      found: ['apotheosis:godforged_pearl', 'cataclysm:witherite_block', 'deeperdarker:soul_crystal', 'cataclysm:abyssal_egg', 'deeperdarker:resonarium', 'deeperdarker:warden_carapace', 'bookofdragons:skrill_scales', 'bookofdragons:nightfury_scales'] },
+      found: ['apotheosis:godforged_pearl', 'cataclysm:witherite_block', 'the_beyond:void_crystal', 'cataclysm:abyssal_egg', 'bookofdragons:skrill_scales', 'bookofdragons:nightfury_scales'] },
     6: { tech: ['justdirethings:eclipsealloy_block', 'create:shadow_steel', 'create:refined_radiance'],
       magic: ['forbidden_arcanus:eternal_stella'],
       found: ['irons_spellbooks:pyrium_ingot', 'discerning_the_eldritch:starmetal_ingot', 'cataclysm:ignitium_ingot', 'cataclysm:monstrous_horn', 'cataclysm:sandstorm_in_a_bottle',
@@ -166,7 +166,7 @@
       ['malenia', 5, 'undergarden:utherium_crystal', 'S', 'minecraft:string'], // Scarlet Petal (was T4)
       ['black_knife', 4, 'minecraft:echo_shard', 'S', 'minecraft:obsidian', 'minecraft:leather'], // Veilknife: dark leather, not iron
       ['radahn', 6, 'minecraft:shulker_shell', 'I', 'minecraft:shulker_shell'], // Gravity Sovereign (was T5)
-      ['maliketh', 6, 'deeperdarker:soul_crystal', 'S', 'deeperdarker:soul_crystal']] // Oath of Ash
+      ['maliketh', 6, 'the_beyond:void_crystal', 'S', 'the_beyond:void_crystal']] // Oath of Ash
     SETS.forEach(s => {
       let set = s[0], tier = s[1], X = { item: s[2] }, k = s[3], small = { item: s[4] }, M = s[5] ? { item: s[5] } : null
       // chestplate: M M / MRM / MSM (radahn: G G / GRG / GIG); the plain ingredient k becomes the dimension material X
@@ -199,7 +199,7 @@
       ['hand_of_malenia', 5, 'minecraft:shulker_shell', ['#GX', 'RG#', 'B##'], ['+GX', 'RG*', 'B  ']],
       ['black_knife', 5, 'minecraft:shulker_shell', ['#XP', 'RN#', 'B##'], ['+XP', 'RN*', 'B  ']],
       ['starscourge_greatsword', 5, 'minecraft:shulker_shell', ['#A#', 'XRN', 'B##'], ['+AN', 'XRN', 'B *']],
-      ['maliketh_black_blade', 6, 'deeperdarker:soul_crystal', ['#E#', 'RXN', 'B##'], ['+EN', 'RXN', 'B *']]]
+      ['maliketh_black_blade', 6, 'the_beyond:void_crystal', ['#E#', 'RXN', 'B##'], ['+EN', 'RXN', 'B *']]]
     // The Crucible greatsword and shield go with the Steamwright sets: tech, and steel where the relic was.
     let TECH = ['crucible_greatsword', 'crucible_shield']
     W.forEach(w => loose(e, S + w[0], w[1], TECH.indexOf(w[0]) < 0 ? 'found' : 'tech', w[3], w[4], j => {

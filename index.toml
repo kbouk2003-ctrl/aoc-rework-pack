@@ -113,14 +113,6 @@ file = "config/alshanex_familiars-server.toml"
 hash = "8801bed51c189402e7c43061e8bc63c77d7118912ddb36082e0f8f605149a4bb"
 
 [[files]]
-file = "config/amendments-client.toml"
-hash = "9b3f246f479c2419a427c8add493912fc7cb936b010b982bc55140075720251a"
-
-[[files]]
-file = "config/amendments-common.toml"
-hash = "0abfb72bfbb731909ef127065570e9623b79818209937bd3a49813a4291f0868"
-
-[[files]]
 file = "config/apotheosis/enchantments.cfg"
 hash = "db9c04333ba42d95bd7515aeda6441675ecbc6c03d5b735163ac9b70dd1e4075"
 
@@ -281,10 +273,6 @@ file = "config/climbable_ropes-server.toml"
 hash = "54c68b969f18965c7fd3c57aa147ef659a89187cedf73d48fb5bfb598ce81242"
 
 [[files]]
-file = "config/clutter/clutterbestiary_config.json"
-hash = "fef889122782685cec90bcc9509e31c1964d47b70dd6dbc0c4932611c21ed938"
-
-[[files]]
 file = "config/colorwheel-client.toml"
 hash = "a7d87ab03d61fecad6d297bcad9976c9e48765ca67f90b3c388419c2a70b452e"
 
@@ -367,10 +355,6 @@ hash = "0a1393aff89a803f574fcdb72a6c39c7fcdc95fae4e9ccf3d53cbd155c405c9d"
 [[files]]
 file = "config/create_central_kitchen-common.toml"
 hash = "e211c5226a565d1affc5d6c2f752cc5856369a6118ca2fef3a2b61f3fa36a5a8"
-
-[[files]]
-file = "config/create_chocolate_fountain-server.toml"
-hash = "924861901696718180fb39836a7e072c71ab26709371354355c42230b40711ac"
 
 [[files]]
 file = "config/create_connected-common.toml"
@@ -902,7 +886,7 @@ hash = "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8"
 
 [[files]]
 file = "config/fml.toml"
-hash = "604ed846905554d2d2c27e1abe7a660c5dd6f2ada3e1980fa4a89ec909136f12"
+hash = "2b84aae5cee2303a8828a97197bab2684e2309da0f4bb71eb7691a2f21dea689"
 
 [[files]]
 file = "config/foundation-common.toml"
@@ -930,7 +914,7 @@ hash = "6ca2d43455326fcfa48feb0c42d817d24276b5145685ccbe55aaa028daa9fb59"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "c97df82ea79dfc54a9ed12424c783858861339e5842a97c9355f473149fa6522"
+hash = "d9b3f623ec858e925187645d5dd574899f0d4a8b4f0915edac991957e264765c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/addons_connected.snbt"
@@ -946,7 +930,7 @@ hash = "db9ac42359e994af0fd1f3d89c5dc94489ce712cc7e548c038dccff8ba311629"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/adventurer_overview.snbt"
-hash = "5f517b58c465111e05ff5c39686f7a7e7c5da0d8f7f15c70b08084d0ffe722d9"
+hash = "3c923dc1c44fabc1a7f4c19069713dca9fcd0d090b226d4eec6c772f0593eb67"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2.snbt"
@@ -986,7 +970,7 @@ hash = "d3103dda99abfeaf371ebb2aaa04475abe7f842b2668807da80b8694ed4d3de8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/collections.snbt"
-hash = "afceb0b8ffebcfe78ff8071becd0b3cb990f8d8b871e2f948b7be4391b986c6f"
+hash = "bb5535acf7a43be63e0579bf8148dd2993529475b91c4f660e05ebbf80786aca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -999,10 +983,6 @@ hash = "6e14002717bcb6c0eb9190be11f6bc8c01e90c642d603dd5834b321cac55049e"
 [[files]]
 file = "config/ftbquests/quests/chapters/crystal_realm.snbt"
 hash = "14a38a5cce7dcf137decaeb1ba31cb0d32e7fc7f0d3c385766667392e42a4eaf"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/deeper_dark.snbt"
-hash = "f61521819e8f7f093864e8844cbc6512d631ee8b80f74cfd62d1dafc4aff8291"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/eldritch.snbt"
@@ -1022,7 +1002,7 @@ hash = "c5973282e78926f182b5b7060cf93c4453a2641715f50ee23d22da2784e40ddd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/food.snbt"
-hash = "94ead1f34e7ac95b7963d0df92a3bf867adfca704aac273c569f0c04e37e9e58"
+hash = "150bfd39aac07874ea8b532233152815688fd3848cdab0f19e31ab54191312fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forbidden_arcanus.snbt"
@@ -1041,8 +1021,28 @@ file = "config/ftbquests/quests/chapters/just_dire_things.snbt"
 hash = "cadfb656b5384eac3021c6a01a6a7f8af45fcf194d99629bd559fe87cc9f25ad"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/long_hunt_2_frontier.snbt"
+hash = "f039fb5499e498dbfc644c5b6c1e5cb909d38ad0a978b183dda4845e0ebe3564"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/long_hunt_3_ascent.snbt"
+hash = "487d4e402a64c362ffe1a619c9526b8113e35e4e56e264034ec090dc47b6d71a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/long_hunt_4_the_crossing.snbt"
+hash = "bd0251bf7274990548eea20125c48248cc1a96aede6c388d73a8730b8a98707e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/long_hunt_5_summit.snbt"
+hash = "9152d46d6bff65a74306a4ee93428b90b3fe809ecb72c40e527ccbefe563a0b4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/long_hunt_6_pinnacle.snbt"
+hash = "5753dfe878bbb1fb8442d678f58934a451a0e19a36833a2030784b56ccdb253a"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/main_progression.snbt"
-hash = "42f2c350adbc99445475fbdfb4bb1c5f1b187a8f610c469dc2e773465f5d10b9"
+hash = "db40444a624428a9563295bd842894b57837c34a134569744d5804da5f725ab3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether.snbt"
@@ -1050,7 +1050,7 @@ hash = "d7f14d8bdab80b45aa28acb8e76f372fdebb8c417f0605a900c1052bc2c1f26c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/numismatics.snbt"
-hash = "bccd4ab2ca459e2f2c1b7b89df0c72c40e430376a895db7ea693ed4793914478"
+hash = "7bb37bc50f2dffcca90b6078a3e1b21446c3bd7d23abb66c1ecef7467f0cc45d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oathbound.snbt"
@@ -1098,7 +1098,7 @@ hash = "9a51a183d02e97442ecb2457c71f20f444c8a7476af1d11850ebdf6fed5e5080"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_long_hunt.snbt"
-hash = "8170ebd17dd4b353c884f6742da51ac0cbf1e97fdc6e2a7a17dbaa081e1d5523"
+hash = "4c1c3aeff3b513820b16b8e3961842e9014bdb91d1a7621a304affa30e19514a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trains.snbt"
@@ -1106,7 +1106,7 @@ hash = "d7ab23217a3e6be71c589c1170f71fd46d4306ecebc381854d061f400a11d9f3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/transportation.snbt"
-hash = "4ab0d8da98f6c12dce901c4a1d057d43b6ebffbbc7f21abb96bcf812494b081c"
+hash = "24708053751c8f27647e1080fdb9020b2a7a217367b861f756fecc52ee1c5654"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/undergarden.snbt"
@@ -1118,7 +1118,7 @@ hash = "6b47478d923be2262f3332b5e41d64911b0241e4edbcac5d5613b6f3f1fc6664"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4d9bb3d30aef22d007b9e4d183a267d16e08fb5457e79a1d13095c71e04a977f"
+hash = "921cb3204757c2f8ac7fabdfbc4d7b68711096354221ef85de92e0e76198c35f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
@@ -3393,10 +3393,6 @@ file = "config/paxi/datapacks/aoc_log_fixes_by_claude/data/totemfactory/recipe/g
 hash = "6beedea3b074ae2dcfe22d2ef0102ca68165c7f87e8b298e0fc24d4b4167647b"
 
 [[files]]
-file = "config/paxi/datapacks/aoc_log_fixes_by_claude/data/unusual_prehistory/loot_table/blocks/leedsichthys_chunk.json"
-hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
-
-[[files]]
 file = "config/paxi/datapacks/aoc_log_fixes_by_claude/pack.mcmeta"
 hash = "533314d00e8a3cc247642beabdf20746aaf2232ae0931ff9278211987b4181f0"
 
@@ -3885,10 +3881,6 @@ file = "config/paxi/datapacks/balance_fixes/data/crystal_chronicles/dimension_ty
 hash = "b5e3acf77d09c7546b7d5952640f2944d51508c6bd8829e880d518bc3d20f6c6"
 
 [[files]]
-file = "config/paxi/datapacks/balance_fixes/data/deeperdarker/tags/item/resonarium_armor.json"
-hash = "7ba2f5526d5366e74cf5f7155b06956975531eb7dfd8e10bc2ed32b4b5d20c95"
-
-[[files]]
 file = "config/paxi/datapacks/balance_fixes/data/discerning_the_eldritch/loot_table/entities/apothic_acolyte.json"
 hash = "5bb25a14954828b3b084f8e984663a909eaa1849fc42e1d59a71e638104666b0"
 
@@ -4247,26 +4239,6 @@ hash = "6ef16f0d120aec9d2825ae2a7380b49ade0980ab9ad691b4f22f1bf683d6f36c"
 [[files]]
 file = "config/paxi/datapacks/drink_balance/data/kaleidoscope_dim_wine/datamap/drink_effect/wind_trace.json"
 hash = "5f94ce06b897098a9c547e8198ca3113dca1a84850a40d4fba695bb569d4ffd8"
-
-[[files]]
-file = "config/paxi/datapacks/drink_balance/data/kaleidoscope_orchard/datamap/drink_effect/blueberry_wine.json"
-hash = "84bb3a8000372a762f8e8ffcb8c6cc5695acbee2d729164e46cfce9a4c72256c"
-
-[[files]]
-file = "config/paxi/datapacks/drink_balance/data/kaleidoscope_orchard/datamap/drink_effect/glow_honey_wine.json"
-hash = "2e0cd9ae77e30b750f8521199be4791fd8928143c04c737e583e189ffe5303ba"
-
-[[files]]
-file = "config/paxi/datapacks/drink_balance/data/kaleidoscope_orchard/datamap/drink_effect/kiwi_wine.json"
-hash = "f87a2c5369f59eb09fb46b2cc30492a6c87accf2f0eb20da0af7937d2cb0a1e3"
-
-[[files]]
-file = "config/paxi/datapacks/drink_balance/data/kaleidoscope_orchard/datamap/drink_effect/orange_wine.json"
-hash = "f3d9a176df208138237318c5f5a593dec04eeba08da2b2e2cfb746bc22f04aa2"
-
-[[files]]
-file = "config/paxi/datapacks/drink_balance/data/kaleidoscope_orchard/datamap/drink_effect/strawberry_wine.json"
-hash = "67b911e7c72d4e92857e81802c649798385e6dd9752cdadee24d4de7720e7520"
 
 [[files]]
 file = "config/paxi/datapacks/drink_balance/data/kaleidoscope_sculk/datamap/drink_effect/honglan_wine.json"
@@ -4854,7 +4826,7 @@ hash = "4c27566e032e32e120da365968dec3cf4e19cc6947833d67cdeefb459b420ad4"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid/aoc_brauman.npc.snbt"
-hash = "371d68d6df680c153149536f28427169797d8f1ed43c0775e7d16492fb83eccd"
+hash = "dd64579be292a2961e871ae1c10340178b6856c8d3f4090f406df41ebeb1cd2f"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid/aoc_corvane.npc.snbt"
@@ -4894,7 +4866,7 @@ hash = "3e15bfdfbe252e5a1a552581868214150bcde6498c205f5a4859bb53de164e67"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid/aoc_wren.npc.snbt"
-hash = "804020150861e14397b2048acecd2de1f9959d4e0dbda3924efe4593f929b1ba"
+hash = "525f3c18b8e185c0dfb3a642547aca6b52ea41f0ee7ad4cdc924c1a1e5f619d6"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid_slim/aoc_fern.npc.snbt"
@@ -5102,7 +5074,7 @@ hash = "2de4e39180a28ed424e562d8d44f86ee3004b555be94ab1fc530c388245303d2"
 
 [[files]]
 file = "config/paxi/datapacks/skill_trees/data/aoc/puffish_skills/categories/explorer/experience.json"
-hash = "fe9c9118e96a5d54a24fc553b2024970466542377fdb55d6622482e62865e2a8"
+hash = "bb586f0c8784f325bf055ef1284d6f1f7bcb0c637bbc9776e7893795904f4bc6"
 
 [[files]]
 file = "config/paxi/datapacks/skill_trees/data/aoc/puffish_skills/categories/explorer/skills.json"
@@ -5286,7 +5258,7 @@ hash = "292fd2d301d7d1564f082eb2f4dbd39f0cfff8ef49a3cac093c87b477aa4652d"
 
 [[files]]
 file = "config/paxi/datapacks/skill_trees/data/aoc/tags/entity_type/bosses.json"
-hash = "16fda1e2b422baead32dbf79be6893007fe97fa6c1007d7920babb96b5396eb3"
+hash = "2b627a5610358ada886dcac82adf6dbf29591fab63a932ad07bfffe7bee1021e"
 
 [[files]]
 file = "config/paxi/datapacks/skill_trees/data/aoc/tags/entity_type/summons.json"
@@ -6105,10 +6077,6 @@ file = "config/paxi/datapacks/structure_spacing/data/crystal_chronicles/worldgen
 hash = "0feb5938e197f247e07a8f2a1ad40a290a2dc908364072f355983e32830d7a0d"
 
 [[files]]
-file = "config/paxi/datapacks/structure_spacing/data/deeperdarker/worldgen/structure_set/ancient_temples.json"
-hash = "fc108ea03d7d32fd2caa20ee2c7cb235e74fc7f7819295cb8e5638aba37924ea"
-
-[[files]]
 file = "config/paxi/datapacks/structure_spacing/data/idas/worldgen/structure_set/idas_common.json"
 hash = "2638cf9c825d2f17abd1cdf2a2276659324a34df6a771d9faa0432b9d88f379c"
 
@@ -6418,7 +6386,7 @@ hash = "8e6746b8a282366f41f207fdf8b1646359a0001187523025ecc5b3298f572fa4"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "e0b8372094781123a9416c8ff94347abf9afef8ec851a2d2281a5038b25fd66d"
+hash = "027ec2004a3ddfe4e9efb644763e960363befaa96f6ccb4d4e62ebe42a466422"
 
 [[files]]
 file = "config/ribbits-neoforge-1_21_1.toml"
@@ -6627,10 +6595,6 @@ hash = "d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d"
 [[files]]
 file = "config/sparsestructures.json5"
 hash = "5f6425215e953246c415ca1c736d7c01dcabaad0953e9070e50c25d2aa3a92fc"
-
-[[files]]
-file = "config/stockmarket-server.toml"
-hash = "6fc83618f0780724cb16489f4e9fd765fb8cd36845ca0dcad002ba03ba7c9762"
 
 [[files]]
 file = "config/streamsreflowing-client.properties"
@@ -6854,7 +6818,7 @@ hash = "7d856d3f9655abc661ac67b450a0c956bbf80323786b407301fbdca02d2c5b8b"
 
 [[files]]
 file = "configureddefaults/options.txt"
-hash = "0992703c9317f3716d6af13a32269e47103724e9f337745bb21b17f21e77b39e"
+hash = "ec7e8a89b4ee75cf4c73888dda7405031b3a28e8a4ec610453f3606c18b9ccf5"
 
 [[files]]
 file = "defaultconfigs/biolith/general.json"
@@ -7541,8 +7505,8 @@ file = "kubejs/assets/kubejs/textures/quest/ac_path_3_4__the_end.png"
 hash = "e7292e8b342ce6fcfa068cf320e0241910b066fb7b5b2b0873eb04c2a5ec8f69"
 
 [[files]]
-file = "kubejs/assets/kubejs/textures/quest/ac_path_3_5__otherside.png"
-hash = "2d9837059d985b2a7fff5971bb7a7ff640c4f69405b6c61a1ee2b42cad3d6945"
+file = "kubejs/assets/kubejs/textures/quest/ac_path_3_5__outer_end.png"
+hash = "d6467fb99e2ad40f7564532f98e212f626e2c1bfbef746868b11a781626ec29f"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/ac_path_3_6__pinnacle.png"
@@ -9502,75 +9466,351 @@ hash = "82613e036bb2dd745f65be2fefb699d5e4ede0bc1371bc6474e75329cce02aaa"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_0.png"
-hash = "d3d453a0bf2cb991a73114f4a1903defb51f409182d57561bda6a4c998d2716e"
+hash = "d55f651ce56676b01a78ba03164d9a09ecb4a4a4c78929fc479389d078429e1a"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_1.png"
-hash = "3b4e4449a396ef5580b68ce8cfee4123e6f80fa38add6887a65819436c6ec67f"
+hash = "8423f26f655651a2840b73048643af0bc0fe9849c1d71f8a095b0ec651f7a2a8"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_10.png"
-hash = "45344a55981e1f44373068629ee13478c293c4c3961c3b9c52e0cddb58b0e73b"
+hash = "ef4331a8e263c8a00f26294d0d840694162250c68072d604b277119f3440ca8a"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_11.png"
-hash = "d0c7d2eb2eaa4bb8301549a20261290ea7ad260e03d2e131f56f2c4d9d16df41"
+hash = "8ce7f4a00d3ff3dbb452baf92e4ba7ba5256df078480f8ec7c99dfd620f72ba6"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_12.png"
-hash = "4be3667eb39c1edfae6eea0043d75326107b2aa005349c520206f82af22ac0a7"
+hash = "2e77364dca7eb636c441aad7a084341eb369861c99d4409031f01169445b4574"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_13.png"
-hash = "e150382d29b0cace425560eee7b1cf92dfca543f39897a7cc653700abc7aeb84"
+hash = "315340ea4471298764b5ff747c975a9f32f2335aa9541a1c4ea0788fe06908af"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_14.png"
-hash = "7885ea30c433512692824296d0d254f93d5afaaeef8fd38148691fa943b658e9"
+hash = "86f81370113798e01d58d480392f0ffd8070ceb82844960bf03ffefbd5d1750e"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_15.png"
-hash = "0d1025fc01cef7657e55ec28036652ca15b79a8f11ab5c49a93817822ba5f0b1"
+hash = "5fb43f391ec6fcf4a0447a072f59cfcf7075fe32f54bfbf86c393f4ac4ddfc8e"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_16.png"
-hash = "657c125b328a3693ea2be6afe32df08b8d06e9122a5389c59b12f29a11842814"
+hash = "f15cf7017159cad868ec93634ec8f21eddea7e30ae254b4a6deaa50a3ca7b56c"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_2.png"
-hash = "0c193dbe1fb1e2eb5e7f2b89184ce33279e373d3a0432441940e05c5338420f5"
+hash = "d0de0f33415598957ce49ede3da8e90d0d2894d3831f2b7621329f1de3d33afc"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_3.png"
-hash = "e5663a239f691b099581adde274f99f85d3b09e93b80b3548ccfdc5b5a07476a"
+hash = "c1d946eba6a394836db079c430ceb990a6fa33fcdf85ffd4b46b8391a0d63d5c"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_4.png"
-hash = "9ec2a4dabc22c7c6277f605e2066c63a56bc4754e83fa9533eeef88c5ec3a28a"
+hash = "2bd2275d8991e5d649ce2ad57eb9bc09bcf624863656b69a88554f6e7519db90"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_5.png"
-hash = "d7ac39030c9d161f51948b22b6af25a82d9f4bf7220a12b863c6b450980edc6d"
+hash = "de211ebf759516a6a13ef7aa39d5b06ce34c15e2c8c643dd4ca300a63e000dca"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_6.png"
-hash = "76851921eb878a4621cf480846d9299098005f07d3728d400b972cacf87a9aba"
+hash = "b0a177069d05f7e5ebd37c241d6511d72db17b0bcc3bfaed055455700431621e"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_7.png"
-hash = "8b1b7a0ae2053b64cca62fcb0a1193328c90b118a8503dab4f221c89b249a58d"
+hash = "708183559dcb533cb213c51fe877c7c60d9f65166da135a9ad100d4559371e6c"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_8.png"
-hash = "7362206fbd06e333061837fefbadf15a22a65f8a02f9caa2e0fdf1078628446b"
+hash = "7caa9701a12bfbad20e724c97de0f3be237c26fc0661432ee5f4862356f4c0c4"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/descent_9.png"
-hash = "4bf56bbdded73327b83a92d74b8dbfb82deef1f119fb32a33b30b7aeeeefca2a"
+hash = "10df9ffe255e048c1e36cb926235ed5573bb7250e4ede9069e1a29c1187013b0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_1_0.png"
+hash = "4b86b97c62dc883df5872af56f5512c7f1419ad0a4970da0c9460d3a639ae8a6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_1_1.png"
+hash = "8803b01a405e3edf0c70ba25084b2bb13bb98f536eb763d66436677bf3770da2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_1_2.png"
+hash = "1907423a612e9eef9ca5e64516cda098669696797e9873af68d6dedcc518d86c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_2_0.png"
+hash = "f8e0b2dbf658c0d3682eec9620183a6c1e6f1a280c049cd5dccfe62ba1118aa4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_2_1.png"
+hash = "09561d12274115ffecfb43f89f647069c6a957ac11929299fd12d65913af32cf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_2_2.png"
+hash = "655d2a6d9bdead127a96a8f574671799bd86669c443bccffe90bf3fa46cdf1e9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_3_0.png"
+hash = "837a53c20c73cfc7f35236d9d257ac36c5a30e347242cabfca706866ab8a2339"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_3_1.png"
+hash = "031690da249c0ae132e31e1baf93874433a2b83ad3331214913d28fad2826ab0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_3_2.png"
+hash = "42ab7d9f535d66b5e9b435c59b2cb5b58323cff235435b6e4c55cdb08379d8c9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_4_0.png"
+hash = "806defd36832084c1e3ca53c7c2af4d8f81ab21ccbfedc7edfc835c323bc9d5e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_4_1.png"
+hash = "5bda6a73781bd5f29894c421fa9edc479ad441567e8af313940a4e48642f60ac"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_4_2.png"
+hash = "34f5090460c529f6933c8df16b2fd5e3adbfcce20cd12fb653e43c97548349e3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_5_0.png"
+hash = "40a2c94b833b7ef91831d89da86ff20ea69766505a975ae7dda1efc8ec4427cc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_5_1.png"
+hash = "a7c7e6e477ef1f8403d2a4b756749e3af0e8f2e94a5ee776d5da8d929e2273a7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_5_2.png"
+hash = "12f6922dc8ff646fba904db1b15f18959374570f9f0a5b48c76dcdd19dc82254"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_6_0.png"
+hash = "ae419c46e40122b8bbbe229316a0c343c009fcb27ef5ee023223327c873e5b16"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_6_1.png"
+hash = "6827b75bdb86edf74a8fbe544dbe6aafb98969625b45997946232f176e92e4dd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_6_2.png"
+hash = "b855cfd746a760e5315d918fedade7e887fde5ff95fc056e602e74dae582c5bf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/hunt_6_3.png"
+hash = "09e10b7adac1a648abf8bd63ed0656b3fb0da55795b385e63dd03ecc6163060c"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/long_hunt/note.png"
 hash = "051ce8aa40bf316031c7c008f3549d30b5f73e326d5dc5fd582a7e4eeff6919a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_1_bottom.png"
+hash = "c879dbef7d105c6be268a996058164b585c3002d41304541d275093d13be50cb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_1_l0.png"
+hash = "2ce58af1fcdc68b6fcf540aa25a00071b1c922a36e01a2d1fcd8d2683dec0c02"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_1_l1.png"
+hash = "22077fece180f1ec7c7121f86aa4a1f6ea37699c7b3bc97ce815bee2d1101787"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_1_l2.png"
+hash = "ee9e36e14e356a9408d19e88449da2740ebf96bc92a08af7c1c9d21023db4058"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_1_r0.png"
+hash = "ab98c13336d9d317d058ce6320e0a0c3af212a8a398294386b3ac361b0b9a34a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_1_r1.png"
+hash = "2be36bc41fd146b3f755fde0f3b9487982e65c4c4d9dd640c035ed74de723162"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_1_r2.png"
+hash = "bfd479b21ac04a771b061367a906a1be3e57c2787af251408e330989e7caf55f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_1_top.png"
+hash = "eb5b5e9cc8fc63df0ba028d73da330f8f840bc976ee0489c2fa32d18c65b519d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_2_bottom.png"
+hash = "b5b5157ddea7d9f69b02185b91ddfc096a32f4ff38d153bc4a6bb550d3716bd0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_2_l0.png"
+hash = "a2e960e178bc32c33fee1c9a25e4339bbeb008e2ef35466a834d4777eb548fd3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_2_l1.png"
+hash = "5d041c141465657e146f631eca8ec66d6ccebd2de4c8b932e08cef8c9bb61720"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_2_l2.png"
+hash = "1428666a33134b1ea036e4c838a2fb5c625507ec13f8b4d303bd75d775763d30"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_2_r0.png"
+hash = "821efafd785406987ad34511182d253b97cb28d4aea4b95afb284c6d593f2059"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_2_r1.png"
+hash = "8122e1a7c23fcb016834699d0e3affe2ddf53b639c7245c85e0c16c92015be27"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_2_r2.png"
+hash = "fa9ac253b0661b3d0e0010c86a63fd7b869e840082361c5acb3ae6ef03e3f5d0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_2_top.png"
+hash = "6fabe324244c10c992839cbaf837414306162f5291204698b5305bc8ab217b91"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_3_bottom.png"
+hash = "20dfaa55866175d140ee4672c1671f8659b9d34bc299d6b7186dcf82e4b26c62"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_3_l0.png"
+hash = "2f6c380cb088abc5ee7219391560f94c4a5af82dd3dc5e991d820f53bc70a342"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_3_l1.png"
+hash = "1568d87a8be7611a063b53be386a151d686af0631faddfeddc365a34a72b4919"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_3_l2.png"
+hash = "73e42269e41468842d8830f879b9064369d3e8597a25081b81f4f380008bfd7c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_3_r0.png"
+hash = "a28466b3d2d4a121c6401b8be245678880ee6d30645e2a6926465dc5de9290b6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_3_r1.png"
+hash = "3e8fb53b94e335e535ed2ed76b0e01a6ea44c5f0bda3980c4fc13388b6cc53c3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_3_r2.png"
+hash = "499677003c341ee5eee35996682d73d74fcfd76244a03e2276785dc9e9e0d76f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_3_top.png"
+hash = "0b61764077d4c7bbab8258d5b72af69a7d2925ecedfb2fc716978991a9d5fae5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_4_bottom.png"
+hash = "b675536ef55b56fbe8d5f6febfb89de9cc6f50aaf5b47e70b0a2f73c2b19b3fc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_4_l0.png"
+hash = "b71a2969bd5320db36cc09ecb10109b09337dc4ea9330999b42eb9a7d0da1dfa"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_4_l1.png"
+hash = "4382b0445321cdf52f1bb5092c4e1f5136b87a067b3b15f6787a71a951dca32c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_4_l2.png"
+hash = "e3a45d8f162a022240abdb76bdd1a57f87cf01aca6dcfb371477a3cf6850a41a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_4_r0.png"
+hash = "7b94271814eb346934a1b81dc7198425ae6079df7fc190b7536b6af0935179c9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_4_r1.png"
+hash = "e71c81646ced363c6a352be3e12194e8ef4be9fba87efd68d779f9bebbede5f7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_4_r2.png"
+hash = "0818879c41635cf2a0875387b46350e514eb6a58dbb562e2ebe84340335e9611"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_4_top.png"
+hash = "61553211e851058c3075398eb274c6424beac92eea8140baa7cfc52d43101069"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_5_bottom.png"
+hash = "2c24ea6f94dbe127eb0ab378f8138ff5a1ab557df8a82fd40041642067bcba54"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_5_l0.png"
+hash = "a66f501efa8b206c7c688be6e375c5992ccdb466a94cef3eec1a6bea8f841fa5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_5_l1.png"
+hash = "dc7375ca5da0722864c8bd4bc1333b6f428734441228e8b12a25543c7df0cead"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_5_l2.png"
+hash = "8aa7a86a3fc596f379f3141eee7b70ea67cf74bad16f11a991cb20f3cc073184"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_5_r0.png"
+hash = "44dc2fb69e649c055cf8c26aa030fe6d9b08d0b34696a0a0f9dd1f1c5d3eb209"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_5_r1.png"
+hash = "b9c32f9c81e093658ac9a470f5e4fb78b3c946de9bbf1807bbcedd2418b5b2cb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_5_r2.png"
+hash = "832bb35d300ad95e0982feff4127c75ca38d2475eaf1033564809d0ef1225f8a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_5_top.png"
+hash = "1701d5030fce0c0ceaa88054d9e097a4849f87c5c01960e795bed8c8db363472"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_6_bottom.png"
+hash = "0bef1a77969d3db0e6108bd68fd2457114a5b81956ae1801e56a99d001865a6f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_6_l0.png"
+hash = "466f174c4f072d5ec24fae86a1a39016a349690bfcb62df1827241948986cade"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_6_l1.png"
+hash = "54dff468252973ef5efe67377bb98bcf1f80e3e55744333c8c8f5231dbd2ea67"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_6_l2.png"
+hash = "8555e95739f16aac67da7249549531b427ffc28b78cb5182269b29d13209b7cb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_6_l3.png"
+hash = "91528005a0ed9720f44337971aa607fd7dc61f175eab614047f5e0778c145d8c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_6_r0.png"
+hash = "a33a2c37e2f84f60293ba948713676a5d15b7600e1e80ad7075c275d6f22445f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_6_r1.png"
+hash = "e743d91b3cdc3a59d1514150116b83cd1f6352851584fa8e732eecf56f0388ae"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_6_r2.png"
+hash = "766345958fd8d8a89146c0b9f1a4df7f39cd597f731f9098315e66f5bcc9c454"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_6_r3.png"
+hash = "e351c7035f1063777f6f3feaa04e0b0efa2e3a880cae20de6b6cd5ce3dbfa8b2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quest/long_hunt/rim_6_top.png"
+hash = "38aa06eb021953a3f78286a0755a7ca271b23553ad5ed27624df72c870c5fea5"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quest/modular_bees_end.png"
@@ -10430,7 +10670,7 @@ hash = "74efbe92de98c918dc5b2f9912ddde47d49df8e2e5d47654008ee3de5698b05c"
 
 [[files]]
 file = "kubejs/server_scripts/cross_links.js"
-hash = "9110372be715b4c4861460db568d3bc5edac8388e5236845a3da94f0a9c6981d"
+hash = "cb7161935033a3b060ee6cb68baf0e78f3a7988d78a5b527b845f9a4bd061ab5"
 
 [[files]]
 file = "kubejs/server_scripts/dedupe.js"
@@ -10438,7 +10678,7 @@ hash = "a2726adf7646fdee7e951ae15cf40737e41b04d098e04fa24eafaeaaead52833"
 
 [[files]]
 file = "kubejs/server_scripts/new_mods.js"
-hash = "e1dadd6a41190df894ca6d3a21bf036914ba544cb91fe080a019b3ad8dba1c1f"
+hash = "46090f8fccccda31ce0d2cde1239a7471bd466d30ad8b803e4f7c8d3b073b3e7"
 
 [[files]]
 file = "kubejs/server_scripts/no_join_books.js"
@@ -10470,7 +10710,7 @@ hash = "74cfeec37636e976af5477420f494f02e49c230c3ee50d7228493c9f8cfac183"
 
 [[files]]
 file = "kubejs/server_scripts/tiers.js"
-hash = "e1a93ac334e141d42e77297ba8e2c005a7a546c0c8f9c8aab559a51259b63b92"
+hash = "5d0f7a62a8176c4d3cc016f14da2c6c8ed6822e25e5a44cc7d60408d474f6c6e"
 
 [[files]]
 file = "kubejs/server_scripts/zz_selfcheck.js"
@@ -10495,6 +10735,10 @@ hash = "661f77c27e14a17930bdf90405617d5fec41c01149661f06b0dc46aa3790406b"
 [[files]]
 file = "kubejs/startup_scripts/keep_effects.js"
 hash = "2e7fe55831ec8c02a4d9a7b495328e1076527fa84723fa9f267fe03726af69bb"
+
+[[files]]
+file = "kubejs/startup_scripts/removed_blocks.js"
+hash = "a973e359c921a62cc3502d75759647e8162392e89b2d27720b5e049332a798d0"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -10549,11 +10793,6 @@ metafile = true
 [[files]]
 file = "mods/alshanexs-familiars.pw.toml"
 hash = "bf52f4bf3cf04c41011c79e32cb6b137687d8feb27635062e4f69d33a4f62708"
-metafile = true
-
-[[files]]
-file = "mods/amendments-1-21-2-2-7-neoforge.pw.toml"
-hash = "d6c2790cc195eb3620ef71248c0f30b747eb654b24e55ada7eb35af531594c5e"
 metafile = true
 
 [[files]]
@@ -10681,6 +10920,11 @@ hash = "e1f1588b18947699ddc9b4f7c5b5406c5559155b8cb52dcd0f203c07c31cd0b8"
 metafile = true
 
 [[files]]
+file = "mods/beyond-the-bond.pw.toml"
+hash = "878736c921190c804e1f70fda71b57a8e25e9c13fd4028aea6757d8460169c2f"
+metafile = true
+
+[[files]]
 file = "mods/bigger-vanilla-trees-1-21-1-universal.pw.toml"
 hash = "894bf06b66839a645251a14b6504b82089f584dfb3fec8e2729a58a5b1ae13bb"
 metafile = true
@@ -10716,6 +10960,11 @@ hash = "ba58df8c82fc920a316a3ad2f8d52e985e34cd09713487ccbb5ea778b6168c2d"
 metafile = true
 
 [[files]]
+file = "mods/book-of-dragons-berks-forge.pw.toml"
+hash = "cb16fa56319a318e7125ba9eacee99c429bacf119d14cebaba7f9a7448140b5f"
+metafile = true
+
+[[files]]
 file = "mods/book-of-dragons.pw.toml"
 hash = "f5b3ec2cd8918bead12de30efac8b306055f29740a620e668848acec540c5dea"
 metafile = true
@@ -10723,11 +10972,6 @@ metafile = true
 [[files]]
 file = "mods/bookshelf-neoforge-1-21-1-21-1-81.pw.toml"
 hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
-metafile = true
-
-[[files]]
-file = "mods/borderless-window.pw.toml"
-hash = "c15cf68301be3c07cd25295759f1e1a59aae0823894e07b30f4394cf1f990e8e"
 metafile = true
 
 [[files]]
@@ -10776,8 +11020,13 @@ hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
 metafile = true
 
 [[files]]
-file = "mods/cirrus.pw.toml"
-hash = "39880b2866ea42fb9a885b4e82bd3f06e4a439f39dc0cd9d5b53f879c1e3e308"
+file = "mods/cit-resewn-neopatcher.pw.toml"
+hash = "9db88301dcd70ebccafc9b5240384e4eb13bf0554c73f5d99b2176832954872e"
+metafile = true
+
+[[files]]
+file = "mods/cit-resewn.pw.toml"
+hash = "6d511d91e17e09d36b0b0c7065b07eb604146bc9f3df0fbc932948aaf33aa440"
 metafile = true
 
 [[files]]
@@ -10798,11 +11047,6 @@ metafile = true
 [[files]]
 file = "mods/clumps-neoforge-1-21-1-19-0-0-1.pw.toml"
 hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
-metafile = true
-
-[[files]]
-file = "mods/clutterbestiary-1-2-0-neoforge-1-21-1.pw.toml"
-hash = "8a2ce163308d37d7d9a357e0bc5e96a9d3004034f3a2afa3b9d65b4307c1672e"
 metafile = true
 
 [[files]]
@@ -10946,11 +11190,6 @@ hash = "3752b1dcdfebbb1e79c97c847095153155d64636576a9c0ac11ffa6506c62922"
 metafile = true
 
 [[files]]
-file = "mods/create-chocolate-fountain-1-21-1-1-1-0.pw.toml"
-hash = "96c9428f2a610d58e6ac47a9fc369159b6ca4dd59fe8b8b7a6a7caa8faf548d2"
-metafile = true
-
-[[files]]
 file = "mods/create-confectionery1-21-1-v1-1-3b.pw.toml"
 hash = "33018abac3d5d96ba7774d9666a0f5d769974dd5c32487308f74744da3f1bcca"
 metafile = true
@@ -11021,11 +11260,6 @@ hash = "8f444c60e2c9850391e10e9d7a7e82177e2330fc3c9766307ae15cf5f9826051"
 metafile = true
 
 [[files]]
-file = "mods/create-stockmarket-1-1-1-mc1-21-1.pw.toml"
-hash = "f341df2ccb99002868eac23f8ba7ee6a8ce537d18873a4f6f7a6f5f171b96b42"
-metafile = true
-
-[[files]]
 file = "mods/create-stuff-additions1-21-1-v2-1-4b.pw.toml"
 hash = "2244c6c580c41f432e02bc82a6f78af0b1777de42400d1e5b702208376c56c6f"
 metafile = true
@@ -11043,11 +11277,6 @@ metafile = true
 [[files]]
 file = "mods/create-tweaked-controllers-1-21-1-1-2-7.pw.toml"
 hash = "2c72104b4cf249d4f096f673293a41c199d611dc9b99a9055d463fa5cd90c7cd"
-metafile = true
-
-[[files]]
-file = "mods/create-winery-2-0-3-neoforge-1-21-1.pw.toml"
-hash = "8718f6d8d577f4654809d4f600d747e0b7ee36017e57f780a563f450e4f19bc8"
 metafile = true
 
 [[files]]
@@ -11166,11 +11395,6 @@ hash = "e3211d7d54a7203a183ed3b453be5dd52d27f389dbef26dd7e769f20e1dea81f"
 metafile = true
 
 [[files]]
-file = "mods/deeperdarker.pw.toml"
-hash = "a9ecc4476d26e707189e9f988c19f22961c33dfd5e5b4db1dfd6f87c6a81c545"
-metafile = true
-
-[[files]]
 file = "mods/design-n-decor-1-21-1-2-2b.pw.toml"
 hash = "e05bc0c3ee97da0dfcf9dabd3c3eaee0e90819091ead3f500ddc3b1caf77fe54"
 metafile = true
@@ -11183,11 +11407,6 @@ metafile = true
 [[files]]
 file = "mods/diegesis-neoforge-1-21-1-1-0-0-beta-12.pw.toml"
 hash = "e9ecdd87df399e91e4343deff874600e99fad4aa87468eaa5e8f707332c20dcf"
-metafile = true
-
-[[files]]
-file = "mods/dimensional-dungeons.pw.toml"
-hash = "9264c185d29abc76263359eddf04f6ac5cc8405fda958e5f78c99d9f33d2de78"
 metafile = true
 
 [[files]]
@@ -11208,6 +11427,11 @@ metafile = true
 [[files]]
 file = "mods/do-a-barrel-roll.pw.toml"
 hash = "e1265b44cee1a166b45768bda5271d4386a70b906b55910891f2c1d15cae1717"
+metafile = true
+
+[[files]]
+file = "mods/dragonlift.pw.toml"
+hash = "0f3975e69c6e893819e7a23936ef00bb4c67171de06ca9dc6365ea829b4c678a"
 metafile = true
 
 [[files]]
@@ -11705,11 +11929,6 @@ hash = "31137d752db74259eb89263af4b7813eda65da7d66ee589e9b925a67c6902aef"
 metafile = true
 
 [[files]]
-file = "mods/kaleidoscope-orchard.pw.toml"
-hash = "68dff5b580d5ef83dbdc2bc32343a8f8bc34f518933f5ec6fbb07a00d19a8326"
-metafile = true
-
-[[files]]
 file = "mods/kaleidoscope-painting-extension.pw.toml"
 hash = "15cd86c660bab3877459e61371f3b4c1155d1105b7b5dd6d3e3cbb1d36f7b171"
 metafile = true
@@ -12047,11 +12266,6 @@ metafile = true
 [[files]]
 file = "mods/paxi-1-21-1-neoforge-5-1-3.pw.toml"
 hash = "215d597764d5c5db89e700fc3495b72dc0a7f09c975de19dc8c580bde3469a5e"
-metafile = true
-
-[[files]]
-file = "mods/pelagic-prehistory-21-1-3-2.pw.toml"
-hash = "5fc74b4ebd65862bb72ab0938687a7426eb52021f457d71d29ec8544edebbaed"
 metafile = true
 
 [[files]]
@@ -12484,11 +12698,6 @@ hash = "1178df91398a010b20c37e3e4c0bf6b272c7f60c229b7e1b8527fa06be3b33dd"
 metafile = true
 
 [[files]]
-file = "mods/tradeworks-1-0-7.pw.toml"
-hash = "be1ac9fe5e8e36cf4f51f859fb31eb6c017d8031d09f5b15e922c8ee6691febd"
-metafile = true
-
-[[files]]
 file = "mods/trading-floor-3-0-16.pw.toml"
 hash = "dd46758c8eb82deb6dcd56a9879dc5e583ff812245ebb357fd79053a60c58871"
 metafile = true
@@ -12501,11 +12710,6 @@ metafile = true
 [[files]]
 file = "mods/txnilib-neoforge-1-0-24-1-21-1.pw.toml"
 hash = "bbf8f2ba1e4bba18c1f61b2f003063052f56dd9951ceae3e227b6cbf9affd29f"
-metafile = true
-
-[[files]]
-file = "mods/unusual-prehistory-2-1-21-1-2-0-0-beta3.pw.toml"
-hash = "46847a40cdabfcdea168f2689c9db88cd82b8a1bc823e283e13230f8fe1bc987"
 metafile = true
 
 [[files]]
@@ -12645,10 +12849,6 @@ file = "resourcepacks/create_blaze_burner_fuels_zh_hk.zip"
 hash = "7be54c992cfcfd99185c2e414af03fc774639246339ccb428b09cfce6dc5ed05"
 
 [[files]]
-file = "resourcepacks/create_chocolate_fountain_zh_hk.zip"
-hash = "683f15134099aacecf655d92e10186820a5563ee0b284cf117f707cef0481ff2"
-
-[[files]]
 file = "resourcepacks/create_more_package_couriers_zh_hk.zip"
 hash = "109a0c25088111076727504f69b31f30e12837ea6420493db0c18655b81d53b0"
 
@@ -12709,6 +12909,26 @@ hash = "7cdbe6efee1e4e02a18fdef4886ab865bdfa8cc0cb40418f0f07f6a74f23be9f"
 [[files]]
 file = "resourcepacks/trading_floor_zh_hk.zip"
 hash = "a00603c6c447f97c7cfe2cb3e449dbe7e5fa18838138b5c516a23d63dfec7786"
+
+[[files]]
+file = "resourcepacks/xalis-bushy-leaves.pw.toml"
+hash = "ebd09f2e2e8de0ec0be7352f1612be3326f860eaf0faf25a91acba85925a418e"
+metafile = true
+
+[[files]]
+file = "resourcepacks/xalis-enchanted-books.pw.toml"
+hash = "fa7a1393c11f2be2e90e001f2c031352577aa38edd927193b541594ff5b55947"
+metafile = true
+
+[[files]]
+file = "resourcepacks/xalis-enhanced-vanilla.pw.toml"
+hash = "ae7edf88421a097a50a8d2081dad32598bc24fc3bff7f0961763645a6fff37d2"
+metafile = true
+
+[[files]]
+file = "resourcepacks/xalis-potions.pw.toml"
+hash = "04068eb4e791f540e90b43efac083243672ed3f0999754bca09ec7b1b49c9c3a"
+metafile = true
 
 [[files]]
 file = "scripts/custom-start.bat"
