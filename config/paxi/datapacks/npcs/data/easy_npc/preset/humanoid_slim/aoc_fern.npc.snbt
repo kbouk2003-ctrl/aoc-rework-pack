@@ -4,7 +4,7 @@
     ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}],ON_DISTANCE_CLOSE:[{Msg:{T:4b,Texts:["The foxes were here first. Be polite."]},Type:"MESSAGE"}]}},
     ArmorItems:[{},{},{},{}],
     CustomName:"{\"color\": \"#E8B04B\", \"text\": \"Fern Bramwell\"}",
-    DialogData:{DialogDataSet:[{Label:"main",Name:"Fern",Priority:0,Conditions:[{Type:"FALLBACK"}],Texts:[{Text:"The foxes were here first. Be polite. Brauman, leave the moa alone. It is not a big chicken."}]}],Type:"CUSTOM"},
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Cmd:"seen",Type:"OPEN_NAMED_DIALOG"}],Label:"seen",Name:"Seen anything?"}],Label:"main",Name:"Fern",Priority:0,Conditions:[{Type:"FALLBACK"}],Texts:[{Text:"The foxes were here first. Be polite. Brauman, leave the moa alone. It is not a big chicken."}]},{Label:"seen",Name:"Seen anything?",Priority:-1,Texts:[{Text:"A frog sat on my map. He's in charge of it now. Pip, walk! The bees are working. The stone rings hum before rain. The foxes told me."}]}],Type:"CUSTOM"},
     CustomNameVisible:1b,
     EasyNPCVersion:3,
     EntityAttribute:{CanBeHitByProjectile:0b,CanBeLeashed:0b,CanUseNetherPortal:0b,IsAttackableByMonsters:0b,IsAttackableByPlayers:0b,IsInvulnerable:1b,IsPushable:0b,PushEntities:0b},

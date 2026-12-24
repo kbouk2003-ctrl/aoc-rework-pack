@@ -854,6 +854,8 @@
 	quest.13F1057344BD0F45.quest_subtitle: "Light naphtha, mixed over heat"
 	quest.13F1057344BD0F45.title: "&fPlastic"
 	quest.13F2A922E6DA0A38.quest_desc: [
+		"&eThe lock:&r Maelis holds the tear in the sky shut by hand. She stopped halfway, because a finished lock shuts Orrin in the Between for good."
+		""
 		"Bring a lectern to unlock the three endings. Then open the ending you want and tick its box. &cYou can finish only one.&r"
 		"&cTrick Maelis&r: Orrin comes home, Maelis leaves for good, and the lock stays half made."
 		"&aWin Her Over&r: Maelis stays to help bring Orrin home."
@@ -903,15 +905,6 @@
 	]
 	quest.144DA01571B423AD.quest_subtitle: "A mold you can use forever"
 	quest.144DA01571B423AD.title: "&6Ingot Cast"
-	quest.145859FC32CF9DCF.quest_desc: [
-		"1. Place one &9Arcane Polished Darkstone&r and two Arcane Crystal Blocks on top."
-		"2. Right-click it with &dMundabitur Dust&r."
-		"3. Break the bottom part to pick the obelisk up."
-		""
-		"The reactor also needs 70 sea lanterns. An &3Ocean Monument&r has many. Use Silk Touch."
-	]
-	quest.145859FC32CF9DCF.quest_subtitle: "You cannot craft these, you wake them up"
-	quest.145859FC32CF9DCF.title: "&bTwo Obelisks"
 	quest.145F9C55AE32348F.quest_desc: [
 		"Lead a spell caster next to a running Siphon. It is slowed and cannot cast."
 		"When its mana is gone, some wizards turn back into a plain mob and drop the item that gave them magic."
@@ -996,7 +989,7 @@
 	quest.1532195622011121.quest_desc: [
 		"Put them in one column in the crafting table."
 		"It goes into motors, Tesla Coils and accumulators. These join electricity with the rest of the pack:"
-		"A motor turns the &dDark Star Forge&r with power from the &9Arcane Reactor&r. A Tesla Coil turns gold into electrum. An accumulator keeps a train or airship running."
+		"A motor turns the &dDark Star Forge&r. A Tesla Coil turns gold into electrum. An accumulator keeps a train or airship running."
 	]
 	quest.1532195622011121.quest_subtitle: "Zinc sheet, copper sheet, redstone torch"
 	quest.1532195622011121.title: "&6Capacitor"
@@ -1340,17 +1333,6 @@
 	quest.1A6B4C5885B7B7E0.quest_desc: [
 		"An Industrial Belt between two andesite alloy makes eight. The smallest wheel."
 	]
-	quest.1A7A2C1AE7276701.quest_desc: [
-		"It takes 292 blocks. Most of them are iron, glass and wool. The dear part is &e19 Sturdy Sheets&r: cut each into 2 Sturdy Sheet Blocks."
-		"Place the core &eone block above the floor&r. The furnace grows behind it."
-		"&eFire:&r put 1 to 4 Blaze Burners with fuel into the openings in the floor yourself, two in front and two at the back. Four burners work twice as fast as one. Without fire it waits and loses nothing."
-		"&eHoppers:&r ingredients go in at the top or the sides of the core, results come out below it."
-		"&cPut in the ingredients of one recipe at a time.&r"
-		""
-		"&eRequirement&r  Observe Crucible Core"
-	]
-	quest.1A7A2C1AE7276701.quest_subtitle: "9 wide, 7 deep, 8 high"
-	quest.1A7A2C1AE7276701.title: "&6Runic Crucible"
 	quest.1A8ED06C15AB3A6E.quest_desc: [
 		"&eRequirement&r  Carry 1 x Diamond Block"
 	]
@@ -1889,12 +1871,6 @@
 	quest.1FD5D2A8CEB4D418.quest_desc: [
 		"A shaft and one &eRubber Sheet&r. For a small cart on flat ground."
 	]
-	quest.1FDBDC3EF3D848FF.quest_desc: [
-		"Put an Arcane Crystal Block in the middle and gold ingots on its four sides."
-		"Corners: two magic and two tech materials of tier 4, like Mithril and Plastic."
-	]
-	quest.1FDBDC3EF3D848FF.quest_subtitle: "Two magic and two tech materials of tier 4"
-	quest.1FDBDC3EF3D848FF.title: "&9Reactor Core"
 	quest.1FE0DB58676C394D.quest_desc: [
 		"&6Propulsion:&r twice the thrust, but it burns more fuel."
 		"&6Smoking, Smelting, Haunting:&r the exhaust also works on items. Put them on a Depot in front of the nozzle."
@@ -2285,12 +2261,6 @@
 	]
 	quest.23D34C74E8DDCCEF.quest_subtitle: "Bees that make iron, gems, slime and more. Here is where to start"
 	quest.23D34C74E8DDCCEF.title: "&eBees, Bees, Bees"
-	quest.23F16B20F1AAD449.quest_desc: [
-		"4 Blank Runes and 8 Bottles of Lightning. A Spout needs twice as much lightning for the same runes."
-		"They go into the Electromancer robe and the Lightning Upgrade Orb. See &eIron's Spells&r."
-	]
-	quest.23F16B20F1AAD449.quest_subtitle: "Four at a time, for half the lightning"
-	quest.23F16B20F1AAD449.title: "&9Lightning Runes"
 	quest.240DD49955074EDF.quest_desc: [
 		"Throw these into still water together: one &bcharged certus&r, one &credstone&r, one &fNether quartz&r."
 		"Wait a moment and pick up the fluix."
@@ -2324,7 +2294,7 @@
 	quest.244BA10F545E230D.title: "&aStraw"
 	quest.244C10D1A531C4E9.quest_desc: [
 		"It cannot be on the same tool as Fortune or Looting. Build a second pickaxe just for this."
-		"&eWhat it is for:&r the &dDark Star Forge&r needs 40 blocks of Runic Deepslate, and the &9Arcane Reactor&r needs 70 sea lanterns. Both only drop whole with Silk Touch. See &eArcane Machines&r."
+		"&eWhat it is for:&r the &dDark Star Forge&r needs 40 blocks of Runic Deepslate. It only drops whole with Silk Touch. See &eArcane Machines&r."
 	]
 	quest.244C10D1A531C4E9.quest_subtitle: "Six echo shards from the Deep Dark"
 	quest.244C10D1A531C4E9.title: "&3Silk Touch"
@@ -2351,6 +2321,8 @@
 	quest.24AE60B065B35A6C.quest_subtitle: "Cleans petroleum with electricity"
 	quest.24AE60B065B35A6C.title: "&bElectrolyzer"
 	quest.24AECFF51C593718.quest_desc: [
+		"&6Orrin on the radio&r  &oA scout named Pell came looking for me. I heard him once. Not since.&r"
+		""
 		"&eA normal day in tier 4:&r a tower splits oil into fuel and plastic, and you make End Alloy and Chorium for new machines."
 		"You fly with a jetpack. Your gear gets permanent magic upgrades, and you search the Deep Dark or visit the End."
 		""
@@ -2530,15 +2502,6 @@
 	]
 	quest.26E98AB955905859.quest_subtitle: "Sounds when things heat up. Listen to it"
 	quest.26E98AB955905859.title: "&cReactor Alarm"
-	quest.26FB7DF0F23FC8E7.quest_desc: [
-		"It takes 155 blocks. It needs no rotation."
-		"&eStorm:&r a thunderstorm makes it twice as fast again, if the tip can see the sky."
-		"The lightning is only for show. It burns nothing."
-		""
-		"&eRequirement&r  Observe Spire Core"
-	]
-	quest.26FB7DF0F23FC8E7.quest_subtitle: "7 wide, 7 deep, 13 high"
-	quest.26FB7DF0F23FC8E7.title: "&bStorm Spire"
 	quest.27315F57B5D2CB0E.quest_desc: [
 		"&eRequirement&r  Carry 2 x Brass Casing"
 	]
@@ -2770,12 +2733,6 @@
 	]
 	quest.29CF4193C2DD3697.quest_subtitle: "A shield with a divinite heart"
 	quest.29CF4193C2DD3697.title: "&ePaladin's Shield"
-	quest.29D743FE8EE6FBA4.quest_desc: [
-		"Put a &eBasin&r in the middle and copper ingots on its four sides."
-		"Corners: two magic and two tech materials of tier 2, like Arcane Ingots and Brass. Press &eR&r to see the corners."
-	]
-	quest.29D743FE8EE6FBA4.quest_subtitle: "Two magic and two tech materials of tier 2"
-	quest.29D743FE8EE6FBA4.title: "&6Crucible Core"
 	quest.29F3FCDB8B20E164.quest_desc: [
 		"A Gearbox and two Large Cogwheels."
 		"Use it when rotation must also go up and down from one spot."
@@ -2816,12 +2773,6 @@
 		"&cThe trap:&r the shaft on the far side turns the other way round."
 	]
 	quest.2A45646F93259D25.quest_subtitle: "The &6Gearbox&r is sort of like an extension cord, but for &6Shafts&r. It can change the direction of shafts, and can have more than one shaft attached to a different side of the gearbox"
-	quest.2A5D578D35B39145.quest_desc: [
-		"4 Arcane Ingots, 4 gold ingots, 16 cogwheels and 2 Arcane Crystal Dust. It takes a minute with one burner."
-		"It also makes Arcane Ingots and Deorum in batches of four. Press &eU&r on the core to see every recipe."
-	]
-	quest.2A5D578D35B39145.quest_subtitle: "Four at a time, and it never fails"
-	quest.2A5D578D35B39145.title: "&6Precision Without Luck"
 	quest.2A5D792CD3695430.quest_desc: [
 		"3 copper ingots. Place it next to your Blocks of Experience."
 		"When lightning hits, the block turns into &dSuper Experience&r."
@@ -2970,10 +2921,9 @@
 	quest.2BAC95EB07212F30.quest_subtitle: "It turns ingots into sheets"
 	quest.2BAC95EB07212F30.title: "&6Mechanical Press"
 	quest.2BB19461CB0F71D5.quest_desc: [
-		"Blazes, ghasts, hoglins, striders and wither skeletons drop special parts when a kitchen knife kills them."
-		"Crimson food gives more damage in the Nether. With warped food, ghasts, piglins and hoglins leave you alone."
+		"Hunt in the Nether and bring one back: a Blaze Rod, a Ghast Tear or Magma Cream."
 	]
-	quest.2BB19461CB0F71D5.quest_subtitle: "&6Tier 2&r: hunt with a kitchen knife"
+	quest.2BB19461CB0F71D5.quest_subtitle: "&6Tier 2&r: hunt in the Nether"
 	quest.2BB19461CB0F71D5.title: "&cNether Cuts"
 	quest.2BB1FAF24BAF40EF.quest_desc: [
 		"Check &ePonder&r for rod properties, settings and hinge heads."
@@ -3068,13 +3018,6 @@
 	]
 	quest.2C80269863B6C364.quest_subtitle: "An Arcane Crystal Block and a Celestigem"
 	quest.2C80269863B6C364.title: "&eStellarite Without Explosions"
-	quest.2C889C2E171A6533.quest_desc: [
-		"&6Energized Core:&r a copper block and 2 bottles. With &bScylla's&r Essence of the Storm and 4 copper blocks you get 4."
-		"&bCharged Certus:&r 8 at once, without an AE2 charger."
-		"It also makes oxidized copper new again, and turns a book and a bottle into a Channeling book in 3 minutes."
-	]
-	quest.2C889C2E171A6533.quest_subtitle: "For spells and AE2. One is enough"
-	quest.2C889C2E171A6533.title: "&eLightning at Work"
 	quest.2CB9F077EF1AFAB2.quest_desc: [
 		"1. Put a &6Sturdy Sheet&r on a depot or belt."
 		"2. A Deployer adds a slime ball or honey bottle, then a clay ball."
@@ -3122,6 +3065,8 @@
 		"Mine pale soul slate there. It is a dark stone for building, and it makes bricks and tiles."
 		"Look in the ground for fossil fuel ore too. The fuel makes torches."
 		"&cGhosts live here now.&r Bring a good weapon."
+		""
+		"&7Pell's notes, page 2 of 6&r  &oThe tear lets the heat through. The Nether is closer than it was.&r"
 	]
 	quest.2D658F9FFFC81681.quest_subtitle: "New things in the Soul Sand Valley"
 	quest.2D658F9FFFC81681.title: "&bThe Haunted Valley"
@@ -3137,6 +3082,8 @@
 	quest.2D700DEC4B2466CF.quest_subtitle: "Glass without lines, and a window for your smeltery"
 	quest.2D700DEC4B2466CF.title: "&bClear Glass"
 	quest.2D807798021167E1.quest_desc: [
+		"&6Orrin on the radio&r  &oBrass already? I flew my first ship on less. Don't fly as high as I did.&r"
+		""
 		"&eA normal day in tier 2:&r belts and funnels sort your items into an Item Vault. You wear wizard robes or your first full set of special gear."
 		"Your first airship takes you to far villages and up to Skyreach, and you visit the Nether."
 		""
@@ -3254,12 +3201,6 @@
 	]
 	quest.2E583023B1C7B1E5.quest_subtitle: "Find one in a chest or trade for it"
 	quest.2E583023B1C7B1E5.title: "&6Saddle Up"
-	quest.2E5CDD213998963D.quest_desc: [
-		"Put a &eLightning Rod&r in the middle and copper ingots on its four sides."
-		"Corners: two magic and two tech materials of tier 2, like Arcane Ingots and Brass."
-	]
-	quest.2E5CDD213998963D.quest_subtitle: "Two magic and two tech materials of tier 2"
-	quest.2E5CDD213998963D.title: "&bSpire Core"
 	quest.2E82A8450949DD8F.quest_desc: [
 		"&eRequirement&r  Carry 6 x Diamond"
 	]
@@ -3595,6 +3536,8 @@
 	quest.32BC5F7E065376C8.quest_desc: [
 		"You turn the radio down. The world stays as it is."
 		"Orrin: &oFair. I'd have said the same. Keep the lights on for me.&r"
+		""
+		"&cThe cost:&r the lock stays half made, and Maelis keeps holding it."
 		""
 		"&eRequirement&r  Carry 1 x Bell and tick the box to confirm."
 	]
@@ -3986,6 +3929,8 @@
 	quest.37E95EED1CA024C8.quest_subtitle: "Load bullets and fire your first gun"
 	quest.37E95EED1CA024C8.title: "Flintlock"
 	quest.37F26FBD5919A349.quest_desc: [
+		"&6Orrin on the radio&r  &oI flew above the sky and it tore. The islands up there are my fault.&r"
+		""
 		"&eA normal day in tier 3:&r a steam engine or a generator powers the factory and a train brings the ore. You cast from a good book and make your spells stronger. You raid dungeons in the Aether and the Deep Aether in good armor."
 		""
 		"&eRequirement&r  Carry 4 x Gold Ingot"
@@ -4071,14 +4016,6 @@
 	]
 	quest.38E8D84CDDB63F92.quest_subtitle: "Each slot holds more than a normal stack"
 	quest.38E8D84CDDB63F92.title: "Stack Upgrade"
-	quest.38EC2BF2AF483237.quest_desc: [
-		"Pump it out with &dArcane Pipes&r. Normal pipes leak."
-		"Create machines use it for inks, Arcane Ingots and more. See &eCreate: Wizardry&r."
-		""
-		"&eRequirement&r  Carry 1 x Mana Bucket"
-	]
-	quest.38EC2BF2AF483237.quest_subtitle: "Without draining your own mana"
-	quest.38EC2BF2AF483237.title: "&dLiquid Mana"
 	quest.3915BD8B2F30B993.quest_desc: [
 		"Complete &6The Best Gear&r, &aPinnacle&r in the expedition column, or &bMaster of Magic&r. Just one will do."
 		"Visit &bThe Starlight&r once. An earlier visit counts."
@@ -5932,6 +5869,8 @@
 		"Follow the path below the ring to meet the Nomads on the floor of the End."
 		"Press &eM&r for your map. It helps you find islands again."
 		""
+		"&7Pell's notes, page 5 of 6&r  &oThere is a place between the worlds. He is in it. I think I can walk there.&r"
+		""
 		"&eRequirement&r  Earn the advancement shown in Tasks."
 	]
 	quest.4B1454E58FCD5DCA.quest_subtitle: "The End has new lands and a floor of light"
@@ -5952,6 +5891,8 @@
 	quest.4B25117FD7886CA5.quest_desc: [
 		"Hear Corvane out and sit with Maelis. Tick the checkmark here to accept her help."
 		"Maelis: &oFine. We do it properly, or not at all.&r"
+		""
+		"&cThe cost:&r when Orrin is home, she finishes the lock. Nobody else comes back from the Between. Pell stays where he is."
 	]
 	quest.4B25117FD7886CA5.quest_subtitle: "Maelis stays"
 	quest.4B25117FD7886CA5.title: "&aWin Her Over"
@@ -6056,7 +5997,7 @@
 	quest.4BD20CCDCA9BA11B.title: "&7Boiler Steam Outlet"
 	quest.4BE2EAB190668A4E.quest_desc: [
 		"Mine it with an iron pickaxe and smelt it. The boots stop Scintling goo from slowing you down."
-		"&eTake some home:&r one ingot on a stripped log makes a &6Brass Casing&r. In the &6Runic Crucible&r, 2 ingots help to make 8 Electron Tubes."
+		"&eTake some home:&r one ingot on a stripped log makes a &6Brass Casing&r."
 	]
 	quest.4BE2EAB190668A4E.quest_subtitle: "The first metal here, and good for machines at home"
 	quest.4BE2EAB190668A4E.title: "&6Cloggrum"
@@ -6710,7 +6651,7 @@
 		"3. &eStay within 8 blocks&r until it is finished. If the player who clicked walks away, it stops."
 		"4. Blocks that stand in the way show &cred&r. Dig them out first."
 		""
-		"The accelerator takes any power. It does not have to come from the reactor."
+		"The accelerator takes any power."
 		""
 		"&eRequirement&r  Carry 1 x Chest"
 	]
@@ -7002,6 +6943,8 @@
 		"3. Right-click the inside with the Catalyst."
 		""
 		"Many plants here live nowhere else, so bring your Field Guide."
+		""
+		"&7Pell's notes, page 4 of 6&r  &oThe deeper I go, the thinner the walls. Down here I hear his radio.&r"
 	]
 	quest.53E1408CDBB02B14.quest_subtitle: "From tier 3. A dark garden under the world"
 	quest.53E1408CDBB02B14.title: "&2The Undergarden"
@@ -7241,6 +7184,8 @@
 		""
 		"Come as soon as you have a ship, with fuel for a long trip."
 		""
+		"&7Pell's notes, page 1 of 6&r  &oThese islands are not old. They hang where his ship went up.&r"
+		""
 		"&eRequirement&r  Carry 4 x White Wool"
 	]
 	quest.55ED1F85A62DEFA8.quest_subtitle: "From tier 2. The world above the world"
@@ -7258,7 +7203,6 @@
 	quest.55F9B651337BDEFB.quest_desc: [
 		"Weapons from it slow enemies down."
 		"It is a &etier 3 find&r. One ingot and 1 steel are enough for the Distillation Tower or a jetpack of Create. One ingot and 1 deorum are enough for the &dArcane Anvil&r."
-		"In the &6Runic Crucible&r, 2 ingots and 8 obsidian make 8 Sturdy Sheets."
 	]
 	quest.55F9B651337BDEFB.quest_subtitle: "From the icy places, for anvils and jetpacks"
 	quest.55F9B651337BDEFB.title: "&bFroststeel"
@@ -8503,7 +8447,7 @@
 	quest.5A1711E00000044D.quest_subtitle: "Frontier  /  Explore"
 	quest.5A1711E00000044D.title: "&bGrapevines"
 	quest.5A1711E00000044E.quest_desc: [
-		"&7Blazes, ghasts, hoglins, striders and wither skeletons drop special parts when a kitchen knife kills them."
+		"&7Hunt in the Nether and bring one back: a Blaze Rod, a Ghast Tear or Magma Cream."
 		"&6Field journal &7(related quests)"
 		"&eFood and Drink&r  /  Nether Cuts, Deepslate Stove"
 	]
@@ -11333,27 +11277,9 @@
 	quest.5BEFAB31F0DAEAE3.quest_desc: ["&eMaterials&r  3 x Glacite, 2 x Stick. Check the mining level before taking this pick into the Abyss."]
 	quest.5BEFAB31F0DAEAE3.quest_subtitle: "Collect the Glacite pickaxe"
 	quest.5BEFAB31F0DAEAE3.title: "Glacite Pickaxe"
-	quest.5BF79E4A43E39DA2.quest_desc: [
-		"One &dArcane Crystal&r burns for 5 seconds. That gives 100,000 FE and 500 mB of mana."
-		"This runs two Particle Accelerators."
-		"When it is full it waits, so no crystal is lost."
-		"&eTip:&r an Arcane Crystal bee keeps it fed."
-		""
-		"&eStellarite burns better:&r one piece gives 2,500,000 FE and 8,000 mB in 50 seconds. That is more than the crystals you need to make it in the Particle Accelerator. Keep enough for the Dark Star Forge."
-		""
-		"&eRequirement&r  Carry 4 x Arcane Crystal"
-	]
-	quest.5BF79E4A43E39DA2.quest_subtitle: "1,000 FE every tick"
-	quest.5BF79E4A43E39DA2.title: "&6Burn Crystals"
 	quest.5BF8D88B13A4F58B.quest_desc: ["Use the tome to focus the enchantment pool. Check the preview before spending your levels."]
 	quest.5BF8D88B13A4F58B.quest_subtitle: "Prepare a dedicated tome"
 	quest.5BF8D88B13A4F58B.title: "Weapon Tome"
-	quest.5C15D465430402BE.quest_desc: [
-		"Put in 2 glass bottles. The spire starts when a thunderstorm comes and fills both in a minute."
-		"No storm? Use an empty bottle on a charged creeper. Or fill bottles with a Spout from the Channeler of &eCreate: Wizardry&r."
-	]
-	quest.5C15D465430402BE.quest_subtitle: "Two glass bottles and a thunderstorm"
-	quest.5C15D465430402BE.title: "&bLightning in a Bottle"
 	quest.5C32C8A6BCC66D00.quest_desc: [
 		"There is an Advanced Beehive for most wood types."
 	]
@@ -11717,6 +11643,8 @@
 	quest.5F5C3890021C01B8.quest_subtitle: "Grow grapes, press them, and let time do the rest"
 	quest.5F5C3890021C01B8.title: "&dThe Tavern"
 	quest.5F88A279B93F729A.quest_desc: [
+		"&6Orrin on the radio&r  &oIs this thing on? Orrin Vale, shipwright. If you hear static, that's me.&r"
+		""
 		"Pick your first project. Press rubber for belts, reach Haven, or set up a mixing cauldron. Each column leads to its own overview."
 		"The hexagon under &eMeet&r shows what different routes can make together. The reward panel counts completed quests across each tier."
 		"You can explore ahead. Claim &eThe Briefing at the Ring&r before entering the Starlight."
@@ -11975,6 +11903,8 @@
 	quest.631777523FD9EFF6.quest_subtitle: "An empty spool and four copper wires"
 	quest.631777523FD9EFF6.title: "&6Copper Spool"
 	quest.6331383D407D9072.quest_desc: [
+		"&7Years ago Orrin Vale flew a ship above the sky, and the sky tore. The Lantern Company maps what came through. You are their newest scout."
+		""
 		"The &6Tech&r, &aAdventurer&r and &bArcane&r columns show where each tier leads. Pick a route or mix all three."
 		"Open a tier on the left to plan your next trip. The rightmost hexagons show where the routes meet."
 		"Try a class in &ePlaystyles and Classes&r whenever you like. You can start as a Naturalist on the Adventurer side."
@@ -12330,7 +12260,6 @@
 	quest.670D899C3A00238B.quest_desc: [
 		"Mine it with a holystone pickaxe or better. Its tools get &efaster the more they are worn out&r."
 		"&eTake some home:&r right-click a stripped log with a zanite gem and it becomes a &6Brass Casing&r, without any brass."
-		"The &6Runic Crucible&r makes 8 casings from 4 gems, 4 iron and 8 logs. See &eArcane Machines&r."
 	]
 	quest.670D899C3A00238B.quest_subtitle: "Purple gems that replace brass"
 	quest.670D899C3A00238B.title: "&dZanite"
@@ -12355,12 +12284,6 @@
 	]
 	quest.67BB3345CD68522E.quest_subtitle: "Braised Beef on Rice: a proper meal"
 	quest.67BB3345CD68522E.title: "&6Master Chef"
-	quest.67F4E35866108D30.quest_desc: [
-		"A Mixer makes steel one ingot at a time. The crucible makes 8 at once, in 30 seconds with one burner."
-		"Steel is a tier 3 tech material. The oil machines of Petrochem are made of it."
-	]
-	quest.67F4E35866108D30.quest_subtitle: "8 iron ingots and 8 coal, no charcoal"
-	quest.67F4E35866108D30.title: "&6Steel by the Batch"
 	quest.67FF6CB7BBD90508.quest_desc: [
 		"Right-click a &bBreeze&r with the empty cooler. A trial spawner that shows a Breeze can work too, and that is safer."
 		"Feed it ice, packed ice or ice cream. Only a fed cooler makes things cold."
@@ -12489,6 +12412,8 @@
 	quest.695A2FF15AA71E50.quest_desc: [
 		"Finish any one Tier 5 quest in The Six Tiers. Look for a dark stone ring on the Overworld surface. Claim the reward here to open the rings for everyone in this world."
 		"&bWren&r  &oMaelis sent a rubbing of this very ring. See the four cuts in the stone? The first belongs to its keeper. Ask him to test you.&r"
+		""
+		"&7Pell's notes, page 6 of 6&r  &oShe holds the tear shut with one hand and will not finish. I can still get through. I am going.&r"
 	]
 	quest.695A2FF15AA71E50.quest_subtitle: "Find a Portal Ruin after any Tier 5 result"
 	quest.695A2FF15AA71E50.title: "&bThe Briefing at the Ring"
@@ -12527,6 +12452,8 @@
 	quest.699E7101B59F5FE8.quest_desc: [
 		"Meet Maelis and choose this ending. Claim both command rewards to finish the ritual and send her away."
 		"&cAfter this she is gone for everyone in this world.&r"
+		""
+		"&cThe cost:&r nobody holds the tear after her. It stays open."
 	]
 	quest.699E7101B59F5FE8.quest_subtitle: "You lose her for good"
 	quest.699E7101B59F5FE8.title: "&cTrick Maelis"
@@ -12860,16 +12787,6 @@
 	]
 	quest.6C0646DBFB1F3CF5.quest_subtitle: "Any 11 quests of this chapter"
 	quest.6C0646DBFB1F3CF5.title: "&6One Third Done"
-	quest.6C0970907A2918FC.quest_desc: [
-		"&eFinish all 5&r, then meet the task below to collect your reward."
-		""
-		"&7- Spire Core   - Storm Spire   - Lightning in a Bottle"
-		"&7- Lightning Runes   - Lightning at Work"
-		""
-		"&eRequirement&r  Carry 1 x Lightning Rod"
-	]
-	quest.6C0970907A2918FC.quest_subtitle: "The reward for this section"
-	quest.6C0970907A2918FC.title: "&6Finished: Storm Spire"
 	quest.6C09CF7FD767F6AA.quest_desc: [
 		"A Cold Wall above Chilled Dried Kelp."
 		"It counts as a wall, but you, villagers and animals can walk through it."
@@ -12893,16 +12810,6 @@
 	]
 	quest.6C0B937A122E8C3C.quest_subtitle: "Nearly every quest of this section"
 	quest.6C0B937A122E8C3C.title: "&bSection Complete"
-	quest.6C0DC01BC2D83CA2.quest_desc: [
-		"&eFinish all 5&r, then meet the task below to collect your reward."
-		""
-		"&7- Two Obelisks   - Reactor Core   - Arcane Reactor"
-		"&7- Burn Crystals   - Liquid Mana"
-		""
-		"&eRequirement&r  Carry 1 x Redstone Block"
-	]
-	quest.6C0DC01BC2D83CA2.quest_subtitle: "The reward for this section"
-	quest.6C0DC01BC2D83CA2.title: "&6Finished: Arcane Reactor"
 	quest.6C0E2E48E3E1E09C.quest_desc: [
 		"&eFinish 16 of these 17 quests.&r Leave out the ones you do not like."
 		""
@@ -13688,7 +13595,7 @@
 	quest.6CAB373F2FADACC9.quest_subtitle: "Any 20 quests of this chapter"
 	quest.6CAB373F2FADACC9.title: "&6Two Thirds Done"
 	quest.6CAB92FE47A0986A.quest_desc: [
-		"&eFinish 30 of these 33 quests.&r Leave out the ones you do not like."
+		"&eFinish 15 of these 18 quests.&r Leave out the ones you do not like."
 		""
 		"&dPick one of three special items. Everyone in your team can pick their own."
 		""
@@ -14060,16 +13967,6 @@
 	]
 	quest.6CF36935E699C918.quest_subtitle: "The reward for this section"
 	quest.6CF36935E699C918.title: "&6Finished: Armor"
-	quest.6CF3FCEA75ACEDFA.quest_desc: [
-		"&eFinish all 5&r, then meet the task below to collect your reward."
-		""
-		"&7- Crucible Core   - Runic Crucible   - Parts from Finds"
-		"&7- Steel by the Batch   - Precision Without Luck"
-		""
-		"&eRequirement&r  Carry 1 x Iron Block"
-	]
-	quest.6CF3FCEA75ACEDFA.quest_subtitle: "The reward for this section"
-	quest.6CF3FCEA75ACEDFA.title: "&6Finished: Runic Crucible"
 	quest.6CF5C54D4605CD8C.quest_desc: [
 		"&eFinish all 8&r, then meet the task below to collect your reward."
 		""
@@ -14241,14 +14138,6 @@
 	]
 	quest.6E4ADC85952DB22D.quest_subtitle: "Rotates blocks and links Swappers together"
 	quest.6E4ADC85952DB22D.title: "Ferricore Wrench"
-	quest.6E5CE76A488E8B72.quest_desc: [
-		"Most of it is darkstone, so you can build it before tier 5. The 4 Deorum Blocks are the expensive part."
-		"Power leaves only through the bottom: put a cable in the hole under the core. Liquid mana leaves only through the top."
-		""
-		"&eRequirement&r  Observe Reactor Core"
-	]
-	quest.6E5CE76A488E8B72.quest_subtitle: "13 wide, 14 deep, 11 high"
-	quest.6E5CE76A488E8B72.title: "&9Arcane Reactor"
 	quest.6E5D15D4DE6F5584.quest_desc: [
 		"Made from a normal Gyroscope and gold. It shows the flight data on your screen."
 	]
@@ -14545,6 +14434,8 @@
 		"No glowstone yet? Look for villages and traders that sell it, or wait for the Nether."
 		"&cThere is no ground under the islands.&r If you fall off, you drop out of the sky in the Overworld."
 		""
+		"&7Pell's notes, page 3 of 6&r  &oThings fall through to this place. I draw what they were.&r"
+		""
 		"&eRequirement&r  Carry 1 x Glowstone"
 	]
 	quest.70C7D853BB0E0997.quest_subtitle: "From tier 2. A world of floating islands"
@@ -14814,7 +14705,6 @@
 	quest.73574EDE571E0432.quest_desc: [
 		"&eBy hand:&r 1 gold, 4 charcoal, 2 Arcane Crystal Dust and 2 Mundabitur Dust."
 		"&eHeated Mixer:&r half of everything, except the gold."
-		"&eRunic Crucible:&r 4 at once from 4 gold, 6 charcoal, 4 Arcane Crystal Dust and 3 Mundabitur Dust. See &eArcane Machines&r."
 		"&eTime Steel&r counts as a tier 3 magic material too. It is made from arcane ingots and netherite scrap."
 	]
 	quest.73574EDE571E0432.quest_subtitle: "Gold with arcane dust in it"
@@ -14902,16 +14792,6 @@
 	]
 	quest.74614CE463D3BB19.quest_subtitle: "A glowing certus crystal"
 	quest.74614CE463D3BB19.title: "&bCharged Certus"
-	quest.7462E6642A7DF526.quest_desc: [
-		"&e8 Brass Casings:&r 4 tier 2 finds, 4 iron ingots, 8 stripped logs."
-		"&e8 Electron Tubes:&r 2 tier 2 finds, 8 iron ingots, 8 nether quartz, 32 redstone."
-		"&e8 Sturdy Sheets:&r 2 tier 3 finds, 8 obsidian."
-		"&e4 Arcane Ingots:&r 4 tier 2 finds, 8 Arcane Essence. By hand that takes 32 essence."
-		""
-		"Tier 2 finds: Timeworn Fabric. Tier 3: Zanite, Skyjade, Enchanted Gravitite, Ancient Metal or a Luminous Crystal Shard."
-	]
-	quest.7462E6642A7DF526.quest_subtitle: "What you bring home becomes machine parts"
-	quest.7462E6642A7DF526.title: "&eParts from Finds"
 	quest.74741B82723AB57B.quest_desc: [
 		"Catch a Bumble Bee, saddle up and steer it with the treat."
 	]
@@ -14924,6 +14804,8 @@
 	quest.748354915005C380.quest_subtitle: "The key to everything on this road"
 	quest.748354915005C380.title: "&dRainbow Bismuth Crystal"
 	quest.7487E676262D45ED.quest_desc: [
+		"&6Orrin on the radio&r  &oYou could open it again. Ask her what it costs first. I never asked.&r"
+		""
 		"&eA normal day in tier 6:&r the factory builds what you ask for. Your spells, armor and tools are the strongest in the pack. You hunt the hardest monsters, finish your collections and build something huge with friends."
 		"There is no last quest here. Pick what you like."
 		""
@@ -15592,6 +15474,8 @@
 	quest.7AF1A969DA43931E.quest_subtitle: "Crystals growing right out of the cliffs"
 	quest.7AF1A969DA43931E.title: "Amethyst Canyon"
 	quest.7AF9EC379333512B.quest_desc: [
+		"&6Orrin on the radio&r  &oMaelis shut the tear from her side. Half shut. I'm on the wrong half.&r"
+		""
 		"&eA normal day in tier 5:&r AE2 holds your items and crafts for you, and a reactor makes the power. You cast eldritch magic and open doors to far places. You fly through the outer End."
 		""
 		"&eRequirement&r  Carry 3 x Diamond"
@@ -15874,9 +15758,6 @@
 	quest.7DC1277C297B0706.quest_desc: [
 		"Each machine is one core block that builds the rest around itself."
 		""
-		"&6Runic Crucible&r, tier 2: big batches of machine parts."
-		"&bStorm Spire&r, tier 2: runes and cores from lightning."
-		"&9Arcane Reactor&r, about tier 4: power and liquid mana."
 		"&eParticle Accelerator&r, about tier 5: turns power into rare materials."
 		"&dDark Star Forge&r, tier 5 to 6: turns those into a Dark Nether Star."
 		"&cEldritch Pentagram&r, tier 6: rituals for eldritch gear."

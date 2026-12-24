@@ -16,6 +16,13 @@
       'raw_iron_from_iron_ore', 'redstone_from_deepslate_redstone_ore', 'redstone_from_redstone_ore'].map(x => 'kaleidoscope_cookery:millstone/' + x))
   })
 
+  // Archived machines (Kole, Dec 24): the Arcane Reactor, Runic Crucible and Storm Spire are out for now. The cores cannot be crafted
+  // and their recipes are hidden. Delete this block to bring them back; their quests are in git history (before this change).
+  AOC.recipes('archived machines', ['arcanecreation'], e => {
+    ;['reactor_core', 'crucible_core', 'spire_core'].forEach(c => e.remove({ output: 'arcanecreation:' + c }))
+    ;['reacting', 'melding', 'charging'].forEach(t => e.remove({ type: 'arcanecreation:' + t }))
+  })
+
   // Creative items with survival recipes
   AOC.recipes('appliedcreate', ['appliedcreate'], e => {
     // The ME Gearbox stores stress in disks and gives up to 16.7 million SU from one block, so it and its cells are off.

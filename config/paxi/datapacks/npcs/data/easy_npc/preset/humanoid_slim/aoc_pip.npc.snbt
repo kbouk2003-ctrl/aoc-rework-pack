@@ -4,7 +4,7 @@
     ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}],ON_DISTANCE_CLOSE:[{Msg:{T:4b,Texts:["Can't stop, Wren needs— later!"]},Type:"MESSAGE"}]}},
     ArmorItems:[{},{},{},{}],
     CustomName:"{\"color\": \"#E8B04B\", \"text\": \"Pip\"}",
-    DialogData:{DialogDataSet:[{Label:"main",Name:"Pip",Priority:0,Conditions:[{Type:"FALLBACK"}],Texts:[{Text:"Glider: jump first, then open. That order! Shiny orbs in old ruins. Four buy more breath, or more heart. Can't stay. Late. Always late!"}]}],Type:"CUSTOM"},
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Cmd:"tip",Type:"OPEN_NAMED_DIALOG"}],Label:"tip",Name:"One more tip?"}],Label:"main",Name:"Pip",Priority:0,Conditions:[{Type:"FALLBACK"}],Texts:[{Text:"Glider: jump first, then open. That order! Shiny orbs in old ruins. Four buy more breath, or more heart. Can't stay. Late. Always late!"}]},{Label:"tip",Name:"One more tip",Priority:-1,Texts:[{Text:"The orbs go to the statue. That one! Right there! Watch your breath up high. No breath, no glider! That's two tips. Got to go - bye!"}]}],Type:"CUSTOM"},
     CustomNameVisible:1b,
     EasyNPCVersion:3,
     EntityAttribute:{CanBeHitByProjectile:0b,CanBeLeashed:0b,CanUseNetherPortal:0b,IsAttackableByMonsters:0b,IsAttackableByPlayers:0b,IsInvulnerable:1b,IsPushable:0b,PushEntities:0b},

@@ -950,7 +950,7 @@ hash = "628d0ee37d2610ea8ca4e33f08d90bd7997c05bf244a1b6c85c197c3e0af972c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arcane_machines.snbt"
-hash = "5772a5ca05498c9a7dffa9f5b12ca3cc05eb21eb2876626d72db186bf150f50f"
+hash = "5227381b3b528c583ce1aa497d304552a51de7d165ea79c5a689af1395106a30"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arcane_overview.snbt"
@@ -1002,7 +1002,7 @@ hash = "c5973282e78926f182b5b7060cf93c4453a2641715f50ee23d22da2784e40ddd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/food.snbt"
-hash = "150bfd39aac07874ea8b532233152815688fd3848cdab0f19e31ab54191312fe"
+hash = "3f20a2603a89a377d3edd126b998c00e2225ef4d22dd09129ce5fab116607b55"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forbidden_arcanus.snbt"
@@ -1022,7 +1022,7 @@ hash = "cadfb656b5384eac3021c6a01a6a7f8af45fcf194d99629bd559fe87cc9f25ad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/long_hunt_2_frontier.snbt"
-hash = "f039fb5499e498dbfc644c5b6c1e5cb909d38ad0a978b183dda4845e0ebe3564"
+hash = "d4100abf64d659422b6d15b2ed5f87e8194b6702db194a2a6e41a82bff6278d1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/long_hunt_3_ascent.snbt"
@@ -1042,7 +1042,7 @@ hash = "5753dfe878bbb1fb8442d678f58934a451a0e19a36833a2030784b56ccdb253a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/main_progression.snbt"
-hash = "db40444a624428a9563295bd842894b57837c34a134569744d5804da5f725ab3"
+hash = "81281f270e95b262932dfc88905dcf2c9ab69d101d2ee8ad2a3d99496d56baef"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether.snbt"
@@ -1118,7 +1118,7 @@ hash = "6b47478d923be2262f3332b5e41d64911b0241e4edbcac5d5613b6f3f1fc6664"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "921cb3204757c2f8ac7fabdfbc4d7b68711096354221ef85de92e0e76198c35f"
+hash = "a59329027932c483b016599b69cbe8382b66a0b36c50e2461b42680f290fdafd"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
@@ -3661,10 +3661,6 @@ file = "config/paxi/datapacks/aoc_playable_fixes/data/kaleidoscope_cookery/tags/
 hash = "00487e57a0213b756d5baccf047fb205e58f1f303d3f2d6e8eaef2177dc444cb"
 
 [[files]]
-file = "config/paxi/datapacks/aoc_playable_fixes/data/kaleidoscope_nether/tags/item/mod_items.json"
-hash = "5970b02988e797db56f329d4470e0a13919c7bbaa7f647a8926f073ee723baa8"
-
-[[files]]
 file = "config/paxi/datapacks/aoc_playable_fixes/data/loconautics/data_maps/block/ghost_wheel.json"
 hash = "c1aa340c9aa563e5af08e6f32fc3b4a8d616796a94bdcce82c79213394f38937"
 
@@ -4722,11 +4718,11 @@ hash = "fe52c158caee3f3a889e3c9079f03296be4844fc92c3f5f33ddaba3753535fe5"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/npc/maelis_delete.mcfunction"
-hash = "0a16af164dd64221c66d211ef7ec8df1ca244dafb291b8854446957212e05d56"
+hash = "5f7d5f3d34efd963fd8181a71467ceb270585bbcd9cb0d246c22aaa3aed12db2"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/npc/maelis_leaves.mcfunction"
-hash = "4d7d492fa7407edfec907f7ab737f80b535b0df20c95a20e2748b0f65af25e7b"
+hash = "34f18ea3a46ef7a9ecf7b395f268005a915ae186c34cffa2c8210d73ed8c3879"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/npc/maelis_load.mcfunction"
@@ -4737,8 +4733,24 @@ file = "config/paxi/datapacks/npcs/data/aoc/function/npc/maelis_unload.mcfunctio
 hash = "2e47d4a9faa5c0e6296be3bb0378f170f6d4d633351dd184c758652bd1228708"
 
 [[files]]
+file = "config/paxi/datapacks/npcs/data/aoc/function/npc/orrin_home.mcfunction"
+hash = "76f9b76b93c7a6f767446b4bd7b19558a7142ab5623cee72820197a08f5063de"
+
+[[files]]
+file = "config/paxi/datapacks/npcs/data/aoc/function/npc/orrin_load.mcfunction"
+hash = "37415c5c4960c218717164a830a82c2f9a8b1ce9e326ff157798649bae4756ba"
+
+[[files]]
+file = "config/paxi/datapacks/npcs/data/aoc/function/npc/orrin_place.mcfunction"
+hash = "ebe690fc6092330edc85e9e4562bd36b2e34617f200f06108bb3b86a003e5723"
+
+[[files]]
+file = "config/paxi/datapacks/npcs/data/aoc/function/npc/orrin_spawn.mcfunction"
+hash = "39b14df3345b611545c672d78bc4adda14170e707c2ecf2c0855cdf96b71819c"
+
+[[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/npc/rescue_bundle.mcfunction"
-hash = "82382eb2c2cd200037dfc652ffc4168e7844bc08b02bc5cc0ba2aab1fe3261e9"
+hash = "c72b2b2b8e713ded0a9d9a890e450fbf6fe03708d536f90adbe2e6dbde0e282c"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/npc/restock.mcfunction"
@@ -4755,6 +4767,10 @@ hash = "f6a217181895ce01d0b19c99998a462adeafedf16f2e82442760967d7a0f8f1f"
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/setup/clear_castle_loot.mcfunction"
 hash = "a83e4183a3698dd158725d1d4b60a1c4c8f0d9d8af1face61eeae7658d523f40"
+
+[[files]]
+file = "config/paxi/datapacks/npcs/data/aoc/function/setup/mark_orrin.mcfunction"
+hash = "17fcb8902f18bdd81a4f866a7d6e58fa432420797569ca89e7566713faa3db22"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/setup/npc/brauman.mcfunction"
@@ -4797,6 +4813,10 @@ file = "config/paxi/datapacks/npcs/data/aoc/function/setup/npc/marlo.mcfunction"
 hash = "f2eeaa021824513e94cca8882b8c0edafb16e520d83ce946d5cec59c71bdab9c"
 
 [[files]]
+file = "config/paxi/datapacks/npcs/data/aoc/function/setup/npc/orrin.mcfunction"
+hash = "a62d027929a8172e237ebd925387ab2fcadec161d874ed1b5d52f2dc3055f119"
+
+[[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/setup/npc/pip.mcfunction"
 hash = "fff576bc3ace46fecc99fc38bfb1091760605d398b4b01832cc85e3a19550b63"
 
@@ -4826,11 +4846,11 @@ hash = "4c27566e032e32e120da365968dec3cf4e19cc6947833d67cdeefb459b420ad4"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid/aoc_brauman.npc.snbt"
-hash = "dd64579be292a2961e871ae1c10340178b6856c8d3f4090f406df41ebeb1cd2f"
+hash = "4e31cfc9032b57feef10f8fec6dc82da1118e8d0f49cf58f58604b4be1a5ab25"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid/aoc_corvane.npc.snbt"
-hash = "6758fe11665462fb1df7dd7bed9e1936e4ebc27db587d5ce8ec23e947a2169eb"
+hash = "d1f2910ccf33cf64c72b91ce418cc0ac3bb2a8ccd9c3b1f983d3dffe6c91c739"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid/aoc_folk_cartwright.npc.snbt"
@@ -4857,12 +4877,16 @@ file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid/aoc_marlo.npc.s
 hash = "4c13aee9922e0f492fc1b8c968cf9747c4e58074322aaa87fd94147a04b3f3d1"
 
 [[files]]
+file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid/aoc_orrin.npc.snbt"
+hash = "6584eeb2737aec58a3703ae37b9f9701216d865e5b58d59a949ea63e2867cccb"
+
+[[files]]
 file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid/aoc_quartermaster.npc.snbt"
 hash = "34de1da9f1bdb780adaccf235924e17d2db33c9f26d4461bfb75d75444674823"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid/aoc_smith.npc.snbt"
-hash = "3e15bfdfbe252e5a1a552581868214150bcde6498c205f5a4859bb53de164e67"
+hash = "610fa6e706330cf7a1bf140996f2b103212287ad226a690c3ecb692dabaa7c27"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid/aoc_wren.npc.snbt"
@@ -4870,15 +4894,15 @@ hash = "525f3c18b8e185c0dfb3a642547aca6b52ea41f0ee7ad4cdc924c1a1e5f619d6"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid_slim/aoc_fern.npc.snbt"
-hash = "06848df85613d6cf2a9a2d1e706b0e9a5fc922c025babf4611bebcbc58081bc7"
+hash = "36f7f19ae8bdc6296372fc6045004ea0f30db000dd5a59a6f92e52d5ffd50076"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid_slim/aoc_maelis.npc.snbt"
-hash = "da3e125279df28e38df280fd4cfd587272d51c5c5dc2628f8938e9e0227ef4ee"
+hash = "dc81a41e90b6f2a65c5fdd862d39f8acc6f38d33c3ae74daa62344b357d1a998"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/easy_npc/preset/humanoid_slim/aoc_pip.npc.snbt"
-hash = "4136963ad8fd41a0f34fedbe710d4c2d70a57b53ee21953f86e1dfbc24ffb47b"
+hash = "515f458e107372327be388927dc95ed0c15536b7dbfc1f057c0208c0fb73b17f"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/minecraft/tags/function/load.json"
@@ -10690,7 +10714,7 @@ hash = "d5d96a51f3aea6b154cf12cbc24cbc566041b6eec73bd324637f10b8c7b3349d"
 
 [[files]]
 file = "kubejs/server_scripts/rule_breakers.js"
-hash = "2dea936b5e61f562bb773d3b523a5b2de0daa49b677b37a849f7b4930dba39e0"
+hash = "d84f18c42e5ee8a396c32a543ac0c506056f026a3a459c87b53668bab5dd9f14"
 
 [[files]]
 file = "kubejs/server_scripts/skills.js"
@@ -10851,8 +10875,8 @@ hash = "3a04f27e80cec45873e7befbb3a250c5d89122fc83cc41fb8dd90a28624cf05a"
 metafile = true
 
 [[files]]
-file = "mods/arcanecreation-1.15.5.jar"
-hash = "7d745b094ccc1dc3b4b884f79d7df3fe4993c7e890a72158c28fd92ad86d904b"
+file = "mods/arcanecreation-1.15.7.jar"
+hash = "bc19a24b7cc5c2d049af0be1b292b3aafcb3eccee6982751182aae6e260a77d0"
 
 [[files]]
 file = "mods/architectury-13-0-11-neoforge.pw.toml"
@@ -11921,16 +11945,6 @@ metafile = true
 [[files]]
 file = "mods/kaleidoscope-immersiveeating-neoforge1-21-1-1-5-6.pw.toml"
 hash = "64865d867d834b331c12439072e6608fba8af516d8834ae5098e57494324f144"
-metafile = true
-
-[[files]]
-file = "mods/kaleidoscope-nether.pw.toml"
-hash = "31137d752db74259eb89263af4b7813eda65da7d66ee589e9b925a67c6902aef"
-metafile = true
-
-[[files]]
-file = "mods/kaleidoscope-painting-extension.pw.toml"
-hash = "15cd86c660bab3877459e61371f3b4c1155d1105b7b5dd6d3e3cbb1d36f7b171"
 metafile = true
 
 [[files]]

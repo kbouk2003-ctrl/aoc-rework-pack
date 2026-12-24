@@ -4,7 +4,7 @@ execute if score @s aoc_day = @s aoc_bundle_day run return run tellraw @s {"text
 execute store result score @s aoc_coins run clear @s numismatics:cog 0
 execute if score @s aoc_coins matches ..1 run return run tellraw @s {"text":"Quartermaster: Two cogs. Not one.","color":"aqua"}
 clear @s numismatics:cog 2
-# T2 rescue bundle: tier 2 materials at about 3x their crafting value (economy page). Later tiers: not built yet.
+# T2 rescue bundle: tier 2 materials at about 3x their crafting value (economy page).
 give @s create:brass_ingot 2
 give @s irons_spellbooks:arcane_ingot 1
 scoreboard players operation @s aoc_bundle_day = @s aoc_day

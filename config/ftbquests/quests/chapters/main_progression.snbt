@@ -3093,6 +3093,14 @@
 					table_id: 5249651026717322459L
 					type: "random"
 				}
+				{
+					command: "/function aoc:npc/orrin_home"
+					id: "5C0A7E1D93B2F468"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
 			]
 			shape: "hexagon"
 			size: 1.8d

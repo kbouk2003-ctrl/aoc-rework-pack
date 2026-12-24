@@ -1,0 +1,19 @@
+{
+  PresetMetadata:{author:"Arcane Creation",category:"Arcane Creation",created:1797600000000L,description:"The Shipwright. Only after the ending, at his workshop.",entityTypeId:"easy_npc:humanoid",modified:1797600000000L,name:"Orrin Vale",variantType:"PROFESSOR_01",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}],ON_DISTANCE_CLOSE:[{Msg:{T:4b,Texts:["Who moved my workshop?"]},Type:"MESSAGE"}]}},
+    ArmorItems:[{},{},{},{}],
+    CustomName:"{\"color\": \"#E58F4E\", \"text\": \"Orrin Vale\"}",
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Cmd:"now",Type:"OPEN_NAMED_DIALOG"}],Label:"now",Name:"What now?"}],Label:"main",Name:"Orrin",Priority:0,Conditions:[{Type:"FALLBACK"}],Texts:[{Text:"Orrin Vale, shipwright. The hole in the sky is mine. Someone tidied my workshop. I'll never find anything again. You came for me. I don't know why. Thank you."}]},{Label:"now",Name:"What now?",Priority:-1,Texts:[{Text:"No more ships above the sky. I promised. Twice. Pell went in after me. I leave the radio on. Pass me that wrench. No, the other wrench."}]}],Type:"CUSTOM"},
+    CustomNameVisible:1b,
+    EasyNPCVersion:3,
+    EntityAttribute:{CanBeHitByProjectile:0b,CanBeLeashed:0b,CanUseNetherPortal:0b,IsAttackableByMonsters:0b,IsAttackableByPlayers:0b,IsInvulnerable:1b,IsPushable:0b,PushEntities:0b},
+    HandItems:[{},{}],
+    Invulnerable:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_PLAYER"},{Type:"LOOK_AT_RESET"}]},
+    PersistenceRequired:1b,
+    SkinData:{Name:"PROFESSOR_01"},
+    VariantType:"PROFESSOR_01",
+    id:"easy_npc:humanoid"
+  }
+}

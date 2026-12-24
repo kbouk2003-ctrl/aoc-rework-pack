@@ -1381,7 +1381,7 @@
 			size: 1.24d
 			tasks: [{
 				id: "5A1711E000000BCC"
-				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscope_nether:blaze_heart)item(kaleidoscope_nether:ghast_hide)item(kaleidoscope_nether:hoglin_tusk)item(kaleidoscope_nether:strider_rock_shell)item(kaleidoscope_nether:wither_rib))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:blaze_rod)item(minecraft:ghast_tear)item(minecraft:magma_cream))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -4.72d
