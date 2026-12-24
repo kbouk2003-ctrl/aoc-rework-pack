@@ -84,10 +84,12 @@
       AOC.add(e, k('nether_star_from_' + b), AOC.shapeless('minecraft:nether_star', 1, x(3, it('cataclysm:' + b)))))
 
     // Repair: this dish asks for a donkey meat Kaleidoscope Cookery does not have, so it could not be cooked at all.
+    if (Platform.isLoaded('kaleidoscope_nether')) { // the mod is out of the pack since 0.3.31
     let nether = n => it('kaleidoscope_nether:' + n)
     AOC.add(e, k('gilded_barbaric_roast'), { type: 'kaleidoscope_cookery:pot', carrier: it('minecraft:bowl'), stir_fry_count: 6, time: 650,
       ingredients: [].concat(x(2, nether('gilded_fragment')), x(2, tag('c:hot_spices')), x(5, tag('c:foods/raw_meat'))),
       result: out('kaleidoscope_nether:gilded_barbaric_roast', 1) })
     AOC.expect('repair', null, ['kaleidoscope_nether:gilded_barbaric_roast'])
+    }
   })
 })()

@@ -1,12 +1,12 @@
 name = "Arcane Creation"
 author = "xTheAncientOne"
-version = "0.3.31"
+version = "0.3.32"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "603ed3a5e93cb503e7532bcebfc5e0b9b02f36fe86b1f247518d4c7b7531817e"
+hash = "1ef4170928f4df13b4f6e2f0670e19bfed9cad0737b94bd7fc79b648c5d00b2d"
 
 [versions]
 minecraft = "1.21.1"

@@ -10694,7 +10694,7 @@ hash = "74efbe92de98c918dc5b2f9912ddde47d49df8e2e5d47654008ee3de5698b05c"
 
 [[files]]
 file = "kubejs/server_scripts/cross_links.js"
-hash = "cb7161935033a3b060ee6cb68baf0e78f3a7988d78a5b527b845f9a4bd061ab5"
+hash = "15a3219a7790fe66ddc42e500fd6f8fb07f4213b1754620198ed0cc38e781bc8"
 
 [[files]]
 file = "kubejs/server_scripts/dedupe.js"
