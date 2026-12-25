@@ -8,3 +8,6 @@ tools/
 update-pack.bat
 UPDATING.md
 install/
+lite/
+pack-lite.toml
+index-lite.toml

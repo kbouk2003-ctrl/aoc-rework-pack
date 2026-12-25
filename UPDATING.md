@@ -72,3 +72,8 @@ CurseForge instance back the same way (downgrade or re-add the mod). If you don'
 - **Pack files have uncommitted changes**: run `git status`, then commit or discard them with
   `git checkout -- .` followed by `git clean -fd -- mods config defaultconfigs configureddefaults resourcepacks shaderpacks fancymenu_data datapacks`.
 - **git push failed**: the commit is saved locally. Fix the problem (network or login) and run `git push`.
+
+## Lite pack
+After `packwiz refresh`, run `py -I tools/build-lite.py` (needs Python with Pillow). It rebuilds
+`pack-lite.toml`, `index-lite.toml` and the still quest pictures in `lite/`. Run it before every push:
+without it, lite players get "hash invalid" on changed files. The list of mods lite leaves out is at the top of that script.

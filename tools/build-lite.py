@@ -1,0 +1,83 @@
+"""Builds the lite pack: pack-lite.toml, index-lite.toml and lite/.
+
+Run from the repo root AFTER `packwiz refresh`:   py -I tools/build-lite.py
+The lite pack is the full pack minus the files below, plus the replacements in lite/.
+It keeps every mod the server needs, so lite players join the same server.
+"""
+import glob, hashlib, json, os, re, sys, tomllib
+from concurrent.futures import ThreadPoolExecutor
+from PIL import Image
+
+# Mods left out, by the start of the file name in mods/. Join-tested: a full server refuses clients without
+# watut, waves, bookshelf, justenoughbreeding, visualworkbench or jade, so those must stay.
+DROP_MODS = """
+voxy roxy iris-neoforge iris-bonk irissearch colorwheel euphoriapatcher
+continuity cit-resewn connector-2 forgified-fabric-api
+entity-model-features entity-texture-features emf-compat touch-n-motion skinlayers3d
+sound-physics lambdynamiclights sable-dynamic-lights particular-reforged pretty-rain swinging-lanterns outlinestuff
+fancymenu drippyloadingscreen melody
+betterthirdperson boatiview chat-heads controlling searchables cutthrough do-a-barrel-roll highlighter iceberg
+enchdesc prickle serverbrowser epherolib cute-cats kaleidoscope-texture-expansion ponder-for-kaleidoscope-cookery
+simplerpc craterlib jadeaddons sablejade appleskin pickupnotifier
+justenoughprofessions justenoughresources
+betterbiomeblend rolling-tones better-compatability-checker
+""".split()
+# Resource packs that stay. The rest only changes looks or adds languages.
+KEEP_PACKS = {"AOC Resources.zip", "createadvancementplague.zip", "Create_Addons_Fix_v1.zip", "Create_FTBQuests.zip",
+              "guiretextures-1.11.zip", "Create_UI_1.21.zip"}
+DROP_DIRS = ("shaderpacks/", "fancymenu_data/", "config/fancymenu/", "config/drippyloadingscreen/")
+TEX = "kubejs/assets/kubejs/textures/block/"
+UNUSED = {"ac_deeper_dark", "ac_ae2"}  # animated pictures that no quest page uses
+Image.MAX_IMAGE_PIXELS = None
+
+def sha(p): return hashlib.sha256(open(p, "rb").read()).hexdigest()
+
+def still(meta):
+    name = os.path.basename(meta)[:-len(".png.mcmeta")]
+    if name in UNUSED: return
+    a = json.load(open(meta, encoding="utf8"))["animation"]
+    im = Image.open(meta[:-len(".mcmeta")])
+    out = f"lite/{TEX}{name}.png"
+    frame = im.crop((0, 0, a["width"], a["height"]))
+    if os.path.exists(out):
+        old = Image.open(out)
+        if old.size == frame.size and old.convert("RGBA").tobytes() == frame.convert("RGBA").tobytes(): return
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    frame.save(out, optimize=True)
+
+metas = glob.glob(TEX + "*.png.mcmeta")
+with ThreadPoolExecutor(8) as p: list(p.map(still, metas))
+animated = {TEX + os.path.basename(m)[:-len(".mcmeta")] for m in metas}
+
+files = tomllib.load(open("index.toml", "rb"))["files"]
+lite = {os.path.relpath(p, "lite").replace("\\", "/"): p.replace("\\", "/")
+        for p in glob.glob("lite/**/*", recursive=True) if os.path.isfile(p)}
+used, dropped, out = set(), [], []
+for f in files:
+    n = f["file"]
+    if n.startswith("mods/"):
+        hit = [d for d in DROP_MODS if n[5:].startswith(d)]
+        if hit: used.update(hit); dropped.append(n[5:]); continue
+    if n.startswith(DROP_DIRS): continue
+    if n.startswith("resourcepacks/") and n[14:] not in KEEP_PACKS: continue
+    if n in animated or (n.endswith(".mcmeta") and n[:-7] in animated): continue
+    if n in lite: continue
+    out.append(f)
+for dest, src in lite.items(): out.append({"file": src, "alias": dest, "hash": sha(src)})
+miss = [d for d in DROP_MODS if d not in used]
+if miss: sys.exit(f"no mod file matches: {miss}")
+
+q = lambda s: json.dumps(s, ensure_ascii=False)
+with open("index-lite.toml", "w", encoding="utf8", newline="\n") as o:
+    o.write('hash-format = "sha256"\n')
+    for f in sorted(out, key=lambda f: f.get("alias", f["file"])):
+        o.write("\n[[files]]\n")
+        for k in ("file", "alias", "hash", "metafile"):
+            if k in f: o.write(f"{k} = {'true' if f[k] is True else q(f[k])}\n")
+pack = open("pack.toml", encoding="utf8").read()
+pack = re.sub(r'(?m)^name = ".*"', 'name = "Arcane Creation Lite"', pack)
+pack = pack.replace('file = "index.toml"', 'file = "index-lite.toml"')
+pack = re.sub(r'(?m)^hash = ".*"', f'hash = "{sha("index-lite.toml")}"', pack)
+open("pack-lite.toml", "w", encoding="utf8", newline="\n").write(pack)
+print(*sorted(dropped), sep=" ")
+print(len(dropped), "mods left out;", len(animated), "animated pictures replaced;", len(out), "files of", len(files))

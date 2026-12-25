@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "508e73ecbc7e28927843b60fecd1195b1168e2d7dc994d025d32d70816108823"
+hash = "b3b4cf4bcbb2d5a0d3d996f39edec2b00cb3a6131926db9a9f1372d4cf6b5903"
 
 [[files]]
 file = "config/CSC/Data/variables.data"
@@ -11701,6 +11701,10 @@ metafile = true
 file = "mods/gpumemleakfix-1-21-1-8.pw.toml"
 hash = "72471ae43e5e2d976d380ada3c2d7159e1004685c7200c80eaa8f0caac787cb2"
 metafile = true
+
+[[files]]
+file = "mods/grillingfix-0.1.0.jar"
+hash = "cf1750179c4c0d2f3611332f6e0c99b84ec27ebfa9de623cded7856a85bf751f"
 
 [[files]]
 file = "mods/guideme.pw.toml"

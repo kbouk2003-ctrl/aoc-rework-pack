@@ -1,0 +1,13 @@
+name = "Arcane Creation Lite"
+author = "xTheAncientOne"
+version = "0.3.33"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index-lite.toml"
+hash-format = "sha256"
+hash = "280d4e83a8cec7351b3a0dafc75a97a54f513788de8ad76c1acf5c61bc728868"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
