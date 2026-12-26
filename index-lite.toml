@@ -293,10 +293,6 @@ file = "config/connector.json"
 hash = "67bee06b2b321ed25e0d4e9b5bac7ab76c8ae76442de6caf11f463ce2ae1ac5e"
 
 [[files]]
-file = "config/continuity.json"
-hash = "00267a602028cbb037dcb0b5f803db31bed284235ca9c1ea189ad4179311a2f4"
-
-[[files]]
 file = "config/copycats-client.toml"
 hash = "381f51308cca7e8aaa1aebb9253a6be686f74ebc70d4da39dd7750d2ca2e9598"
 
@@ -649,8 +645,9 @@ file = "config/ec_ad/server_config.json"
 hash = "a0f79fba549eebaa8c28877eb536cbe63e396ec0abdfdef53c9fa2eb42efde34"
 
 [[files]]
-file = "config/embersatlas/client.json"
-hash = "ebda0d1f1c0c16614d37a0c6e803802c3d54428a91c2c91f611b7c8f0fb7172c"
+file = "lite/config/embersatlas/client.json"
+alias = "config/embersatlas/client.json"
+hash = "3e263c3d25aa013aa0fa9368290d3094a4fd198e4d38cfb07b9e805aa01a1fff"
 
 [[files]]
 file = "config/emf_compat.json"

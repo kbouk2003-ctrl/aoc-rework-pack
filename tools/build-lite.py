@@ -25,7 +25,7 @@ betterbiomeblend rolling-tones better-compatability-checker
 # Resource packs that stay. The rest only changes looks or adds languages.
 KEEP_PACKS = {"AOC Resources.zip", "createadvancementplague.zip", "Create_Addons_Fix_v1.zip", "Create_FTBQuests.zip",
               "guiretextures-1.11.zip", "Create_UI_1.21.zip"}
-DROP_DIRS = ("shaderpacks/", "fancymenu_data/", "config/fancymenu/", "config/drippyloadingscreen/")
+DROP_DIRS = ("shaderpacks/", "fancymenu_data/", "config/fancymenu/", "config/drippyloadingscreen/", "config/continuity.json")
 TEX = "kubejs/assets/kubejs/textures/block/"
 UNUSED = {"ac_deeper_dark", "ac_ae2"}  # animated pictures that no quest page uses
 Image.MAX_IMAGE_PIXELS = None
