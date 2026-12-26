@@ -6265,7 +6265,7 @@ hash = "8e6746b8a282366f41f207fdf8b1646359a0001187523025ecc5b3298f572fa4"
 [[files]]
 file = "lite/config/resourcepackoverrides.json"
 alias = "config/resourcepackoverrides.json"
-hash = "5dac1e9498b58dbbed40a6fb925e437be6461efbbc28cc2d54695c97bc1903f9"
+hash = "d82268fa4a37b1bd0ddec4ba571e5652a16571513bdd0b6c3b9f9d9f0e2c1a62"
 
 [[files]]
 file = "config/ribbits-neoforge-1_21_1.toml"

@@ -15,6 +15,9 @@
   "force_compatible": true
 },
   "pack_overrides": {
+    "file/Fluid & Foolish 1.0.1.zip": {
+      "required": true
+    },
     "file/create_pattern_schematics_zh_hk_translation.zip": {
       "hidden": true
     },
