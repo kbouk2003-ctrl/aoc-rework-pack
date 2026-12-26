@@ -199,10 +199,10 @@ deadOceanShelfArchetypeEnabled = true
 brokenOceanReefArchetypeEnabled = true
 # Default: 1.0
 # Range: 0.0 ~ 10.0
-deadOceanShelfArchetypeWeight = 1.0
+deadOceanShelfArchetypeWeight = 0.15
 # Default: 1.0
 # Range: 0.0 ~ 10.0
-brokenOceanReefArchetypeWeight = 1.0
+brokenOceanReefArchetypeWeight = 0.15
 #Whether the terrace island archetype is allowed to spawn.
 terraceArchetypeEnabled = true
 #Relative spawn weight for the terrace island archetype.
@@ -212,7 +212,7 @@ terraceArchetypeWeight = 1.0
 #Allow climate-selected beach, snowy beach, stony shore, and tagged beach biomes on ordinary islands. Does not create coastline terrain.
 naturalShoreBiomesEnabled = false
 #Whether to fill an optional ocean layer below the sky islands.
-oceanEnabled = true
+oceanEnabled = false
 #Maximum Y level filled by the optional ocean layer when ocean generation is enabled. Values above 320 require world-height expansion mods/settings.
 # Default: 0
 # Range: -64 ~ 2000

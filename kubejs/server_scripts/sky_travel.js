@@ -1,4 +1,4 @@
-// Fly above the clouds to reach Skyreach at the same spot. Drop out of its underside to come back. Replaces Immersive Portals.
+// Fly above the clouds to reach Skyreach at the same spot. Drop out of its underside to come back. Highreach sits above Skyreach in the same way. Replaces Immersive Portals.
 // Ships go with everyone aboard, their linked parts and their speed: Dimensional Sable does that, and it comes inside Create: Riftborne.
 (function () {
   if (!Platform.isLoaded('dimensional_sable')) { console.error('AOC sky travel is OFF: Dimensional Sable (from Create: Riftborne) is missing'); return }
@@ -9,7 +9,10 @@
   // ponytail: ships over 35 blocks tall could touch a low island on arrival. Void damage starts at -128, so there is little room to go lower.
   let LINKS = [
     { from: 'minecraft:overworld', to: 'aoc:skyreach', out: y => y > 500, arrive: -100 },
-    { from: 'aoc:skyreach', to: 'minecraft:overworld', out: y => y < -118, arrive: 490 }
+    { from: 'aoc:skyreach', to: 'minecraft:overworld', out: y => y < -118, arrive: 490 },
+    // Highreach, a trial world above Skyreach (Kole, Dec 26). Skyreach's build limit is 320. Coming back you arrive under 365, or you would go straight up again.
+    { from: 'aoc:skyreach', to: 'aoc:highreach', out: y => y > 365, arrive: -100 },
+    { from: 'aoc:highreach', to: 'aoc:skyreach', out: y => y < -118, arrive: 350 }
   ]
   // Sable's own helpers name client classes, so scripts cannot see them on a server. These methods it adds to worlds and entities work.
   let aboard = (p, boxes) => p.sable$getTrackingSubLevel() != null || p.isPassenger() && Math.abs(p.getRootVehicle().x) > 1e7 || // a seat on a ship is far outside the world
@@ -27,7 +30,7 @@
     else if (tries > 0) sitAgain(server, there, s, tries - 1)
   })
 
-  let landing = {} // players floating down from Skyreach: the slow fall ends when they land
+  let landing = {} // players floating down from a world above: the slow fall ends when they land
   ServerEvents.tick(event => {
     let server = event.server
     if (server.tickCount % 20 == 0) Object.keys(landing).forEach(n => { let p = copy(server.players).find(x => x.username == n); if (!p || p.onGround() || p.isInWater()) { delete landing[n]; if (p) server.runCommandSilent(`effect clear ${n} minecraft:slow_falling`) } })

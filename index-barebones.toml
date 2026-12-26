@@ -89,6 +89,10 @@ file = "config/aeroworks-common.toml"
 hash = "f04225b206f72fba5f82d1bed7cfa9d5c13854e41f2a4d88ddde1e7b62cb2ac6"
 
 [[files]]
+file = "config/aether-server.toml"
+hash = "9e10e618b26cae8b7075950c0b0dc870e744d618c7f28868ed1980cdd3170362"
+
+[[files]]
 file = "config/alltheleaks.json"
 hash = "2437057bda7e53d91e7a8c400da308a8d848fbdcc80ed845a9c8dbdabd071482"
 
@@ -4302,6 +4306,18 @@ file = "config/paxi/datapacks/drink_balance/pack.mcmeta"
 hash = "9556d0832fc1795e84291228b09569bd3e8f334af8500f3b4aa6b00cb5921605"
 
 [[files]]
+file = "config/paxi/datapacks/highreach/data/aoc/dimension/highreach.json"
+hash = "b8d1040040c28b579e14b3fd5e5aebc4b3e7ee92de9594d6212a020fb6353299"
+
+[[files]]
+file = "config/paxi/datapacks/highreach/data/aoc/dimension_type/highreach.json"
+hash = "7bcb08c9c3360c36469341ca260c6a27dd9ca31c5cbc3111b6af24418f32b9d2"
+
+[[files]]
+file = "config/paxi/datapacks/highreach/pack.mcmeta"
+hash = "e80768aa014879b0dff2a2071a15c4def90f208a38277ff339ecc78846d931aa"
+
+[[files]]
 file = "config/paxi/datapacks/idas_small/data/idas/integrated_structure_spawners/archmages_tower.json"
 hash = "e384cc7f6ec82500b3d2a09fe5120e542b0df83e1f02833743bbb0662f7bcfec"
 
@@ -6372,7 +6388,7 @@ hash = "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166"
 
 [[files]]
 file = "config/sky_archipelago-common.toml"
-hash = "b261fc5d84a101e7573e4998af8e97125e7c63f3cbfed888c907e1fcbe1cd78a"
+hash = "9ad8b5a0475633f41c835ff516e19aa7686cc3bd92157664196651cadb2c806a"
 
 [[files]]
 file = "config/sky_archipelago-server.toml"
@@ -10456,7 +10472,7 @@ hash = "a3c868e8da8a940a290a386fc6b43b1021b45b74b50d99081f36dfa7177f5341"
 
 [[files]]
 file = "kubejs/server_scripts/sky_travel.js"
-hash = "440cf91045bcadc3418ffd62bf0a928ed38e9400ba10b07758708579d2f2cc48"
+hash = "1a20dd3d3c5129aa0a9bc0c0fc20332dbe6488c726c2b4980cf78d3bfc0099df"
 
 [[files]]
 file = "kubejs/server_scripts/smeltery.js"
@@ -12021,6 +12037,11 @@ metafile = true
 [[files]]
 file = "mods/skills.pw.toml"
 hash = "77e3c81c00c0a4c61aedea5e57760dac58f181788d670012e66f60614365def3"
+metafile = true
+
+[[files]]
+file = "mods/sky-archipelago.pw.toml"
+hash = "43af796df15749326513ad69bf3720d7e183d8b99af5e9399c8f89f728127286"
 metafile = true
 
 [[files]]
