@@ -3,6 +3,7 @@
 Run from the repo root AFTER `packwiz refresh`:   py -I tools/build-lite.py
 The lite pack is the full pack minus the files below, plus the replacements in lite/.
 It keeps every mod the server needs, so lite players join the same server.
+Mods only in lite: lite/mods/*.pw.toml (Cirrus, and the NeoForge build of Continuity, which needs no Connector or Fabric API).
 """
 import glob, hashlib, json, os, re, sys, tomllib
 from concurrent.futures import ThreadPoolExecutor
@@ -14,17 +15,17 @@ DROP_MODS = """
 voxy roxy iris-neoforge iris-bonk irissearch colorwheel euphoriapatcher
 continuity cit-resewn connector-2 forgified-fabric-api
 entity-model-features entity-texture-features emf-compat touch-n-motion skinlayers3d
-sound-physics lambdynamiclights sable-dynamic-lights particular-reforged pretty-rain swinging-lanterns outlinestuff
+sound-physics lambdynamiclights sable-dynamic-lights outlinestuff
 fancymenu drippyloadingscreen melody
-betterthirdperson boatiview chat-heads controlling searchables cutthrough do-a-barrel-roll highlighter iceberg
+boatiview cutthrough do-a-barrel-roll highlighter iceberg
 enchdesc prickle serverbrowser epherolib cute-cats kaleidoscope-texture-expansion ponder-for-kaleidoscope-cookery
-simplerpc craterlib jadeaddons sablejade appleskin pickupnotifier
+simplerpc craterlib jadeaddons sablejade pickupnotifier
 justenoughprofessions justenoughresources
 betterbiomeblend rolling-tones better-compatability-checker
 """.split()
-# Resource packs that stay. The rest only changes looks or adds languages.
+# Resource packs that stay. The rest only changes looks or adds languages. Stay True needs a Continuity build.
 KEEP_PACKS = {"AOC Resources.zip", "createadvancementplague.zip", "Create_Addons_Fix_v1.zip", "Create_FTBQuests.zip",
-              "guiretextures-1.11.zip", "Create_UI_1.21.zip"}
+              "guiretextures-1.11.zip", "Create_UI_1.21.zip", "Stay_True_1.21.zip"}
 DROP_DIRS = ("shaderpacks/", "fancymenu_data/", "config/fancymenu/", "config/drippyloadingscreen/", "config/continuity.json")
 TEX = "kubejs/assets/kubejs/textures/block/"
 UNUSED = {"ac_deeper_dark", "ac_ae2"}  # animated pictures that no quest page uses
@@ -63,7 +64,10 @@ for f in files:
     if n in animated or (n.endswith(".mcmeta") and n[:-7] in animated): continue
     if n in lite: continue
     out.append(f)
-for dest, src in lite.items(): out.append({"file": src, "alias": dest, "hash": sha(src)})
+for dest, src in lite.items():
+    e = {"file": src, "alias": dest, "hash": sha(src)}
+    if src.endswith(".pw.toml"): e.update(alias="mods/" + tomllib.load(open(src, "rb"))["filename"], metafile=True)
+    out.append(e)
 miss = [d for d in DROP_MODS if d not in used]
 if miss: sys.exit(f"no mod file matches: {miss}")
 

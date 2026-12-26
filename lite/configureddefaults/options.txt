@@ -19,9 +19,9 @@ guiScale:3
 maxFps:120
 mipmapLevels:2
 narrator:0
-particles:2
+particles:1
 reducedDebugInfo:false
-renderClouds:"false"
+renderClouds:"fast"
 renderDistance:6
 simulationDistance:5
 screenEffectScale:1.0
@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","file/createadvancementplague.zip","file/Create_Addons_Fix_v1.zip","file/Create_FTBQuests.zip","file/guiretextures-1.11.zip","file/Create_UI_1.21.zip","moonlight:merged_pack","file/AOC Resources.zip"]
+resourcePacks:["vanilla","mod_resources","file/createadvancementplague.zip","file/Create_Addons_Fix_v1.zip","file/Create_FTBQuests.zip","file/guiretextures-1.11.zip","file/Create_UI_1.21.zip","moonlight:merged_pack","file/AOC Resources.zip","file/Stay_True_1.21.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
