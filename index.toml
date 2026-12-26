@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "4b35c75486dbfde57ba033c100aeb52e36c661ee0a8baa1b1393d8a91daf0c75"
+hash = "3c6f535398db5500f3b04387c0acbf8c4ce962c8808183b4ec9a27c20c546733"
 
 [[files]]
 file = "config/CSC/Data/variables.data"

@@ -73,7 +73,7 @@ CurseForge instance back the same way (downgrade or re-add the mod). If you don'
   `git checkout -- .` followed by `git clean -fd -- mods config defaultconfigs configureddefaults resourcepacks shaderpacks fancymenu_data datapacks`.
 - **git push failed**: the commit is saved locally. Fix the problem (network or login) and run `git push`.
 
-## Lite pack
+## Lite and Barebones packs
 After `packwiz refresh`, run `py -I tools/build-lite.py` (needs Python with Pillow). It rebuilds
-`pack-lite.toml`, `index-lite.toml` and the still quest pictures in `lite/`. Run it before every push:
-without it, lite players get "hash invalid" on changed files. The list of mods lite leaves out is at the top of that script.
+`pack-lite.toml`, `index-lite.toml`, `pack-barebones.toml`, `index-barebones.toml` and the still quest pictures in `lite/`. Run it before every push:
+without it, their players get "hash invalid" on changed files. The lists of left-out mods are at the top of that script.

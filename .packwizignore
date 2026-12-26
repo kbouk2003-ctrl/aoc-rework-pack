@@ -11,3 +11,6 @@ install/
 lite/
 pack-lite.toml
 index-lite.toml
+barebones/
+pack-barebones.toml
+index-barebones.toml
