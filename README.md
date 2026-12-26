@@ -9,4 +9,4 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · packwiz pack. Clients and the server sy
   Install: Prism > Add Instance > Import > `https://raw.githubusercontent.com/kbouk2003-ctrl/aoc-rework-pack/main/install/Arcane-Creation-Lite.zip`
 - Server: `java -jar packwiz-installer-bootstrap.jar -g -s server <pack URL>` runs before the server starts (see run.bat).
 
-Mods are downloaded from Modrinth/CurseForge. The pack's own jars (arcanecreation, summoner, freezefix, grillingfix) are hosted in `mods/`.
+Mods are downloaded from Modrinth/CurseForge. The pack's own jars (arcanecreation, summoner, freezefix, grillingfix, leanjei, leanfix) are hosted in `mods/`.

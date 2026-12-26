@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "b3b4cf4bcbb2d5a0d3d996f39edec2b00cb3a6131926db9a9f1372d4cf6b5903"
+hash = "4b35c75486dbfde57ba033c100aeb52e36c661ee0a8baa1b1393d8a91daf0c75"
 
 [[files]]
 file = "config/CSC/Data/variables.data"
@@ -6481,6 +6481,10 @@ file = "config/serilum/collective.json"
 hash = "f41ad25ed0e7d6959ca361b5b837140f8ab178c39b65e6d32cd9359c1d663c5f"
 
 [[files]]
+file = "config/servercore/optimizations.yml"
+hash = "c772edf46b15fa5105e861be301bc738aa4d3da6db45814ddc428e3d53ce6186"
+
+[[files]]
 file = "config/shtreimel-server.toml"
 hash = "57803ba86d508adfe45190b629ff506bcf369880a6fbec3bca3a7341de977020"
 
@@ -12030,6 +12034,14 @@ metafile = true
 file = "mods/leaky-1-21-3-8.pw.toml"
 hash = "2aa1bd63fd6c159758fa1a5b297f490f54ab216742244af89fabb40ebf59c97e"
 metafile = true
+
+[[files]]
+file = "mods/leanfix-0.1.1.jar"
+hash = "29864cfdd7c06d90d73d0fc19f0c5ca6194d1e64d194db7ecb7a9be56e3fa908"
+
+[[files]]
+file = "mods/leanjei-0.2.0.jar"
+hash = "890e771d90a655c4fb4de248e0625e812ecf2def1ed7606ab23d9f174f99c7ab"
 
 [[files]]
 file = "mods/let-it-walk-0-1-5.pw.toml"
