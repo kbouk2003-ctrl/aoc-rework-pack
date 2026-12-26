@@ -338,12 +338,12 @@
 			size: 1.94d
 			tasks: [
 				{
-					biome: "nullscape:void_barrens"
+					biome: "the_beyond:chestral_hollows"
 					id: "145B3FB65397E2EE"
 					type: "biome"
 				}
 				{
-					biome: "nullscape:crystal_peaks"
+					biome: "the_beyond:attracta_expanse"
 					id: "3F4A47AB6991A857"
 					type: "biome"
 				}
@@ -364,7 +364,7 @@
 			size: 2.2d
 			tasks: [{
 				id: "27A82240909B5DE1"
-				structure: "nullscape:dragon_skeleton"
+				structure: "alshanex_familiars:end_laboratory"
 				type: "structure"
 			}]
 			x: 4.0d
@@ -1285,7 +1285,7 @@
 			shape: "circle"
 			size: 1.24d
 			tasks: [{
-				biome: "nullscape:shadowlands"
+				biome: "the_beyond:fumarole_uplands"
 				id: "7B5019A90100000E"
 				type: "biome"
 			}]

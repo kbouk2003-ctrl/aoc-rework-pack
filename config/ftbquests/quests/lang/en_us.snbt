@@ -1610,8 +1610,10 @@
 	quest.1CC8D18836A97ED4.title: "&3How Travel Works"
 	quest.1CCE02BE6C4CEE3A.quest_desc: [
 		"Travel to the End, then fly out past the main island."
+		"Huge stalks grow in the Chestral Hollows. The Attracta Expanse is a land of metal plates and pillars."
+		"Nature's Compass finds both."
 	]
-	quest.1CCE02BE6C4CEE3A.quest_subtitle: "Nullscape reshapes the End. Visit the &dVoid Barrens&r and &dCrystal Peaks&r"
+	quest.1CCE02BE6C4CEE3A.quest_subtitle: "The outer End has new lands. Visit the &dChestral Hollows&r and the &dAttracta Expanse&r"
 	quest.1CCE02BE6C4CEE3A.title: "&5The New End"
 	quest.1CD5A45BA4197925.quest_desc: [
 		"Careful: carrying too many unstable ingots is a bad idea."
@@ -3108,10 +3110,10 @@
 	quest.2DA04B69D4CF72F4.quest_subtitle: "Every section of this page"
 	quest.2DA04B69D4CF72F4.title: "&6&lPage Complete"
 	quest.2DD63C984B4FE0AF.quest_desc: [
-		"Search the outer End islands."
+		"Search the outer End islands for the End Laboratory and walk in. Look for its treasure chests."
 	]
-	quest.2DD63C984B4FE0AF.quest_subtitle: "Something big died out here"
-	quest.2DD63C984B4FE0AF.title: "Dragon Skeleton"
+	quest.2DD63C984B4FE0AF.quest_subtitle: "Somebody worked out here"
+	quest.2DD63C984B4FE0AF.title: "The End Laboratory"
 	quest.2DDA8D46A9D76196.quest_desc: [
 		"Plug in a real game controller. Its sticks and buttons then send &eRedstone Link&r signals."
 		"1. Sneak and right-click to choose the link items for each button."
@@ -3362,7 +3364,7 @@
 	quest.3099AD5B4B767532.title: "&dArcane Pump"
 	quest.30A70DD58123CAA6.quest_desc: [
 		"&eMain item:&r diamond."
-		"&ePedestals:&r 3 Xpetrified Orbs and 1 Stellarite Piece."
+		"&ePedestals:&r 3 Xpetrified Orbs and 3 Stellarite Pieces."
 		"&eNeeds:&r 82 Aureal, 1000 Blood, 1 Soul."
 		"Add it with the Smithing Template. It does not work on an elytra or on an item with Unbreaking or Mending."
 	]
@@ -4328,7 +4330,8 @@
 	quest.3D723ACE42430878.title: "&6Centrifuge"
 	quest.3D8265A78F1204BB.quest_desc: [
 		"Crying obsidian, stone bricks, 2 Soul Gems and an Oblivion Stone."
-		"It stays cheap on purpose, so trying the Brand is never a trap."
+		"Soul Gems come from the Oathbound Soul Lantern. Right-click it while Branded: each gem takes a little of your max health, and using a gem gives it back."
+		"The lantern needs a Nether Star, Void Ashes and an Oblivion Stone. Plan the way out before you put the relic on."
 	]
 	quest.3D8265A78F1204BB.quest_subtitle: "The way out of the Brand"
 	quest.3D8265A78F1204BB.title: "&7Rite of Severance"
@@ -6605,11 +6608,14 @@
 	]
 	quest.512452725D197E80.quest_subtitle: "Slowly fills the forge with Aureal"
 	quest.512452725D197E80.title: "&bArcane Crystal Obelisk"
-	quest.513A626758E6F441.quest_desc: ["&eMaterials&r  2 x Glacite, 1 x Stick. Compare attack speed as well as damage. Test the reach before a boss run."]
+	quest.513A626758E6F441.quest_desc: ["&eMaterials&r  2 x Glacite Shard, 1 x Stick. Compare attack speed as well as damage. Test the reach before a boss run."]
 	quest.513A626758E6F441.quest_subtitle: "Collect the Glacite sword"
 	quest.513A626758E6F441.title: "Glacite Sword"
-	quest.513E2C8FD8F637E1.quest_desc: ["Add a reach weapon to the expedition kit."]
-	quest.513E2C8FD8F637E1.quest_subtitle: "Find a Crescent Spear"
+	quest.513E2C8FD8F637E1.quest_desc: [
+		"Crafting table: 3 deepsilver ingots, 2 Tenacious Petals and a Tenacious Vine."
+		"The Lunar Monstrosity drops the petals and the vine, and sometimes the spear itself."
+	]
+	quest.513E2C8FD8F637E1.quest_subtitle: "Craft a Crescent Spear"
 	quest.513E2C8FD8F637E1.title: "Waxing Moon"
 	quest.514A39D635A5FCA1.quest_desc: [
 		"After each conversion there is a &e10%&r chance the goo needs feeding again."
@@ -6685,7 +6691,10 @@
 	quest.51952711C61AB061.quest_desc: ["Place the Improved Scrap Tome on the enchanting table. Match Eterna / Quanta / Arcana to &b60 / 25-75 / 45&r. A range has an upper limit as well as a minimum."]
 	quest.51952711C61AB061.quest_subtitle: "Infuse Improved Scrap Tome"
 	quest.51952711C61AB061.title: "Extraction Tome"
-	quest.519ECE12227C1869.quest_desc: ["This optional hunt is separate from the three signals on the receiver."]
+	quest.519ECE12227C1869.quest_desc: [
+		"Creteors come down with the large meteorites of a meteor shower. They explode, so keep your distance."
+		"This optional hunt is separate from the three signals on the receiver."
+	]
 	quest.519ECE12227C1869.quest_subtitle: "Defeat a Creteor"
 	quest.519ECE12227C1869.title: "Fallen Star"
 	quest.51A5F3B2BF9C3D07.quest_desc: ["Obtain the module before installing it. Check the uses of the Celestigem Pickaxe for the matching application recipe."]
@@ -6703,7 +6712,10 @@
 	]
 	quest.51B7F8402FE8D594.quest_subtitle: "Feed a block of TNT to a vanilla bee"
 	quest.51B7F8402FE8D594.title: "CreeBee"
-	quest.51C2641EF9511F95.quest_desc: ["Keep watch for a meteor shower as you explore."]
+	quest.51C2641EF9511F95.quest_desc: [
+		"Large meteorites leave ore where they land in a meteor shower. Creteors drop Raw Aethersent too."
+		"Smelt Raw Aethersent into an ingot."
+	]
 	quest.51C2641EF9511F95.quest_subtitle: "Obtain an Aethersent Ingot"
 	quest.51C2641EF9511F95.title: "Metal from the Sky"
 	quest.51CD64E3C397C285.quest_desc: ["&eMaterials&r  8 x Ferricore Ingot. Compare the protection and available upgrades with your previous chestplate."]
@@ -6781,10 +6793,16 @@
 	quest.5237995546BFAE95.quest_desc: ["&eMaterials&r  3 x Celestigem, 3 x String. Inspect bow upgrades separately from sword upgrades."]
 	quest.5237995546BFAE95.quest_subtitle: "Ranged weapon"
 	quest.5237995546BFAE95.title: "Celestigem Bow"
-	quest.5237B9CB486B8673.quest_desc: ["Equip all four pieces together to earn the armor advancement."]
+	quest.5237B9CB486B8673.quest_desc: [
+		"Alloy furnace: a deepsilver ingot, a golem steel ingot, a Magic Stone and Soul Dew make 1 Unrealium Ingot. The full set takes 24."
+		"The Lunar Monstrosity drops Soul Dew."
+	]
 	quest.5237B9CB486B8673.quest_subtitle: "Wear the full Unrealium set"
 	quest.5237B9CB486B8673.title: "Unrealium"
-	quest.5241ECB427F76CBC.quest_desc: ["Look for deer on the surface before heading underground."]
+	quest.5241ECB427F76CBC.quest_desc: [
+		"Deer live in the Starlight Permafrost Forest, the Permafrost Peaks and the Starlight Taiga."
+		"Hit one so it charges at you, then step aside so it runs into hard stone. The antlers fall off."
+	]
 	quest.5241ECB427F76CBC.quest_subtitle: "Recover an Aurora Deer Antler"
 	quest.5241ECB427F76CBC.title: "Aurora Deer"
 	quest.5252776FB557435A.quest_desc: ["&eCenter&r  Quartz", "&ePedestals&r  1 x Soul, 1 x Corrupt Soul, 1 x Enchanted Soul, 2 x Amethyst Shard, 3 x Ender Pearl Fragment", "&eEssence&r  1500 Aureal, 375 Blood, 220 Experience, 20 Souls."]
@@ -6823,7 +6841,7 @@
 	]
 	quest.527F0A7F489D02E9.quest_subtitle: "Makes the catch easier"
 	quest.527F0A7F489D02E9.title: "&eA Better Line"
-	quest.52842D675017A767.quest_desc: ["&eMaterials&r  8 x Glacite. Check the full set before spending your remaining stock on leggings."]
+	quest.52842D675017A767.quest_desc: ["&eMaterials&r  8 x Glacite Shard. Check the full set before spending your remaining stock on leggings."]
 	quest.52842D675017A767.quest_subtitle: "Collect the Glacite chestplate"
 	quest.52842D675017A767.title: "Glacite Chestplate"
 	quest.52B03087472C0904.quest_desc: ["A Hellshelf needs 45 Eterna and 30 Quanta to infuse. Keep one spare for the other upgrade."]
@@ -6915,8 +6933,10 @@
 	quest.5391536EA681B07D.quest_desc: ["&eCenter&r  Heart Of The Sea", "&ePedestals&r  2 x Prismarine Shard, 2 x Turtle Scute, 2 x Lapis Lazuli", "&eEssence&r  1000 Aureal, 2000 Blood, 8 Souls."]
 	quest.5391536EA681B07D.quest_subtitle: "Tier 3 ritual with Heart Of The Sea"
 	quest.5391536EA681B07D.title: "Sea Prism"
-	quest.53921DB150CFEE90.quest_desc: ["Check the scythe advancement for accepted weapons."]
-	quest.53921DB150CFEE90.quest_subtitle: "Find a Starlight scythe"
+	quest.53921DB150CFEE90.quest_desc: [
+		"The Glacite and Thermal Springstone scythes are plain crafting recipes. Press R on one for the shape."
+	]
+	quest.53921DB150CFEE90.quest_subtitle: "Craft a Starlight scythe"
 	quest.53921DB150CFEE90.title: "Night Harvest"
 	quest.539332B84DBE325D.quest_desc: [
 		"1. Put the item you want to trade in the trade slot."
@@ -7032,8 +7052,10 @@
 	]
 	quest.54B705947B3B1EFE.quest_subtitle: "Break the amphorae in the ruins"
 	quest.54B705947B3B1EFE.title: "&dRemembrances"
-	quest.54BBE599A15E9A16.quest_desc: ["Pack it before returning to the frozen reaches."]
-	quest.54BBE599A15E9A16.quest_subtitle: "Obtain a Frozen Bomb"
+	quest.54BBE599A15E9A16.quest_desc: [
+		"Crafting table: 4 Glacite Shards, a Starcore and an Ashen Snowball. Ashen snow lies in the permafrost lands."
+	]
+	quest.54BBE599A15E9A16.quest_subtitle: "Craft a Frozen Bomb"
 	quest.54BBE599A15E9A16.title: "Cold Storage"
 	quest.54BCF07F5B014FB5.quest_desc: ["&eMaterials&r  8 x Celestigem. Compare the protection and available upgrades with your previous chestplate."]
 	quest.54BCF07F5B014FB5.quest_subtitle: "Chest protection"
@@ -7136,8 +7158,11 @@
 	]
 	quest.5594E6C400C27ACD.quest_subtitle: "End stone nests on the outer End islands. They pollinate chorus plants"
 	quest.5594E6C400C27ACD.title: "&dEnder Bees"
-	quest.55A392FC896C2856.quest_desc: ["Process the ore into ingots for a mask or a blade."]
-	quest.55A392FC896C2856.quest_subtitle: "Mine Raw Amaramber"
+	quest.55A392FC896C2856.quest_desc: [
+		"Strip Torreya logs with an axe. Raw Amaramber drops out."
+		"Raw Amaramber and a block of deepslate make one ingot, for a mask or a blade."
+	]
+	quest.55A392FC896C2856.quest_subtitle: "Strip it from Torreya logs"
 	quest.55A392FC896C2856.title: "Amber Vein"
 	quest.55A7B8DCD24DA828.quest_desc: [
 		"Craft enough walls to build the centrifuge multiblock."
@@ -7433,7 +7458,10 @@
 		"Two cogwheels and an Industrial Belt make two."
 		"Wheels come in six sizes. &cTo touch the ground, a wheel needs its physics turned on&r with the Cog Alignment Lever."
 	]
-	quest.5857B06DD1C45306.quest_desc: ["Save shards for the Glacite equipment on the left of the chart."]
+	quest.5857B06DD1C45306.quest_desc: [
+		"Glacite grows in the Starlight Permafrost Forest and the Permafrost Peaks. Break it for shards."
+		"Save them for the Glacite equipment on the left of the chart."
+	]
 	quest.5857B06DD1C45306.quest_subtitle: "Recover a Glacite Shard"
 	quest.5857B06DD1C45306.title: "Cold Edge"
 	quest.586A73BC54F9A26C.quest_desc: ["Start with 45 Eterna, 15 Quanta and 10 Arcana to infuse a Seashelf. Compare the upgraded shelves before swapping the row."]
@@ -9964,7 +9992,7 @@
 	quest.5A1711E000000511.quest_subtitle: "Summit  /  Armory"
 	quest.5A1711E000000511.title: "&bDeep Library"
 	quest.5A1711E000000512.quest_desc: [
-		"&7Look for deer on the surface before heading underground."
+		"&7Hit a deer so it charges, then let it run into hard stone. The antlers fall off."
 		"&6Field journal &7(related quests)"
 		"&eEternal Starlight&r  /  Aurora Deer"
 	]
@@ -9978,7 +10006,7 @@
 	quest.5A1711E000000513.quest_subtitle: "Summit  /  Gold trail"
 	quest.5A1711E000000513.title: "&6Hot Springs"
 	quest.5A1711E000000514.quest_desc: [
-		"&7Process the ore into ingots for a mask or a blade."
+		"&7Strip Torreya logs for Raw Amaramber. Add deepslate to make ingots for a mask or a blade."
 		"&6Field journal &7(related quests)"
 		"&eEternal Starlight&r  /  Amber Vein"
 	]
@@ -10169,7 +10197,7 @@
 	quest.5A1711E00000052D.quest_subtitle: "Summit  /  Gold trail"
 	quest.5A1711E00000052D.title: "&6Tuned Sensor"
 	quest.5A1711E00000052E.quest_desc: [
-		"&7Materials  5 x Glacite. Fit the headpiece first. Compare its armor and toughness with your current helmet."
+		"&7Materials  5 x Glacite Shard. Fit the headpiece first. Compare its armor and toughness with your current helmet."
 		"&6Field journal &7(related quests)"
 		"&eEternal Starlight&r  /  Glacite Helmet, Glacite Chestplate, Glacite Pickaxe, Glacite Sword"
 	]
@@ -10373,7 +10401,7 @@
 		" • Ender Dragon"
 		"&6Field journal &7(related quests)"
 		"&eAdventurer Overview&r  /  Ender Dragon"
-		"&eThe End&r  /  Dragon Skeleton"
+		"&eThe End&r  /  The End Laboratory"
 	]
 	quest.5A1711E00000054A.quest_subtitle: "Summit  /  Gold trail"
 	quest.5A1711E00000054A.title: "&6Ender Dragon"
@@ -10443,10 +10471,10 @@
 	quest.5A1711E000000553.quest_desc: [
 		"&7After the dragon falls, throw an ender pearl through the gap in a bedrock gateway. The exit takes you to the outer islands."
 		"&6Field journal &7(related quests)"
-		"&eThe End&r  /  Through the Gateway, In the Shadowlands"
+		"&eThe End&r  /  Through the Gateway, The Smoking Hills"
 	]
 	quest.5A1711E000000553.quest_subtitle: "Pinnacle  /  Explore"
-	quest.5A1711E000000553.title: "&bShadowlands"
+	quest.5A1711E000000553.title: "&bPast the Gateway"
 	quest.5A1711E000000554.quest_desc: [
 		"&eField challenge &7(optional)"
 		"Above the void — Reach the top of an End City without placing a water bucket."
@@ -11171,7 +11199,10 @@
 	quest.5A99DA36CF944EE8.quest_desc: ["Place the Ender Lead on the enchanting table. Match Eterna / Quanta / Arcana to &b75 / 85 / 60-85&r. A range has an upper limit as well as a minimum."]
 	quest.5A99DA36CF944EE8.quest_subtitle: "Infuse Ender Lead"
 	quest.5A99DA36CF944EE8.title: "Occult Ender Lead"
-	quest.5AAC037CF5A525C8.quest_desc: ["Check the smithing recipes for a Starfire tool."]
+	quest.5AAC037CF5A525C8.quest_desc: [
+		"Starfire Birds nest at the top of Lunar Trees. Put seeds in a nest and wait. The birds leave Starfire and other gifts."
+		"Starfire upgrades Thermal Springstone tools and weapons at a smithing table."
+	]
 	quest.5AAC037CF5A525C8.quest_subtitle: "Obtain Starfire"
 	quest.5AAC037CF5A525C8.title: "A Portable Sun"
 	quest.5AB5990D50E34875.quest_desc: ["Eterna raises the available enchanting level. Check the cap on each shelf and keep the one-block gap clear."]
@@ -11274,7 +11305,7 @@
 	]
 	quest.5BE402AA25E86533.quest_subtitle: "Cook on a moving train or machine"
 	quest.5BE402AA25E86533.title: "&bKitchen on Board"
-	quest.5BEFAB31F0DAEAE3.quest_desc: ["&eMaterials&r  3 x Glacite, 2 x Stick. Check the mining level before taking this pick into the Abyss."]
+	quest.5BEFAB31F0DAEAE3.quest_desc: ["&eMaterials&r  3 x Glacite Shard, 2 x Stick. Check the mining level before taking this pick into the Abyss."]
 	quest.5BEFAB31F0DAEAE3.quest_subtitle: "Collect the Glacite pickaxe"
 	quest.5BEFAB31F0DAEAE3.title: "Glacite Pickaxe"
 	quest.5BF8D88B13A4F58B.quest_desc: ["Use the tome to focus the enchantment pool. Check the preview before spending your levels."]
@@ -11342,7 +11373,10 @@
 	]
 	quest.5C768AC22A0C8A22.quest_subtitle: "Put new parts on your rod"
 	quest.5C768AC22A0C8A22.title: "&6Angling Table"
-	quest.5C7753E66279AD60.quest_desc: ["Check the ingot recipe before crafting the matching set."]
+	quest.5C7753E66279AD60.quest_desc: [
+		"Hot springs bubble up in most Starlight biomes. Thermal Springstone lies around them."
+		"Smelt it into ingots for the matching set."
+	]
 	quest.5C7753E66279AD60.quest_subtitle: "Find Thermal Springstone"
 	quest.5C7753E66279AD60.title: "Hot Springs"
 	quest.5C94498F22AAFA48.quest_desc: [
@@ -11609,7 +11643,7 @@
 	]
 	quest.5EC7B49F23F3E814.quest_subtitle: "Tier 3 boss: 300 health"
 	quest.5EC7B49F23F3E814.title: "&3The Ghost of Captain Cornelia"
-	quest.5EF3962E64369E69.quest_desc: ["&eMaterials&r  5 x Glacite. Fit the headpiece first. Compare its armor and toughness with your current helmet."]
+	quest.5EF3962E64369E69.quest_desc: ["&eMaterials&r  5 x Glacite Shard. Fit the headpiece first. Compare its armor and toughness with your current helmet."]
 	quest.5EF3962E64369E69.quest_subtitle: "Collect the Glacite helmet"
 	quest.5EF3962E64369E69.title: "Glacite Helmet"
 	quest.5EFF150BFC24A903.quest_desc: ["Obtain the module before installing it. Check the uses of the Eclipse Alloy Chestplate for the matching application recipe."]
@@ -11623,8 +11657,11 @@
 	quest.5F26903140A8EA91.quest_desc: ["Eterna raises the available enchanting level. Check the cap on each shelf and keep the one-block gap clear."]
 	quest.5F26903140A8EA91.quest_subtitle: "Enchant an item to record the result"
 	quest.5F26903140A8EA91.title: "Enchant at level 80"
-	quest.5F3CB61AB8717CF4.quest_desc: ["Follow its advancement to learn how to satiate the blade."]
-	quest.5F3CB61AB8717CF4.quest_subtitle: "Obtain the Dagger of Hunger"
+	quest.5F3CB61AB8717CF4.quest_desc: [
+		"Thirst Walkers roam the Crystallized Desert. Kill one, or block its attack, for a Tooth of Hunger."
+		"Two teeth and a stick make the dagger. Keep hitting mobs with it to feed it."
+	]
+	quest.5F3CB61AB8717CF4.quest_subtitle: "Craft the Dagger of Hunger"
 	quest.5F3CB61AB8717CF4.title: "An Empty Blade"
 	quest.5F4D3F0BC6A519F5.quest_desc: [
 		"Crafting table: red mushroom on top, a familiar bed between two logs, an ender chest between two stone."
@@ -11682,7 +11719,10 @@
 	quest.5FCC872CD8E6A018.quest_desc: ["Obtain the module before installing it. Check the uses of the Eclipse Alloy Leggings for the matching application recipe."]
 	quest.5FCC872CD8E6A018.quest_subtitle: "Compatible with the Eclipse Alloy Leggings"
 	quest.5FCC872CD8E6A018.title: "Upgrade: Phase"
-	quest.5FCCBD2C0E41F2B6.quest_desc: ["Inspect smithing recipes for Flowglaze before replacing your tools."]
+	quest.5FCCBD2C0E41F2B6.quest_desc: [
+		"Throw Starfire at Twilight Sand. The sand melts into Flowglaze."
+		"It upgrades Glacite tools and weapons at a smithing table."
+	]
 	quest.5FCCBD2C0E41F2B6.quest_subtitle: "Obtain Flowglaze"
 	quest.5FCCBD2C0E41F2B6.title: "Flowglaze"
 	quest.5FD43EB9D925CA53.quest_desc: [
@@ -15076,7 +15116,7 @@
 	quest.774E1097E3405F17.quest_desc: [
 		"Press enchanted berries from the Aether. Every Aether wine starts with that juice."
 		"Gravitite Drunk (enchanted gravitite and cold aercloud) lets you jump high and fall slowly. Swet Fizz (swet balls) heals you."
-		"Unbound Skyborn needs an angel feather. You run faster and can fly with an elytra."
+		"Unbound Skyborn needs an angel feather: the Valkyrie Queen can drop Angel Wings, and one pair makes 8. You run faster and can fly with an elytra."
 	]
 	quest.774E1097E3405F17.quest_subtitle: "&6Tier 3&r: jump high, heal, or fly"
 	quest.774E1097E3405F17.title: "&bAether Wine"
@@ -15535,9 +15575,9 @@
 	]
 	quest.7B5019A90100000A.title: "Through the Gateway"
 	quest.7B5019A90100000D.quest_desc: [
-		"Find the third Nullscape biome with your Nature's Compass. Set the target to Shadowlands and step into the biome."
+		"Find the Fumarole Uplands with your Nature's Compass and step into them. The giant vents throw you far into the air."
 	]
-	quest.7B5019A90100000D.title: "In the Shadowlands"
+	quest.7B5019A90100000D.title: "The Smoking Hills"
 	quest.7B5019A901000010.quest_desc: [
 		"Break the base of a chorus plant and collect eight fruit. Save a few for the furnace."
 	]

@@ -30,7 +30,9 @@ betterbiomeblend rolling-tones better-compatability-checker
 # Left out of barebones as well.
 DROP_MORE = """
 controlling searchables betterthirdperson chat-heads appleskin pretty-rain swinging-lanterns particular-reforged
+punchy
 """.split()
+DROP_MORE_DIRS = ("config/punchy/", "config/punchy_moves/")
 # Resource packs that stay. The rest only changes looks or adds languages. Stay True needs a Continuity build.
 KEEP_PACKS = {"AOC Resources.zip", "createadvancementplague.zip", "Create_Addons_Fix_v1.zip", "Create_FTBQuests.zip",
               "guiretextures-1.11.zip", "Create_UI_1.21.zip", "Stay_True_1.21.zip",
@@ -67,14 +69,14 @@ def tree(d):
     return {os.path.relpath(p, d).replace("\\", "/"): p.replace("\\", "/")
             for p in glob.glob(d + "/**/*", recursive=True) if os.path.isfile(p)}
 
-def build(key, title, drop, keep, extra):
+def build(key, title, drop, keep, extra, dirs=DROP_DIRS):
     used, dropped, out = set(), [], []
     for f in files:
         n = f["file"]
         if n.startswith("mods/"):
             hit = [d for d in drop if n[5:].startswith(d)]
             if hit: used.update(hit); dropped.append(n[5:]); continue
-        if n.startswith(DROP_DIRS): continue
+        if n.startswith(dirs): continue
         if n.startswith("resourcepacks/") and n[14:] not in keep: continue
         if n in animated or (n.endswith(".mcmeta") and n[:-7] in animated): continue
         if n in extra: continue
@@ -102,4 +104,5 @@ def build(key, title, drop, keep, extra):
 lite = tree("lite")
 shared = {d: s for d, s in lite.items() if d.startswith(TEX) or d == "config/embersatlas/client.json"}
 build("lite", "Arcane Creation Lite", DROP_MODS, KEEP_PACKS, lite)
-build("barebones", "Arcane Creation Barebones", DROP_MODS + DROP_MORE, KEEP_PACKS - LITE_PACKS, shared | tree("barebones"))
+build("barebones", "Arcane Creation Barebones", DROP_MODS + DROP_MORE, KEEP_PACKS - LITE_PACKS, shared | tree("barebones"),
+      DROP_DIRS + DROP_MORE_DIRS)

@@ -947,7 +947,7 @@ hash = "a8501f2645af43e0967568638d0920b916466b80c4dd05473ac5711b6e0c4c32"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_end.snbt"
-hash = "9a51a183d02e97442ecb2457c71f20f444c8a7476af1d11850ebdf6fed5e5080"
+hash = "42ff60e3fa43b3b5f26c4f22be08b344aab0a97b3fd2df6483f2f490b917a1b1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_long_hunt.snbt"
@@ -971,7 +971,7 @@ hash = "6b47478d923be2262f3332b5e41d64911b0241e4edbcac5d5613b6f3f1fc6664"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a59329027932c483b016599b69cbe8382b66a0b36c50e2461b42680f290fdafd"
+hash = "dc817dde4967d0b1a9f0f452697482aef21e059a373b26508ab3d0ab824060ad"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
@@ -4583,11 +4583,11 @@ hash = "fe52c158caee3f3a889e3c9079f03296be4844fc92c3f5f33ddaba3753535fe5"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/npc/maelis_delete.mcfunction"
-hash = "5f7d5f3d34efd963fd8181a71467ceb270585bbcd9cb0d246c22aaa3aed12db2"
+hash = "d4516ab4107013593ec2a1547f224d819048c8d6bd3d8249aa95aa2dd25eaca7"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/npc/maelis_leaves.mcfunction"
-hash = "34f18ea3a46ef7a9ecf7b395f268005a915ae186c34cffa2c8210d73ed8c3879"
+hash = "d7f7522e39964912c1f8854bf3005621398559d85eb9a99d7d4adf0bcdbc0618"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/npc/maelis_load.mcfunction"
@@ -4599,7 +4599,7 @@ hash = "2e47d4a9faa5c0e6296be3bb0378f170f6d4d633351dd184c758652bd1228708"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/npc/orrin_home.mcfunction"
-hash = "76f9b76b93c7a6f767446b4bd7b19558a7142ab5623cee72820197a08f5063de"
+hash = "e391459bb115698aab64b835e7634390485fc2b3dc93d27a909c1f63a87dc7e8"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/npc/orrin_load.mcfunction"
@@ -4607,11 +4607,11 @@ hash = "37415c5c4960c218717164a830a82c2f9a8b1ce9e326ff157798649bae4756ba"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/npc/orrin_place.mcfunction"
-hash = "ebe690fc6092330edc85e9e4562bd36b2e34617f200f06108bb3b86a003e5723"
+hash = "3e2d041ed9e44de21638ad26225662e34aeecf1ea8183c0f6b90079f6822a9b7"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/npc/orrin_spawn.mcfunction"
-hash = "39b14df3345b611545c672d78bc4adda14170e707c2ecf2c0855cdf96b71819c"
+hash = "b34557938868b1df99b2300cd98a4e3feb11f56c409f5517ef9046e42aeb08d6"
 
 [[files]]
 file = "config/paxi/datapacks/npcs/data/aoc/function/npc/rescue_bundle.mcfunction"
@@ -6212,22 +6212,6 @@ hash = "a7198e48aea06a8cfa320c25deb24bc32651763dee34418dbf82ff507a18f347"
 [[files]]
 file = "config/puffish_skills/config.json"
 hash = "548156b84adda7e833d8f8d0cc5dd82dff1ba23a93011c4770ad548f1b9c82b0"
-
-[[files]]
-file = "config/punchy/punchy_config.json"
-hash = "8b725507ccd0b2bf944b6dd3453796c409540e528a6c53d71e69b263bfb8a31d"
-
-[[files]]
-file = "config/punchy/triggerable-keybindings.json"
-hash = "9148991f4ec6e759cf2b45ea60f02650959b8a3f6ed5b16522ed5ed63cfcf3ea"
-
-[[files]]
-file = "config/punchy_moves/tutorial_seen_v1"
-hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
-
-[[files]]
-file = "config/punchy_moves/update.json"
-hash = "963b416cc18472ea924e81f3d4c0f56916c7be5f8d07f22f84db062cec96441e"
 
 [[files]]
 file = "config/quark-common.toml"
@@ -10456,7 +10440,7 @@ hash = "46090f8fccccda31ce0d2cde1239a7471bd466d30ad8b803e4f7c8d3b073b3e7"
 
 [[files]]
 file = "kubejs/server_scripts/no_join_books.js"
-hash = "6e9fc68549ab72bd2cbe114998865e6bc9efe61c5921704dd61b00a01723cab8"
+hash = "fe3b031149367b98546a117aa8622fef057e16563ee7810e804d8439d3182571"
 
 [[files]]
 file = "kubejs/server_scripts/pentagram.js"
@@ -11902,16 +11886,6 @@ metafile = true
 [[files]]
 file = "mods/prometheus-api.pw.toml"
 hash = "c77a2626f56bf37416c44852bbf06d5cc4876e8e1bad0a5b3c734780596a786c"
-metafile = true
-
-[[files]]
-file = "mods/punchy-3-2b-neoforge-1-21-1.pw.toml"
-hash = "8a33559da1d1dd21462ed5e31e90116473fe61befbb5cd32f4df5890b21d0c0d"
-metafile = true
-
-[[files]]
-file = "mods/punchy-moves-1-0-9-neoforge-1-21-1.pw.toml"
-hash = "5f8080d0058db84d816392a7be603d1a75b333e7ea75b3c79dadf60b5fa65321"
 metafile = true
 
 [[files]]
