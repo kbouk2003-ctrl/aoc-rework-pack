@@ -33,9 +33,10 @@ controlling searchables betterthirdperson chat-heads appleskin pretty-rain swing
 """.split()
 # Resource packs that stay. The rest only changes looks or adds languages. Stay True needs a Continuity build.
 KEEP_PACKS = {"AOC Resources.zip", "createadvancementplague.zip", "Create_Addons_Fix_v1.zip", "Create_FTBQuests.zip",
-              "guiretextures-1.11.zip", "Create_UI_1.21.zip", "Stay_True_1.21.zip"}
+              "guiretextures-1.11.zip", "Create_UI_1.21.zip", "Stay_True_1.21.zip",
+              "fluid-foolish.pw.toml"}  # Fluid & Foolish holds every animation Punchy Moves plays
 DROP_DIRS = ("shaderpacks/", "fancymenu_data/", "config/fancymenu/", "config/drippyloadingscreen/", "config/continuity.json")
-LITE_PACKS = {"Stay_True_1.21.zip"}  # not in barebones
+LITE_PACKS = {"Stay_True_1.21.zip", "fluid-foolish.pw.toml"}  # not in barebones
 TEX = "kubejs/assets/kubejs/textures/block/"
 UNUSED = {"ac_deeper_dark", "ac_ae2"}  # animated pictures that no quest page uses
 Image.MAX_IMAGE_PIXELS = None

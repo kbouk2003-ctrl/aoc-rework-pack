@@ -6265,7 +6265,7 @@ hash = "8e6746b8a282366f41f207fdf8b1646359a0001187523025ecc5b3298f572fa4"
 [[files]]
 file = "lite/config/resourcepackoverrides.json"
 alias = "config/resourcepackoverrides.json"
-hash = "ffce6942ee527544dd2883598989e1571978b188fbe7ce2f358367e10ee8994d"
+hash = "5dac1e9498b58dbbed40a6fb925e437be6461efbbc28cc2d54695c97bc1903f9"
 
 [[files]]
 file = "config/ribbits-neoforge-1_21_1.toml"
@@ -6702,7 +6702,7 @@ hash = "7d856d3f9655abc661ac67b450a0c956bbf80323786b407301fbdca02d2c5b8b"
 [[files]]
 file = "lite/configureddefaults/options.txt"
 alias = "configureddefaults/options.txt"
-hash = "27d505b2ea3fc1642148e47ed1d133f7a5454660426167616cbcc4d37c7ba727"
+hash = "12e93686c447743c02b7c8e3007ba55e3931a3e9ddb592d216d72ee62f1dbd02"
 
 [[files]]
 file = "defaultconfigs/biolith/general.json"
@@ -12337,6 +12337,11 @@ hash = "4ba60e5e757d90386f94a37964fef50b1d02bc4987d8cbeb77f47c0f1eeadf4c"
 [[files]]
 file = "resourcepacks/createadvancementplague.zip"
 hash = "1d5c4ad28c40ee8542c70c66443ec112b387def64ad398ffb15adf05ed0d66f0"
+
+[[files]]
+file = "resourcepacks/fluid-foolish.pw.toml"
+hash = "34310e2f6a23826bbfd594f157ba8dfa2d9b2baeb1c1e85bf1f959ad0f559b7b"
+metafile = true
 
 [[files]]
 file = "resourcepacks/guiretextures-1.11.zip"
