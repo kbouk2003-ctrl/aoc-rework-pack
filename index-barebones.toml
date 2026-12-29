@@ -1342,6 +1342,10 @@ file = "config/immersivetips-client.toml"
 hash = "5886fcce3d28eaabd26753b219097562e5e6631a12ddeb7558b7316ab35cb9d1"
 
 [[files]]
+file = "config/industrialhellscape-client.toml"
+hash = "acdc069cf65a4911d6f5723897212c854c0066f8ec8eca3f894b39ec1e58b157"
+
+[[files]]
 file = "config/integrated_villages-neoforge-1_21.toml"
 hash = "18b1d78a928ea08b4545368e87f4ea4656a79f083a3ec7512b5e7d8cd37700d6"
 
@@ -6260,7 +6264,7 @@ hash = "8e6746b8a282366f41f207fdf8b1646359a0001187523025ecc5b3298f572fa4"
 [[files]]
 file = "barebones/config/resourcepackoverrides.json"
 alias = "config/resourcepackoverrides.json"
-hash = "e7f4648ecc5f480c865a4f48c98656e6e80179ee0527ecd885f3dfaa96b17732"
+hash = "3d2b6d939f05255e922f884ec81a670517b42971936699db5254d79747eb154b"
 
 [[files]]
 file = "config/ribbits-neoforge-1_21_1.toml"
@@ -10435,6 +10439,10 @@ file = "kubejs/server_scripts/dedupe.js"
 hash = "a2726adf7646fdee7e951ae15cf40737e41b04d098e04fa24eafaeaaead52833"
 
 [[files]]
+file = "kubejs/server_scripts/industrial_hellscape.js"
+hash = "0ea1db413bb8b7fcd792b69cb3082f8b009b2d09a9489871b71efb2f9908e283"
+
+[[files]]
 file = "kubejs/server_scripts/new_mods.js"
 hash = "46090f8fccccda31ce0d2cde1239a7471bd466d30ad8b803e4f7c8d3b073b3e7"
 
@@ -11403,6 +11411,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-paintings.pw.toml"
 hash = "53bf2dc4b6a32f8feb4aa56b53f16ef01892a25b0acaf992366f178424d3b9e8"
+metafile = true
+
+[[files]]
+file = "mods/industrial-hellscape.pw.toml"
+hash = "6e896c0e8cb7eef07be69d9286fc16bfe3bc63f1f424a7bf2686662bd5203446"
 metafile = true
 
 [[files]]

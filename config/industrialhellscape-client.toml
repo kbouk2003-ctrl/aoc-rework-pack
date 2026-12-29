@@ -1,0 +1,2 @@
+# The connected textures are switched on by the pack, so the setup message in chat is off.
+enable_server_join_message = false

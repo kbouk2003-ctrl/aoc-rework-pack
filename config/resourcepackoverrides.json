@@ -2,6 +2,7 @@
   "schema_version": "2",
   "failed_reloads_per_session": 5,
   "default_packs": [
+    "mod/industrialhellscape:resourcepacks/inhell_fusion_textures",
     "file/createadvancementplague.zip",
     "file/Create_Addons_Fix_v1.zip",
     "file/Create_FTBQuests.zip",
@@ -24,6 +25,12 @@
   "force_compatible": true
 },
   "pack_overrides": {
+    "mod/industrialhellscape:resourcepacks/inhell_fusion_textures": {
+      "required": true
+    },
+    "mod/industrialhellscape:resourcepacks/inhell_ctm_textures": {
+      "hidden": true
+    },
     "file/create_pattern_schematics_zh_hk_translation.zip": {
       "hidden": true
     },
