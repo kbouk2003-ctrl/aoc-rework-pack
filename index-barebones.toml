@@ -11897,6 +11897,11 @@ hash = "152769b5dfbb92a836634e315898b23b6a555c60b6f05ddf38c00085f2b784f6"
 metafile = true
 
 [[files]]
+file = "mods/polytone.pw.toml"
+hash = "6d1a42fd277c1656b566ec3c0b9078631b0097ed1794af375b12ad917bd53f6c"
+metafile = true
+
+[[files]]
 file = "mods/productivebees-1-21-1-13-14-0.pw.toml"
 hash = "668fee9b5c83dcc80ed92ebb4d7b35cc7462b1f12682ddb9ef3511f71c25dd5c"
 metafile = true
@@ -12293,6 +12298,11 @@ hash = "1d5c4ad28c40ee8542c70c66443ec112b387def64ad398ffb15adf05ed0d66f0"
 [[files]]
 file = "resourcepacks/guiretextures-1.11.zip"
 hash = "6dd06368255bbc5bc7812b9c3c79bf6d989743642fda8dc881e0a2d3b22a5cb1"
+
+[[files]]
+file = "resourcepacks/rainbows-foliage.pw.toml"
+hash = "6a185a7f87d2faa9b5052715a9e7c93c44f818495d4751804134c29843804802"
+metafile = true
 
 [[files]]
 file = "scripts/custom-start.bat"

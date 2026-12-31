@@ -6430,7 +6430,7 @@ hash = "8e6746b8a282366f41f207fdf8b1646359a0001187523025ecc5b3298f572fa4"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "c98fc043a8811394915322cea8bff8e018c4a87f1e7a6e5dbe4f34fe7c314d94"
+hash = "025294053272dfd7c8666998fa9dc1cf0287efc344a200133f6e7d880c95c72d"
 
 [[files]]
 file = "config/ribbits-neoforge-1_21_1.toml"
@@ -6866,7 +6866,7 @@ hash = "7d856d3f9655abc661ac67b450a0c956bbf80323786b407301fbdca02d2c5b8b"
 
 [[files]]
 file = "configureddefaults/options.txt"
-hash = "ec7e8a89b4ee75cf4c73888dda7405031b3a28e8a4ec610453f3606c18b9ccf5"
+hash = "c58d01a40c09f77abab6f662077f49fa925b9639e849fb5e6f77cffe147d76c0"
 
 [[files]]
 file = "defaultconfigs/biolith/general.json"
@@ -12378,6 +12378,11 @@ hash = "152769b5dfbb92a836634e315898b23b6a555c60b6f05ddf38c00085f2b784f6"
 metafile = true
 
 [[files]]
+file = "mods/polytone.pw.toml"
+hash = "6d1a42fd277c1656b566ec3c0b9078631b0097ed1794af375b12ad917bd53f6c"
+metafile = true
+
+[[files]]
 file = "mods/ponder-for-kaleidoscope-cookery.pw.toml"
 hash = "37588381351e3321df456af475ab59ec1e5db8a231f33543618db7a06a1cf9a0"
 metafile = true
@@ -12956,6 +12961,11 @@ hash = "6dd06368255bbc5bc7812b9c3c79bf6d989743642fda8dc881e0a2d3b22a5cb1"
 [[files]]
 file = "resourcepacks/handcraftedzhtwunofficialtranslation.zip"
 hash = "876198a771b0ac0e2e2021bba8f0845a8153b25ee9c10023a9f47b6dabb3af78"
+
+[[files]]
+file = "resourcepacks/rainbows-foliage.pw.toml"
+hash = "6a185a7f87d2faa9b5052715a9e7c93c44f818495d4751804134c29843804802"
+metafile = true
 
 [[files]]
 file = "resourcepacks/refined-buckets.pw.toml"

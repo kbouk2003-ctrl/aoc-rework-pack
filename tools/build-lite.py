@@ -37,6 +37,7 @@ DROP_MORE_DIRS = ("config/punchy/", "config/punchy_moves/")
 # Resource packs that stay. The rest only changes looks or adds languages. Stay True needs a Continuity build.
 KEEP_PACKS = {"AOC Resources.zip", "createadvancementplague.zip", "Create_Addons_Fix_v1.zip", "Create_FTBQuests.zip",
               "guiretextures-1.11.zip", "Create_UI_1.21.zip", "Stay_True_1.21.zip",
+              "rainbows-foliage.pw.toml",  # needs the Polytone mod; on by default in lite, off in barebones
               "fluid-foolish.pw.toml"}  # Fluid & Foolish holds every animation Punchy Moves plays
 DROP_DIRS = ("shaderpacks/", "fancymenu_data/", "config/fancymenu/", "config/drippyloadingscreen/", "config/continuity.json")
 LITE_PACKS = {"Stay_True_1.21.zip", "fluid-foolish.pw.toml"}  # not in barebones

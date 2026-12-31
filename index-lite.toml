@@ -6285,7 +6285,7 @@ hash = "8e6746b8a282366f41f207fdf8b1646359a0001187523025ecc5b3298f572fa4"
 [[files]]
 file = "lite/config/resourcepackoverrides.json"
 alias = "config/resourcepackoverrides.json"
-hash = "170f3c9a325c81e695cb277d503fac85722542cd6102f936086bb222ddbc1f22"
+hash = "fcaea0b816d0a08c80680c3fef68ff530513d0b6f06452c33eb4ff0d2affae04"
 
 [[files]]
 file = "config/ribbits-neoforge-1_21_1.toml"
@@ -6722,7 +6722,7 @@ hash = "7d856d3f9655abc661ac67b450a0c956bbf80323786b407301fbdca02d2c5b8b"
 [[files]]
 file = "lite/configureddefaults/options.txt"
 alias = "configureddefaults/options.txt"
-hash = "12e93686c447743c02b7c8e3007ba55e3931a3e9ddb592d216d72ee62f1dbd02"
+hash = "a5682b304234aff787657469c73f7fdb319a804b98be6fec6fd57ad899ec8809"
 
 [[files]]
 file = "defaultconfigs/biolith/general.json"
@@ -11955,6 +11955,11 @@ hash = "152769b5dfbb92a836634e315898b23b6a555c60b6f05ddf38c00085f2b784f6"
 metafile = true
 
 [[files]]
+file = "mods/polytone.pw.toml"
+hash = "6d1a42fd277c1656b566ec3c0b9078631b0097ed1794af375b12ad917bd53f6c"
+metafile = true
+
+[[files]]
 file = "mods/pretty-rain.pw.toml"
 hash = "29cc63c5a6cf7cfad494a6ff1047e2f1821ec00b95898320e463dac690b0ec4e"
 metafile = true
@@ -12385,6 +12390,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/guiretextures-1.11.zip"
 hash = "6dd06368255bbc5bc7812b9c3c79bf6d989743642fda8dc881e0a2d3b22a5cb1"
+
+[[files]]
+file = "resourcepacks/rainbows-foliage.pw.toml"
+hash = "6a185a7f87d2faa9b5052715a9e7c93c44f818495d4751804134c29843804802"
+metafile = true
 
 [[files]]
 file = "scripts/custom-start.bat"
