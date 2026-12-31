@@ -11,11 +11,14 @@ disableAllEffects = false
 	phaseBlightWarp = true
 	#The small effect at a Phase Sticker while it holds a ship.
 	phaseStickerTear = true
-	#The distortion around Rift anomalies. Turning it off does not make them harmless, only harder to see.
+	#The distortion around Rift anomalies. Turning it off does not make them harmless.
 	anomalyDistortion = true
+	#The outline of a ship where it will land, while a Rift Engine jump charges.
+	#Also the preview before you confirm a call with the Rift Engine Remote.
+	jumpGhost = true
 
 [camera]
-	#The quick camera zoom-out when a jump fires. Separate from jumpWarp, so you can keep one and turn off the other.
+	#The quick camera zoom-out when a jump fires. Works separately from jumpWarp.
 	jumpFovKick = true
 	#A slight camera zoom-out that grows with phase blight.
 	phaseBlightFovKick = true
@@ -36,3 +39,26 @@ disableAllEffects = false
 	skitterInfoHud = false
 	#Shows your FPS, frame time and the slowest frame of the last second in the top right corner.
 	fpsHud = false
+
+[performance]
+	#How the cube of the A.P.E.X. Nexus is drawn.
+	#FULL: with all its effects. PONDER: the plain cube from the Ponder. POTATO: a black cube.
+	#Allowed Values: FULL, PONDER, POTATO
+	nexusCube = "FULL"
+	#How the orbs of the Rift Engine and the Stasis Core are drawn.
+	#FULL: with all their effects. PONDER: the plain cube from the Ponder. POTATO: a black cube.
+	#Allowed Values: FULL, PONDER, POTATO
+	coreOrb = "FULL"
+	#The wavering air in the zone of a running Stasis or Repulsor Field,
+	#and the ripples where something hits it.
+	fieldShimmer = true
+	#The wavering air under a running Hover Drive.
+	hoverShimmer = true
+	#The wavering air and the flame behind a running Phase Drive.
+	phaseDriveExhaust = true
+	#Whether the A.P.E.X. Nexus cube and the orbs of the Rift Engine and the Stasis Core take on the
+	#color of stained glass and water in front of them. Off is faster.
+	#Always off with shader packs or Fabulous graphics.
+	glassTint = true
+	#Draws the cables of the A.P.E.X. Nexus as straight lines, without rope physics.
+	simpleCables = false

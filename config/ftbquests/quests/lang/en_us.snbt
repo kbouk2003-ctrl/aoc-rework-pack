@@ -579,7 +579,7 @@
 	quest.1088703E8F6D09D5.quest_desc: [
 		"Each gadget runs on phase fluid from a Phase Fluid Tank. Ponder shows how each one works."
 	]
-	quest.1088703E8F6D09D5.quest_subtitle: "Repulsor Fields, Tether Winches, Pulse Drives and Haulers. Check &ePonder&r for each"
+	quest.1088703E8F6D09D5.quest_subtitle: "Repulsor Fields, Tether Winches, Phase Drives and Haulers. Check &ePonder&r for each"
 	quest.1088703E8F6D09D5.title: "Ship Gadgets"
 	quest.108902F69D67D5DF.quest_desc: [
 		"Find and look at: koi fish, sea bunny, dumbo octopus."
@@ -3265,7 +3265,7 @@
 	quest.2F0B44364A78795E.title: "&7Kitchen Millstone"
 	quest.2F43E4590128C3EF.quest_desc: [
 		"Bind it by sneak-right-clicking the Rift Engine Console."
-		"Use it to jump or call your ship to you."
+		"Right-click to call your ship to where you look. Sneak-right-click to start the jump. Each needs a second click to confirm."
 	]
 	quest.2F43E4590128C3EF.quest_subtitle: "&eSneak-right-click&r a Console to bind it, then start jumps or call your ship from anywhere"
 	quest.2F43E4590128C3EF.title: "Here, Boy!"
@@ -15461,7 +15461,7 @@
 	quest.7A96E37687ED9DC6.quest_desc: [
 		"The &6Core&r heats up with every jump. Fans blowing at it cool it down; fans with ice, snow or water nearby cool it much faster."
 		"An overheated Core can misfire and throw your ship into &5The Rift&r."
-		"A ship that is roped, locked, docked or out of fuel can't jump."
+		"A ship that is roped to something else, locked, docked or out of fuel can't jump."
 		""
 		"&eRequirement&r  Earn the advancement shown in Tasks."
 	]
@@ -15687,7 +15687,7 @@
 	quest.7CA049D2D52AE51C.quest_subtitle: "Holds 3 flower blocks as a shared feeding spot"
 	quest.7CA049D2D52AE51C.title: "Feeding Slab"
 	quest.7CB6DCA0F0AD91F4.quest_desc: [
-		"They land in the Base. Pull them out with a funnel."
+		"They land in the Controller. Pull them out with a funnel."
 	]
 	quest.7CB6DCA0F0AD91F4.quest_subtitle: "At level 9, an &6Anomaly Manipulator&r below the anomaly collects &dRift Ichor Chunks&r"
 	quest.7CB6DCA0F0AD91F4.title: "Rift Ichor"
@@ -15978,6 +15978,7 @@
 	quest.7EFAC13C0485C0D1.quest_subtitle: "Dungeons, ruins and chests hide magical gear you can't craft"
 	quest.7EFAC13C0485C0D1.title: "&dTreasure Hunting"
 	quest.7EFC83F69A99504C.quest_desc: [
+		"Start with the &6A.P.E.X. Unit Base&r: it goes in the middle of the floor. Sneak-right-click it with a &6Wrench&r to build the floor and ceiling from Noctite Casings."
 		"Run it up to &elevel 9&r for the Nexus chain. Check its stress output with Goggles."
 	]
 	quest.7EFC83F69A99504C.quest_subtitle: "Cages an anomaly and turns it into rotation with a huge stress capacity"

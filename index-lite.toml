@@ -230,7 +230,7 @@ hash = "a8d9256245e6a4a9ef9cd19db22432e7dccf447fa7ba803a70ebd23624e7d21b"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "2ae8513af4ac3ec7d83e75a9236e470de35fd10de05c02ef7aa1821ae3dfdf44"
+hash = "462a74d358146ae9703a6468566e896686c98cced475aa19bf54bd1da599555f"
 
 [[files]]
 file = "config/cataclysm-common.toml"
@@ -438,11 +438,11 @@ hash = "bd4729f99214936be4e97cb2e091d7ae060a3b3e9d4169356a35ecbcada92d3c"
 
 [[files]]
 file = "config/create_riftborne-client.toml"
-hash = "a46603186a8d2d8241cf012f8cff3370ada5b4649d2e537b4fbf7624cdb897c0"
+hash = "ba636b26cbba1623d2401ac8af4580f80f8faa2ec1ad0fa7a742960705218236"
 
 [[files]]
 file = "config/create_riftborne-server.toml"
-hash = "2f2f6669bcd1009607b9c6462b92169b0017c8de298a6d7cb3fba3872ed018a2"
+hash = "2ee7fb99178a48d722651a29eb5343fe720b6871934bbdf0e8ae1fded46ba80d"
 
 [[files]]
 file = "config/create_submarine-client.toml"
@@ -891,7 +891,7 @@ hash = "9152d46d6bff65a74306a4ee93428b90b3fe809ecb72c40e527ccbefe563a0b4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/long_hunt_6_pinnacle.snbt"
-hash = "5753dfe878bbb1fb8442d678f58934a451a0e19a36833a2030784b56ccdb253a"
+hash = "455159e15087e0f97c0fb8fb4453736e21d74d4dfe6e1e9d4f0c418d1b18bf84"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/main_progression.snbt"
@@ -919,7 +919,7 @@ hash = "33cc530853f27d7f897a1f93ed525e6b04b4202ca0f7b08c1b44b7ad27d2e309"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/riftborne.snbt"
-hash = "9c1d4215503aa1d2d62c1287555605f949f4b06cdd677252c3cc5d8fd3d7ed0e"
+hash = "2bfa9711be9d56ad5e46f08720a0db2c54c28687537f154adb0729a9a315afdc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skyreach.snbt"
@@ -971,7 +971,7 @@ hash = "6b47478d923be2262f3332b5e41d64911b0241e4edbcac5d5613b6f3f1fc6664"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "dc817dde4967d0b1a9f0f452697482aef21e059a373b26508ab3d0ab824060ad"
+hash = "39f1a18346ca86719a3279ebf295d815d07cc8cf827f46d38873a704106a8fec"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
@@ -11005,7 +11005,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-riftborne-1-21-1-1-0-0-beta-5.pw.toml"
-hash = "8f444c60e2c9850391e10e9d7a7e82177e2330fc3c9766307ae15cf5f9826051"
+hash = "916c82993fa45cf2025f62b57c4e4d023b335ab40f786336ec7eccb9fd3b9a9e"
 metafile = true
 
 [[files]]

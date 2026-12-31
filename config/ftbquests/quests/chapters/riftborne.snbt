@@ -453,7 +453,7 @@
 			size: 1.22d
 			tasks: [{
 				id: "7DA75C4CD02D8585"
-				item: { components: { "ftbfiltersystem:filter": "or(item(create_riftborne:repulsor_field)item(create_riftborne:tether_winch)item(create_riftborne:pulse_drive)item(create_riftborne:hauler))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(create_riftborne:repulsor_field)item(create_riftborne:tether_winch)item(create_riftborne:phase_drive)item(create_riftborne:hauler))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -498,7 +498,7 @@
 			tasks: [
 				{
 					id: "62DA1BFBC7330718"
-					item: { count: 1, id: "create_riftborne:apex_base" }
+					item: { count: 1, id: "create_riftborne:apex_controller" }
 					type: "item"
 				}
 				{

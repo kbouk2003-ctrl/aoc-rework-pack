@@ -1,12 +1,12 @@
 name = "Arcane Creation Barebones"
 author = "xTheAncientOne"
-version = "0.3.38"
+version = "0.3.39"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index-barebones.toml"
 hash-format = "sha256"
-hash = "d4ce286249d04577ea5a3c05f38b90592405e3a2534aa63e63375e8ba0c237c2"
+hash = "0026b9ae17d2b76e539714b11716b6cbe87222289e54b3a4bf7ad235d8119503"
 
 [versions]
 minecraft = "1.21.1"

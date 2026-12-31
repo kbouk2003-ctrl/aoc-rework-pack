@@ -1014,7 +1014,7 @@
 			hide_until_deps_complete: false
 			hide_until_deps_visible: false
 			icon: {
-				id: "create_riftborne:apex_base"
+				id: "create_riftborne:apex_controller"
 			}
 			icon_scale: 1.5d
 			id: "5A1711E00000055D"
@@ -1023,7 +1023,7 @@
 			size: 1.24d
 			tasks: [{
 				id: "5A1711E000001662"
-				item: { count: 1, id: "create_riftborne:apex_base" }
+				item: { count: 1, id: "create_riftborne:apex_controller" }
 				type: "item"
 			}]
 			x: -9.28d
@@ -1078,7 +1078,7 @@
 			size: 1.24d
 			tasks: [{
 				id: "5A1711E000001676"
-				item: { components: { "ftbfiltersystem:filter": "or(item(create_riftborne:repulsor_field)item(create_riftborne:tether_winch)item(create_riftborne:pulse_drive)item(create_riftborne:hauler))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(create_riftborne:repulsor_field)item(create_riftborne:tether_winch)item(create_riftborne:phase_drive)item(create_riftborne:hauler))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 0.1d
