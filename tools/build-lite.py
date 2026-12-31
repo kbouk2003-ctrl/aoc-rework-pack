@@ -15,9 +15,10 @@ from PIL import Image
 
 # Mods left out, by the start of the file name in mods/. Join-tested: a full server refuses clients without
 # watut, waves, bookshelf, justenoughbreeding, visualworkbench or jade, so those must stay.
+# forgified-fabric-api stays too: without it the old copy inside TxniLib loads, and joining a single-player world fails.
 DROP_MODS = """
 voxy roxy iris-neoforge iris-bonk irissearch colorwheel euphoriapatcher
-continuity cit-resewn connector-2 forgified-fabric-api
+continuity cit-resewn connector-2
 entity-model-features entity-texture-features emf-compat touch-n-motion skinlayers3d
 sound-physics lambdynamiclights sable-dynamic-lights outlinestuff
 fancymenu drippyloadingscreen melody
